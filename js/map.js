@@ -4,12 +4,18 @@
 const W = 975, H = 610;
 const fmt = d3.format(",");
 
+// Relieve: recorte de Natural Earth SR_50M (equirectangular, 30 px/°, centro del 1.er píxel en -179.983, 74.983)
+const RELIEF = { lon0: -180, lat0: 75, pxPerDeg: 30, flat: 206 };
+
 const svg = d3.select("#map").attr("viewBox", [0, 0, W, H]).attr("preserveAspectRatio", "xMidYMid meet");
+const defs = svg.append("defs");
 const root = svg.append("g");
 const gStates = root.append("g");
+const gRelief = root.append("g").attr("class", "relief").attr("clip-path", "url(#clip-nation)");
 const gCounties = root.append("g");
 const gBorders = root.append("g");
 const gCities = root.append("g");
+const gLabels = root.append("g").attr("class", "labels");
 const tooltip = d3.select("#tooltip");
 const info = d3.select("#info");
 
@@ -19,6 +25,7 @@ const selCity = d3.select("#sel-city");
 
 const current = { state: null, county: null, city: null };
 let k = 1; // zoom actual
+let onZoomEnd = null; // se define en init()
 
 const zoom = d3.zoom()
   .scaleExtent([1, 60])
@@ -26,18 +33,68 @@ const zoom = d3.zoom()
     k = e.transform.k;
     root.attr("transform", e.transform);
     gCities.selectAll("circle").attr("r", (d) => d.r / k);
-  });
+    styleLabels();
+  })
+  .on("end", (e) => onZoomEnd && onZoomEnd(e.transform));
 svg.call(zoom);
 
 Promise.all([
   d3.json("data/counties-10m.json"),
   d3.csv("data/us-cities.csv", d3.autoType),
-]).then(([us, citiesRaw]) => init(us, citiesRaw))
+  d3.image("data/relieve-usa.jpg"),
+]).then(([us, citiesRaw, reliefImg]) => init(us, citiesRaw, reliefImg))
   .catch((err) => {
     info.html(`<p style="color:#b91c1c">Error cargando datos. ¿Abriste el mapa con el servidor local (<code>./servir.sh</code>)?<br>${err}</p>`);
   });
 
-function init(us, citiesRaw) {
+// Tamaño constante en pantalla para las etiquetas
+function styleLabels() {
+  gLabels.selectAll("text")
+    .attr("x", (d) => d.x + d.r / k + 3 / k)
+    .attr("font-size", 13 / k)
+    .attr("stroke-width", 3 / k);
+}
+
+// Lee el JPG de relieve a un array de grises
+function readRelief(img) {
+  const c = document.createElement("canvas");
+  c.width = img.width; c.height = img.height;
+  const ctx = c.getContext("2d");
+  ctx.drawImage(img, 0, 0);
+  const rgba = ctx.getImageData(0, 0, c.width, c.height).data;
+  const gray = new Uint8Array(c.width * c.height);
+  for (let i = 0; i < gray.length; i++) gray[i] = rgba[i * 4];
+  return { w: c.width, h: c.height, gray };
+}
+
+// Reproyecta el relieve a la región [x0,y0]-[x1,y1] (coords del viewBox) con `scale` píxeles por unidad.
+// Sombras → gris oscuro translúcido; luces → blanco translúcido. Devuelve un data URL PNG.
+function renderRelief(relief, projection, x0, y0, x1, y1, scale, strength = 1) {
+  const cw = Math.max(1, Math.round((x1 - x0) * scale)), ch = Math.max(1, Math.round((y1 - y0) * scale));
+  const c = document.createElement("canvas");
+  c.width = cw; c.height = ch;
+  const ctx = c.getContext("2d");
+  const out = ctx.createImageData(cw, ch);
+  const o = out.data, { w, h, gray } = relief, { lon0, lat0, pxPerDeg, flat } = RELIEF;
+  for (let py = 0; py < ch; py++) {
+    const y = y0 + (py + 0.5) / scale;
+    for (let px = 0; px < cw; px++) {
+      const ll = projection.invert([x0 + (px + 0.5) / scale, y]);
+      if (!ll) continue;
+      const fx = (ll[0] - lon0) * pxPerDeg - 0.5, fy = (lat0 - ll[1]) * pxPerDeg - 0.5;
+      if (fx < 0 || fy < 0 || fx >= w - 1 || fy >= h - 1) continue;
+      const ix = fx | 0, iy = fy | 0, ax = fx - ix, ay = fy - iy, i = iy * w + ix;
+      const v = (gray[i] * (1 - ax) + gray[i + 1] * ax) * (1 - ay) + (gray[i + w] * (1 - ax) + gray[i + w + 1] * ax) * ay;
+      const d = v - flat, j = (py * cw + px) * 4;
+      if (d < 0) { o[j] = 40; o[j + 1] = 42; o[j + 2] = 48; o[j + 3] = Math.min(255, -d * 1.35 * strength); }
+      else { o[j] = o[j + 1] = o[j + 2] = 255; o[j + 3] = Math.min(255, d * 3 * strength); }
+    }
+  }
+  ctx.putImageData(out, 0, 0);
+  return c.toDataURL();
+}
+
+function init(us, citiesRaw, reliefImg) {
   const states = topojson.feature(us, us.objects.states).features
     .sort((a, b) => d3.ascending(a.properties.name, b.properties.name));
   const counties = topojson.feature(us, us.objects.counties).features;
@@ -83,6 +140,30 @@ function init(us, citiesRaw) {
 
   gBorders.append("path").attr("class", "state-borders").attr("d", path(stateBorders));
 
+  // ---------- Relieve ----------
+  defs.append("clipPath").attr("id", "clip-nation")
+    .append("path").attr("d", path(topojson.feature(us, us.objects.nation)));
+  const relief = readRelief(reliefImg);
+  gRelief.append("image").attr("class", "relief-base")
+    .attr("x", 0).attr("y", 0).attr("width", W).attr("height", H)
+    .attr("href", renderRelief(relief, projection, 0, 0, W, H, 2));
+  const reliefDetail = gRelief.append("image").attr("class", "relief-detail");
+
+  // Al terminar un zoom, redibuja nítida solo la zona visible
+  let detailTimer = null;
+  onZoomEnd = (t) => {
+    clearTimeout(detailTimer);
+    declutterLabels();
+    if (t.k <= 1.5) { reliefDetail.attr("href", null); return; }
+    detailTimer = setTimeout(() => {
+      const [ax, ay] = t.invert([0, 0]), [bx, by] = t.invert([W, H]);
+      const x0 = Math.max(0, ax), y0 = Math.max(0, ay), x1 = Math.min(W, bx), y1 = Math.min(H, by);
+      if (x1 <= x0 || y1 <= y0) return;
+      reliefDetail.attr("x", x0).attr("y", y0).attr("width", x1 - x0).attr("height", y1 - y0)
+        .attr("href", renderRelief(relief, projection, x0, y0, x1, y1, 2 * t.k, 1 / (1 + 0.3 * Math.log2(t.k))));
+    }, 120);
+  };
+
   svg.on("click", () => reset());
 
   function drawCounties(stateId) {
@@ -110,6 +191,35 @@ function init(us, citiesRaw) {
       .on("mousemove", (e, d) => showTip(e, `<b>${d.name}</b>, ${d.stateName}<br>${fmt(d.pop)} hab.`))
       .on("mouseleave", hideTip);
     gCities.selectAll("circle.active").raise();
+    drawLabels();
+  }
+
+  // Nombres de las ciudades más pobladas de la vista actual (cities ya va ordenado por población)
+  function drawLabels() {
+    const vis = visibleCities();
+    const n = !current.state ? 12 : 10;
+    const data = vis.slice(0, n);
+    const sel = current.city && cityById.get(current.city);
+    if (sel && !data.includes(sel)) data.push(sel);
+    gLabels.selectAll("text").data(data, (d) => d.id).join("text")
+      .attr("y", (d) => d.y).attr("dy", "0.35em")
+      .classed("active", (d) => d.id === current.city)
+      .text((d) => d.name);
+    styleLabels();
+    declutterLabels();
+  }
+
+  // Oculta etiquetas que se solapan (prioridad: ciudad seleccionada y luego población)
+  function declutterLabels() {
+    const placed = [];
+    const nodes = gLabels.selectAll("text").nodes()
+      .sort((a, b) => (b.__data__.id === current.city) - (a.__data__.id === current.city) || b.__data__.pop - a.__data__.pop);
+    for (const n of nodes) {
+      n.removeAttribute("visibility");
+      const b = n.getBBox();
+      const hit = placed.some((p) => b.x < p.x + p.width && b.x + b.width > p.x && b.y < p.y + p.height && b.y + b.height > p.y);
+      if (hit) n.setAttribute("visibility", "hidden"); else placed.push(b);
+    }
   }
 
   function updateStateStyles() {
