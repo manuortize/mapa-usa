@@ -1,0 +1,44 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; font-family: system-ui, -apple-system, sans-serif; color: #1f2937; }
+body { display: flex; }
+
+#panel {
+  width: 300px; flex-shrink: 0; padding: 20px; background: #f8fafc;
+  border-right: 1px solid #e2e8f0; display: flex; flex-direction: column; gap: 6px; overflow-y: auto;
+}
+#panel h1 { font-size: 20px; margin: 0 0 12px; }
+#panel label { font-size: 12px; font-weight: 600; text-transform: uppercase; color: #64748b; margin-top: 10px; }
+#panel select, #panel button {
+  width: 100%; padding: 8px; font-size: 14px; border: 1px solid #cbd5e1; border-radius: 6px; background: #fff;
+}
+#panel select:disabled { background: #f1f5f9; color: #94a3b8; }
+#panel button { margin-top: 16px; cursor: pointer; background: #1e40af; color: #fff; border: none; }
+#panel button:hover { background: #1e3a8a; }
+
+#info { margin-top: 16px; font-size: 14px; line-height: 1.5; }
+#info h2 { font-size: 16px; margin: 0 0 4px; }
+#info .muted { color: #64748b; font-size: 13px; }
+.credits { margin-top: auto; font-size: 11px; color: #94a3b8; }
+
+#map-wrap { flex: 1; position: relative; background: #eef2f7; }
+#map { width: 100%; height: 100%; display: block; }
+
+.state  { fill: #dbe4ee; stroke: #fff; stroke-width: 1; cursor: pointer; vector-effect: non-scaling-stroke; }
+.state:hover { fill: #b9cbe0; }
+.state.active { fill: #f8fafc; cursor: default; }
+.state.dim { fill: #e5e9ef; }
+
+.county { fill: #c7d7ea; stroke: #fff; stroke-width: 0.6; cursor: pointer; vector-effect: non-scaling-stroke; }
+.county:hover { fill: #93b4d9; }
+.county.active { fill: #f59e0b; }
+
+.state-borders { fill: none; stroke: #fff; stroke-width: 1.5; pointer-events: none; vector-effect: non-scaling-stroke; }
+
+.city { fill: #dc2626; fill-opacity: 0.75; stroke: #fff; cursor: pointer; vector-effect: non-scaling-stroke; stroke-width: 0.8; }
+.city:hover { fill-opacity: 1; }
+.city.active { fill: #7c3aed; fill-opacity: 1; stroke-width: 2; }
+
+#tooltip {
+  position: absolute; pointer-events: none; background: rgba(15, 23, 42, 0.9); color: #fff;
+  padding: 6px 10px; border-radius: 6px; font-size: 13px; white-space: nowrap;
+}
