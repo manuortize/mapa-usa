@@ -4,6 +4,9 @@
 const W = 975, H = 610;
 const fmt = d3.format(",");
 
+// Ciudades cuyo nombre se muestra siempre, aunque no estén entre las más pobladas ("Ciudad|Estado")
+const PINNED = new Set(["Minneapolis|Minnesota"]);
+
 // Relieve: recorte de Natural Earth SR_50M (equirectangular, 30 px/°, centro del 1.er píxel en -179.983, 74.983)
 const RELIEF = { lon0: -180, lat0: 75, pxPerDeg: 30, flat: 206 };
 
@@ -115,6 +118,7 @@ function init(us, citiesRaw, reliefImg) {
       return p && {
         id: String(i), name: d.City, stateName: d.State, stateId: stateIdByName.get(d.State),
         pop: d.Population, lat: d.lat, lon: d.lon, x: p[0], y: p[1], r: rScale(d.Population), countyId: undefined,
+        pinned: PINNED.has(`${d.City}|${d.State}`),
       };
     })
     .filter(Boolean)
@@ -199,21 +203,24 @@ function init(us, citiesRaw, reliefImg) {
     const vis = visibleCities();
     const n = !current.state ? 12 : 10;
     const data = vis.slice(0, n);
+    for (const c of vis) if (c.pinned && !data.includes(c)) data.push(c);
     const sel = current.city && cityById.get(current.city);
     if (sel && !data.includes(sel)) data.push(sel);
     gLabels.selectAll("text").data(data, (d) => d.id).join("text")
       .attr("y", (d) => d.y).attr("dy", "0.35em")
       .classed("active", (d) => d.id === current.city)
+      .classed("pinned", (d) => d.pinned)
       .text((d) => d.name);
     styleLabels();
     declutterLabels();
   }
 
-  // Oculta etiquetas que se solapan (prioridad: ciudad seleccionada y luego población)
+  // Oculta etiquetas que se solapan (prioridad: ciudad seleccionada, fijadas y luego población)
   function declutterLabels() {
     const placed = [];
     const nodes = gLabels.selectAll("text").nodes()
-      .sort((a, b) => (b.__data__.id === current.city) - (a.__data__.id === current.city) || b.__data__.pop - a.__data__.pop);
+      .sort((a, b) => (b.__data__.id === current.city) - (a.__data__.id === current.city)
+        || b.__data__.pinned - a.__data__.pinned || b.__data__.pop - a.__data__.pop);
     for (const n of nodes) {
       n.removeAttribute("visibility");
       const b = n.getBBox();
