@@ -18,6 +18,7 @@ const gRelief = root.append("g").attr("class", "relief").attr("clip-path", "url(
 const gCounties = root.append("g");
 const gBorders = root.append("g");
 const gCities = root.append("g");
+const gIce = root.append("g").attr("class", "ice");
 const gLabels = root.append("g").attr("class", "labels");
 const tooltip = d3.select("#tooltip");
 const info = d3.select("#info");
@@ -26,7 +27,7 @@ const selState = d3.select("#sel-state");
 const selCounty = d3.select("#sel-county");
 const selCity = d3.select("#sel-city");
 
-const current = { state: null, county: null, city: null };
+const current = { state: null, county: null, city: null, ice: null };
 let k = 1; // zoom actual
 let onZoomEnd = null; // se define en init()
 
@@ -36,6 +37,7 @@ const zoom = d3.zoom()
     k = e.transform.k;
     root.attr("transform", e.transform);
     gCities.selectAll("circle").attr("r", (d) => d.r / k);
+    gIce.selectAll("path").attr("transform", iceTransform);
     styleLabels();
   })
   .on("end", (e) => onZoomEnd && onZoomEnd(e.transform));
@@ -45,10 +47,24 @@ Promise.all([
   d3.json("data/counties-10m.json"),
   d3.csv("data/us-cities.csv", d3.autoType),
   d3.image("data/relieve-usa.jpg"),
-]).then(([us, citiesRaw, reliefImg]) => init(us, citiesRaw, reliefImg))
+  d3.json("data/California_ICE_mapa.geojson"),
+]).then(([us, citiesRaw, reliefImg, ice]) => init(us, citiesRaw, reliefImg, ice))
   .catch((err) => {
     info.html(`<p style="color:#b91c1c">Error cargando datos. ¿Abriste el mapa con el servidor local (<code>./servir.sh</code>)?<br>${err}</p>`);
   });
+
+// ---------- Capa ICE (California) ----------
+const ICE_LAYERS = {
+  evento: { label: "Eventos ICE", symbol: d3.symbolCircle, size: 60 },
+  grupo: { label: "Grupos de resistencia", symbol: d3.symbolDiamond, size: 80 },
+};
+const iceTransform = (d) => `translate(${d.x},${d.y}) scale(${(d.active ? 1.6 : 1) / k})`;
+
+// Escapa texto del GeoJSON antes de meterlo en HTML
+const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const link = (url, text) => /^https?:\/\//i.test(url || "")
+  ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(text || url)}</a>` : esc(text);
+const row = (label, v) => v ? `<div class="ice-row"><span>${label}</span>${esc(v)}</div>` : "";
 
 // Tamaño constante en pantalla para las etiquetas
 function styleLabels() {
@@ -97,7 +113,7 @@ function renderRelief(relief, projection, x0, y0, x1, y1, scale, strength = 1) {
   return c.toDataURL();
 }
 
-function init(us, citiesRaw, reliefImg) {
+function init(us, citiesRaw, reliefImg, ice) {
   const states = topojson.feature(us, us.objects.states).features
     .sort((a, b) => d3.ascending(a.properties.name, b.properties.name));
   const counties = topojson.feature(us, us.objects.counties).features;
@@ -169,6 +185,87 @@ function init(us, citiesRaw, reliefImg) {
   };
 
   svg.on("click", () => reset());
+
+  // ---------- Capa ICE ----------
+  const iceData = ice.features
+    .map((f, i) => {
+      const p = projection(f.geometry.coordinates);
+      const props = f.properties;
+      return p && { key: String(i), capa: props.capa === "grupo" ? "grupo" : "evento", x: p[0], y: p[1], props, active: false };
+    })
+    .filter(Boolean);
+  const iceByEventId = new Map(iceData.filter((d) => d.capa === "evento").map((d) => [d.props.id, d]));
+  const iceVisible = { evento: true, grupo: true };
+
+  // Casillas para mostrar/ocultar cada capa
+  d3.select("#ice-toggles").selectAll("label").data(Object.keys(ICE_LAYERS)).join("label")
+    .attr("class", (c) => `ice-toggle ice-${c}`)
+    .html((c) => `<input type="checkbox" checked> <i></i>${ICE_LAYERS[c].label} (${iceData.filter((d) => d.capa === c).length})`)
+    .select("input").on("change", function (e, c) { iceVisible[c] = this.checked; drawIce(); });
+
+  function drawIce() {
+    gIce.selectAll("path")
+      .data(iceData.filter((d) => iceVisible[d.capa]), (d) => d.key)
+      .join("path")
+      .attr("class", (d) => `ice-mark ice-${d.capa}`)
+      .attr("d", (d) => d3.symbol(ICE_LAYERS[d.capa].symbol, ICE_LAYERS[d.capa].size)())
+      .classed("active", (d) => d.active)
+      .attr("transform", iceTransform)
+      .on("click", (e, d) => { e.stopPropagation(); selectIce(d); })
+      .on("mousemove", (e, d) => showTip(e, d.capa === "grupo"
+        ? `<b>${esc(d.props.nombre)}</b><br>${esc(d.props.tipo)}`
+        : `<b>${esc(d.props.id)}</b> · ${esc(d.props.localidad)}<br>${esc(d.props.tipo)} · ${esc(d.props.fecha_inicio)}`))
+      .on("mouseleave", hideTip);
+    gIce.selectAll("path.active").raise();
+  }
+
+  function setActiveIce(d) {
+    current.ice = d ? d.key : null;
+    for (const x of iceData) x.active = x === d;
+    drawIce();
+  }
+
+  function selectIce(d) {
+    setActiveIce(d);
+    const p = d.props;
+    if (d.capa === "grupo") {
+      const linked = String(p.eventos_vinculados || "").split(/[,;]\s*/).map((s) => s.trim()).filter(Boolean);
+      info.html(`<div class="ice-card">
+        <div class="ice-tag ice-grupo">Grupo de resistencia</div>
+        <h2>${esc(p.nombre)}</h2>
+        <div class="muted">${esc(p.tipo)} · ${esc(p.region)}</div>
+        ${row("Área de acción", p.area_de_accion)}
+        ${row("Desde", p.desde)}
+        ${row("Actividad", p.actividad)}
+        ${row("Contacto público", p.contacto_publico)}
+        ${linked.length ? `<div class="ice-row"><span>Eventos vinculados</span>${linked.map((id) => iceByEventId.has(id)
+          ? `<button class="ice-link" data-id="${esc(id)}">${esc(id)}</button>` : esc(id)).join(" ")}</div>` : ""}
+        <div class="ice-row"><span>Fuente</span>${link(p.url, p.fuente)}</div>
+      </div>`);
+      info.selectAll("button.ice-link").on("click", function () {
+        const ev = iceByEventId.get(this.dataset.id);
+        if (!iceVisible.evento) { iceVisible.evento = true; d3.select("#ice-toggles .ice-evento input").property("checked", true); }
+        selectIce(ev); zoomTo([[ev.x - 6, ev.y - 4], [ev.x + 6, ev.y + 4]]);
+      });
+    } else {
+      const fechas = p.fecha_fin && p.fecha_fin !== p.fecha_inicio ? `${p.fecha_inicio} → ${p.fecha_fin}` : p.fecha_inicio;
+      info.html(`<div class="ice-card">
+        <div class="ice-tag ice-evento">${esc(p.tipo)}</div>
+        <h2>${esc(p.localidad)} <span class="muted">${esc(p.id)}</span></h2>
+        <div class="muted">${esc(fechas)} · Condado de ${esc(p.condado)} · ${esc(p.region)}</div>
+        ${row("Lugar", p.lugar)}
+        ${row("Dirección / referencia", p.direccion_o_referencia)}
+        ${row("Descripción", p.descripcion)}
+        ${row("Cifras", p.cifras)}
+        ${row("Actor federal", p.actor_federal)}
+        ${row("Grupos vinculados", p.grupos_resistencia_vinculados)}
+        ${row("Verificación", p.estado_verificacion)}
+        ${row("Precisión de la ubicación", p.precision_geo)}
+        ${row("Notas", p.notas)}
+        <div class="ice-row"><span>Fuentes</span>${link(p.url_1, p.fuente_1)}${p.fuente_2 || p.url_2 ? "<br>" + link(p.url_2, p.fuente_2) : ""}</div>
+      </div>`);
+    }
+  }
 
   function drawCounties(stateId) {
     const data = stateId ? countiesByState.get(stateId) || [] : [];
@@ -316,6 +413,7 @@ function init(us, citiesRaw, reliefImg) {
 
   function reset() {
     Object.assign(current, { state: null, county: null, city: null });
+    setActiveIce(null);
     selState.property("value", "");
     updateStateStyles(); drawCounties(null); drawCities(); fillCountySelect(); fillCitySelect();
     svg.transition().duration(750).call(zoom.transform, d3.zoomIdentity);

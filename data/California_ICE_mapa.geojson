@@ -1,0 +1,2346 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.0187,
+     35.3733
+    ]
+   },
+   "properties": {
+    "id": "CV-01",
+    "fecha_inicio": "2025-01-07",
+    "fecha_fin": "2025-01-10",
+    "region": "Valle Central",
+    "condado": "Kern",
+    "localidad": "Bakersfield",
+    "lugar": "Barrios latinos de Bakersfield; Home Depot, tienda de conveniencia y gasolinera The Barn (norte de Bakersfield)",
+    "direccion_o_referencia": "Sin dirección pública; agentes en estacionamientos, caminos entre ranchos y terrenos privados de productores",
+    "precision_geo": "Ciudad (centroide)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "Border Patrol (CBP), sector El Centro; jefe Gregory Bovino",
+    "grupos_resistencia_vinculados": "UFW; Central Valley Immigrant Integration Collaborative (CVIIC); ACLU",
+    "descripcion": "Operación \"Return to Sender\" de la Patrulla Fronteriza, primera gran redada del periodo, días antes de la investidura. Agentes detuvieron a jornaleros y trabajadores agrícolas en estacionamientos, gasolineras y caminos rurales. Los detenidos fueron llevados a la estación de El Centro (condado de Imperial). El 8 ene, Bovino publicó en redes: \"Dos violadores de niños fueron capturados el primer día, y vendrán más\" (#KernCounty, #Bakersfield).",
+    "cifras": "78 arrestos (cifra oficial de Border Patrol); unas 192 personas según organizaciones comunitarias (Fresno Bee, citado por KVPR); 77 de los 78 sin antecedentes penales ni migratorios según los propios registros de Border Patrol (CalMatters/Evident/Bellingcat)",
+    "estado_verificacion": "Confirmado (cifras en disputa)",
+    "fuente_1": "KVPR / Valley Public Radio, 9 ene 2025",
+    "url_1": "https://www.kvpr.org/community/2025-01-09/border-patrol-agents-make-arrests-in-californias-central-valley-as-trumps-mass-deportations-loom",
+    "fuente_2": "CalMatters vía KQED, 8 abr 2025",
+    "url_2": "https://www.kqed.org/news/12034926/border-patrol-said-it-targeted-known-criminals-in-kern-county-but-it-had-no-record-on-77-of-78-arrestees",
+    "notas": "La demanda de la ACLU habla de \"casi una semana\" de operativo y unas 200 personas detenidas inicialmente. Publicación de Bovino citada por American Community Media (17 ene 2025).",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.027,
+     35.4335
+    ]
+   },
+   "properties": {
+    "id": "CV-02",
+    "fecha_inicio": "2025-01-07",
+    "fecha_fin": "",
+    "region": "Valle Central",
+    "condado": "Kern",
+    "localidad": "Bakersfield",
+    "lugar": "Gasolinera Chevron cerca de Merle Haggard Dr. y la autopista 65 (norte de Bakersfield)",
+    "direccion_o_referencia": "Merle Haggard Dr. y Hwy 65",
+    "precision_geo": "Intersección (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "Border Patrol (CBP)",
+    "grupos_resistencia_vinculados": "UFW Foundation",
+    "descripcion": "Uno de los puntos de detención de la Operación Return to Sender, retomado por la televisora local en el primer aniversario.",
+    "cifras": "Sin cifra específica para este punto",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "Turn to 23 (KERO-ABC Bakersfield), 12 ene 2026",
+    "url_1": "https://www.turnto23.com/news/in-your-neighborhood/bakersfield/revisiting-operation-return-to-sender-one-year-later",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.1429,
+     36.0516
+    ]
+   },
+   "properties": {
+    "id": "CV-03",
+    "fecha_inicio": "2025-01-07",
+    "fecha_fin": "2025-01-10",
+    "region": "Valle Central",
+    "condado": "Tulare",
+    "localidad": "Poplar",
+    "lugar": "Poplar, pueblo no incorporado (algo menos de 2,000 hab.) en el borde sureste del condado de Tulare",
+    "direccion_o_referencia": "Sin dirección pública; espacios de reunión dentro y alrededor del pueblo, y un terreno privado",
+    "precision_geo": "Localidad (centroide)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "Border Patrol (CBP), según vecinos; operación al mando de Gregory K. Bovino",
+    "grupos_resistencia_vinculados": "Central Valley Empowerment Alliance (CVEA)",
+    "descripcion": "Varios vecinos de Poplar afirman haber visto agentes patrullando lugares de reunión dentro y alrededor del pueblo durante la Operación Return to Sender, y varios testigos (sin nombre) describen la detención de una persona en un terreno privado. CBP sostiene que el operativo se limitó a Kern; no respondió a la consulta del medio. Un vocero del Sheriff de Tulare dijo no tener conocimiento de operativos ni detenciones en el condado. El vocero de CBP David Kim admitió que también se detuvo a personas que no estaban señaladas previamente. Gregorio (apellido reservado), comerciante con siete años en Poplar: \"La gente tiene miedo. No quieren salir\".",
+    "cifras": "1 detención según testigos (sin nombre, fecha ni hora exacta); sin cifra oficial para Tulare",
+    "estado_verificacion": "Sin confirmar oficialmente (testimonios vecinales; CBP y Sheriff de Tulare no lo confirman)",
+    "fuente_1": "American Community Media (Peter Schurmann; reportería adicional de Manuel Ortiz, Ed Kissam y Nicolás Díaz Magaloni), 17 ene 2025",
+    "url_1": "https://americancommunitymedia.org/immigration/after-raids-fear-paralyzes-tiny-town-in-californias-tulare-county/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "Lectura de \"valle centrar el poplar\": Valle Central y el pueblo de Poplar (condado de Tulare). Contexto del medio: dos tercios de la población es latina, con comunidad filipina histórica, población yemení e indígenas migrantes de México y Centroamérica.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.1429,
+     36.0516
+    ]
+   },
+   "properties": {
+    "id": "CV-15",
+    "fecha_inicio": "2025-01-13",
+    "fecha_fin": "",
+    "region": "Valle Central",
+    "condado": "Tulare",
+    "localidad": "Poplar",
+    "lugar": "Restaurante Sabroso Poplar y una panadería local (nombre no publicado)",
+    "direccion_o_referencia": "Direcciones no publicadas en la fuente",
+    "precision_geo": "Localidad (centroide)",
+    "tipo": "Impacto comunitario",
+    "actor_federal": "",
+    "grupos_resistencia_vinculados": "",
+    "descripcion": "Efecto económico de las redadas en Poplar. Silvia (apellido reservado), dueña de una panadería, dice que sus ventas cayeron 70 % desde \"las redadas de la semana pasada\". Angelica Rana, mesera de Sabroso Poplar y vecina desde hace 18 años: \"Normalmente este lugar estaría lleno. Hoy no hay nadie\"; el restaurante estaba vacío \"un lunes reciente\" por la tarde.",
+    "cifras": "Caída de ventas del 70 % (panadería, testimonio)",
+    "estado_verificacion": "Confirmado (testimonios recogidos por el medio)",
+    "fuente_1": "American Community Media, 17 ene 2025",
+    "url_1": "https://americancommunitymedia.org/immigration/after-raids-fear-paralyzes-tiny-town-in-californias-tulare-county/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "Fecha aproximada: \"un lunes reciente\" antes de la publicación (el 13 ene 2025 fue el lunes previo). Foto de Rana: Peter Schurmann.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.1429,
+     36.0516
+    ]
+   },
+   "properties": {
+    "id": "CV-04",
+    "fecha_inicio": "2025-01-17",
+    "fecha_fin": "",
+    "region": "Valle Central",
+    "condado": "Tulare",
+    "localidad": "Poplar",
+    "lugar": "Antigua estación de bomberos de Poplar (sede de CVEA) y alrededores del pueblo donde viven trabajadores indígenas",
+    "direccion_o_referencia": "Dirección no publicada en la fuente",
+    "precision_geo": "Localidad (centroide)",
+    "tipo": "Respuesta / resistencia",
+    "actor_federal": "",
+    "grupos_resistencia_vinculados": "Central Valley Empowerment Alliance (CVEA), cofundada por Mari Pérez Ruíz",
+    "descripcion": "Tras las redadas, CVEA produce folletos de bolsillo \"Conoce tus derechos\" con pasos a seguir si te detienen y números de asistencia legal. Sus voluntarios reparten comida y ropa a trabajadores agrícolas indígenas en las afueras de Poplar, que reportan pérdida de salarios. Pérez Ruíz se reúne con ellos para explicar cómo proteger sus derechos. La sede es la antigua estación de bomberos, cerrada cuando el condado incluyó a Poplar entre 13 comunidades \"sin perspectivas de crecimiento\", todas de mayoría no blanca.",
+    "cifras": "",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "American Community Media, 17 ene 2025",
+    "url_1": "https://americancommunitymedia.org/immigration/after-raids-fear-paralyzes-tiny-town-in-californias-tulare-county/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "Fecha = publicación del reportaje; la actividad comenzó después del 7 ene. Fotos de Pérez Ruíz con trabajadores indígenas: Manuel Ortiz. El pie de foto escribe \"Community Valley Empowerment Alliance\"; el texto, \"Central Valley\".",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.1429,
+     36.0516
+    ]
+   },
+   "properties": {
+    "id": "CV-16",
+    "fecha_inicio": "2025-01-17",
+    "fecha_fin": "",
+    "region": "Valle Central",
+    "condado": "Tulare",
+    "localidad": "Poplar",
+    "lugar": "Mural en el parque de Poplar",
+    "direccion_o_referencia": "Dirección no publicada en la fuente",
+    "precision_geo": "Localidad (centroide)",
+    "tipo": "Memoria histórica",
+    "actor_federal": "",
+    "grupos_resistencia_vinculados": "Movimiento campesino (UFW y otros grupos, años 50-70)",
+    "descripcion": "Mural reciente que homenajea a activistas y organizadores locales; al centro, Nagi Daifallah, trabajador agrícola yemení muerto en 1973 durante las protestas por los derechos de los campesinos. Pérez Ruíz llama a Poplar \"un epicentro del movimiento campesino\".",
+    "cifras": "",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "American Community Media, 17 ene 2025",
+    "url_1": "https://americancommunitymedia.org/immigration/after-raids-fear-paralyzes-tiny-town-in-californias-tulare-county/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "Punto de memoria, no un hecho de 2025; la fecha corresponde a la publicación. Foto: Manuel Ortiz. El pie de foto escribe \"Daifalah\"; el texto, \"Daifallah\".",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2437,
+     34.0522
+    ]
+   },
+   "properties": {
+    "id": "LA-01",
+    "fecha_inicio": "2025-01-30",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles",
+    "lugar": "CHIRLA / Red de Respuesta Rápida de Los Ángeles (LARRN)",
+    "direccion_o_referencia": "",
+    "precision_geo": "Ciudad (centroide)",
+    "tipo": "Respuesta / resistencia",
+    "actor_federal": "",
+    "grupos_resistencia_vinculados": "CHIRLA; ABC; CARECEN-LA; CLUE; ImmDef; Nikkei Progressives; NLG-LA; Proyecto Pastoral; SEIU 721, entre otros",
+    "descripcion": "CHIRLA relanza la Red de Respuesta Rápida (antes Red de Respuesta Rápida a las Redadas) con línea (888) 624-4752: células de abogados, observadores legales, educadores, organizadores y documentalistas.",
+    "cifras": "",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "La Opinión (Araceli Martínez Ortega), 30 ene 2025",
+    "url_1": "https://laopinion.com/2025/01/30/activan-red-de-respuesta-rapida-contra-redadas-de-trump/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.787,
+     36.737
+    ]
+   },
+   "properties": {
+    "id": "CV-05",
+    "fecha_inicio": "2025-02-26",
+    "fecha_fin": "",
+    "region": "Valle Central",
+    "condado": "Fresno",
+    "localidad": "Fresno",
+    "lugar": "Tribunal federal, Distrito Este de California (división Fresno)",
+    "direccion_o_referencia": "2500 Tulare St. (Robert E. Coyle U.S. Courthouse)",
+    "precision_geo": "Edificio (aproximada)",
+    "tipo": "Acción legal",
+    "actor_federal": "Demandado: Gregory Bovino y Border Patrol",
+    "grupos_resistencia_vinculados": "UFW (demandante); ACLU (abogados)",
+    "descripcion": "La ACLU presenta la demanda UFW v. Noem por la redada de Kern: detenciones sin causa probable, paradas sin sospecha razonable y presión para aceptar la \"salida voluntaria\".",
+    "cifras": "Al menos 40 personas enviadas a México tras aceptar salida voluntaria (según la demanda)",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "CalMatters, 26 feb 2025",
+    "url_1": "https://calmatters.org/justice/2025/02/border-patrol-sued-over-kern-county-raids/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "La dirección del tribunal es dato de referencia, no aparece en la fuente.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.787,
+     36.737
+    ]
+   },
+   "properties": {
+    "id": "CV-06",
+    "fecha_inicio": "2025-04-29",
+    "fecha_fin": "",
+    "region": "Valle Central",
+    "condado": "Fresno",
+    "localidad": "Fresno",
+    "lugar": "Tribunal federal, Distrito Este de California",
+    "direccion_o_referencia": "2500 Tulare St.",
+    "precision_geo": "Edificio (aproximada)",
+    "tipo": "Acción legal",
+    "actor_federal": "Border Patrol",
+    "grupos_resistencia_vinculados": "UFW; ACLU",
+    "descripcion": "La jueza Jennifer L. Thurston dicta medida cautelar: Border Patrol no puede hacer paradas migratorias sin sospecha razonable ni arrestos sin orden salvo riesgo de fuga. Cubre el Distrito Este (de Redding a Bakersfield).",
+    "cifras": "",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "CalMatters, 29 abr 2025",
+    "url_1": "https://calmatters.org/justice/2025/04/border-patrol-injunction/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "En ene 2026 el gobierno pidió levantarla (audiencia fijada para el 5 feb 2026, según Turn to 23); no verifiqué el resultado.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2475,
+     34.0388
+    ]
+   },
+   "properties": {
+    "id": "LA-02",
+    "fecha_inicio": "2025-06-06",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles (Fashion District)",
+    "lugar": "Ambiance Apparel, Towne Ave.",
+    "direccion_o_referencia": "930 Towne Ave. (La Opinión); un tuit citado da 940 Towne Ave.",
+    "precision_geo": "Dirección (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "HSI/ICE, FBI, DEA",
+    "grupos_resistencia_vinculados": "SEIU California; comunidad zapoteca; manifestantes",
+    "descripcion": "Inicio de la ofensiva en Los Ángeles. Redada en el mayorista de ropa; David Huerta, presidente de SEIU California, resulta herido y detenido mientras documentaba el operativo. Una multitud intenta impedir la salida de vehículos.",
+    "cifras": "Más de 40 trabajadores detenidos (HRW); más de 100 en el área metropolitana ese día (CALÓ News)",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "La Opinión (María Ortiz), 6 jun 2025",
+    "url_1": "https://laopinion.com/2025/06/06/redadas-de-ice-sacuden-a-los-angeles-y-causan-protestas-y-detenciones/",
+    "fuente_2": "Human Rights Watch, 4 nov 2025",
+    "url_2": "https://www.hrw.org/es/news/2025/11/04/estados-unidos-abusos-de-ice-en-los-angeles-abren-camino-a-otras-ciudades",
+    "notas": "Discrepancia de dirección: 930 vs. 940 Towne Ave.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2737,
+     34.0573
+    ]
+   },
+   "properties": {
+    "id": "LA-03",
+    "fecha_inicio": "2025-06-06",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles (Westlake)",
+    "lugar": "Home Depot de Westlake, cerca de MacArthur Park",
+    "direccion_o_referencia": "Dirección no publicada en la fuente",
+    "precision_geo": "Barrio (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE / DHS",
+    "grupos_resistencia_vinculados": "",
+    "descripcion": "Persecución de jornaleros en el estacionamiento del Home Depot; agentes usan gas lacrimógeno contra manifestantes.",
+    "cifras": "",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "La Opinión, 6 jun 2025",
+    "url_1": "https://laopinion.com/2025/06/06/redadas-de-ice-sacuden-a-los-angeles-y-causan-protestas-y-detenciones/",
+    "fuente_2": "NBC Los Ángeles (cronología)",
+    "url_2": "https://www.nbclosangeles.com/news/local/la-ice-raids-protests-timeline/3724222/?amp=1",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2398,
+     34.0531
+    ]
+   },
+   "properties": {
+    "id": "LA-04",
+    "fecha_inicio": "2025-06-06",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles (centro)",
+    "lugar": "Edificio Federal Edward R. Roybal y Centro de Detención Metropolitano (MDC)",
+    "direccion_o_referencia": "255 E. Temple St. / 535 N. Alameda St.",
+    "precision_geo": "Edificio (aproximada)",
+    "tipo": "Protesta",
+    "actor_federal": "",
+    "grupos_resistencia_vinculados": "Manifestantes",
+    "descripcion": "Por la noche, una multitud se concentra frente al edificio federal donde se retiene a detenidos; hay vandalismo y enfrentamientos.",
+    "cifras": "",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "NBC Los Ángeles (cronología), act. 7 jul 2025",
+    "url_1": "https://www.nbclosangeles.com/news/local/la-ice-raids-protests-timeline/3724222/?amp=1",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "Las direcciones de los edificios son dato de referencia.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.183,
+     33.8886
+    ]
+   },
+   "properties": {
+    "id": "LA-05",
+    "fecha_inicio": "2025-06-07",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Paramount / Compton",
+    "lugar": "Frente al Home Depot de Alondra Blvd.; Paramount Business Center (instalación federal)",
+    "direccion_o_referencia": "Alondra Blvd. y Atlantic Ave. / Alondra Blvd. y Hunsaker Ave.",
+    "precision_geo": "Intersección (aproximada)",
+    "tipo": "Protesta",
+    "actor_federal": "Border Patrol; Sheriff de L. A.",
+    "grupos_resistencia_vinculados": "Vecinos, trabajadores sociales y activistas",
+    "descripcion": "Al ver agentes frente al Home Depot, vecinos se concentran; enfrentamientos durante horas con gas lacrimógeno y granadas aturdidoras; incendios por la noche. El LA Times aclara que nunca hubo redada dentro del Home Depot: los agentes estaban en el parque de oficinas federal de enfrente.",
+    "cifras": "DHS: 118 arrestos en la semana previa (NBC)",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "Los Angeles Times (Uranga y Vives) vía AOL, 8 jun 2025",
+    "url_1": "https://www.aol.com/news/really-happened-outside-paramount-home-184604035.html",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2398,
+     34.0531
+    ]
+   },
+   "properties": {
+    "id": "LA-06",
+    "fecha_inicio": "2025-06-08",
+    "fecha_fin": "2025-06-09",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles (centro)",
+    "lugar": "Edificios federales del centro; autopista 101",
+    "direccion_o_referencia": "",
+    "precision_geo": "Edificio (aproximada)",
+    "tipo": "Militarización",
+    "actor_federal": "Guardia Nacional federalizada (≈2,000 ordenados; DHS: 1,700 desplegados); 700 marines activados",
+    "grupos_resistencia_vinculados": "",
+    "descripcion": "Trump federaliza la Guardia Nacional de California para proteger edificios federales; manifestantes bloquean la 101. El 9 jun, California demanda al gobierno y SEIU ve a su presidente acusado de conspiración.",
+    "cifras": "1,700 guardias desplegados, 700 marines (DHS)",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "NBC Los Ángeles (cronología)",
+    "url_1": "https://www.nbclosangeles.com/news/local/la-ice-raids-protests-timeline/3724222/?amp=1",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.245,
+     34.048
+    ]
+   },
+   "properties": {
+    "id": "LA-07",
+    "fecha_inicio": "2025-06-10",
+    "fecha_fin": "2025-06-17",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles (centro)",
+    "lugar": "Toque de queda en ≈1 milla cuadrada del centro",
+    "direccion_o_referencia": "",
+    "precision_geo": "Zona (aproximada)",
+    "tipo": "Contexto político",
+    "actor_federal": "",
+    "grupos_resistencia_vinculados": "",
+    "descripcion": "La alcaldesa Karen Bass impone toque de queda de 8 p. m. a 6 a. m. en el centro tras saqueos a 23 negocios.",
+    "cifras": "23 negocios saqueados",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "NBC Los Ángeles (cronología)",
+    "url_1": "https://www.nbclosangeles.com/news/local/la-ice-raids-protests-timeline/3724222/?amp=1",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "Fecha final no verificada en esta fuente.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.1771,
+     34.1975
+    ]
+   },
+   "properties": {
+    "id": "VC-01",
+    "fecha_inicio": "2025-06-10",
+    "fecha_fin": "",
+    "region": "Costa Central",
+    "condado": "Ventura",
+    "localidad": "Oxnard",
+    "lugar": "Campos agrícolas de Oxnard",
+    "direccion_o_referencia": "Sin dirección en la fuente",
+    "precision_geo": "Ciudad (centroide)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE, con apoyo del FBI",
+    "grupos_resistencia_vinculados": "UFW Foundation; alcalde de Oxnard",
+    "descripcion": "Agentes llegan hacia las 6 a. m. a campos de cultivo; videos muestran a trabajadores huyendo. La UFW Foundation lo llama \"una campaña de miedo\".",
+    "cifras": "Número de detenidos no precisado",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "ABC7 Los Ángeles, 11 jun 2025",
+    "url_1": "https://abc7.com/post/ice-agents-chase-farm-workers-flee-fields-during-latest-raid-ventura-county/16719564/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.1332,
+     33.9401
+    ]
+   },
+   "properties": {
+    "id": "LA-08",
+    "fecha_inicio": "2025-06-11",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Downey",
+    "lugar": "Autolavado en Downey",
+    "direccion_o_referencia": "Sin dirección en la fuente",
+    "precision_geo": "Ciudad (centroide)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE / DHS",
+    "grupos_resistencia_vinculados": "CHIRLA",
+    "descripcion": "Agentes persiguen a trabajadores de un autolavado. CHIRLA estima 300 detenidos en la región y dice tener acceso solo a cinco.",
+    "cifras": "CHIRLA: ~300 detenidos (estimación)",
+    "estado_verificacion": "Confirmado (cifra de CHIRLA es estimación)",
+    "fuente_1": "NBC Los Ángeles (cronología)",
+    "url_1": "https://www.nbclosangeles.com/news/local/la-ice-raids-protests-timeline/3724222/?amp=1",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.4446,
+     34.059
+    ]
+   },
+   "properties": {
+    "id": "LA-09",
+    "fecha_inicio": "2025-06-12",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles (Westwood)",
+    "lugar": "Oficina de campo del FBI, Edificio Federal de Westwood",
+    "direccion_o_referencia": "11000 Wilshire Blvd.",
+    "precision_geo": "Edificio (aproximada)",
+    "tipo": "Contexto político",
+    "actor_federal": "DHS (Kristi Noem); FBI",
+    "grupos_resistencia_vinculados": "",
+    "descripcion": "El senador Alex Padilla es sacado a la fuerza y esposado (sin arresto) durante una rueda de prensa de Noem.",
+    "cifras": "",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "NBC Los Ángeles, 12 jun 2025",
+    "url_1": "https://www.nbclosangeles.com/news/local/alex-padilla-noem-los-angeles-protests/3722522/?amp=1",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "La nota de NBC menciona también \"edificio federal del centro\"; el FBI ubicó la rueda de prensa en su oficina de campo (Westwood).",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2427,
+     34.0537
+    ]
+   },
+   "properties": {
+    "id": "LA-10",
+    "fecha_inicio": "2025-06-14",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles y sur de California",
+    "lugar": "Marchas \"No Kings\"",
+    "direccion_o_referencia": "",
+    "precision_geo": "Ciudad (centroide)",
+    "tipo": "Protesta",
+    "actor_federal": "",
+    "grupos_resistencia_vinculados": "Coaliciones nacionales y locales",
+    "descripcion": "Decenas de miles marchan en el sur de California en las protestas \"No Kings\".",
+    "cifras": "Decenas de miles",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "NBC Los Ángeles (cronología)",
+    "url_1": "https://www.nbclosangeles.com/news/local/la-ice-raids-protests-timeline/3724222/?amp=1",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.31,
+     34.098
+    ]
+   },
+   "properties": {
+    "id": "LA-11",
+    "fecha_inicio": "2025-06-19",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles (Hollywood)",
+    "lugar": "Home Depot de Hollywood",
+    "direccion_o_referencia": "Sin dirección en la fuente",
+    "precision_geo": "Barrio (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "CBP",
+    "grupos_resistencia_vinculados": "",
+    "descripcion": "Redada de CBP en el Home Depot de Hollywood. HRW documentó nueve redadas en estacionamientos de Home Depot ese verano.",
+    "cifras": "≈30 arrestos",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "Human Rights Watch, 4 nov 2025",
+    "url_1": "https://www.hrw.org/es/news/2025/11/04/estados-unidos-abusos-de-ice-en-los-angeles-abren-camino-a-otras-ciudades",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -117.8677,
+     33.7455
+    ]
+   },
+   "properties": {
+    "id": "LA-12",
+    "fecha_inicio": "2025-06-21",
+    "fecha_fin": "",
+    "region": "Sur de California",
+    "condado": "Orange",
+    "localidad": "Santa Ana",
+    "lugar": "Afuera de un IHOP en Santa Ana",
+    "direccion_o_referencia": "Sin dirección en la fuente",
+    "precision_geo": "Ciudad (centroide)",
+    "tipo": "Muerte / violencia",
+    "actor_federal": "Agentes federales",
+    "grupos_resistencia_vinculados": "",
+    "descripcion": "Detención de Narciso Barranco, jardinero de 48 años y padre de tres marines; un video muestra a un agente golpeándolo en el suelo. Las autoridades lo acusan de agredir a un agente.",
+    "cifras": "",
+    "estado_verificacion": "Confirmado (versiones en disputa)",
+    "fuente_1": "NBC Los Ángeles (cronología)",
+    "url_1": "https://www.nbclosangeles.com/news/local/la-ice-raids-protests-timeline/3724222/?amp=1",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.223,
+     34.087
+    ]
+   },
+   "properties": {
+    "id": "LA-13",
+    "fecha_inicio": "2025-06-30",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles (Cypress Park) y otros",
+    "lugar": "Home Depot de Cypress Park y varias tiendas del condado",
+    "direccion_o_referencia": "Sin dirección en la fuente",
+    "precision_geo": "Barrio (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "DHS",
+    "grupos_resistencia_vinculados": "",
+    "descripcion": "DHS confirma más de 36 arrestos en varios Home Depot del condado (HRW documenta la de Cypress Park). El mismo día, el gobierno demanda a la ciudad por sus políticas santuario.",
+    "cifras": "Más de 36 arrestos (DHS)",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "NBC Los Ángeles (cronología)",
+    "url_1": "https://www.nbclosangeles.com/news/local/la-ice-raids-protests-timeline/3724222/?amp=1",
+    "fuente_2": "Human Rights Watch",
+    "url_2": "https://www.hrw.org/es/news/2025/11/04/estados-unidos-abusos-de-ice-en-los-angeles-abren-camino-a-otras-ciudades",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.449,
+     34.1867
+    ]
+   },
+   "properties": {
+    "id": "LA-14",
+    "fecha_inicio": "2025-07-05",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles (Van Nuys)",
+    "lugar": "Home Depot de Van Nuys",
+    "direccion_o_referencia": "Sin dirección en la fuente",
+    "precision_geo": "Barrio (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE / CBP",
+    "grupos_resistencia_vinculados": "",
+    "descripcion": "Redada en el Home Depot de Van Nuys; hubo otra el 15 ago en la misma tienda y en un autolavado del barrio el 9 sep.",
+    "cifras": "14 arrestos (5 jul)",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "Human Rights Watch, 4 nov 2025",
+    "url_1": "https://www.hrw.org/es/news/2025/11/04/estados-unidos-abusos-de-ice-en-los-angeles-abren-camino-a-otras-ciudades",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.277,
+     34.0577
+    ]
+   },
+   "properties": {
+    "id": "LA-15",
+    "fecha_inicio": "2025-07-07",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles (Westlake)",
+    "lugar": "MacArthur Park",
+    "direccion_o_referencia": "",
+    "precision_geo": "Lugar (aproximada)",
+    "tipo": "Militarización",
+    "actor_federal": "≈90 guardias nacionales, agentes federales a caballo, 17 Humvees",
+    "grupos_resistencia_vinculados": "Vecinos; NDLON",
+    "descripcion": "Despliegue de alrededor de una hora en el parque, en un barrio mayoritariamente inmigrante. Bass lo calificó de \"truco político\".",
+    "cifras": "≈90 guardias; 17 Humvees; 4 vehículos tácticos",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "PBS NewsHour (AP), 7 jul 2025",
+    "url_1": "https://www.pbs.org/newshour/politics/troops-and-federal-agents-briefly-descend-on-los-angeles-macarthur-park-in-largely-immigrant-neighborhood",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.095,
+     34.206
+    ]
+   },
+   "properties": {
+    "id": "VC-02",
+    "fecha_inicio": "2025-07-10",
+    "fecha_fin": "",
+    "region": "Costa Central",
+    "condado": "Ventura",
+    "localidad": "Camarillo",
+    "lugar": "Glass House Farms (cultivo de cannabis), Laguna Rd. entre Wood Rd. y Las Posas Rd.",
+    "direccion_o_referencia": "Laguna Rd. entre Wood Rd. y Las Posas Rd.",
+    "precision_geo": "Tramo de calle (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "DHS, Border Patrol, FBI; Guardia Nacional federalizada",
+    "grupos_resistencia_vinculados": "Familiares, vecinos y manifestantes (~500)",
+    "descripcion": "Redada simultánea en dos sedes de Glass House Farms. En Camarillo, enfrentamiento de horas con unos 500 manifestantes; agentes usan gas lacrimógeno y munición menos letal. El FBI ofreció 50,000 dólares por un hombre que supuestamente disparó contra agentes.",
+    "cifras": "361 arrestos en ambas sedes (DHS, 13 jul); 14 menores identificados (DHS); 4 ciudadanos detenidos por presunta agresión",
+    "estado_verificacion": "Confirmado (cifras de DHS)",
+    "fuente_1": "KTLA vía Yahoo, jul 2025",
+    "url_1": "https://www.yahoo.com/news/361-arrested-immigration-sweeps-2-043124110.html",
+    "fuente_2": "CBS Los Ángeles, 10-16 jul 2025",
+    "url_2": "https://www.cbsnews.com/amp/losangeles/news/camarillo-farm-raid-immigration-glass-house-farms",
+    "notas": "Primeras cifras de DHS: ~200 arrestos (KQED).",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.5185,
+     34.3989
+    ]
+   },
+   "properties": {
+    "id": "VC-03",
+    "fecha_inicio": "2025-07-10",
+    "fecha_fin": "",
+    "region": "Costa Central",
+    "condado": "Santa Barbara",
+    "localidad": "Carpinteria",
+    "lugar": "Glass House Farms, sede de Carpinteria",
+    "direccion_o_referencia": "Dirección no publicada en las fuentes consultadas",
+    "precision_geo": "Ciudad (centroide)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "DHS (orden de cateo penal)",
+    "grupos_resistencia_vinculados": "",
+    "descripcion": "Operativo simultáneo al de Camarillo en la otra sede de Glass House Farms, a unas 35 millas.",
+    "cifras": "Incluido en los 361 arrestos de DHS",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "KTLA vía Yahoo, jul 2025",
+    "url_1": "https://www.yahoo.com/news/361-arrested-immigration-sweeps-2-043124110.html",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.246,
+     34.0525
+    ]
+   },
+   "properties": {
+    "id": "LA-16",
+    "fecha_inicio": "2025-07-11",
+    "fecha_fin": "2025-09-08",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles",
+    "lugar": "Tribunal federal del Distrito Central de California",
+    "direccion_o_referencia": "350 W. 1st St. (First Street Courthouse)",
+    "precision_geo": "Edificio (aproximada)",
+    "tipo": "Acción legal",
+    "actor_federal": "DHS (Kristi Noem)",
+    "grupos_resistencia_vinculados": "Demandantes: Pedro Vásquez Perdomo y otros; respaldo de UFW, LA Worker Center Network, CHIRLA, ImmDef, NDLON; ACLU SoCal",
+    "descripcion": "Orden de restricción temporal (Vasquez Perdomo v. Noem) que prohíbe detenciones basadas en raza, idioma, ubicación u ocupación. Las detenciones diarias caen 64 % (de 104 a 38). El 8 sep, la Corte Suprema suspende la orden (6-3).",
+    "cifras": "Caída de 104 a 38 detenciones diarias (HRW)",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "Human Rights Watch, 4 nov 2025",
+    "url_1": "https://www.hrw.org/es/news/2025/11/04/estados-unidos-abusos-de-ice-en-los-angeles-abren-camino-a-otras-ciudades",
+    "fuente_2": "ACLU SoCal, 8 sep 2025",
+    "url_2": "https://www.aclusocal.org/en/node/4521",
+    "notas": "La dirección del tribunal es dato de referencia.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.095,
+     34.206
+    ]
+   },
+   "properties": {
+    "id": "VC-04",
+    "fecha_inicio": "2025-07-12",
+    "fecha_fin": "",
+    "region": "Costa Central",
+    "condado": "Ventura",
+    "localidad": "Camarillo",
+    "lugar": "Glass House Farms, Camarillo",
+    "direccion_o_referencia": "Laguna Rd.",
+    "precision_geo": "Tramo de calle (aproximada)",
+    "tipo": "Muerte / violencia",
+    "actor_federal": "DHS",
+    "grupos_resistencia_vinculados": "UFW",
+    "descripcion": "Muere Jaime Alanís García, de 57 años y diez años en la granja, tras caer unos 30 pies (≈9 m) del techo de un invernadero durante la redada del 10 de julio.",
+    "cifras": "1 muerto",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "KQED (AP), 13 jul 2025",
+    "url_1": "https://www.kqed.org/news/12047860/california-farmworker-dies-after-falling-from-greenhouse-roof-during-ice-raid",
+    "fuente_2": "ABC7",
+    "url_2": "https://abc7.com/post/jaime-alans-garcia-death-farmworker-injured-during-ventura-county-immigration-raid-glass-house-farms-dies-family-says/17092373/",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.424,
+     38.4955
+    ]
+   },
+   "properties": {
+    "id": "CV-07",
+    "fecha_inicio": "2025-07-17",
+    "fecha_fin": "",
+    "region": "Valle Central (norte)",
+    "condado": "Sacramento",
+    "localidad": "Sacramento",
+    "lugar": "Home Depot de Florin Road, cerca de la autopista 99 (sur de Sacramento)",
+    "direccion_o_referencia": "Florin Rd. y Hwy 99",
+    "precision_geo": "Intersección (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "Border Patrol; Gregory Bovino",
+    "grupos_resistencia_vinculados": "ACLU NorCal (argumentó que violaba la medida cautelar de abril)",
+    "descripcion": "Border Patrol hace una redada en el estacionamiento de un Home Depot en la capital del estado. Bovino: \"No hay ciudad santuario\".",
+    "cifras": "Al menos 11 arrestos (DHS)",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "CBS Sacramento, 17-20 jul 2025",
+    "url_1": "https://www.cbsnews.com/amp/sacramento/news/sacramento-county-florin-road-border-patrol-operation-home-depot",
+    "fuente_2": "CalMatters, jul 2025",
+    "url_2": "https://calmatters.org/justice/2025/07/sacramento-border-patrol-raids/",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.418,
+     37.7817
+    ]
+   },
+   "properties": {
+    "id": "LA-17",
+    "fecha_inicio": "2025-09-02",
+    "fecha_fin": "",
+    "region": "Bahía de San Francisco",
+    "condado": "San Francisco",
+    "localidad": "San Francisco",
+    "lugar": "Tribunal federal (juez Charles Breyer)",
+    "direccion_o_referencia": "",
+    "precision_geo": "Ciudad (aproximada)",
+    "tipo": "Acción legal",
+    "actor_federal": "Departamento de Defensa",
+    "grupos_resistencia_vinculados": "Estado de California (demandante)",
+    "descripcion": "El juez Breyer dictamina que el despliegue militar en Los Ángeles violó la Ley Posse Comitatus y prohíbe a los militares hacer arrestos o control de multitudes.",
+    "cifras": "Quedaban menos de 300 guardias en L. A.",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "CalMatters, 2 sep 2025",
+    "url_1": "https://calmatters.org/justice/2025/09/trump-national-guard-posse-comitatus/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "La fuente no nombra el distrito; Breyer pertenece al Distrito Norte (San Francisco).",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.277,
+     34.0577
+    ]
+   },
+   "properties": {
+    "id": "LA-18",
+    "fecha_inicio": "2025-09-15",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles (MacArthur Park; luego Panorama City, Van Nuys)",
+    "lugar": "\"Liberty Vans\" de vigilancia ciudadana",
+    "direccion_o_referencia": "",
+    "precision_geo": "Lugar (aproximada)",
+    "tipo": "Respuesta / resistencia",
+    "actor_federal": "",
+    "grupos_resistencia_vinculados": "Save America Movement (Steve Schmidt, Mary Corcoran; Fabián Núñez en el comité)",
+    "descripcion": "Lanzamiento en MacArthur Park de furgonetas que recorren Home Depots unas cinco veces por semana desde las 6 a. m. para filmar operativos.",
+    "cifras": "",
+    "estado_verificacion": "Confirmado (fecha exacta no especificada: \"septiembre de 2025\")",
+    "fuente_1": "Los Angeles Times (Gomez y Garcia) vía AOL, 26 nov 2025",
+    "url_1": "https://www.aol.com/news/connected-coalition-watchdogging-l-immigration-110000986.html",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "Fecha 15 sep es marcador de mes.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.259,
+     34.0285
+    ]
+   },
+   "properties": {
+    "id": "LA-19",
+    "fecha_inicio": "2025-10-21",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles (Sur)",
+    "lugar": "Cuadra 400 de E. 20th St., cerca de Trinity St. (junto a Santee High School)",
+    "direccion_o_referencia": "400 block E. 20th St. y Trinity St.",
+    "precision_geo": "Intersección (aproximada)",
+    "tipo": "Muerte / violencia",
+    "actor_federal": "ICE; alguaciles federales",
+    "grupos_resistencia_vinculados": "Centro CSO (Veritas Topete); Unión del Barrio (Ron Gochez)",
+    "descripcion": "Un agente dispara contra Carlitos Ricardo Parias, 44 años, tiktoker que transmitía operativos de ICE; una bala de rebote hiere a un alguacil federal. Activistas hacen un mitin en el lugar.",
+    "cifras": "2 heridos",
+    "estado_verificacion": "Confirmado (versiones en disputa)",
+    "fuente_1": "ABC7 Los Ángeles, 21 oct 2025",
+    "url_1": "https://abc7.com/post/man-shot-by-federal-agents-us-marshal-hit-ricochet-bullet-immigration-enforcement-south-los-angeles/18051362/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.249,
+     37.78
+    ]
+   },
+   "properties": {
+    "id": "LA-20",
+    "fecha_inicio": "2025-10-23",
+    "fecha_fin": "",
+    "region": "Bahía de San Francisco",
+    "condado": "Alameda",
+    "localidad": "Alameda",
+    "lugar": "Coast Guard Island (base de la Guardia Costera)",
+    "direccion_o_referencia": "",
+    "precision_geo": "Lugar (aproximada)",
+    "tipo": "Protesta",
+    "actor_federal": "CBP",
+    "grupos_resistencia_vinculados": "Grupos religiosos y vecinales",
+    "descripcion": "Cientos de personas protestan al amanecer contra la llegada de agentes de CBP; la policía usa una granada aturdidora. Trump cancela el despliegue en San Francisco tras llamar al alcalde Lurie.",
+    "cifras": "Varios cientos de manifestantes; más de 100 agentes previstos",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "PBS NewsHour (AP), 23 oct 2025",
+    "url_1": "https://www.pbs.org/newshour/nation/trump-backs-down-from-planned-surge-of-federal-agents-into-san-francisco-after-call-from-mayor",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2437,
+     34.0522
+    ]
+   },
+   "properties": {
+    "id": "LA-21",
+    "fecha_inicio": "2025-11-04",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles",
+    "lugar": "Informe de Human Rights Watch",
+    "direccion_o_referencia": "",
+    "precision_geo": "Ciudad (centroide)",
+    "tipo": "Informe / datos",
+    "actor_federal": "",
+    "grupos_resistencia_vinculados": "",
+    "descripcion": "HRW documenta abusos: promedio de 540 detenciones semanales entre 28 may y 28 jul de 2025 (frente a 87 en los 16 meses previos); ~66 % sin antecedentes penales en EE. UU.",
+    "cifras": "540 detenciones/semana; 66 % sin antecedentes",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "Human Rights Watch, 4 nov 2025",
+    "url_1": "https://www.hrw.org/es/news/2025/11/04/estados-unidos-abusos-de-ice-en-los-angeles-abren-camino-a-otras-ciudades",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.5368,
+     34.2283
+    ]
+   },
+   "properties": {
+    "id": "LA-22",
+    "fecha_inicio": "2025-12-31",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles (Northridge)",
+    "lugar": "Northridge",
+    "direccion_o_referencia": "Sin dirección en la fuente",
+    "precision_geo": "Barrio (aproximada)",
+    "tipo": "Muerte / violencia",
+    "actor_federal": "Agente de ICE fuera de servicio",
+    "grupos_resistencia_vinculados": "Familia y comunidad (vigilias)",
+    "descripcion": "Keith Porter, 43 años, padre de dos hijos, muere baleado por un agente de ICE fuera de servicio en Nochevieja. Las autoridades lo describen como \"tirador activo\"; la familia dice que celebraba.",
+    "cifras": "1 muerto",
+    "estado_verificacion": "Confirmado (versiones en disputa)",
+    "fuente_1": "ABC7 Los Ángeles, ene 2026",
+    "url_1": "https://abc7.com/post/keith-porter-death-advocates-want-legal-action-man-shot-killed-off-duty-ice-agent-northridge/18359155/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.7871,
+     36.7378
+    ]
+   },
+   "properties": {
+    "id": "CV-08",
+    "fecha_inicio": "2026-01-15",
+    "fecha_fin": "2026-01-19",
+    "region": "Valle Central",
+    "condado": "Fresno",
+    "localidad": "Fresno / Clovis / Stockton",
+    "lugar": "Oficina de USCIS en Fresno; otros puntos del condado de Fresno; Stockton; Clovis",
+    "direccion_o_referencia": "Sin direcciones en la fuente",
+    "precision_geo": "Ciudad (centroide)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Faith in the Valley (línea de respuesta rápida)",
+    "descripcion": "Faith in the Valley documenta al menos cinco detenciones en cinco días: una en la oficina de USCIS de Fresno (15 ene), dos en Stockton (17 ene), dos en el condado de Fresno (19 ene). La policía de Clovis confirmó actividad de ICE el 19 ene.",
+    "cifras": "Al menos 5 detenciones",
+    "estado_verificacion": "Confirmado (conteo de organización comunitaria)",
+    "fuente_1": "GV Wire, 27 ene 2026",
+    "url_1": "https://gvwire.com/2026/01/27/theres-ice-activity-in-the-central-valley-how-do-you-safely-respond/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.238,
+     34.054
+    ]
+   },
+   "properties": {
+    "id": "LA-23",
+    "fecha_inicio": "2026-01-30",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles (centro)",
+    "lugar": "Del Ayuntamiento (Spring St.) al Edificio Federal Roybal; Alameda St. entre Temple y Aliso",
+    "direccion_o_referencia": "",
+    "precision_geo": "Tramo de calle (aproximada)",
+    "tipo": "Protesta",
+    "actor_federal": "",
+    "grupos_resistencia_vinculados": "Convocatoria nacional \"National Shutdown\" / \"ICE Out\"; estudiantes de secundaria",
+    "descripcion": "Miles marchan tras las muertes de Renée Good y Alex Pretti en Minneapolis. Tras el anochecer hay enfrentamientos en el muelle de carga del Roybal; la policía usa gas y munición menos letal.",
+    "cifras": "Hasta 5,000 personas o más (LAist)",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "LAist, 30 ene 2026",
+    "url_1": "https://laist.com/news/ice-out-protests-la",
+    "fuente_2": "CBS Los Ángeles, 30 ene 2026",
+    "url_2": "https://www.cbsnews.com/losangeles/news/national-shutdown-los-angeles-walkout-day-of-action-ice-immigration-protests/",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -117.437,
+     34.5639
+    ]
+   },
+   "properties": {
+    "id": "LA-24",
+    "fecha_inicio": "2026-05-19",
+    "fecha_fin": "2026-06-02",
+    "region": "Sur de California",
+    "condado": "San Bernardino",
+    "localidad": "Adelanto",
+    "lugar": "Centro de Procesamiento de ICE en Adelanto (GEO Group)",
+    "direccion_o_referencia": "",
+    "precision_geo": "Edificio (aproximada)",
+    "tipo": "Respuesta / resistencia",
+    "actor_federal": "ICE / GEO Group",
+    "grupos_resistencia_vinculados": "Detenidos en huelga de hambre; ImmDef",
+    "descripcion": "Huelga de hambre por atención médica, moho, comida y agua. El 1 jun, 150 detenidos entregan una petición a congresistas; el 2 jun, huelguistas son atados con bridas y al menos dos van a aislamiento.",
+    "cifras": "150 firmas; 2 en aislamiento",
+    "estado_verificacion": "Confirmado (testimonios recogidos por CALÓ News)",
+    "fuente_1": "CALÓ News, jun 2026",
+    "url_1": "https://www.calonews.com/featured-topics/justice/one-year-of-ice-raids-in-la-as-migra-sightings-pick-up-again-community-advocates/article_3f9337e0-cd11-4240-b4d3-1c74760a3951.html",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2916,
+     34.0577
+    ]
+   },
+   "properties": {
+    "id": "LA-25",
+    "fecha_inicio": "2026-06-04",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles (Koreatown)",
+    "lugar": "Centro comercial en 8th St. y Vermont Ave.",
+    "direccion_o_referencia": "8th St. y Vermont Ave.",
+    "precision_geo": "Intersección (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Unión del Barrio (grabó el arresto)",
+    "descripcion": "Arresto de un hombre hacia las 10 a. m., grabado por Unión del Barrio, en una jornada con detenciones en South Central y Burbank.",
+    "cifras": "1 arresto",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "CALÓ News, jun 2026",
+    "url_1": "https://www.calonews.com/featured-topics/justice/one-year-of-ice-raids-in-la-as-migra-sightings-pick-up-again-community-advocates/article_3f9337e0-cd11-4240-b4d3-1c74760a3951.html",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.332,
+     33.9455
+    ]
+   },
+   "properties": {
+    "id": "LA-26",
+    "fecha_inicio": "2026-06-07",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Inglewood",
+    "lugar": "3363 W. Century Blvd., Inglewood",
+    "direccion_o_referencia": "3363 W. Century Blvd.",
+    "precision_geo": "Dirección (aproximada)",
+    "tipo": "Protesta",
+    "actor_federal": "",
+    "grupos_resistencia_vinculados": "Boycott Home Depot Coalition",
+    "descripcion": "Mitin \"Ban ICE from the World Cup\" antes del Mundial (SoFi Stadium recibió 8 partidos).",
+    "cifras": "",
+    "estado_verificacion": "Convocatoria confirmada; realización no verificada",
+    "fuente_1": "CALÓ News, jun 2026",
+    "url_1": "https://www.calonews.com/featured-topics/justice/one-year-of-ice-raids-in-la-as-migra-sightings-pick-up-again-community-advocates/article_3f9337e0-cd11-4240-b4d3-1c74760a3951.html",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2437,
+     34.0522
+    ]
+   },
+   "properties": {
+    "id": "LA-27",
+    "fecha_inicio": "2026-06-09",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Área de Los Ángeles",
+    "lugar": "Patrullas comunitarias diarias al amanecer",
+    "direccion_o_referencia": "",
+    "precision_geo": "Ciudad (centroide)",
+    "tipo": "Respuesta / resistencia",
+    "actor_federal": "",
+    "grupos_resistencia_vinculados": "Unión del Barrio; Community Self Defense Coalition",
+    "descripcion": "A un año de las redadas, las patrullas comunitarias se expanden: miles de voluntarios disponibles. Los arrestos de ICE en el área de responsabilidad de Los Ángeles (7 condados) se triplicaron en 2025 frente a 2024.",
+    "cifras": "Custodia promedio diaria >4,400 en abr 2026 (vs. ~1,800 en 2025)",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "ABC7 Los Ángeles (equipo de datos), 9 jun 2026",
+    "url_1": "https://abc7.com/post/immigration-raids-1-year-later-community-patrols-expand-data-offers-insight-ice-arrests-family-separations-socal/19260052/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.444,
+     34.229
+    ]
+   },
+   "properties": {
+    "id": "LA-28",
+    "fecha_inicio": "2026-07-21",
+    "fecha_fin": "2026-07-22",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles (Panorama City)",
+    "lugar": "Tobias Ave., Rayen St., Parthenia St.; estacionamiento de un centro comercial",
+    "direccion_o_referencia": "Tobias Ave. y Rayen St.",
+    "precision_geo": "Intersección (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Vecinos; vendedor ambulante que grabó el arresto",
+    "descripcion": "Al menos cinco camionetas de ICE en el barrio. Detenidos Jesús Muñoz (45, mexicano) el 21 jul y Mauricio Lozano (34, salvadoreño, creador de contenido) el 22 jul.",
+    "cifras": "2 detenidos identificados",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "La Opinión (Ricardo Roura), 23 jul 2026",
+    "url_1": "https://laopinion.com/?p=4157214",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.7871,
+     36.7378
+    ]
+   },
+   "properties": {
+    "id": "CV-09",
+    "fecha_inicio": "2026-10-01",
+    "fecha_fin": "2026-10-16",
+    "region": "Valle Central",
+    "condado": "Fresno / Madera / Merced",
+    "localidad": "Fresno, Selma, Mendota, Kerman, Madera",
+    "lugar": "Caminos rurales, calles y campos agrícolas; furgoneta de trabajadores Selma-Bakersfield detenida completa",
+    "direccion_o_referencia": "Sin direcciones en la fuente",
+    "precision_geo": "Región (centroide Fresno)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Faith in the Valley; vigilia frente a las instalaciones de ICE en el centro de Fresno; Nisei Farmers League",
+    "descripcion": "Ola de detenciones en el Valle Central semanas antes de las elecciones de medio mandato. Agentes interrogan a trabajadores en terrenos privados. Una furgoneta con jornaleros de Selma a Bakersfield fue detenida con todos sus ocupantes.",
+    "cifras": "Más de 100 detenidos desde un lunes (KQED, 16 oct); unos 60 arrestos en Fresno y Merced según la senadora estatal Anna Caballero",
+    "estado_verificacion": "Confirmado (sin cifra oficial; DHS no confirma)",
+    "fuente_1": "KVPR, 8 oct 2026",
+    "url_1": "https://www.kvpr.org/community/2026-10-08/immigration-sweeps-hit-central-californias-farming-region-as-diesel-costs-also-worry-farmers",
+    "fuente_2": "KQED, 16 oct 2026",
+    "url_2": "https://www.kqed.org/news/12104776/an-ice-surge-in-california-ahead-of-the-midterms-heres-what-we-know",
+    "notas": "DHS declinó confirmar el operativo.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.7871,
+     36.7378
+    ]
+   },
+   "properties": {
+    "id": "CV-10",
+    "fecha_inicio": "2026-10-08",
+    "fecha_fin": "",
+    "region": "Valle Central",
+    "condado": "Fresno",
+    "localidad": "Fresno",
+    "lugar": "Instalaciones de ICE en el centro de Fresno",
+    "direccion_o_referencia": "Dirección no publicada en la fuente",
+    "precision_geo": "Ciudad (centroide)",
+    "tipo": "Protesta",
+    "actor_federal": "",
+    "grupos_resistencia_vinculados": "Ciudadanos y grupos locales",
+    "descripcion": "Vigilia frente a la oficina de ICE del centro de Fresno contra la ola de detenciones.",
+    "cifras": "",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "KVPR, 8 oct 2026",
+    "url_1": "https://www.kvpr.org/community/2026-10-08/immigration-sweeps-hit-central-californias-farming-region-as-diesel-costs-also-worry-farmers",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "La fuente dice \"miércoles por la noche\"; fecha aproximada.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.3409,
+     35.5941
+    ]
+   },
+   "properties": {
+    "id": "CV-11",
+    "fecha_inicio": "2026-10-15",
+    "fecha_fin": "2026-10-31",
+    "region": "Valle Central",
+    "condado": "Kern",
+    "localidad": "Bakersfield y Wasco",
+    "lugar": "Hogares, intersecciones, estacionamientos de centros comerciales, gasolineras y cerca de escuelas",
+    "direccion_o_referencia": "Sin direcciones en la fuente",
+    "precision_geo": "Localidad (centroide Wasco)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE / DHS",
+    "grupos_resistencia_vinculados": "UFW",
+    "descripcion": "En el distrito 22 (73 % latino), las detenciones en Bakersfield pasan de una a casi diez diarias a mediados de octubre; en Wasco, al menos siete en pocos días. La UFW dice conocer cientos de trabajadores agrícolas detenidos, la mayoría sin antecedentes. El candidato demócrata acusa intimidación electoral.",
+    "cifras": "Bakersfield: ~10 arrestos/día a mediados de oct; Wasco: al menos 7",
+    "estado_verificacion": "Confirmado (Reuters; DHS no comentó)",
+    "fuente_1": "Reuters vía Arab News, 31 oct 2026",
+    "url_1": "https://www.arabnews.pk/world/ice-raids-in-a-california-toss-up-district-spark-accusations-of-voter-intimidation-3005716",
+    "fuente_2": "U.S. News (Reuters)",
+    "url_2": "https://www.usnews.com/news/politics/articles/2026-10-31/ice-raids-in-a-california-toss-up-district-spark-accusations-of-voter-intimidation",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.189,
+     33.8605
+    ]
+   },
+   "properties": {
+    "id": "LA-29",
+    "fecha_inicio": "2026-10-17",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Long Beach (norte)",
+    "lugar": "Elm Ave. y 56th St.",
+    "direccion_o_referencia": "Elm Ave. y 56th St.",
+    "precision_geo": "Intersección (aproximada)",
+    "tipo": "Respuesta / resistencia",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Vecinos y voluntarios de respuesta rápida",
+    "descripcion": "Agentes derriban a Ricardo González, ciudadano estadounidense, en su bicicleta eléctrica y le rompen el brazo según testigos. Los vecinos bloquean los vehículos con botes de basura y exigen una orden judicial.",
+    "cifras": "1 herido; 2 mujeres ciudadanas también detenidas",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "Long Beach Post vía LAist, 19 oct 2026",
+    "url_1": "https://laist.com/news/politics/long-beach-neighbors-rush-to-defend-man-after-ice-agents-break-his-arm-witnesses-say",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "Fecha inferida del comunicado del LBPD del 17 oct.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.0187,
+     35.3733
+    ]
+   },
+   "properties": {
+    "id": "CV-12",
+    "fecha_inicio": "2026-11-03",
+    "fecha_fin": "2026-11-05",
+    "region": "Valle Central",
+    "condado": "Kern / Tulare / Kings",
+    "localidad": "Distrito congresional 22",
+    "lugar": "Distrito 22 de California (incluye Bakersfield)",
+    "direccion_o_referencia": "",
+    "precision_geo": "Región (centroide Bakersfield)",
+    "tipo": "Contexto político",
+    "actor_federal": "",
+    "grupos_resistencia_vinculados": "",
+    "descripcion": "Randy Villegas (D) derrota al titular David Valadao (R). La inmigración y el aumento de la actividad de ICE fueron tema central de campaña.",
+    "cifras": "Sin margen en la fuente",
+    "estado_verificacion": "Confirmado (proyección ABC News)",
+    "fuente_1": "ABC30, 5 nov 2026",
+    "url_1": "https://abc30.com/post/randy-villegas-defeats-david-valadao-californias-22nd-congressional-district/20016270/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.35,
+     34.015
+    ]
+   },
+   "properties": {
+    "id": "LA-30",
+    "fecha_inicio": "2026-11-25",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles (Baldwin Village)",
+    "lugar": "Centro de Apoyo de Solicitudes de USCIS",
+    "direccion_o_referencia": "3747 S. La Brea Ave.",
+    "precision_geo": "Dirección (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Redes de respuesta rápida (reporte de testigos)",
+    "descripcion": "Arrestos en una oficina de USCIS donde las personas acuden a citas migratorias (25 nov, 30 nov, 3 dic).",
+    "cifras": "3 arrestos",
+    "estado_verificacion": "Reporte de red de respuesta rápida; no verificado de forma independiente por el medio",
+    "fuente_1": "LA Public Press, 3 dic 2026",
+    "url_1": "https://lapublicpress.org/2026/12/migra-sightings-arrests-los-angeles-county/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "Fecha = primer reporte del periodo; ver otros en la nota de la fuente.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -117.95,
+     34.0247
+    ]
+   },
+   "properties": {
+    "id": "LA-36",
+    "fecha_inicio": "2026-11-25",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "La Puente",
+    "lugar": "Gasolinera",
+    "direccion_o_referencia": "Azusa Ave. y Main St.",
+    "precision_geo": "Intersección (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Redes de respuesta rápida (reporte de testigos)",
+    "descripcion": "Arresto por al menos tres agentes.",
+    "cifras": "1 arresto",
+    "estado_verificacion": "Reporte de red de respuesta rápida; no verificado de forma independiente por el medio",
+    "fuente_1": "LA Public Press, 3 dic 2026",
+    "url_1": "https://lapublicpress.org/2026/12/migra-sightings-arrests-los-angeles-county/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "Fecha = primer reporte del periodo; ver otros en la nota de la fuente.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.4485,
+     34.184
+    ]
+   },
+   "properties": {
+    "id": "LA-37",
+    "fecha_inicio": "2026-11-25",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles (Van Nuys)",
+    "lugar": "Edificio Federal de Van Nuys (punto de salida de vehículos de ICE)",
+    "direccion_o_referencia": "Van Nuys Federal Building",
+    "precision_geo": "Edificio (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Redes de respuesta rápida (reporte de testigos)",
+    "descripcion": "Avistamientos casi diarios de entre 3 y 6 vehículos de ICE saliendo del edificio (25 nov a 3 dic).",
+    "cifras": "10 avistamientos; 0 arrestos reportados",
+    "estado_verificacion": "Reporte de red de respuesta rápida; no verificado de forma independiente por el medio",
+    "fuente_1": "LA Public Press, 3 dic 2026",
+    "url_1": "https://lapublicpress.org/2026/12/migra-sightings-arrests-los-angeles-county/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "Fecha = primer reporte del periodo; ver otros en la nota de la fuente.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -117.915,
+     33.994
+    ]
+   },
+   "properties": {
+    "id": "LA-31",
+    "fecha_inicio": "2026-11-26",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "City of Industry",
+    "lugar": "Centro de Apoyo de Solicitudes de USCIS; y afuera de la estación del Sheriff (150 Hudson Ave.)",
+    "direccion_o_referencia": "17843 Colima Rd.",
+    "precision_geo": "Dirección (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Redes de respuesta rápida (reporte de testigos)",
+    "descripcion": "Arrestos en la oficina de USCIS (26 y 30 nov, 2 y 3 dic) y uno afuera del Sheriff por al menos nueve agentes (26 nov).",
+    "cifras": "5 arrestos",
+    "estado_verificacion": "Reporte de red de respuesta rápida; no verificado de forma independiente por el medio",
+    "fuente_1": "LA Public Press, 3 dic 2026",
+    "url_1": "https://lapublicpress.org/2026/12/migra-sightings-arrests-los-angeles-county/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "Fecha = primer reporte del periodo; ver otros en la nota de la fuente.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.9143,
+     35.2597
+    ]
+   },
+   "properties": {
+    "id": "CV-13",
+    "fecha_inicio": "2026-11-29",
+    "fecha_fin": "",
+    "region": "Valle Central",
+    "condado": "Kern",
+    "localidad": "Lamont",
+    "lugar": "Supermercado Fiesta Market y camión de comida El Super Pollo (estacionamiento)",
+    "direccion_o_referencia": "Dirección no publicada en la fuente",
+    "precision_geo": "Localidad (centroide)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "",
+    "descripcion": "Detención de cuatro hombres, incluido Omar López, trabajador del camión de comida; el video se volvió viral. ICE emitió un comunicado el 30 nov.",
+    "cifras": "4 detenidos",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "KVPR, 7 dic 2026",
+    "url_1": "https://www.kvpr.org/government-politics/2026-12-07/kern-county-residents-and-leaders-protest-ice-following-viral-arrest",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.3265,
+     33.889
+    ]
+   },
+   "properties": {
+    "id": "LA-32",
+    "fecha_inicio": "2026-11-30",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Gardena",
+    "lugar": "Centro de Apoyo de Solicitudes de USCIS",
+    "direccion_o_referencia": "15715 Crenshaw Blvd.",
+    "precision_geo": "Dirección (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Redes de respuesta rápida (reporte de testigos)",
+    "descripcion": "Arresto en oficina de USCIS.",
+    "cifras": "1 arresto",
+    "estado_verificacion": "Reporte de red de respuesta rápida; no verificado de forma independiente por el medio",
+    "fuente_1": "LA Public Press, 3 dic 2026",
+    "url_1": "https://lapublicpress.org/2026/12/migra-sightings-arrests-los-angeles-county/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "Fecha = primer reporte del periodo; ver otros en la nota de la fuente.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -117.756,
+     34.056
+    ]
+   },
+   "properties": {
+    "id": "LA-33",
+    "fecha_inicio": "2026-11-30",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Pomona",
+    "lugar": "Centro de Apoyo de Solicitudes de USCIS; zona residencial Kingsley y St. Paul",
+    "direccion_o_referencia": "435 W. Mission Blvd.",
+    "precision_geo": "Dirección (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Redes de respuesta rápida (reporte de testigos)",
+    "descripcion": "Dos arrestos en USCIS (30 nov, 2 dic) y uno en zona residencial (2 dic).",
+    "cifras": "3 arrestos",
+    "estado_verificacion": "Reporte de red de respuesta rápida; no verificado de forma independiente por el medio",
+    "fuente_1": "LA Public Press, 3 dic 2026",
+    "url_1": "https://lapublicpress.org/2026/12/migra-sightings-arrests-los-angeles-county/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "Fecha = primer reporte del periodo; ver otros en la nota de la fuente.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.1655,
+     33.951
+    ]
+   },
+   "properties": {
+    "id": "LA-34",
+    "fecha_inicio": "2026-12-01",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "South Gate",
+    "lugar": "Zona comercial",
+    "direccion_o_referencia": "Garfield Ave. y Firestone Blvd.",
+    "precision_geo": "Intersección (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Redes de respuesta rápida (reporte de testigos)",
+    "descripcion": "Arresto por al menos cuatro agentes.",
+    "cifras": "1 arresto",
+    "estado_verificacion": "Reporte de red de respuesta rápida; no verificado de forma independiente por el medio",
+    "fuente_1": "LA Public Press, 3 dic 2026",
+    "url_1": "https://lapublicpress.org/2026/12/migra-sightings-arrests-los-angeles-county/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "Fecha = primer reporte del periodo; ver otros en la nota de la fuente.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -117.882,
+     34.088
+    ]
+   },
+   "properties": {
+    "id": "LA-35",
+    "fecha_inicio": "2026-12-02",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Covina",
+    "lugar": "Zona comercial",
+    "direccion_o_referencia": "606 E. San Bernardino Rd.",
+    "precision_geo": "Dirección (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Redes de respuesta rápida (reporte de testigos)",
+    "descripcion": "Arresto en zona comercial.",
+    "cifras": "1 arresto",
+    "estado_verificacion": "Reporte de red de respuesta rápida; no verificado de forma independiente por el medio",
+    "fuente_1": "LA Public Press, 3 dic 2026",
+    "url_1": "https://lapublicpress.org/2026/12/migra-sightings-arrests-los-angeles-county/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "Fecha = primer reporte del periodo; ver otros en la nota de la fuente.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.9143,
+     35.2597
+    ]
+   },
+   "properties": {
+    "id": "CV-14",
+    "fecha_inicio": "2026-12-05",
+    "fecha_fin": "",
+    "region": "Valle Central",
+    "condado": "Kern",
+    "localidad": "Lamont",
+    "lugar": "Frente al Fiesta Market",
+    "direccion_o_referencia": "Dirección no publicada en la fuente",
+    "precision_geo": "Localidad (centroide)",
+    "tipo": "Protesta",
+    "actor_federal": "",
+    "grupos_resistencia_vinculados": "Party for Socialism and Liberation (PSL); Rapid Response Network of Kern; 8 autoridades electas",
+    "descripcion": "Protesta de más de 50 personas el mismo día del desfile navideño de Lamont. Ocho autoridades electas (alcaldes de Delano, Arvin y Wasco, supervisora Leticia Pérez, entre otros) piden por carta al fiscal general Rob Bonta que investigue.",
+    "cifras": "Más de 50 manifestantes; 8 firmantes",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "KVPR, 7 dic 2026",
+    "url_1": "https://www.kvpr.org/government-politics/2026-12-07/kern-county-residents-and-leaders-protest-ice-following-viral-arrest",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2437,
+     34.0522
+    ]
+   },
+   "properties": {
+    "nombre": "Red de Respuesta Rápida de Los Ángeles (LARRN), coordinada por CHIRLA",
+    "tipo": "Red de respuesta rápida",
+    "region": "Los Ángeles",
+    "area_de_accion": "Condado de Los Ángeles",
+    "contacto_publico": "(888) 624-4752",
+    "desde": "Relanzada 30 ene 2025",
+    "actividad": "Línea de alerta; células de abogados, observadores legales, organizadores y documentalistas; CHIRLA estimó detenidos en jun 2025",
+    "eventos_vinculados": "LA-01, LA-08, LA-16",
+    "fuente": "La Opinión, 30 ene 2025",
+    "url": "https://laopinion.com/2025/01/30/activan-red-de-respuesta-rapida-contra-redadas-de-trump/",
+    "capa": "grupo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2437,
+     34.0522
+    ]
+   },
+   "properties": {
+    "nombre": "Unión del Barrio",
+    "tipo": "Organización comunitaria / patrullas",
+    "region": "Los Ángeles",
+    "area_de_accion": "Área de L. A. (Inglewood, Koreatown, East L. A., Sur de L. A.)",
+    "contacto_publico": "(213) 444-6561",
+    "desde": "",
+    "actividad": "Patrullas diarias al amanecer, grabación de arrestos, mítines en sitios de operativos",
+    "eventos_vinculados": "LA-19, LA-25, LA-27",
+    "fuente": "LAist, 20 oct 2026; ABC7, 9 jun 2026",
+    "url": "https://laist.com/news/rapid-response-groups-ice-surging-california",
+    "capa": "grupo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.21,
+     34.044
+    ]
+   },
+   "properties": {
+    "nombre": "Community Self Defense Coalition",
+    "tipo": "Patrullas vecinales",
+    "region": "Los Ángeles",
+    "area_de_accion": "Barrios latinos al este del río Los Ángeles",
+    "contacto_publico": "",
+    "desde": "",
+    "actividad": "Patrullas para detectar agentes, documentar redadas y conectar a detenidos con asistencia legal; miles de voluntarios disponibles (2026)",
+    "eventos_vinculados": "LA-27",
+    "fuente": "The Intercept, 21 jun 2025; ABC7, 9 jun 2026",
+    "url": "https://theintercept.com/2025/06/21/los-angeles-ice-raids-immigrants-organizing/",
+    "capa": "grupo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2054,
+     34.0339
+    ]
+   },
+   "properties": {
+    "nombre": "Boyle Heights Immigrant Rights Network",
+    "tipo": "Red de respuesta rápida",
+    "region": "Los Ángeles",
+    "area_de_accion": "Boyle Heights",
+    "contacto_publico": "(323) 805-1049",
+    "desde": "",
+    "actividad": "Respuesta rápida y difusión de qué hacer ante agentes de ICE",
+    "eventos_vinculados": "",
+    "fuente": "LAist, 20 oct 2026",
+    "url": "https://laist.com/news/rapid-response-groups-ice-surging-california",
+    "capa": "grupo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.3004,
+     34.0618
+    ]
+   },
+   "properties": {
+    "nombre": "Koreatown Rapid Response Network",
+    "tipo": "Red de respuesta rápida",
+    "region": "Los Ángeles",
+    "area_de_accion": "Koreatown",
+    "contacto_publico": "",
+    "desde": "",
+    "actividad": "Patrullas comunitarias y respuesta rápida",
+    "eventos_vinculados": "LA-25",
+    "fuente": "CALÓ News, jun 2026",
+    "url": "https://www.calonews.com/featured-topics/justice/one-year-of-ice-raids-in-la-as-migra-sightings-pick-up-again-community-advocates/article_3f9337e0-cd11-4240-b4d3-1c74760a3951.html",
+    "capa": "grupo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2054,
+     34.0339
+    ]
+   },
+   "properties": {
+    "nombre": "Centro CSO",
+    "tipo": "Organización comunitaria",
+    "region": "Los Ángeles",
+    "area_de_accion": "Este y Sur de L. A.",
+    "contacto_publico": "",
+    "desde": "",
+    "actividad": "Patrullas y respuesta rápida; presencia en el tiroteo de E. 20th St.",
+    "eventos_vinculados": "LA-19",
+    "fuente": "ABC7, 21 oct 2025; CALÓ News, jun 2026",
+    "url": "https://abc7.com/post/man-shot-by-federal-agents-us-marshal-hit-ricochet-bullet-immigration-enforcement-south-los-angeles/18051362/",
+    "capa": "grupo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2437,
+     34.0522
+    ]
+   },
+   "properties": {
+    "nombre": "Immigrant Defenders Law Center (ImmDef)",
+    "tipo": "Defensa legal",
+    "region": "Los Ángeles",
+    "area_de_accion": "Sur de California",
+    "contacto_publico": "(213) 833-8283",
+    "desde": "",
+    "actividad": "Talleres \"Conoce tus derechos\", representación legal; voz ante la huelga de Adelanto",
+    "eventos_vinculados": "LA-16, LA-24",
+    "fuente": "LAist, 20 oct 2026",
+    "url": "https://laist.com/news/rapid-response-groups-ice-surging-california",
+    "capa": "grupo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2437,
+     34.0522
+    ]
+   },
+   "properties": {
+    "nombre": "NDLON y CLEAN Carwash Worker Center",
+    "tipo": "Organizaciones de trabajadores",
+    "region": "Los Ángeles",
+    "area_de_accion": "Esquinas de jornaleros y autolavados",
+    "contacto_publico": "",
+    "desde": "",
+    "actividad": "Programas \"adopta una esquina\" y \"adopta un autolavado\" para alertar y documentar",
+    "eventos_vinculados": "LA-15, LA-16",
+    "fuente": "The Intercept, 21 jun 2025",
+    "url": "https://theintercept.com/2025/06/21/los-angeles-ice-raids-immigrants-organizing/",
+    "capa": "grupo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2437,
+     34.0522
+    ]
+   },
+   "properties": {
+    "nombre": "Pilipino Workers Center",
+    "tipo": "Organización de trabajadores",
+    "region": "Los Ángeles",
+    "area_de_accion": "Condado de L. A.",
+    "contacto_publico": "",
+    "desde": "",
+    "actividad": "Miembro de la Red de Respuesta Rápida",
+    "eventos_vinculados": "",
+    "fuente": "The Intercept, 21 jun 2025",
+    "url": "https://theintercept.com/2025/06/21/los-angeles-ice-raids-immigrants-organizing/",
+    "capa": "grupo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2437,
+     34.0522
+    ]
+   },
+   "properties": {
+    "nombre": "SEIU California",
+    "tipo": "Sindicato",
+    "region": "California",
+    "area_de_accion": "Estatal",
+    "contacto_publico": "",
+    "desde": "",
+    "actividad": "Su presidente David Huerta fue detenido mientras documentaba la redada del 6 jun 2025",
+    "eventos_vinculados": "LA-02, LA-06",
+    "fuente": "La Opinión, 6 jun 2025",
+    "url": "https://laopinion.com/2025/06/06/redadas-de-ice-sacuden-a-los-angeles-y-causan-protestas-y-detenciones/",
+    "capa": "grupo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.277,
+     34.0577
+    ]
+   },
+   "properties": {
+    "nombre": "Save America Movement (\"Liberty Vans\")",
+    "tipo": "Vigilancia ciudadana",
+    "region": "Los Ángeles",
+    "area_de_accion": "L. A., Ventura, Inland Empire, Orange",
+    "contacto_publico": "",
+    "desde": "Sep 2025",
+    "actividad": "Furgonetas que filman operativos en Home Depots",
+    "eventos_vinculados": "LA-18",
+    "fuente": "Los Angeles Times vía AOL, 26 nov 2025",
+    "url": "https://www.aol.com/news/connected-coalition-watchdogging-l-immigration-110000986.html",
+    "capa": "grupo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.332,
+     33.9455
+    ]
+   },
+   "properties": {
+    "nombre": "Boycott Home Depot Coalition",
+    "tipo": "Coalición",
+    "region": "Los Ángeles",
+    "area_de_accion": "L. A.",
+    "contacto_publico": "",
+    "desde": "",
+    "actividad": "Convocó mitin \"Ban ICE from the World Cup\"",
+    "eventos_vinculados": "LA-26",
+    "fuente": "CALÓ News, jun 2026",
+    "url": "https://www.calonews.com/featured-topics/justice/one-year-of-ice-raids-in-la-as-migra-sightings-pick-up-again-community-advocates/article_3f9337e0-cd11-4240-b4d3-1c74760a3951.html",
+    "capa": "grupo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.0187,
+     35.3733
+    ]
+   },
+   "properties": {
+    "nombre": "Rapid Response Network of Kern",
+    "tipo": "Red de respuesta rápida",
+    "region": "Valle Central",
+    "area_de_accion": "Condado de Kern",
+    "contacto_publico": "(661) 432-2230",
+    "desde": "Feb 2018",
+    "actividad": "Colectivo de organizaciones locales; participó en la protesta de Lamont",
+    "eventos_vinculados": "CV-14",
+    "fuente": "UFW Foundation; KVPR, 7 dic 2026",
+    "url": "https://ufwfoundation.org/right/kern-county-rapid-response-network/",
+    "capa": "grupo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.0187,
+     35.3733
+    ]
+   },
+   "properties": {
+    "nombre": "United Farm Workers (UFW) y UFW Foundation",
+    "tipo": "Sindicato / fundación",
+    "region": "Valle Central y Costa Central",
+    "area_de_accion": "California rural",
+    "contacto_publico": "",
+    "desde": "",
+    "actividad": "Demandante en UFW v. Noem; denuncias en Oxnard y Kern",
+    "eventos_vinculados": "CV-01, CV-05, CV-06, CV-11, VC-01",
+    "fuente": "CalMatters; ABC7; Reuters",
+    "url": "https://calmatters.org/justice/2025/04/border-patrol-injunction/",
+    "capa": "grupo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.7871,
+     36.7378
+    ]
+   },
+   "properties": {
+    "nombre": "ACLU (Norte y Sur de California)",
+    "tipo": "Defensa legal",
+    "region": "California",
+    "area_de_accion": "Estatal",
+    "contacto_publico": "",
+    "desde": "",
+    "actividad": "Litigio: UFW v. Noem (Fresno) y Vasquez Perdomo v. Noem (L. A.)",
+    "eventos_vinculados": "CV-05, CV-06, CV-07, LA-16",
+    "fuente": "CalMatters; ACLU SoCal",
+    "url": "https://www.aclusocal.org/en/node/4521",
+    "capa": "grupo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.1429,
+     36.0516
+    ]
+   },
+   "properties": {
+    "nombre": "Central Valley Empowerment Alliance (CVEA)",
+    "tipo": "Organización comunitaria",
+    "region": "Valle Central",
+    "area_de_accion": "Poplar y sur del condado de Tulare",
+    "contacto_publico": "",
+    "desde": "",
+    "actividad": "Folletos \"Conoce tus derechos\", comida y ropa a trabajadores indígenas",
+    "eventos_vinculados": "CV-03, CV-04",
+    "fuente": "American Community Media, 17 ene 2025",
+    "url": "https://americancommunitymedia.org/immigration/after-raids-fear-paralyzes-tiny-town-in-californias-tulare-county/",
+    "capa": "grupo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.7871,
+     36.7378
+    ]
+   },
+   "properties": {
+    "nombre": "Central Valley Immigrant Integration Collaborative (CVIIC)",
+    "tipo": "Colaborativo de organizaciones",
+    "region": "Valle Central",
+    "area_de_accion": "Fresno y Kern",
+    "contacto_publico": "",
+    "desde": "",
+    "actividad": "Conteo comunitario de detenidos en ene 2025",
+    "eventos_vinculados": "CV-01",
+    "fuente": "KVPR, 9 ene 2025",
+    "url": "https://www.kvpr.org/community/2025-01-09/border-patrol-agents-make-arrests-in-californias-central-valley-as-trumps-mass-deportations-loom",
+    "capa": "grupo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.7871,
+     36.7378
+    ]
+   },
+   "properties": {
+    "nombre": "Faith in the Valley",
+    "tipo": "Organización de base religiosa / red de respuesta rápida",
+    "region": "Valle Central",
+    "area_de_accion": "Fresno y alrededores",
+    "contacto_publico": "(559) 206-0151",
+    "desde": "",
+    "actividad": "Línea de respuesta rápida; conteo de detenciones; reportó la furgoneta Selma-Bakersfield",
+    "eventos_vinculados": "CV-08, CV-09",
+    "fuente": "GV Wire, 27 ene 2026; KVPR, 8 oct 2026",
+    "url": "https://gvwire.com/2026/01/27/theres-ice-activity-in-the-central-valley-how-do-you-safely-respond/",
+    "capa": "grupo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.9143,
+     35.2597
+    ]
+   },
+   "properties": {
+    "nombre": "Party for Socialism and Liberation (Kern)",
+    "tipo": "Organización política",
+    "region": "Valle Central",
+    "area_de_accion": "Lamont / Bakersfield",
+    "contacto_publico": "",
+    "desde": "",
+    "actividad": "Organizó la protesta en Lamont",
+    "eventos_vinculados": "CV-14",
+    "fuente": "KVPR, 7 dic 2026",
+    "url": "https://www.kvpr.org/government-politics/2026-12-07/kern-county-residents-and-leaders-protest-ice-following-viral-arrest",
+    "capa": "grupo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.2712,
+     37.8044
+    ]
+   },
+   "properties": {
+    "nombre": "Alameda County Immigration Legal and Education Partnership (ACILEP)",
+    "tipo": "Red legal y de respuesta",
+    "region": "Bahía de San Francisco",
+    "area_de_accion": "Condado de Alameda",
+    "contacto_publico": "",
+    "desde": "",
+    "actividad": "Monitoreo de actividad de ICE en el East Bay",
+    "eventos_vinculados": "LA-20",
+    "fuente": "KQED, 16 oct 2026",
+    "url": "https://www.kqed.org/news/12104776/an-ice-surge-in-california-ahead-of-the-midterms-heres-what-we-know",
+    "capa": "grupo"
+   }
+  }
+ ]
+}
