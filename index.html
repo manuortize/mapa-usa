@@ -21,23 +21,80 @@
 
     <button id="btn-reset">Ver todo EE. UU.</button>
 
-    <label>Capas · California</label>
-    <div id="ice-toggles"></div>
+    <div class="ice-controls">
+      <h2>California · ICE</h2>
+      <label class="chk"><input type="checkbox" id="ice-show-events" checked><i class="sw sw-ev"></i><span>Eventos (<span id="n-ev"></span>)</span></label>
+      <label class="chk"><input type="checkbox" id="ice-show-groups" checked><i class="sw sw-gr"></i><span>Grupos de resistencia (<span id="n-gr"></span>)</span></label>
+
+      <label for="ice-region">Región</label>
+      <select id="ice-region"><option value="">— Todas las regiones —</option></select>
+
+      <label>Categoría</label>
+      <div id="ice-cats"></div>
+
+      <label for="ice-tipo">Tipo</label>
+      <select id="ice-tipo"><option value="">— Todos los tipos —</option></select>
+    </div>
+
+    <div class="casos-controls">
+      <h2>Casos emblemáticos</h2>
+      <label class="chk"><input type="checkbox" id="casos-show" checked><i class="sw sw-caso"></i><span>Casos emblemáticos (<span id="n-casos"></span>)</span></label>
+      <div class="btn-row">
+        <button id="btn-national" type="button">Vista nacional</button>
+        <button id="btn-tour" type="button">Recorrido</button>
+        <button id="btn-fuentes" type="button">Fuentes</button>
+        <button id="btn-videos" type="button">Videos y opinión</button>
+      </div>
+    </div>
 
     <div id="info"></div>
 
     <p class="credits">
-      Datos: US Census Bureau vía <code>us-atlas</code>, ciudades (top 1000) de plotly/datasets. Capa ICE: <code>California_ICE_mapa.geojson</code>. Relieve: Natural Earth.
+      Datos: US Census Bureau vía <code>us-atlas</code>, ciudades (top 1000) de plotly/datasets. Capa ICE: <code>California_ICE_mapa.geojson</code>. Casos: <code>Casos_emblematicos_ICE.geojson</code>. Fuentes: <code>Fuentes_opinion_publica_ICE.json</code> y <code>Fuentes_videos_ICE.json</code>. Relieve: Natural Earth.
     </p>
   </aside>
 
   <main id="map-wrap">
     <svg id="map"></svg>
     <div id="tooltip" hidden></div>
+    <div id="ice-popup" hidden></div>
+    <div id="fuentes-panel" hidden></div>
+    <div id="videos-panel" hidden></div>
+    <div id="caso-panel" hidden></div>
+
+    <div id="timeline">
+      <button id="tl-play" aria-label="Reproducir">▶ Reproducir</button>
+      <div class="tl-track">
+        <div id="tl-hitos"></div>
+        <input type="range" id="tl-range" step="1" aria-label="Mes">
+        <div class="tl-ends"><span id="tl-start"></span><span id="tl-end"></span></div>
+      </div>
+      <div id="tl-label"></div>
+    </div>
   </main>
+
+  <aside id="chrono">
+    <div class="chrono-head">
+      <h2>Cronología <span id="chrono-count"></span></h2>
+      <div class="legend">
+        <span><i class="sw cat-operativo"></i>Operativo federal</span>
+        <span><i class="sw cat-resistencia"></i>Resistencia / respuesta</span>
+        <span><i class="sw cat-contexto"></i>Contexto</span>
+        <span><i class="sw sw-gr"></i>Grupo</span>
+        <span><i class="sw sw-unc"></i>Sin confirmar</span>
+        <span><i class="sw sw-halo"></i>Ubicación general (centroide)</span>
+        <span><i class="sw sw-caso"></i>Casos emblemáticos (impacto en la opinión pública)</span>
+      </div>
+    </div>
+    <ul id="ice-list"></ul>
+  </aside>
 
   <script src="lib/d3.min.js"></script>
   <script src="lib/topojson-client.min.js"></script>
+  <script src="js/ice.js"></script>
+  <script src="js/fuentes.js"></script>
+  <script src="js/videos.js"></script>
+  <script src="js/casos.js"></script>
   <script src="js/map.js"></script>
 </body>
 </html>

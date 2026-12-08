@@ -16,12 +16,19 @@ El usuario se comunica en español; responde y comenta en español.
 No se puede abrir `index.html` con `file://` porque `d3.json` y `d3.csv` necesitan HTTP.
 
 ## Archivos
-- `index.html`: panel lateral (`#panel`) con `#sel-state`, `#sel-county`, `#sel-city`, `#btn-reset` e `#info`. El mapa está en `svg#map`.
+- `index.html`: tres columnas. A la izquierda, el panel (`#panel`) con los filtros ICE (`#ice-region`, `#ice-cats`, `#ice-tipo`). En el centro, el mapa con `#ice-popup` y `#timeline`. A la derecha, la cronología (`#chrono`, `#ice-list`). Panel lateral con `#sel-state`, `#sel-county`, `#sel-city`, `#btn-reset` e `#info`. El mapa está en `svg#map`.
 - `css/styles.css`: clases `.state`, `.county`, `.city`, `.active` y `.dim`. Los trazos llevan `vector-effect: non-scaling-stroke`.
-- `js/map.js`: toda la lógica del mapa.
+- `js/map.js`: lógica del mapa base (estados, condados, ciudades, zoom).
+- `js/casos.js`: capa nacional "Casos emblemáticos" (`initCasos()`). Se carga después de `ice.js` y usa sus utilidades (`esc`, `link`, `monthIdx`, `fechaLarga`, `TL_MONTHS`).
+- `js/fuentes.js`: panel general "Fuentes" (`initFuentes()`, botón `#btn-fuentes`, panel `#fuentes-panel` a la izquierda del mapa). Agrupa por `categorias` (plegables con `<details>`, contador), ordena por fecha descendente, búsqueda sin acentos en título/medio/resumen y casillas por categoría. Chips `casos_relacionados` → `casosLayer.openById()`. Exporta `itemHtml()` y `byId`, que usa el panel de cada caso. Se carga antes de `casos.js`.
+- `js/videos.js`: panel "Videos y opinión" (`initVideos()`, botón `#btn-videos`, panel `#videos-panel`, mismo sitio que `#fuentes-panel`: abrir uno cierra el otro). Tarjetas de `hallazgos_clave` con chips V-xx que bajan a la fuente y la resaltan 3 s (`goToSource`, quita filtros si la ocultaban). Lista con etiqueta `tipo_afirmacion` (Evidencia azul `.af-ev`, Opinión experta violeta `.af-op`, Dato oficial no verificado ámbar `.af-dov`), leyenda, casillas por tipo, búsqueda (título, medio, autor, resumen), ícono ⓘ con `nota_verificacion`. Fechas de solo año ("2021") al final del grupo. `casoHtml(id)` da la sección "Videos y opinión pública" del panel del caso (vacía si no hay fuentes).
+- `js/ice.js`: capa ICE de California (`initIce()`), con marcadores, línea del tiempo, cronología, filtros y popups. Se carga antes de `map.js`, que la inicia dentro de `init()`.
 - `data/counties-10m.json`: TopoJSON de us-atlas@3 **sin proyectar** (lon/lat), con los objetos `states`, `counties` y `nation`.
 - `data/relieve-usa.jpg`: relieve sombreado de Natural Earth (`SR_50M`, 1:50m) recortado con `sips` a lon −180…−60 y lat 75…15. Es equirectangular, de 3600×1800 px y 30 px/°. En las zonas planas el gris vale 206 (`RELIEF.flat`).
 - `data/California_ICE_mapa.geojson`: 77 puntos de California. `properties.capa` vale `"evento"` (57: redadas, protestas, etc., con `id` como `CV-01` o `LA-08`) o `"grupo"` (20: grupos de resistencia, con `eventos_vinculados` que apunta a ids de eventos). Copia del original en `~/Desktop/ICE/REPORTES & GUION/`.
+- `data/Casos_emblematicos_ICE.geojson`: 10 casos nacionales (`orden` 1–10). Copia del archivo que el usuario dejó en `~/Downloads/`.
+- `data/Fuentes_opinion_publica_ICE.json`: 29 fuentes (`F-01`…) en 6 categorías. Los casos enlazan a ellas con `properties.fuentes_ids`.
+- `data/Fuentes_videos_ICE.json`: 4 `hallazgos_clave` (H-1…) y 22 fuentes (V-01…) en 4 categorías; mismos campos que las fuentes de opinión más `tipo_afirmacion`. Se enlazan a los casos por `casos_relacionados` (no hay campo en el GeoJSON).
 - `data/us-cities.csv`: las 1000 ciudades más pobladas (fuente: plotly/datasets). Columnas `City,State,Population,lat,lon`. `State` es el nombre completo del estado.
 
 ## Cómo funciona `js/map.js`
@@ -30,7 +37,22 @@ No se puede abrir `index.html` con `file://` porque `d3.json` y `d3.csv` necesit
 - Relieve: `renderRelief()` reproyecta el JPG píxel a píxel con `projection.invert` en un canvas. Las sombras salen como gris translúcido y las luces como blanco. `gRelief` va recortado con `#clip-nation`. Al abrir se dibuja todo el mapa a 2×, y al terminar un zoom (`onZoomEnd`) se vuelve a dibujar solo la zona visible. La nitidez máxima la limita la fuente (1:50m).
 - Etiquetas: muestran las ciudades más pobladas de la vista y su tamaño en pantalla no cambia (`styleLabels`). `declutterLabels()` oculta las que se solapan.
 - Estética: tierra casi blanca, mar `#dfe3e8`, fronteras grises finas y ciudades en amarillo `#e8d44d`.
-- Capa ICE: `gIce` dibuja los eventos como círculos rojos y los grupos como rombos azules, con `d3.symbol` y tamaño constante en pantalla (`iceTransform`). Las casillas de `#ice-toggles` muestran u ocultan cada tipo. Al hacer clic en un punto, `selectIce()` muestra su ficha en `#info`, y los eventos vinculados de un grupo son botones que llevan a cada evento. El texto del GeoJSON siempre pasa por `esc()` y solo se enlazan URL http(s).
+- Capa ICE (`js/ice.js`):
+  - Categorías de color: agrupan los `tipo` del GeoJSON en `ICE_CATS`. Operativo federal (Redada / operativo, Militarización, Muerte / violencia) va en rojo. Resistencia / respuesta (Protesta, Respuesta / resistencia, Acción legal) va en azul. El resto va como Contexto, en gris. Los grupos son rombos verdes.
+  - "Sin confirmar": `estado_verificacion` contiene "sin confirmar" o "no verificad". Se dibuja como marcador hueco punteado y lleva un aviso en el popup.
+  - "Ubicación general": `precision_geo` contiene "centroide". Se dibuja con un halo punteado. Todos los eventos son aproximados de algún modo, y el popup muestra siempre `precision_geo`.
+  - Línea del tiempo: va de ene 2025 a dic 2026 (`TL_MONTHS`). Muestra los eventos con `fecha_inicio` hasta el mes elegido. Al reproducir avanza un mes cada 0,9 s, y los eventos del mes actual se resaltan (`is-new`).
+  - Filtros: región (coincidencia exacta en eventos; en grupos, si la región del grupo contiene la elegida o vale "California"), categoría y tipo. Los grupos no tienen fecha y no dependen de la línea del tiempo.
+  - Lista: muestra los eventos visibles por fecha. Al hacer clic, `flyTo()` hace zoom y abre el popup, que se recoloca en cada zoom con `onZoom()`. Si el evento está oculto por los filtros, `flyTo()` los reinicia.
+  - El texto del GeoJSON siempre pasa por `esc()` y solo se enlazan URL http(s).
+- Capa "Casos emblemáticos" (`js/casos.js`, grupo `gCasos`, color `--c-caso` ámbar oscuro `#b45309`; se descartó el rojo porque `#c8102e` ya es "Operativo federal"):
+  - Marcador de alerta: círculo de 24 px con el número de `orden` y un anillo que pulsa (`@keyframes caso-pulse`, 2,5 s; fijo con `prefers-reduced-motion`). Tamaño constante en pantalla. Al pasar el cursor o seleccionar crece un 15 % (`.caso-body`). `lugares_adicionales` son círculos de 14 px sin número ni pulso que abren el mismo caso.
+  - El caso 1 (El Salvador) queda fuera de Albers USA (`projection` da `null`), así que se dibuja en un recuadro "fuera de escala" en el Atlántico frente a Georgia (en el golfo lo tapaba la línea del tiempo).
+  - `declutter(k)`: en cada zoom, los marcadores a menos de 27 px en pantalla se reparten en abanico con una línea hasta su ubicación real (casos 7, 8 y 9 en Minneapolis).
+  - Panel `#caso-panel` a la derecha. Sección "Fuentes del caso" (`fuentesHtml`): primero `fuentes` propias y luego las de `fuentes_ids`, sin repetir URL (se compara sin protocolo, `www.` ni `/` final); enlace "Ver todas las fuentes". En pantallas ≤ 700 px los dos paneles ocupan todo el ancho y el último abierto va delante (`.front`). El caso 6 ("Nacional") no hace zoom y usa la vista nacional.
+  - Hitos (punto + línea vertical ámbar) en `#tl-hitos` sobre el deslizador, por `fecha_inicio`. Los casos NO se filtran con la línea del tiempo.
+  - Botones `#btn-national` (encuadra EE. UU. y el recuadro si la capa está activa) y `#btn-tour` (recorrido Anterior/Siguiente).
+  - Pruebas: Chrome headless no ejecuta `requestAnimationFrame`, así que las transiciones de D3 no avanzan. Para probar en headless, sustituir rAF por `setTimeout` antes de cargar d3. Tampoco avanza `scrollIntoView({behavior: "smooth"})`: forzar `"auto"` en la prueba.
 - El estado de la selección se guarda en `current = { state, county, city }`. Las funciones de acción son `selectState(id)`, `selectCounty(id)`, `selectCity(id)` y `reset()`. Cada una actualiza a la vez el mapa, los selectores y el panel de info.
 - Identificadores:
   - Estados: FIPS de 2 dígitos (como texto).

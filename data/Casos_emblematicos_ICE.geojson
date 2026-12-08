@@ -1,0 +1,479 @@
+{
+ "type": "FeatureCollection",
+ "name": "Casos_emblematicos_ICE",
+ "metadata": {
+  "titulo": "Casos emblemáticos de ICE/CBP y su impacto en la opinión pública (2025-2026)",
+  "fecha": "2026-12-08",
+  "nota": "Coordenadas aproximadas: revisar en Google Maps antes de publicar. Uso interno DAL."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -88.77,
+     13.53
+    ]
+   },
+   "properties": {
+    "id": "CE-01",
+    "orden": 1,
+    "titulo": "Envíos a la cárcel CECOT y caso Abrego García",
+    "fecha_inicio": "2025-03-15",
+    "fecha_fin": "2025-04-22",
+    "fecha_texto": "Marzo–abril de 2025",
+    "lugar": "Tecoluca, San Vicente (El Salvador) · residencia: Prince George's County, Maryland",
+    "estado": "El Salvador / Maryland",
+    "agencia": "DHS / ICE",
+    "precision_geo": "Municipio (aproximada); punto simbólico en el CECOT",
+    "resumen": "El gobierno envía a venezolanos y salvadoreños a la megacárcel CECOT en tres vuelos de marzo de 2025. Entre ellos, Kilmar Abrego García, residente de Maryland; el 31 de marzo el gobierno admite ante el tribunal un \"error administrativo\".",
+    "impacto": "ABC News/Washington Post/Ipsos (18–22 abr 2025, n=2,464): 42% dice que Abrego García debe volver a EE. UU. y 26% que debe quedarse en la cárcel. 51% se opone a enviar a presuntos pandilleros a esa cárcel sin audiencia (47% a favor). Aprobación de Trump en inmigración: 50% (feb 2025) → 46%. CNN/SSRS (17–24 abr 2025, n=1,678): aprobación en inmigración 51% (mar) → 45%.",
+    "encuestadoras": "ABC News/Washington Post/Ipsos; CNN/SSRS",
+    "fuentes": [
+     {
+      "nombre": "NPR, 1 abr 2025",
+      "url": "https://www.npr.org/2025/04/01/nx-s1-5347427/maryland-el-salvador-error"
+     },
+     {
+      "nombre": "ABC/WaPo/Ipsos, 25 abr 2025 (PDF)",
+      "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2025-04/ABC%20News%20Washington%20Post%20Ipsos%2004252025%20AM%20Release.pdf"
+     },
+     {
+      "nombre": "CNN Poll vía AOL",
+      "url": "https://www.aol.com/cnn-poll-majorities-oppose-trump-090051059.html"
+     }
+    ],
+    "foto": "",
+    "sin_verificar": "Fecha exacta del vuelo de Abrego García: NPR solo dice 'el mes pasado' (fotos del CECOT del 16, 26 y 31 mar). Se usa 15 mar 2025 como fecha de inicio de los vuelos.",
+    "capa": "Casos emblemáticos",
+    "lugares_adicionales": [],
+    "fuentes_ids": [
+     "F-16"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.0995,
+     42.3876
+    ]
+   },
+   "properties": {
+    "id": "CE-02",
+    "orden": 2,
+    "titulo": "Detención de la estudiante Rümeysa Öztürk",
+    "fecha_inicio": "2025-03-25",
+    "fecha_fin": "2025-05-09",
+    "fecha_texto": "25 de marzo de 2025",
+    "lugar": "Somerville, Massachusetts",
+    "estado": "MA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Agentes de ICE enmascarados y de civil detienen en la calle a la doctoranda turca de Tufts y la trasladan a Luisiana. La única prueba presentada fue un artículo de opinión sobre Gaza; el juez William Sessions ordena su liberación el 9 de mayo.",
+    "impacto": "CNN/SSRS (17–24 abr 2025, n=1,678): los estadounidenses se oponen 2 a 1 a cancelar visas de estudiantes internacionales; la oposición a revocarlas por \"creencias, declaraciones o asociaciones\" supera al apoyo por 28 puntos.",
+    "encuestadoras": "CNN/SSRS",
+    "fuentes": [
+     {
+      "nombre": "WBUR, 9 may 2025",
+      "url": "https://www.wbur.org/news/2025/05/09/federal-judge-vermont-tufts-ozturk-releaseers-release"
+     },
+     {
+      "nombre": "CBS Boston, 12 may 2025",
+      "url": "https://www.cbsnews.com/boston/news/tufts-student-judge-ruling-release-rumeysa-ozturk-ice"
+     },
+     {
+      "nombre": "CNN Poll vía AOL",
+      "url": "https://www.aol.com/cnn-poll-majorities-oppose-trump-090051059.html"
+     }
+    ],
+    "foto": "",
+    "sin_verificar": "La encuesta no menciona a Öztürk por nombre: mide la política de cancelar visas de estudiantes, no este caso. Autoría del video del arresto no verificada.",
+    "capa": "Casos emblemáticos",
+    "lugares_adicionales": [],
+    "fuentes_ids": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2475,
+     34.0388
+    ]
+   },
+   "properties": {
+    "id": "CE-03",
+    "orden": 3,
+    "titulo": "Redadas en Los Ángeles y despliegue militar",
+    "fecha_inicio": "2025-06-06",
+    "fecha_fin": "2025-06-09",
+    "fecha_texto": "6–9 de junio de 2025",
+    "lugar": "Fashion District (Ambiance Apparel, Towne Ave.), Los Ángeles",
+    "estado": "CA",
+    "agencia": "HSI/ICE; Guardia Nacional federalizada; marines",
+    "precision_geo": "Dirección (aproximada); ver LA-02 de la línea de tiempo",
+    "resumen": "Redadas en el Fashion District y en Home Depot de Westlake desatan protestas. Trump federaliza la Guardia Nacional de California (unos 2,000 efectivos ordenados) y activa 700 marines sin el consentimiento del estado.",
+    "impacto": "Reuters/Ipsos (cierre 12 jun 2025, n=1,136): 35% aprueba y 50% desaprueba la respuesta de Trump a las protestas; 49% dice que fue demasiado lejos con los arrestos y 52% apoya aumentar las deportaciones. NPR/PBS/Marist (23–25 jun 2025, n=1,381): 54% dice que ICE \"ha ido demasiado lejos\".",
+    "encuestadoras": "Reuters/Ipsos; NPR/PBS/Marist",
+    "fuentes": [
+     {
+      "nombre": "Reuters/Ipsos vía The Star, 13 jun 2025",
+      "url": "https://www.thestar.com.my/news/world/2025/06/13/americans-split-on-trump039s-use-of-military-in-immigration-protests-reutersipsos-poll-finds"
+     },
+     {
+      "nombre": "PBS NewsHour/Marist, 1 jul 2025",
+      "url": "https://www.pbs.org/newshour/politics/what-americans-think-about-trumps-deportations-right-now"
+     },
+     {
+      "nombre": "La Opinión (línea de tiempo CA, LA-02)",
+      "url": "https://laopinion.com/"
+     }
+    ],
+    "foto": "",
+    "sin_verificar": "",
+    "capa": "Casos emblemáticos",
+    "lugares_adicionales": [],
+    "fuentes_ids": [
+     "F-03",
+     "F-09"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.47,
+     32.13
+    ]
+   },
+   "properties": {
+    "id": "CE-04",
+    "orden": 4,
+    "titulo": "Redada en la planta Hyundai-LG de Georgia",
+    "fecha_inicio": "2025-09-04",
+    "fecha_fin": "2025-09-11",
+    "fecha_texto": "4 de septiembre de 2025",
+    "lugar": "Hyundai Motor Group Metaplant, Ellabell, condado de Bryan, Georgia",
+    "estado": "GA",
+    "agencia": "HSI / ICE",
+    "precision_geo": "Sitio industrial (aproximada)",
+    "resumen": "475 personas detenidas, en su mayoría surcoreanas, en la planta de baterías en construcción de Hyundai y LG. Unos 300 surcoreanos son repatriados y la construcción se detiene.",
+    "impacto": "Impacto medido fuera de EE. UU.: Realmeter (Corea del Sur, 8 sep 2025, n=508): 59.2% se dice decepcionado con el gobierno de EE. UU. por la redada y 30.7% dice entender la acción. No se encontró encuesta en EE. UU. específica sobre este caso.",
+    "encuestadoras": "Realmeter (Corea del Sur)",
+    "fuentes": [
+     {
+      "nombre": "Fortune, 5 sep 2025",
+      "url": "https://fortune.com/2025/09/05/immigration-raid-geogia-hyundai-ev-plant-south-korea/"
+     },
+     {
+      "nombre": "NPR",
+      "url": "https://www.npr.org/transcripts/nx-s1-5535657"
+     },
+     {
+      "nombre": "The Korea Herald, 9 sep 2025",
+      "url": "https://www.koreaherald.com/article/10571585"
+     }
+    ],
+    "foto": "",
+    "sin_verificar": "Sin encuesta estadounidense: el impacto documentado es en la opinión pública surcoreana.",
+    "capa": "Casos emblemáticos",
+    "lugares_adicionales": [],
+    "fuentes_ids": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.858,
+     41.856
+    ]
+   },
+   "properties": {
+    "id": "CE-05",
+    "orden": 5,
+    "titulo": "Operación Midway Blitz en Chicago",
+    "fecha_inicio": "2025-09-08",
+    "fecha_fin": "2025-11-11",
+    "fecha_texto": "Septiembre–noviembre de 2025",
+    "lugar": "Chicago y suburbios (Broadview, Franklin Park, Brighton Park, Little Village)",
+    "estado": "IL",
+    "agencia": "ICE / Border Patrol",
+    "precision_geo": "Municipio (aproximada); punto en Broadview, sede del centro de procesamiento",
+    "resumen": "El 12 sep un agente de ICE mata a Silverio Villegas González en Franklin Park; el 4 oct Border Patrol dispara cinco veces a Marimar Martínez. Uso repetido de gas lacrimógeno en Broadview, Logan Square y Little Village.",
+    "impacto": "Solo medición regional. Chicago Council on Global Affairs (13–23 abr 2026, n=1,900), ciudad de Chicago: 70% dice que ICE ha ido demasiado lejos, 72% simpatiza más con manifestantes e inmigrantes que con los agentes y 21% lleva un silbato para alertar de ICE.",
+    "encuestadoras": "Chicago Council on Global Affairs / Global Strategy Group",
+    "fuentes": [
+     {
+      "nombre": "Chicago Sun-Times/WBEZ, 8 sep 2026",
+      "url": "https://chicago.suntimes.com/bearing-the-blitz/2026/09/08/how-operation-midway-blitz-played-out"
+     },
+     {
+      "nombre": "Chicago Council, 13 jul 2026",
+      "url": "https://globalaffairs.org/research/public-opinion-survey/majorities-chicagoland-side-immigrants-and-protesters-over-ice"
+     }
+    ],
+    "foto": "",
+    "sin_verificar": "La encuesta se hizo cinco meses después; no hay medición nacional atribuida a este caso.",
+    "capa": "Casos emblemáticos",
+    "lugares_adicionales": [],
+    "fuentes_ids": [
+     "F-05",
+     "F-20"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.58,
+     39.83
+    ]
+   },
+   "properties": {
+    "id": "CE-06",
+    "orden": 6,
+    "titulo": "Récord de muertes bajo custodia de ICE",
+    "fecha_inicio": "2025-01-01",
+    "fecha_fin": "2025-12-31",
+    "fecha_texto": "Año 2025",
+    "lugar": "Centros de detención de todo el país",
+    "estado": "Nacional",
+    "agencia": "ICE",
+    "precision_geo": "Nacional (punto simbólico en el centro geográfico de EE. UU.)",
+    "resumen": "Al menos 31 personas mueren bajo custodia de ICE en 2025, la cifra más alta en dos décadas y casi el triple de las 11 de 2024 (revisión de Axios de comunicados de ICE).",
+    "impacto": "No se encontraron encuestas que midan el efecto específico de este dato.",
+    "encuestadoras": "",
+    "fuentes": [
+     {
+      "nombre": "Axios, 20 ene 2026",
+      "url": "https://www.axios.com/2026/01/20/ice-custody-deaths-trump-surge"
+     }
+    ],
+    "foto": "",
+    "sin_verificar": "Sin medición de impacto en la opinión.",
+    "capa": "Casos emblemáticos",
+    "lugares_adicionales": [],
+    "fuentes_ids": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.265,
+     44.94
+    ]
+   },
+   "properties": {
+    "id": "CE-07",
+    "orden": 7,
+    "titulo": "Homicidio de Renée Good",
+    "fecha_inicio": "2026-01-07",
+    "fecha_fin": "2026-01-07",
+    "fecha_texto": "7 de enero de 2026",
+    "lugar": "Calle residencial del sur de Minneapolis, a menos de una milla de George Floyd Square",
+    "estado": "MN",
+    "agencia": "ICE",
+    "precision_geo": "Barrio (aproximada)",
+    "resumen": "Ciudadana estadounidense de 37 años, madre de tres hijos. El agente de ICE Jonathan Ross le dispara en su auto; los videos de testigos la muestran hablando con calma con el agente y luego avanzando cuando recibe los disparos.",
+    "impacto": "Según el borrador DAL (Quinnipiac), 82% de los votantes vio las imágenes. YouGov: el apoyo a abolir ICE tras esta muerte fue el más alto que ha registrado; tres sondeos de enero dieron 46–43, 42–45 y 45–45 (apoyo–oposición).",
+    "encuestadoras": "Quinnipiac; YouGov",
+    "fuentes": [
+     {
+      "nombre": "Reuters factbox, 17 jul 2026",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/07/17/factbox-the-people-killed-by-u-s-immigration-agents-during-trump-s-second-term"
+     },
+     {
+      "nombre": "YouGov, 26 ene 2026",
+      "url": "https://yougov.com/en-us/articles/53939-more-americans-support-than-oppose-abolishing-ice-immigration-minneapolis-shooting-poll"
+     },
+     {
+      "nombre": "AP vía Yahoo (memoriales)",
+      "url": "https://www.yahoo.com/news/articles/minneapolis-left-decide-future-streetside-050413498.html"
+     }
+    ],
+    "foto": "",
+    "sin_verificar": "Dato de Quinnipiac (82%) tomado del borrador DAL, no de la fuente original. Dirección exacta no publicada en las fuentes consultadas.",
+    "capa": "Casos emblemáticos",
+    "lugares_adicionales": [],
+    "fuentes_ids": [
+     "F-04",
+     "F-12",
+     "F-14",
+     "F-22",
+     "F-27"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.263,
+     45.0408
+    ]
+   },
+   "properties": {
+    "id": "CE-08",
+    "orden": 8,
+    "titulo": "Detención de Liam Conejo Ramos, 5 años",
+    "fecha_inicio": "2026-01-20",
+    "fecha_fin": "2026-01-20",
+    "fecha_texto": "20 de enero de 2026",
+    "lugar": "Columbia Heights, Minnesota",
+    "estado": "MN",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Agentes detienen a un niño ecuatoriano de 5 años en la entrada de su casa al volver de la escuela con su padre; ambos son enviados a Texas. La superintendente escolar dice que lo usaron \"como carnada\".",
+    "impacto": "Sin encuesta específica. La foto del niño con gorro azul de conejo circula en redes; Philip Kennicott (The Washington Post) la compara con la foto de la \"niña del napalm\" de 1972.",
+    "encuestadoras": "",
+    "fuentes": [
+     {
+      "nombre": "MPR News, 21 ene 2026",
+      "url": "https://www.mprnews.org/story/2026/01/21/5yearold-boy-detained-by-ice-in-minnesota-used-as-bait"
+     },
+     {
+      "nombre": "The Week, 2 feb 2026",
+      "url": "https://www.theweek.com/politics/minneapolis-power-photo-liam-ramos"
+     }
+    ],
+    "foto": "Rachel James / Reuters (con derechos; requiere licencia)",
+    "sin_verificar": "Sin medición de impacto en encuestas.",
+    "capa": "Casos emblemáticos",
+    "lugares_adicionales": [],
+    "fuentes_ids": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.278,
+     44.958
+    ]
+   },
+   "properties": {
+    "id": "CE-09",
+    "orden": 9,
+    "titulo": "Homicidio de Alex Pretti",
+    "fecha_inicio": "2026-01-24",
+    "fecha_fin": "2026-01-24",
+    "fecha_texto": "24 de enero de 2026",
+    "lugar": "Corredor comercial \"Eat Street\" (Nicollet Ave.), Minneapolis",
+    "estado": "MN",
+    "agencia": "CBP",
+    "precision_geo": "Tramo de calle (aproximada)",
+    "resumen": "Enfermero de cuidados intensivos de 37 años, sin antecedentes y con permiso de portar arma. Grababa a los agentes y trató de ayudar a una mujer empujada; según Reuters, los videos muestran que le quitan el arma antes de dispararle.",
+    "impacto": "NPR/PBS/Marist: \"ICE ha ido demasiado lejos\" 54% (jun 2025) → 65% (27–30 ene 2026). Fox News: \"demasiado agresivo\" 49% (jul 2025) → 59% (23–26 ene 2026). YouGov (24–25 ene 2026): 46% apoya y 41% se opone a abolir ICE. Según el borrador DAL (CNN/Quinnipiac), los republicanos que veían \"necesaria\" la fuerza pasan de 54% (caso Good) a 33% (caso Pretti).",
+    "encuestadoras": "NPR/PBS/Marist; Fox News; YouGov; Quinnipiac",
+    "fuentes": [
+     {
+      "nombre": "PBS NewsHour/Marist, 5 feb 2026",
+      "url": "https://www.pbs.org/newshour/amp/politics/poll-nearly-two-thirds-of-americans-say-ice-has-gone-too-far-in-immigration-crackdown"
+     },
+     {
+      "nombre": "Fox News Poll, 28 ene 2026",
+      "url": "https://www.foxnews.com/politics/fox-news-poll-59-voters-say-ice-too-aggressive-up-10-points-since-july"
+     },
+     {
+      "nombre": "YouGov, 26 ene 2026",
+      "url": "https://yougov.com/en-us/articles/53939-more-americans-support-than-oppose-abolishing-ice-immigration-minneapolis-shooting-poll"
+     },
+     {
+      "nombre": "Amnistía Internacional, 29 ene 2026",
+      "url": "https://www.amnesty.org/en/documents/amr51/0665/2026/en/"
+     },
+     {
+      "nombre": "Human Rights Watch, 27 ene 2026",
+      "url": "https://www.hrw.org/es/news/2026/01/27/ee-uu-segunda-muerte-injustificada-a-manos-de-agentes-federales-en-mineapolis"
+     }
+    ],
+    "foto": "",
+    "sin_verificar": "Dato 54%→33% tomado del borrador DAL. Ubicación exacta del tiroteo dentro de Eat Street no verificada.",
+    "capa": "Casos emblemáticos",
+    "lugares_adicionales": [],
+    "fuentes_ids": [
+     "F-04",
+     "F-10",
+     "F-11",
+     "F-13",
+     "F-15",
+     "F-22",
+     "F-27",
+     "F-28"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.3698,
+     29.7604
+    ]
+   },
+   "properties": {
+    "id": "CE-10",
+    "orden": 10,
+    "titulo": "Homicidios de Lorenzo Salgado Araujo (Houston) y Johan Sebastián Durán Guerrero (Maine)",
+    "fecha_inicio": "2026-07-07",
+    "fecha_fin": "2026-11-03",
+    "fecha_texto": "7 y 13 de julio de 2026",
+    "lugar": "Houston, Texas (punto principal) · Biddeford, Maine",
+    "estado": "TX / ME",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide); Biddeford en lugares_adicionales",
+    "lugares_adicionales": [
+     {
+      "lugar": "Biddeford, Maine",
+      "lat": 43.4926,
+      "lon": -70.4534,
+      "precision_geo": "Ciudad (centroide)"
+     }
+    ],
+    "resumen": "Un agente de ICE mata a Salgado Araujo, de 52 años, mientras llevaba a su cuadrilla; DHS admite que no era la persona buscada. Seis días después, agentes de ICE matan a Durán Guerrero en Maine; DHS dice que tampoco era la persona buscada.",
+    "impacto": "Sin encuesta atribuida a estos casos. Protestas de cientos de personas en Houston y en Maine. El 3 nov 2026, votantes dejan calcomanías \"I Voted\" en el memorial de Salgado Araujo, como en los de Good y Pretti.",
+    "encuestadoras": "",
+    "fuentes": [
+     {
+      "nombre": "AP vía PBS, 10 jul 2026",
+      "url": "https://www.pbs.org/newshour/politics/what-to-know-about-the-fatal-shooting-of-lorenzo-salgado-araujo-by-ice"
+     },
+     {
+      "nombre": "Axios Houston, 9 jul 2026",
+      "url": "https://www.axios.com/local/houston/2026/07/09/hundreds-protest-ice-in-houston-after-lorenzo-salgado-araujo-s-death"
+     },
+     {
+      "nombre": "AP vía KSAT, 14 jul 2026",
+      "url": "https://www.ksat.com/news/national/2026/07/14/hundreds-protest-in-maine-over-the-fatal-shooting-of-a-colombian-man-by-ice/"
+     },
+     {
+      "nombre": "Fox 26 Houston (calcomanías)",
+      "url": "https://www.fox26houston.com/news/i-voted-stickers-houston-memorial-carry-message-unity-after-ice-incidents"
+     }
+    ],
+    "foto": "",
+    "sin_verificar": "Sin medición de impacto en encuestas.",
+    "capa": "Casos emblemáticos",
+    "fuentes_ids": [
+     "F-22"
+    ]
+   }
+  }
+ ]
+}
