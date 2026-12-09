@@ -27,8 +27,8 @@
     "estado": "El Salvador / Maryland",
     "agencia": "DHS / ICE",
     "precision_geo": "Municipio (aproximada); punto simbólico en el CECOT",
-    "resumen": "El gobierno envía a venezolanos y salvadoreños a la megacárcel CECOT en tres vuelos de marzo de 2025. Entre ellos, Kilmar Abrego García, residente de Maryland; el 31 de marzo el gobierno admite ante el tribunal un \"error administrativo\".",
-    "que_paso": "En marzo de 2025, el gobierno envía en tres vuelos a venezolanos y salvadoreños a la megacárcel CECOT, en Tecoluca (El Salvador); entre ellos va Kilmar Abrego García, residente de Maryland, deportado por un «error administrativo».",
+    "resumen": "EE. UU. envía a 252 venezolanos a la megacárcel CECOT de El Salvador en marzo y abril de 2025 (vuelos del 15 y el 30 de marzo y del 12 de abril), junto con salvadoreños como Kilmar Abrego García, residente de Maryland; el 31 de marzo el gobierno admite ante el tribunal un \"error administrativo\" en su caso. Human Rights Watch concluye, en un informe con la organización salvadoreña Cristosal, que los 252 venezolanos sufrieron desaparición forzada: estuvieron incomunicados unos cuatro meses, hasta el 18 de julio de 2025, cuando fueron enviados a Venezuela en un intercambio de presos.",
+    "que_paso": "Entre marzo y abril de 2025, EE. UU. envía a 252 venezolanos a la megacárcel CECOT, en Tecoluca (El Salvador), junto con salvadoreños como Kilmar Abrego García, residente de Maryland deportado por un «error administrativo»; según Human Rights Watch, los venezolanos sufrieron desaparición forzada hasta el 18 de julio de 2025.",
     "impacto": "ABC News/Washington Post/Ipsos (18–22 abr 2025, n=2,464): 42% dice que Abrego García debe volver a EE. UU. y 26% que debe quedarse en la cárcel. 51% se opone a enviar a presuntos pandilleros a esa cárcel sin audiencia (47% a favor). Aprobación de Trump en inmigración: 50% (feb 2025) → 46%. CNN/SSRS (17–24 abr 2025, n=1,678): aprobación en inmigración 51% (mar) → 45%.",
     "encuestadoras": [
      {
@@ -44,6 +44,14 @@
      {
       "nombre": "NPR, 1 abr 2025",
       "url": "https://www.npr.org/2025/04/01/nx-s1-5347427/maryland-el-salvador-error"
+     },
+     {
+      "nombre": "Human Rights Watch y Cristosal, «Llegaron al infierno», 12 nov 2025",
+      "url": "https://www.hrw.org/es/report/2025/11/12/llegaron-al-infierno/tortura-y-otros-abusos-contra-venezolanos-en-el-centro-de"
+     },
+     {
+      "nombre": "Human Rights Watch, «You Have Arrived in Hell» (versión en inglés)",
+      "url": "https://www.hrw.org/report/2025/11/12/you-have-arrived-in-hell/torture-and-other-abuses-against-venezuelans-in-el"
      },
      {
       "nombre": "ABC/WaPo/Ipsos, 25 abr 2025 (PDF)",
