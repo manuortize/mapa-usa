@@ -1029,6 +1029,39 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -119.1776,
+     34.1946
+    ]
+   },
+   "properties": {
+    "id": "VC-05",
+    "fecha_inicio": "2025-10-16",
+    "fecha_fin": "",
+    "region": "Costa Central",
+    "condado": "Ventura",
+    "localidad": "Oxnard",
+    "lugar": "8th St. y South A St.",
+    "direccion_o_referencia": "8th St. y S. A St.",
+    "precision_geo": "Intersección (aproximada)",
+    "tipo": "Muerte / violencia",
+    "actor_federal": "DHS / ICE",
+    "grupos_resistencia_vinculados": "VC Defensa",
+    "descripcion": "Un vehículo del DHS embiste por detrás la camioneta del voluntario Leonardo Espartaco Martínez, que observaba un operativo, según video de VC Defensa. Lo detienen, pasa por el hospital Los Robles y queda libre esa tarde con cargos pendientes. Unas 80 personas protestan en el lugar.",
+    "cifras": "1 detenido; unas 80 personas en la protesta",
+    "estado_verificacion": "Confirmado (versiones en disputa)",
+    "fuente_1": "ABC7 Los Ángeles, 17 oct 2025",
+    "url_1": "https://abc7.com/post/dhs-vehicle-reportedly-rams-truck-takes-us-citizen-custody-sparking-protest-oxnard/18021400/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "Según la policía de Oxnard, las autoridades federales dicen que el choque fue intencional por parte del conductor; la investigación es federal. VC Defensa dice que los agentes lo embistieron y le cerraron el paso.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -118.259,
      34.0285
     ]
@@ -1095,6 +1128,39 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -119.178,
+     34.201
+    ]
+   },
+   "properties": {
+    "id": "VC-06",
+    "fecha_inicio": "2025-10-29",
+    "fecha_fin": "",
+    "region": "Costa Central",
+    "condado": "Ventura",
+    "localidad": "Oxnard",
+    "lugar": "Cuadra 400 de N. A St.",
+    "direccion_o_referencia": "400 N. A St.",
+    "precision_geo": "Tramo de calle (aproximada)",
+    "tipo": "Militarización",
+    "actor_federal": "DHS; HSI",
+    "grupos_resistencia_vinculados": "VC Defensa",
+    "descripcion": "Desde las 6 a.m., agentes federales cumplen una orden y detienen a Isai Carrillo, a quien el DHS acusa de lanzar piedras en Glass House Farms en julio. Unas decenas de manifestantes se concentran; al retirarse, los agentes usan gas lacrimógeno, gas pimienta, granadas aturdidoras y un vehículo blindado. La policía de Oxnard dice que no participó.",
+    "cifras": "1 arresto según DHS; \"al menos dos\" según el alcalde",
+    "estado_verificacion": "Confirmado (versiones en disputa)",
+    "fuente_1": "ABC7 Los Ángeles, 30 oct 2025",
+    "url_1": "https://abc7.com/post/federal-agents-descend-oxnard-neighborhood/18085926/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "El DHS llama a VC Defensa \"grupo de agitadores\" y dice que el operativo rescató a 10 menores; el alcalde Luis McArthur dice que el gas se usó porque los manifestantes intentaban bloquear a los agentes.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -118.2437,
      34.0522
     ]
@@ -1117,6 +1183,39 @@
     "estado_verificacion": "Confirmado",
     "fuente_1": "Human Rights Watch, 4 nov 2025",
     "url_1": "https://www.hrw.org/es/news/2025/11/04/estados-unidos-abusos-de-ice-en-los-angeles-abren-camino-a-otras-ciudades",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.4019,
+     37.7965
+    ]
+   },
+   "properties": {
+    "id": "SF-01",
+    "fecha_inicio": "2025-12-16",
+    "fecha_fin": "",
+    "region": "Bahía de San Francisco",
+    "condado": "San Francisco",
+    "localidad": "San Francisco (Financial District)",
+    "lugar": "Tribunal de inmigración y oficina de ICE",
+    "direccion_o_referencia": "630 Sansome St.",
+    "precision_geo": "Edificio (aproximada)",
+    "tipo": "Protesta",
+    "actor_federal": "ICE; Servicio Federal de Protección (FPS)",
+    "grupos_resistencia_vinculados": "Líderes religiosos (Primera Iglesia Presbiteriana de Palo Alto, entre otros)",
+    "descripcion": "Más de 40 líderes religiosos y activistas se encadenan a las puertas del edificio y cantan himnos. Los bomberos cortan las cadenas y los agentes los arrestan uno por uno. La oficina cierra ese día y unas 50 personas con citas se quedan fuera.",
+    "cifras": "43 arrestos (KQED, citado por El Tecolote)",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "El Tecolote, 16 dic 2025",
+    "url_1": "https://eltecolote.org/content/en/protest-sf-immigration-courthouse-arrests/",
     "fuente_2": "",
     "url_2": "",
     "notas": "",
@@ -1161,6 +1260,72 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -122.4016,
+     37.7968
+    ]
+   },
+   "properties": {
+    "id": "SF-02",
+    "fecha_inicio": "2026-01-09",
+    "fecha_fin": "",
+    "region": "Bahía de San Francisco",
+    "condado": "San Francisco",
+    "localidad": "San Francisco (Financial District)",
+    "lugar": "Tribunal de inmigración (entradas de Sansome St. y Jackson St.)",
+    "direccion_o_referencia": "630 Sansome St.",
+    "precision_geo": "Edificio (aproximada)",
+    "tipo": "Protesta",
+    "actor_federal": "Agentes del DHS; guardias de Allied Universal",
+    "grupos_resistencia_vinculados": "Dare to Struggle",
+    "descripcion": "Unas 30 personas protestan por la muerte de Renée Good en Minneapolis. Un agente se lleva adentro a una estudiante de 18 años que estaba en la acera y después a un organizador; los guardias rocían gas pimienta a dos manifestantes. Ambos detenidos salen libres esa noche.",
+    "cifras": "Unas 30 personas; 2 detenidos; 2 rociados con gas pimienta",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "Mission Local, 9 ene 2026",
+    "url_1": "https://missionlocal.org/2026/01/sf-ice-protest-immigration-renee-nicole-good/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "No se sabe de qué se acusó a los detenidos; el artículo no recoge versión del DHS.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.165,
+     34.183
+    ]
+   },
+   "properties": {
+    "id": "VC-07",
+    "fecha_inicio": "2026-01-13",
+    "fecha_fin": "",
+    "region": "Costa Central",
+    "condado": "Ventura",
+    "localidad": "Oxnard (Lemonwood)",
+    "lugar": "Barrio Lemonwood; San Mateo Place",
+    "direccion_o_referencia": "Sin dirección exacta",
+    "precision_geo": "Barrio (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "VC Defensa",
+    "descripcion": "Hacia las 6:30 a.m., agentes de ICE derriban y detienen a un adolescente que caminaba por el barrio Lemonwood. Voluntarios de VC Defensa dicen que les rociaron gas pimienta dos veces. El joven, ciudadano según los voluntarios, vuelve a casa ese mismo día.",
+    "cifras": "1 adolescente detenido y liberado",
+    "estado_verificacion": "Confirmado (testimonios recogidos por el medio)",
+    "fuente_1": "KEYT, 16 ene 2026",
+    "url_1": "https://keyt.com/news/ventura-county/2026/01/16/teen-detained-by-ice-in-oxnard-returned-home-same-day-volunteers-say/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "El medio dice \"martes\"; corresponde al 13 ene. El DHS no respondió.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -119.7871,
      36.7378
     ]
@@ -1194,6 +1359,39 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -118.212,
+     34.047
+    ]
+   },
+   "properties": {
+    "id": "LA-38",
+    "fecha_inicio": "2026-01-28",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles (Boyle Heights) y East LA",
+    "lugar": "2nd St. y Mott St.; Michigan Ave. y Evergreen Ave.; Ramona Gardens; 300 de Mathews St.; Whittier Blvd. y Downey Rd.",
+    "direccion_o_referencia": "Varios puntos",
+    "precision_geo": "Barrio (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "Agentes federales (ICE)",
+    "grupos_resistencia_vinculados": "Boyle Heights Immigrant Rights Network; Centro CSO",
+    "descripcion": "El día de más actividad en Boyle Heights desde el verano de 2025: se llevan a un vendedor de flores, a un frutero (su camión queda en la calle), a un hombre en Ramona Gardens (\"No puedo respirar\", según un testigo), a otro en la entrada de su casa y a otro vendedor de flores en East LA.",
+    "cifras": "Al menos 6 detenidos",
+    "estado_verificacion": "Confirmado (testimonios recogidos por el medio)",
+    "fuente_1": "The LA Local / Boyle Heights Beat, 28 ene 2026",
+    "url_1": "https://thelalocal.org/neighborhoods/boyle-heights/flower-vendor-ice-raid-boyle-heights/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "El DHS no respondió.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -118.238,
      34.054
     ]
@@ -1218,6 +1416,105 @@
     "url_1": "https://laist.com/news/ice-out-protests-la",
     "fuente_2": "CBS Los Ángeles, 30 ene 2026",
     "url_2": "https://www.cbsnews.com/losangeles/news/national-shutdown-los-angeles-walkout-day-of-action-ice-immigration-protests/",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2427,
+     34.0537
+    ]
+   },
+   "properties": {
+    "id": "LA-39",
+    "fecha_inicio": "2026-02-04",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles (centro)",
+    "lugar": "Del Ayuntamiento al Centro de Detención Metropolitano y Little Tokyo",
+    "direccion_o_referencia": "",
+    "precision_geo": "Tramo de calle (aproximada)",
+    "tipo": "Protesta",
+    "actor_federal": "",
+    "grupos_resistencia_vinculados": "Estudiantes de LAUSD (@lausdwalkouts2026)",
+    "descripcion": "Miles de estudiantes de unas dos docenas de escuelas salen de clase y marchan del Ayuntamiento al centro de detención federal. La policía ordena dispersarse hacia las 3:30 p.m. y detiene a cinco personas.",
+    "cifras": "4,500 estudiantes (estimación de LAUSD); 5 arrestos (policía local)",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "LAist, 4 feb 2026",
+    "url_1": "https://laist.com/news/education/los-angeles-student-walkouts-february-2026-trump-immigration-policies",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.168,
+     37.4716
+    ]
+   },
+   "properties": {
+    "id": "CV-17",
+    "fecha_inicio": "2026-04-07",
+    "fecha_fin": "",
+    "region": "Valle Central",
+    "condado": "Stanislaus",
+    "localidad": "Patterson",
+    "lugar": "Interestatal 5 a la altura de Sperry Ave.",
+    "direccion_o_referencia": "I-5 y Sperry Ave.",
+    "precision_geo": "Intersección (aproximada)",
+    "tipo": "Muerte / violencia",
+    "actor_federal": "ICE; CBP (investiga el FBI)",
+    "grupos_resistencia_vinculados": "",
+    "descripcion": "Tras una parada de tráfico, agentes disparan contra Carlos Iván Mendoza Hernández cuando su auto intenta irse. Queda en estado crítico en el Doctors Medical Center de Modesto. Sobrevive; su juicio está pendiente.",
+    "cifras": "1 herido de bala (seis disparos según Stocktonia)",
+    "estado_verificacion": "Confirmado (versiones en disputa)",
+    "fuente_1": "KCRA, 8 abr 2026",
+    "url_1": "https://www.kcra.com/article/modesto-doctors-medical-center-ice-shooting-protest/70967389",
+    "fuente_2": "Stocktonia News, 31 oct 2026",
+    "url_2": "https://stocktonia.org/news/immigration/2026/10/31/reports-of-ice-arrests-roil-communities-across-stockton/",
+    "notas": "ICE (Todd Lyons) dice que era un presunto pandillero buscado por un homicidio en El Salvador; su abogado dice que fue absuelto. KCRA dice \"martes\"; corresponde al 7 abr.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.0166,
+     37.6624
+    ]
+   },
+   "properties": {
+    "id": "CV-18",
+    "fecha_inicio": "2026-04-08",
+    "fecha_fin": "",
+    "region": "Valle Central",
+    "condado": "Stanislaus",
+    "localidad": "Modesto",
+    "lugar": "Cerca del Doctors Medical Center, Florida Ave.",
+    "direccion_o_referencia": "Florida Ave.",
+    "precision_geo": "Edificio (aproximada)",
+    "tipo": "Protesta",
+    "actor_federal": "",
+    "grupos_resistencia_vinculados": "",
+    "descripcion": "Protesta frente al hospital donde está Mendoza Hernández; pintan \"ICE OUT\" en la calzada. La policía de Modesto detiene a dos mujeres por vandalismo y conspiración.",
+    "cifras": "2 arrestos (policía local)",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "KCRA, 8 abr 2026",
+    "url_1": "https://www.kcra.com/article/modesto-doctors-medical-center-ice-shooting-protest/70967389",
+    "fuente_2": "",
+    "url_2": "",
     "notas": "",
     "capa": "evento"
    }
@@ -1392,6 +1689,39 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -119.1771,
+     34.1975
+    ]
+   },
+   "properties": {
+    "id": "VC-08",
+    "fecha_inicio": "2026-09-18",
+    "fecha_fin": "",
+    "region": "Costa Central",
+    "condado": "Ventura",
+    "localidad": "Oxnard",
+    "lugar": "A una cuadra de su casa, camino a los campos de fresa",
+    "direccion_o_referencia": "Sin dirección pública",
+    "precision_geo": "Ciudad (centroide)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "VC Defensa; Coalición por los Derechos Plenos de los Inmigrantes",
+    "descripcion": "Agentes enmascarados en tres o cuatro vehículos rodean el auto en que María, jornalera mixteca y madre soltera de cuatro hijos, iba a la fresa. Detienen al conductor y, según ella, también a ella \"por hacer preguntas\". La llevan a Camarillo y a Thousand Oaks y la sueltan unas siete horas después con un grillete electrónico.",
+    "cifras": "2 detenidos",
+    "estado_verificacion": "Confirmado (testimonio recogido por el medio; ICE no comentó)",
+    "fuente_1": "La Opinión, 5 oct 2026",
+    "url_1": "https://laopinion.com/2026/10/05/ice-detiene-a-trabajadora-agricola-indigena-mixteca-por-hacer-preguntas/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "El medio usa solo su nombre de pila, a petición suya.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -119.7871,
      36.7378
     ]
@@ -1524,6 +1854,39 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -121.2908,
+     37.9577
+    ]
+   },
+   "properties": {
+    "id": "CV-19",
+    "fecha_inicio": "2026-10-31",
+    "fecha_fin": "",
+    "region": "Valle Central",
+    "condado": "San Joaquín",
+    "localidad": "Stockton",
+    "lugar": "Tienda O'Reilly Auto Parts; Clay St. y American St. (sur de Stockton); cerca del Hospital General de San Joaquín",
+    "direccion_o_referencia": "Varios puntos sin dirección exacta",
+    "precision_geo": "Ciudad (centroide)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE / DHS (vehículos sin distintivos)",
+    "grupos_resistencia_vinculados": "Valley Watch Network; NorCal Resist",
+    "descripcion": "Testigos describen arrestos en Stockton: un hombre que compraba un filtro de aceite, rodeado por varias SUV negras; dos hombres parados en el sur de la ciudad; vehículos apostados en un paso elevado hacia el hospital. Valley Watch Network recibió casi 2,700 llamadas en un mes, frente a menos de 450 el mes anterior.",
+    "cifras": "Arrestos en Stockton: 20 en enero, 6 en marzo y 100 en julio (Deportation Data Project)",
+    "estado_verificacion": "Sin confirmar oficialmente (testimonios; DHS solo confirmó un arresto)",
+    "fuente_1": "Stocktonia News, 31 oct 2026",
+    "url_1": "https://stocktonia.org/news/immigration/2026/10/31/reports-of-ice-arrests-roil-communities-across-stockton/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "Fecha = publicación; los arrestos ocurrieron en octubre sin fecha exacta.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -119.0187,
      35.3733
     ]
@@ -1546,6 +1909,402 @@
     "estado_verificacion": "Confirmado (proyección ABC News)",
     "fuente_1": "ABC30, 5 nov 2026",
     "url_1": "https://abc30.com/post/randy-villegas-defeats-david-valadao-californias-22nd-congressional-district/20016270/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.2287,
+     37.4874
+    ]
+   },
+   "properties": {
+    "id": "SM-01",
+    "fecha_inicio": "2026-11-06",
+    "fecha_fin": "2026-11-07",
+    "region": "Península (San Mateo)",
+    "condado": "San Mateo",
+    "localidad": "Redwood City",
+    "lugar": "Afuera de la cárcel Maguire Correctional Facility (cárcel principal del condado)",
+    "direccion_o_referencia": "300 Bradford St.",
+    "precision_geo": "Edificio (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Faith in Action Bay Area (red de respuesta rápida del condado de San Mateo); ACLU (voluntarios)",
+    "descripcion": "ICE empieza a apostarse frente a la cárcel del condado para detener a personas recién liberadas. Voluntarios dicen que dos agentes se llevaron a un recién liberado y buscaban a otro; el concejal Chris Sturken identificó a dos agentes, uno mostró placa y ninguno presentó orden judicial. Desde entonces hay agentes frente a Maguire a diario, según Faith in Action Bay Area.",
+    "cifras": "Al menos 1 detenido (según voluntarios)",
+    "estado_verificacion": "Reporte de red de respuesta rápida; no verificado de forma independiente por el medio",
+    "fuente_1": "Redwood City Pulse, 9 nov 2026",
+    "url_1": "https://www.rwcpulse.com/redwood-city/2026/11/09/reported-ice-arrest-occurs-blocks-from-redwood-citys-dia-de-los-muertos/",
+    "fuente_2": "The Almanac, 8 dic 2026",
+    "url_2": "https://www.almanacnews.com/san-mateo-county/2026/12/08/hostilities-heat-up-as-november-ice-arrests-hit-75-in-san-mateo-county/",
+    "notas": "Una ordenanza del condado prohíbe a los agentes federales usar propiedad del condado, incluida la acera de la cárcel, como punto de espera; ICE dice que puede actuar sin permiso local. Presencia de ICE reportada desde las 3:15 p.m. del viernes 6 y las 9:30 a.m. del sábado 7.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.315,
+     37.5576
+    ]
+   },
+   "properties": {
+    "id": "SM-02",
+    "fecha_inicio": "2026-11-06",
+    "fecha_fin": "",
+    "region": "Península (San Mateo)",
+    "condado": "San Mateo",
+    "localidad": "San Mateo y Burlingame",
+    "lugar": "Novena Ave. y Delaware St. (San Mateo); cerca del centro comercial Hillsdale; cerca del Starbucks de Burlingame Ave.",
+    "direccion_o_referencia": "Tres puntos distintos el mismo día",
+    "precision_geo": "Ciudad (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Faith in Action Bay Area (red de respuesta rápida del condado de San Mateo)",
+    "descripcion": "Tres arrestos selectivos el viernes por la mañana: uno de madrugada cerca del Starbucks de Burlingame Avenue, otro en Novena Avenida y Delaware Street y otro cerca del centro comercial Hillsdale, en San Mateo. Faith in Action Bay Area dice que fueron arrestos dirigidos, no redadas.",
+    "cifras": "3 arrestos (7 en el condado entre el viernes y el lunes)",
+    "estado_verificacion": "Reporte de red de respuesta rápida; no verificado de forma independiente por el medio",
+    "fuente_1": "M-A Chronicle, 9 nov 2026",
+    "url_1": "https://machronicle.com/breaking-seven-detainments-since-friday-as-ice-camps-out-at-redwood-city-jail/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "El artículo dice \"viernes\" sin fecha; corresponde al 6 nov (publicado el lunes 9). Marcador en San Mateo.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.217,
+     34.0488
+    ]
+   },
+   "properties": {
+    "id": "LA-40",
+    "fecha_inicio": "2026-11-06",
+    "fecha_fin": "2026-11-07",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles (Boyle Heights)",
+    "lugar": "Hospital Adventist Health White Memorial; Boyle Ave. y Pennsylvania Ave.",
+    "direccion_o_referencia": "1720 E. Cesar E. Chavez Ave.",
+    "precision_geo": "Edificio (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Boyle Heights Immigrant Rights Network; Proyecto Pastoral",
+    "descripcion": "Agentes llevan al hospital a una persona bajo su custodia. Se forma una multitud y, hacia las 11:30 p.m., detienen a dos manifestantes que según los grupos de respuesta rápida son ciudadanos. De madrugada forman una línea frente a la entrada de ambulancias, que se desvían unas dos horas. El hospital dice que no lo pidió ni lo autorizó.",
+    "cifras": "Al menos 2 detenidos; ambulancias desviadas unas 2 horas",
+    "estado_verificacion": "Confirmado (versiones en disputa)",
+    "fuente_1": "LAist / The LA Local, 7 nov 2026",
+    "url_1": "https://laist.com/news/politics/ice-detains-two-u-s-citizens-protesting-outside-white-memorial-hospital-rapid-response-groups-say",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "Un agente dijo que el detenido \"agredió a un agente federal\". La policía de Los Ángeles dice que no ayudó a ICE ni detuvo a nadie.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2174,
+     34.0494
+    ]
+   },
+   "properties": {
+    "id": "LA-41",
+    "fecha_inicio": "2026-11-07",
+    "fecha_fin": "",
+    "region": "Los Ángeles",
+    "condado": "Los Ángeles",
+    "localidad": "Los Ángeles (Boyle Heights)",
+    "lugar": "Frente al hospital White Memorial",
+    "direccion_o_referencia": "",
+    "precision_geo": "Edificio (aproximada)",
+    "tipo": "Protesta",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Boyle Heights Immigrant Rights Network",
+    "descripcion": "Protesta por la presencia de ICE en el hospital, con enfrentamientos entre vecinos y agentes; una adolescente recibe gas pimienta. La alcaldesa electa Nithya Raman lo llama \"una afrenta\". El hospital dice que los agentes le negaron estar presentes en la consulta médica del detenido.",
+    "cifras": "",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "ABC7 Los Ángeles, 8 nov 2026",
+    "url_1": "https://abc7.com/post/ice-presence-outside-boyle-heights-hospital-prompts-protest/20023368/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "El DHS no respondió.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.2283,
+     37.487
+    ]
+   },
+   "properties": {
+    "id": "SM-03",
+    "fecha_inicio": "2026-11-08",
+    "fecha_fin": "",
+    "region": "Península (San Mateo)",
+    "condado": "San Mateo",
+    "localidad": "Redwood City",
+    "lugar": "Frente a la cárcel Maguire, a pocas cuadras del Día de los Muertos de Courthouse Square",
+    "direccion_o_referencia": "Acera de enfrente de la cárcel (300 Bradford St.)",
+    "precision_geo": "Edificio (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Faith in Action Bay Area (red de respuesta rápida del condado de San Mateo); Fixin' San Mateo County (verificadores voluntarios)",
+    "descripcion": "Durante la celebración del Día de los Muertos en Courthouse Square, ICE detiene a una persona frente a la cárcel. En el festival, el sheriff Kennith Binder reafirma la política de no cooperación del condado. Voluntarios vigilan la cárcel hasta las 2:30 a.m.; había tres vehículos de vidrios polarizados sin placa delantera, uno frente a 500 Allerton St.",
+    "cifras": "1 arresto",
+    "estado_verificacion": "Confirmado (hora en disputa)",
+    "fuente_1": "Redwood City Pulse, 9 nov 2026",
+    "url_1": "https://www.rwcpulse.com/redwood-city/2026/11/09/reported-ice-arrest-occurs-blocks-from-redwood-citys-dia-de-los-muertos/",
+    "fuente_2": "M-A Chronicle, 9 nov 2026",
+    "url_2": "https://machronicle.com/breaking-seven-detainments-since-friday-as-ice-camps-out-at-redwood-city-jail/",
+    "notas": "Hora: 3:45 p.m. según la alerta de respuesta rápida citada por Redwood City Pulse; 3:35 p.m. según M-A Chronicle.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.2236,
+     37.4803
+    ]
+   },
+   "properties": {
+    "id": "SM-04",
+    "fecha_inicio": "2026-11-09",
+    "fecha_fin": "",
+    "region": "Península (San Mateo)",
+    "condado": "San Mateo",
+    "localidad": "Redwood City (centro)",
+    "lugar": "Esquina de Hopkins Ave. y El Camino Real, a una cuadra de Sequoia High School",
+    "direccion_o_referencia": "Hopkins Ave. y El Camino Real",
+    "precision_geo": "Intersección (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Faith in Action Bay Area (red de respuesta rápida del condado de San Mateo)",
+    "descripcion": "Arresto en pleno centro de Redwood City, a una cuadra de la preparatoria Sequoia.",
+    "cifras": "1 arresto",
+    "estado_verificacion": "Reporte de red de respuesta rápida; no verificado de forma independiente por el medio",
+    "fuente_1": "Redwood City Pulse, 9 nov 2026",
+    "url_1": "https://www.rwcpulse.com/redwood-city/2026/11/09/reported-ice-arrest-occurs-blocks-from-redwood-citys-dia-de-los-muertos/",
+    "fuente_2": "M-A Chronicle, 9 nov 2026",
+    "url_2": "https://machronicle.com/breaking-seven-detainments-since-friday-as-ice-camps-out-at-redwood-city-jail/",
+    "notas": "Hora: 12:15 a.m. según Redwood City Pulse; \"lunes por la mañana\" según M-A Chronicle.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.4286,
+     37.4636
+    ]
+   },
+   "properties": {
+    "id": "SM-05",
+    "fecha_inicio": "2026-11-09",
+    "fecha_fin": "",
+    "region": "Península (San Mateo)",
+    "condado": "San Mateo",
+    "localidad": "Half Moon Bay y Montara",
+    "lugar": "Lavandería junto al Safeway de Cabrillo Hwy., frente a Half Moon Bay High School; Eighth St. y Main St. (Montara)",
+    "direccion_o_referencia": "Dos puntos en la costa del condado",
+    "precision_geo": "Lugar (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Faith in Action Bay Area (red de respuesta rápida del condado de San Mateo)",
+    "descripcion": "Arrestos el lunes por la mañana en la costa: uno en una lavandería frente a la preparatoria de Half Moon Bay y otro en Montara. Faith in Action Bay Area apoya a la familia de Half Moon Bay.",
+    "cifras": "2 arrestos",
+    "estado_verificacion": "Reporte de red de respuesta rápida; no verificado de forma independiente por el medio",
+    "fuente_1": "M-A Chronicle, 9 nov 2026",
+    "url_1": "https://machronicle.com/breaking-seven-detainments-since-friday-as-ice-camps-out-at-redwood-city-jail/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.2303,
+     37.4866
+    ]
+   },
+   "properties": {
+    "id": "SM-06",
+    "fecha_inicio": "2026-11-10",
+    "fecha_fin": "",
+    "region": "Península (San Mateo)",
+    "condado": "San Mateo",
+    "localidad": "Redwood City (centro)",
+    "lugar": "Del patio del Hall of Justice and Records (edificio del condado) a Jefferson Ave.",
+    "direccion_o_referencia": "400 County Center → centro de Redwood City",
+    "precision_geo": "Tramo de calle (aproximada)",
+    "tipo": "Protesta",
+    "actor_federal": "",
+    "grupos_resistencia_vinculados": "Estudiantes del distrito Sequoia Union High School y de Mid-Peninsula High School",
+    "descripcion": "Más de 200 estudiantes de secundaria salen de clase y marchan desde el patio del edificio del condado hasta el centro, coreando \"La gente unida jamás será vencida\". Esa misma mañana, entre las 6 y las 11, ICE hizo cinco arrestos en el condado según Faith in Action Bay Area.",
+    "cifras": "Más de 200 estudiantes; 5 arrestos esa mañana (Faith in Action)",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "Redwood City Pulse, 11 nov 2026",
+    "url_1": "https://www.rwcpulse.com/news/2026/11/11/high-schoolers-march-to-downtown-redwood-city-calling-for-ice-to-leave-bay-area/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.9969,
+     37.639
+    ]
+   },
+   "properties": {
+    "id": "CV-20",
+    "fecha_inicio": "2026-11-15",
+    "fecha_fin": "",
+    "region": "Valle Central",
+    "condado": "Stanislaus",
+    "localidad": "Modesto",
+    "lugar": "Afuera de la cárcel del condado de Stanislaus",
+    "direccion_o_referencia": "Centro de Modesto",
+    "precision_geo": "Edificio (aproximada)",
+    "tipo": "Muerte / violencia",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "",
+    "descripcion": "Lizbeth Vargas Andrade, ciudadana de 23 años y embarazada, protestaba mientras agentes sacaban de un auto a un hombre recién liberado. Según el video de su esposo, un agente la rocía con gas pimienta y dos la tiran boca abajo y la esposan. La sueltan horas después; en el hospital confirman que el bebé está bien.",
+    "cifras": "1 detenida (ciudadana); su esposo y su cuñada también rociados",
+    "estado_verificacion": "Confirmado (video; ICE no explicó)",
+    "fuente_1": "ABC30 / ABC News, nov 2026",
+    "url_1": "https://abc30.com/story/ice-agents-accused-throwing-pregnant-us-citizen-ground-modesto-california-pepper-spraying/20047856/",
+    "fuente_2": "Davis Vanguard, nov 2026",
+    "url_2": "https://davisvanguard.org/2026/11/ice-detains-pregnant-citizen-modesto/",
+    "notas": "El Sheriff de Stanislaus dice que sus agentes no participaron.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.231,
+     37.486
+    ]
+   },
+   "properties": {
+    "id": "SM-07",
+    "fecha_inicio": "2026-11-16",
+    "fecha_fin": "",
+    "region": "Península (San Mateo)",
+    "condado": "San Mateo",
+    "localidad": "Condado de San Mateo",
+    "lugar": "Recuento de la red de respuesta rápida del condado",
+    "direccion_o_referencia": "Cifra de todo el condado; marcador en el centro de gobierno (Redwood City)",
+    "precision_geo": "Región (centroide Redwood City)",
+    "tipo": "Informe / datos",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Faith in Action Bay Area (red de respuesta rápida del condado de San Mateo)",
+    "descripcion": "A mitad de mes, la red de respuesta rápida registra máximos: 43 arrestos confirmados en lo que va de noviembre y 13 en un solo día.",
+    "cifras": "43 arrestos en noviembre al 16 nov; 13 en un día",
+    "estado_verificacion": "Confirmado (conteo de organización comunitaria)",
+    "fuente_1": "The Almanac, 8 dic 2026",
+    "url_1": "https://www.almanacnews.com/san-mateo-county/2026/12/08/hostilities-heat-up-as-november-ice-arrests-hit-75-in-san-mateo-county/",
+    "fuente_2": "Patch Redwood City, 8 dic 2026",
+    "url_2": "https://patch.com/california/redwoodcity-woodside/police-investigate-2-encounters-federal-agents-amid-ice-activity",
+    "notas": "Patch habla de 12 arrestos en un solo día (uno frente a la cárcel).",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.2292,
+     37.4878
+    ]
+   },
+   "properties": {
+    "id": "SM-08",
+    "fecha_inicio": "2026-11-21",
+    "fecha_fin": "",
+    "region": "Península (San Mateo)",
+    "condado": "San Mateo",
+    "localidad": "Redwood City",
+    "lugar": "Cerca de la cárcel Maguire, estacionamiento de empleados del condado",
+    "direccion_o_referencia": "Cerca de 300 Bradford St.",
+    "precision_geo": "Edificio (aproximada)",
+    "tipo": "Respuesta / resistencia",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Supervisora Noelia Corzo (presidenta de la Junta de Supervisores, distrito 2)",
+    "descripcion": "La presidenta de la Junta de Supervisores, Noelia Corzo, pide a dos autos con agentes de ICE que no se estacionen en los lugares de empleados del condado y lo graba. Dice que un agente la empujó del hombro izquierdo; la policía de Redwood City levantó un informe y lo investiga. ICE dice que Corzo impedía que los agentes movieran su vehículo y que los \"agredió verbalmente\", y que \"no va a bajar el ritmo\".",
+    "cifras": "Al menos 37 detenidos en el condado desde el 1 nov (Faith in Action, a esa fecha)",
+    "estado_verificacion": "Confirmado (versiones en disputa)",
+    "fuente_1": "Redwood City Pulse (Bay City News), 25 nov 2026",
+    "url_1": "https://www.rwcpulse.com/news/2026/11/25/ice-says-county-supervisor-tried-to-impede-operations-during-altercation/",
+    "fuente_2": "KRON4",
+    "url_2": "https://www.kron4.com/news/bay-area-ice-raids/san-mateo-county-supervisor-says-she-was-assaulted-by-ice-agent/",
+    "notas": "Según el medio, el empujón no se ve en los videos; en ellos Corzo grita groserías a los agentes.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.1782,
+     37.7516
+    ]
+   },
+   "properties": {
+    "id": "SF-03",
+    "fecha_inicio": "2026-11-22",
+    "fecha_fin": "",
+    "region": "Bahía de San Francisco",
+    "condado": "Alameda",
+    "localidad": "Oakland (East Oakland)",
+    "lugar": "Cerca de 87th Ave. y E St.",
+    "direccion_o_referencia": "87th Ave. y E St.",
+    "precision_geo": "Intersección (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "Agentes federales de inmigración",
+    "grupos_resistencia_vinculados": "Alameda County Immigration Legal and Education Partnership (ACILEP)",
+    "descripcion": "Observadores comunitarios se reúnen a las 11 a.m. para documentar seis vehículos federales. Hacia la 1:20 p.m., según testigos, los agentes lanzan bombas de humo y aerosoles químicos, empujan al suelo a observadores y arrestan a dos ciudadanos de 17 y 21 años, liberados después. La alcaldesa Barbara Lee: \"Los agentes federales no tienen por qué aterrorizar nuestros barrios\".",
+    "cifras": "2 ciudadanos detenidos y liberados; 6 vehículos federales",
+    "estado_verificacion": "Confirmado (ICE no respondió)",
+    "fuente_1": "KQED, 23 nov 2026",
+    "url_1": "https://www.kqed.org/news/12111160/ice-release-2-us-citizens-detained-in-oakland-after-community-gathering",
     "fuente_2": "",
     "url_2": "",
     "notas": "",
@@ -1689,6 +2448,72 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -122.1411,
+     37.4688
+    ]
+   },
+   "properties": {
+    "id": "SM-09",
+    "fecha_inicio": "2026-11-28",
+    "fecha_fin": "",
+    "region": "Península (San Mateo)",
+    "condado": "San Mateo",
+    "localidad": "East Palo Alto, Menlo Park, Millbrae y San Carlos",
+    "lugar": "Varios puntos del condado",
+    "direccion_o_referencia": "Sin direcciones públicas",
+    "precision_geo": "Ciudad (centroide)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Faith in Action Bay Area (red de respuesta rápida del condado de San Mateo)",
+    "descripcion": "Sábado de arrestos en el sur y el norte del condado: uno en Menlo Park, uno en East Palo Alto, dos en Millbrae y uno en San Carlos. La red de respuesta rápida apoya a las familias: \"Cuando decimos 'selectivo' NO queremos decir justificado ni legal\".",
+    "cifras": "5 arrestos en el condado ese día; más de 50 en noviembre al 28 nov",
+    "estado_verificacion": "Reporte de red de respuesta rápida; no verificado de forma independiente por el medio",
+    "fuente_1": "Palo Alto Online, 28 nov 2026",
+    "url_1": "https://www.paloaltoonline.com/news/2026/11/28/ice-makes-arrests-in-palo-alto-menlo-park-east-palo-alto/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "Marcador en East Palo Alto. El arresto del mismo día en Palo Alto es SF-05.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.1609,
+     37.4446
+    ]
+   },
+   "properties": {
+    "id": "SF-05",
+    "fecha_inicio": "2026-11-28",
+    "fecha_fin": "",
+    "region": "Bahía de San Francisco",
+    "condado": "Santa Clara",
+    "localidad": "Palo Alto",
+    "lugar": "Cerca de Alma St. y Hamilton Ave. (junto a Mendocino Farms)",
+    "direccion_o_referencia": "Alma St. y Hamilton Ave.",
+    "precision_geo": "Intersección (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Red de Respuesta Rápida del condado de Santa Clara",
+    "descripcion": "ICE detiene a un repartidor de DoorDash en el centro de Palo Alto. La alcaldesa Vicki Veenker dice que la policía no participó y pide prohibir que ICE use propiedad municipal como punto de espera.",
+    "cifras": "1 arresto",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "Palo Alto Online, 28 nov 2026",
+    "url_1": "https://www.paloaltoonline.com/news/2026/11/28/ice-makes-arrests-in-palo-alto-menlo-park-east-palo-alto/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "Mismo día que los arrestos del condado de San Mateo (SM-09).",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -118.9143,
      35.2597
     ]
@@ -1711,6 +2536,72 @@
     "estado_verificacion": "Confirmado",
     "fuente_1": "KVPR, 7 dic 2026",
     "url_1": "https://www.kvpr.org/government-politics/2026-12-07/kern-county-residents-and-leaders-protest-ice-following-viral-arrest",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.2308,
+     37.4858
+    ]
+   },
+   "properties": {
+    "id": "SM-10",
+    "fecha_inicio": "2026-11-29",
+    "fecha_fin": "",
+    "region": "Península (San Mateo)",
+    "condado": "San Mateo",
+    "localidad": "Redwood City (centro)",
+    "lugar": "Frente al edificio del condado, 500 County Center",
+    "direccion_o_referencia": "500 County Center",
+    "precision_geo": "Edificio (aproximada)",
+    "tipo": "Protesta",
+    "actor_federal": "",
+    "grupos_resistencia_vinculados": "11 organizaciones locales de derechos humanos",
+    "descripcion": "Unas 300 personas protestan frente al edificio del gobierno del condado contra los arrestos de ICE, en una concentración convocada por 11 organizaciones locales.",
+    "cifras": "Unas 300 personas",
+    "estado_verificacion": "Confirmado",
+    "fuente_1": "The Almanac, 8 dic 2026",
+    "url_1": "https://www.almanacnews.com/san-mateo-county/2026/12/08/hostilities-heat-up-as-november-ice-arrests-hit-75-in-san-mateo-county/",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.2085,
+     37.4778
+    ]
+   },
+   "properties": {
+    "id": "SM-11",
+    "fecha_inicio": "2026-11-29",
+    "fecha_fin": "",
+    "region": "Península (San Mateo)",
+    "condado": "San Mateo",
+    "localidad": "Redwood City",
+    "lugar": "Spring St. cerca de Hurlingame Ave., frente a Collision Repair Center",
+    "direccion_o_referencia": "Spring St. y Hurlingame Ave.",
+    "precision_geo": "Intersección (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "",
+    "descripcion": "A las 11 a.m., agentes de ICE meten a un hombre a la fuerza en un auto. Miriam Quintero lo graba y pide su nombre; un agente le responde: \"Si agarras las llaves, te voy a arrestar\".",
+    "cifras": "1 arresto",
+    "estado_verificacion": "Confirmado (video de testigo)",
+    "fuente_1": "The Almanac, 8 dic 2026",
+    "url_1": "https://www.almanacnews.com/san-mateo-county/2026/12/08/hostilities-heat-up-as-november-ice-arrests-hit-75-in-san-mateo-county/",
     "fuente_2": "",
     "url_2": "",
     "notas": "",
@@ -1788,6 +2679,39 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -122.2318,
+     37.4855
+    ]
+   },
+   "properties": {
+    "id": "SM-12",
+    "fecha_inicio": "2026-11-30",
+    "fecha_fin": "",
+    "region": "Península (San Mateo)",
+    "condado": "San Mateo",
+    "localidad": "Condado de San Mateo",
+    "lugar": "Balance de noviembre de la red de respuesta rápida",
+    "direccion_o_referencia": "Cifra de todo el condado; marcador en el centro de gobierno (Redwood City)",
+    "precision_geo": "Región (centroide Redwood City)",
+    "tipo": "Informe / datos",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Faith in Action Bay Area (red de respuesta rápida del condado de San Mateo)",
+    "descripcion": "Noviembre cierra con un récord: Faith in Action Bay Area confirma 75 arrestos de ICE en el condado, más del doble del mes anterior más alto. Solo 5 de los 75 ocurrieron lejos de la cárcel, según la codirectora Lorena Melgarejo; el aumento empezó el 6 nov.",
+    "cifras": "75 arrestos (Faith in Action); unos 50 según KRON4",
+    "estado_verificacion": "Confirmado (cifras en disputa)",
+    "fuente_1": "The Almanac, 8 dic 2026",
+    "url_1": "https://www.almanacnews.com/san-mateo-county/2026/12/08/hostilities-heat-up-as-november-ice-arrests-hit-75-in-san-mateo-county/",
+    "fuente_2": "The Bay Area Brief (resumen de NBC Bay Area, KRON4 y Telemundo 48), 8 dic 2026",
+    "url_2": "https://thebayareabrief.com/articles/ice-agents-redwood-city-maguire-jail-two-men-released-corzo-dec-7-2026",
+    "notas": "Mes anterior más alto: 30 en octubre de 2025 (Almanac). KRON4 da unos 50 en noviembre frente a 27 en octubre de 2026. ICE no comenta sus operaciones.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -118.1655,
      33.951
     ]
@@ -1854,6 +2778,39 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -122.4036,
+     37.7752
+    ]
+   },
+   "properties": {
+    "id": "SF-04",
+    "fecha_inicio": "2026-12-04",
+    "fecha_fin": "",
+    "region": "Bahía de San Francisco",
+    "condado": "San Francisco",
+    "localidad": "San Francisco (SoMa)",
+    "lugar": "Acera de la cárcel del condado de San Francisco",
+    "direccion_o_referencia": "850 Bryant St. (Hall of Justice)",
+    "precision_geo": "Edificio (aproximada)",
+    "tipo": "Acción legal",
+    "actor_federal": "ICE (oficina de San Francisco)",
+    "grupos_resistencia_vinculados": "Defensoría Pública de San Francisco",
+    "descripcion": "Tras cinco arrestos en la acera de la cárcel de personas recién liberadas, sin orden previa según la Defensoría Pública, un juez federal ordena al director interino de ICE en San Francisco comparecer el 14 de diciembre. El sheriff Paul Miyamoto dice que los agentes no pueden entrar al edificio.",
+    "cifras": "5 arrestos en la acera; arrestos de ICE en la Bahía +70 % en el primer semestre de 2026",
+    "estado_verificacion": "Confirmado (versiones en disputa)",
+    "fuente_1": "We Are San Francisco, 5 dic 2026",
+    "url_1": "https://wesanfrancisco.com/news/2026/12/06/judge-orders-ice-director-court-jail-arrests",
+    "fuente_2": "ABC7 San Francisco",
+    "url_2": "https://abc7news.com/post/san-francisco-advocates-challenge-ice-arrest-tactics-judge-orders-official-court/20119570/",
+    "notas": "Los documentos del gobierno discuten las horas de las órdenes. Arrestos parecidos reportados en Redwood City, Santa Rita y la cárcel del condado de Alameda.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -118.9143,
      35.2597
     ]
@@ -1876,6 +2833,105 @@
     "estado_verificacion": "Confirmado",
     "fuente_1": "KVPR, 7 dic 2026",
     "url_1": "https://www.kvpr.org/government-politics/2026-12-07/kern-county-residents-and-leaders-protest-ice-following-viral-arrest",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.2908,
+     37.956
+    ]
+   },
+   "properties": {
+    "id": "CV-21",
+    "fecha_inicio": "2026-12-05",
+    "fecha_fin": "",
+    "region": "Valle Central",
+    "condado": "San Joaquín",
+    "localidad": "Stockton",
+    "lugar": "Afuera de la oficina de Operaciones de Detención y Expulsión (ERO) de ICE",
+    "direccion_o_referencia": "Dirección no publicada en la fuente",
+    "precision_geo": "Ciudad (centroide)",
+    "tipo": "Protesta",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Wings Without Borders; concejal Mario Enriquez",
+    "descripcion": "ICE arresta a seis activistas que protestaban de noche frente a su oficina, entre ellos la fundadora de Wings Without Borders, que promovía una colecta de juguetes para hijos de familias afectadas por ICE. Todos quedan libres esa misma noche.",
+    "cifras": "6 arrestados y liberados",
+    "estado_verificacion": "Confirmado (ICE no comentó)",
+    "fuente_1": "The Stockton Record vía Yahoo, 7 dic 2026",
+    "url_1": "https://www.yahoo.com/news/us/articles/community-activists-arrested-outside-ice-214520122.html",
+    "fuente_2": "",
+    "url_2": "",
+    "notas": "El medio dice \"sábado por la noche\"; la publicación del concejal Enriquez es del 5 dic (sábado).",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.2281,
+     37.4879
+    ]
+   },
+   "properties": {
+    "id": "SM-13",
+    "fecha_inicio": "2026-12-06",
+    "fecha_fin": "",
+    "region": "Península (San Mateo)",
+    "condado": "San Mateo",
+    "localidad": "Redwood City",
+    "lugar": "Afuera de la cárcel Maguire y en Bradford St.",
+    "direccion_o_referencia": "Cerca de 300 Bradford St.",
+    "precision_geo": "Edificio (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "Supervisora Noelia Corzo; observadores locales",
+    "descripcion": "Dos encuentros que la policía de Redwood City investiga. Por la mañana, al menos cuatro agentes enmascarados interrogan a un hombre recién liberado que muestra documentos (ciudadano, según defensores). Sobre las 3 p.m., según el registro policial, un agente en una Dodge Durango sin placas intentó atropellar a una mujer en Bradford St. Poco antes de las 8 p.m., vehículos sin distintivos rodean un sedán, sacan y registran a un pasajero y lo sueltan unos siete minutos después. Corzo: \"Hoy discriminaron por perfil racial a un joven solo por ser latino; era ciudadano y mostró su identificación\".",
+    "cifras": "Más de una docena de agentes (Corzo); al menos 7 agentes y 4 vehículos (NBC)",
+    "estado_verificacion": "Confirmado (informes policiales; no consta si hubo detenidos)",
+    "fuente_1": "Patch Redwood City, 8 dic 2026",
+    "url_1": "https://patch.com/california/redwoodcity-woodside/police-investigate-2-encounters-federal-agents-amid-ice-activity",
+    "fuente_2": "KRON4, dic 2026",
+    "url_2": "https://www.kron4.com/news/bay-area-ice-raids/ice-agent-tried-to-run-over-resident-redwood-city-police-report-says/",
+    "notas": "No consta si alguien quedó detenido: KRON4 no confirmó detenciones; Corzo (en Telemundo 48) dijo que entendía que se llevaron a dos personas. La policía no ha confirmado que los videos de NBC correspondan a los dos informes.",
+    "capa": "evento"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.256,
+     37.923
+    ]
+   },
+   "properties": {
+    "id": "CV-22",
+    "fecha_inicio": "2026-12-08",
+    "fecha_fin": "",
+    "region": "Valle Central",
+    "condado": "San Joaquín",
+    "localidad": "Stockton",
+    "lugar": "Gasolinera ARCO de Martin Luther King Jr. Blvd.; autopista 99 norte cerca de Mariposa Rd.",
+    "direccion_o_referencia": "Hwy 99 y Mariposa Rd.",
+    "precision_geo": "Tramo de calle (aproximada)",
+    "tipo": "Redada / operativo",
+    "actor_federal": "ICE",
+    "grupos_resistencia_vinculados": "",
+    "descripcion": "Dos arrestos el martes: de madrugada en una gasolinera ARCO y hacia las 9 a.m. en el arcén de la autopista 99, donde un video muestra un sedán blanco rodeado por tres vehículos negros. En ambos casos los autos quedaron abandonados.",
+    "cifras": "Al menos 2 arrestos",
+    "estado_verificacion": "Sin confirmar oficialmente (reportes en redes sociales)",
+    "fuente_1": "The Stockton Record vía AOL, 8 dic 2026",
+    "url_1": "https://www.aol.com/articles/ice-arrests-reported-along-highway-223557000.html",
     "fuente_2": "",
     "url_2": "",
     "notas": "",
@@ -1968,7 +3024,7 @@
     "contacto_publico": "(323) 805-1049",
     "desde": "",
     "actividad": "Respuesta rápida y difusión de qué hacer ante agentes de ICE",
-    "eventos_vinculados": "",
+    "eventos_vinculados": "LA-38, LA-40, LA-41",
     "fuente": "LAist, 20 oct 2026",
     "url": "https://laist.com/news/rapid-response-groups-ice-surging-california",
     "capa": "grupo"
@@ -2014,7 +3070,7 @@
     "contacto_publico": "",
     "desde": "",
     "actividad": "Patrullas y respuesta rápida; presencia en el tiroteo de E. 20th St.",
-    "eventos_vinculados": "LA-19",
+    "eventos_vinculados": "LA-19, LA-38",
     "fuente": "ABC7, 21 oct 2025; CALÓ News, jun 2026",
     "url": "https://abc7.com/post/man-shot-by-federal-agents-us-marshal-hit-ricochet-bullet-immigration-enforcement-south-los-angeles/18051362/",
     "capa": "grupo"
@@ -2336,9 +3392,55 @@
     "contacto_publico": "",
     "desde": "",
     "actividad": "Monitoreo de actividad de ICE en el East Bay",
-    "eventos_vinculados": "LA-20",
+    "eventos_vinculados": "LA-20, SF-03",
     "fuente": "KQED, 16 oct 2026",
     "url": "https://www.kqed.org/news/12104776/an-ice-surge-in-california-ahead-of-the-midterms-heres-what-we-know",
+    "capa": "grupo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.231,
+     37.4862
+    ]
+   },
+   "properties": {
+    "nombre": "Faith in Action Bay Area (red de respuesta rápida del condado de San Mateo)",
+    "tipo": "Red de respuesta rápida",
+    "region": "Península (San Mateo)",
+    "area_de_accion": "Condado de San Mateo",
+    "contacto_publico": "(203) 666-4472 (203-NO-MIGRA)",
+    "desde": "",
+    "actividad": "Red oficial de respuesta rápida del condado: verifica avistamientos, vigila la cárcel Maguire, lleva el recuento de arrestos y acompaña a las familias",
+    "eventos_vinculados": "SM-01, SM-02, SM-03, SM-04, SM-05, SM-07, SM-09, SM-12",
+    "fuente": "Redwood City Pulse, 25 nov 2026",
+    "url": "https://www.rwcpulse.com/news/2026/11/25/ice-says-county-supervisor-tried-to-impede-operations-during-altercation/",
+    "capa": "grupo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.1771,
+     34.1975
+    ]
+   },
+   "properties": {
+    "nombre": "VC Defensa",
+    "tipo": "Red de respuesta rápida",
+    "region": "Costa Central",
+    "area_de_accion": "Condado de Ventura",
+    "contacto_publico": "",
+    "desde": "",
+    "actividad": "Patrullas de madrugada en los barrios del condado; graba operativos y acompaña a detenidos",
+    "eventos_vinculados": "VC-05, VC-06, VC-07, VC-08",
+    "fuente": "KEYT, 16 ene 2026",
+    "url": "https://keyt.com/news/ventura-county/2026/01/16/teen-detained-by-ice-in-oxnard-returned-home-same-day-volunteers-say/",
     "capa": "grupo"
    }
   }

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ICE, 2025–2026: lo que pasó y cómo cambió la opinión pública</title>
-  <link rel="stylesheet" href="css/styles.css?v=9">
+  <link rel="stylesheet" href="css/styles.css?v=10">
 </head>
 <body data-mode="casos">
   <!-- Barra superior: solo el botón del menú y el título -->
@@ -54,6 +54,10 @@
           <li class="mx-item mx-layer" data-key="mu">
             <button type="button" class="mx-open" data-view="muertes" data-key="mu"><i class="sw sw-mu" aria-hidden="true"></i><span class="mx-name">Muertes vinculadas a ICE</span><span class="mx-n" data-count="mu"></span></button>
             <input type="checkbox" class="switch mx-switch" data-key="mu" role="switch" aria-label="Mostrar «Muertes vinculadas a ICE» en el mapa">
+          </li>
+          <li class="mx-item mx-layer" data-key="io">
+            <button type="button" class="mx-open" data-view="calendario" data-key="io"><i class="sw sw-io" aria-hidden="true"></i><span class="mx-name">Calendario ICE Out</span><span class="mx-n" data-count="io"></span></button>
+            <input type="checkbox" class="switch mx-switch" data-key="io" role="switch" aria-label="Mostrar «Calendario ICE Out» en el mapa">
           </li>
         </ul>
         </div>
@@ -127,7 +131,7 @@
       <li><b>Tipo de afirmación.</b> Las fuentes se marcan como <i>Evidencia</i>, <i>Opinión experta</i> o <i>Dato oficial no verificado</i>.</li>
       <li><b>Encuestas.</b> Una línea une solo datos de una misma encuestadora. Que un caso y un cambio de opinión coincidan en el tiempo no prueba que uno cause el otro.</li>
     </ul>
-    <p class="credits">Datos: US Census Bureau vía <code>us-atlas</code>; ciudades (top 1000) de plotly/datasets; relieve de Natural Earth. Capa ICE: <code>California_ICE_mapa.geojson</code>. Casos: <code>Casos_emblematicos_ICE.geojson</code>. Ciudadanos detenidos: <code>Ciudadanos_detenidos_ICE.geojson</code> y recuento de ProPublica (<code>Ciudadanos_ProPublica_519.json</code>, coordenadas del Census Gazetteer 2024). Muertes: <code>Muertes_operativos_ICE.geojson</code> y <code>Muertes_totales_por_fuente.json</code>; exportación PNG con html2canvas. Fuentes: <code>Fuentes_opinion_publica_ICE.json</code>, <code>Fuentes_videos_ICE.json</code> y <code>Opinion_inmigracion_Trump.json</code>.</p>
+    <p class="credits">Datos: <a href="https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html" target="_blank" rel="noopener noreferrer">US Census Bureau</a> vía <a href="https://github.com/topojson/us-atlas" target="_blank" rel="noopener noreferrer"><code>us-atlas</code></a>; ciudades (top 1000) de <a href="https://github.com/plotly/datasets/blob/master/us-cities-top-1k.csv" target="_blank" rel="noopener noreferrer">plotly/datasets</a>; relieve de <a href="https://www.naturalearthdata.com/downloads/50m-raster-data/50m-shaded-relief/" target="_blank" rel="noopener noreferrer">Natural Earth</a>. Capa ICE: <code>California_ICE_mapa.geojson</code>. Casos: <code>Casos_emblematicos_ICE.geojson</code>. Ciudadanos detenidos: <code>Ciudadanos_detenidos_ICE.geojson</code> y recuento de <a href="https://projects.propublica.org/american-citizens-detained-dhs-civil-rights/" target="_blank" rel="noopener noreferrer">ProPublica</a> (<code>Ciudadanos_ProPublica_519.json</code>, coordenadas del <a href="https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html" target="_blank" rel="noopener noreferrer">Census Gazetteer 2024</a>). Muertes: <code>Muertes_operativos_ICE.geojson</code> y <code>Muertes_totales_por_fuente.json</code>; exportación PNG con <a href="https://html2canvas.hertzen.com/" target="_blank" rel="noopener noreferrer">html2canvas</a>. Fuentes: <code>Fuentes_opinion_publica_ICE.json</code>, <code>Fuentes_videos_ICE.json</code> y <code>Opinion_inmigracion_Trump.json</code>.</p>
           </div>
       </section>
       </nav>
@@ -168,6 +172,7 @@
         <div id="videos-panel" class="pane" data-pane="videos" role="region" aria-label="Videos y opinión" hidden></div>
         <div id="opinion-panel" class="pane" data-pane="opinion" role="region" aria-label="Opinión pública" hidden></div>
         <!-- Detalle de un punto de California (antes, ventana emergente sobre el mapa) -->
+        <div id="io-panel" class="pane" data-pane="calendario" role="region" aria-label="Calendario ICE Out" hidden></div>
         <div id="caldet-panel" class="pane" data-pane="caldet" role="region" aria-label="Detalle del punto de California" hidden><div id="ice-popup" hidden></div></div>
         </div>
       </section>
@@ -225,6 +230,7 @@
           <section class="layer" id="layer-cd"><div id="legend-cd"></div></section>
           <section class="layer" id="layer-pp"><div id="legend-pp"></div></section>
           <section class="layer" id="layer-mu"><div id="legend-mu"></div></section>
+          <section class="layer" id="layer-io"><input type="checkbox" id="io-on" hidden><div id="io-legend"></div></section>
           <section class="layer" id="layer-cal">
             <label class="layer-h"><input type="checkbox" id="cal-on" class="switch"><b class="ic ic-cal" id="cal-n">57</b><span>California<small>Eventos de ICE y grupos de resistencia</small></span></label>
             <div class="layer-b">
@@ -265,21 +271,22 @@
 
   <script src="lib/d3.min.js"></script>
   <script src="lib/topojson-client.min.js"></script>
-  <script src="js/ice.js?v=9"></script>
-  <script src="js/layout.js?v=9"></script>
-  <script src="js/fuentes-comun.js?v=9"></script>
-  <script src="js/fuentes.js?v=9"></script>
-  <script src="js/videos.js?v=9"></script>
-  <script src="js/opinion.js?v=9"></script>
-  <script src="js/casos.js?v=9"></script>
-  <script src="js/ciudadanos.js?v=9"></script>
-  <script src="js/propublica.js?v=9"></script>
+  <script src="js/ice.js?v=10"></script>
+  <script src="js/layout.js?v=10"></script>
+  <script src="js/fuentes-comun.js?v=10"></script>
+  <script src="js/fuentes.js?v=10"></script>
+  <script src="js/videos.js?v=10"></script>
+  <script src="js/opinion.js?v=10"></script>
+  <script src="js/casos.js?v=10"></script>
+  <script src="js/ciudadanos.js?v=10"></script>
+  <script src="js/propublica.js?v=10"></script>
   <script src="lib/html2canvas.min.js"></script>
-  <script src="js/muertes.js?v=9"></script>
-  <script src="js/infografia.js?v=9"></script>
-  <script src="js/menu.js?v=9"></script>
-  <script src="js/linea.js?v=9"></script>
-  <script src="js/tour.js?v=9"></script>
-  <script src="js/map.js?v=9"></script>
+  <script src="js/muertes.js?v=10"></script>
+  <script src="js/infografia.js?v=10"></script>
+  <script src="js/calendario.js?v=10"></script>
+  <script src="js/menu.js?v=10"></script>
+  <script src="js/linea.js?v=10"></script>
+  <script src="js/tour.js?v=10"></script>
+  <script src="js/map.js?v=10"></script>
 </body>
 </html>

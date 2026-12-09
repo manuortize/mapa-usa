@@ -1,0 +1,206 @@
+{
+ "nota": "Eventos verificados a mano por DAL en el sitio o las redes del organizador, o en medios. El script de actualización diaria NUNCA sobrescribe este archivo. Para agregar un evento, copie un bloque, cambie el id (M-xx) y llene los campos. Coordenadas asignadas a mano: verificar en Google Maps antes de publicar.",
+ "eventos": [
+  {
+   "id": "M-01",
+   "titulo": "ICE Out of Santa Rosa: El pueblo se defiende (rally)",
+   "organizador": "Party for Socialism and Liberation (PSL) Bay Area",
+   "tipo": "Mitin / protesta",
+   "enfoque_ice": "Principal",
+   "region": "Santa Rosa",
+   "ciudad": "Santa Rosa",
+   "estado": "CA",
+   "lugar": "Old Courthouse Square",
+   "direccion": "25 Old Courthouse Square, Santa Rosa, CA 95404",
+   "lat": 38.4404,
+   "lon": -122.7141,
+   "precision_geo": "Aproximada (plaza; asignada a mano)",
+   "zona_horaria": "America/Los_Angeles",
+   "fechas": [{"fecha": "2026-12-12", "hora_inicio": "16:00", "hora_fin": "", "horario_texto": "4 p. m. (hora de cierre no publicada)"}],
+   "verificacion": "Anunciado por el organizador (redes o sitio oficial)",
+   "fuentes": [
+    {"nombre": "PSL Bay Area en Instagram, 8 dic 2026", "url": "https://www.instagram.com/pslbayarea/p/DgtyxgtBLnd/"}
+   ],
+   "nota": "El cartel del organizador (compartido con DAL) da la dirección 25 Old Courthouse Square.",
+   "fecha_consulta": "2026-12-09"
+  },
+  {
+   "id": "M-02",
+   "titulo": "Tell Target to Stand Up To ICE! (protesta y boicot)",
+   "organizador": "Convocantes en Indybay: Jamie, Hazel, Cat; difundido por Indivisible SF",
+   "tipo": "Mitin / protesta",
+   "enfoque_ice": "Principal",
+   "region": "San Francisco",
+   "ciudad": "San Francisco",
+   "estado": "CA",
+   "lugar": "Target del Metreon (acera de la entrada de Mission St.)",
+   "direccion": "789 Mission St, San Francisco, CA",
+   "lat": 37.7843,
+   "lon": -122.4031,
+   "precision_geo": "Aproximada (asignada a mano)",
+   "zona_horaria": "America/Los_Angeles",
+   "fechas": [
+    {"fecha": "2026-12-10", "hora_inicio": "16:00", "hora_fin": "18:00"},
+    {"fecha": "2026-12-17", "hora_inicio": "16:00", "hora_fin": "18:00"}
+   ],
+   "verificacion": "Anunciado por el organizador (redes o sitio oficial)",
+   "fuentes": [
+    {"nombre": "Indybay, calendario (10 dic)", "url": "https://www.indybay.org/newsitems/2026/12/01/18890683.php"},
+    {"nombre": "Indivisible SF, eventos (10 dic)", "url": "https://indivisiblesf.org/events/2026/11/26/tell-target-to-stand-up-to-ice-jn79p-h8snz"},
+    {"nombre": "Indivisible SF, eventos (17 dic)", "url": "https://indivisiblesf.org/events/2026/11/26/tell-target-to-stand-up-to-ice-jn79p-h8snz-x6fmr"}
+   ],
+   "nota": "Según el anuncio, puede suspenderse por lluvia.",
+   "fecha_consulta": "2026-12-09"
+  },
+  {
+   "id": "M-03",
+   "titulo": "Protesta semanal en la oficina de campo de ICE en Chicago",
+   "organizador": "Activistas convocados por la cuenta de Instagram ChicagoProtests",
+   "tipo": "Mitin / protesta",
+   "enfoque_ice": "Principal",
+   "region": "Chicago",
+   "ciudad": "Chicago",
+   "estado": "IL",
+   "lugar": "Oficina de campo de ICE (edificio federal)",
+   "direccion": "101 W Ida B. Wells Dr, Chicago, IL",
+   "lat": 41.8757,
+   "lon": -87.6309,
+   "precision_geo": "Aproximada (asignada a mano)",
+   "zona_horaria": "America/Chicago",
+   "fechas": [
+    {"fecha": "2026-12-12", "hora_inicio": "", "hora_fin": "", "horario_texto": "Sábado; hora no publicada en la fuente"},
+    {"fecha": "2026-12-19", "hora_inicio": "", "hora_fin": "", "horario_texto": "Sábado; hora no publicada en la fuente"},
+    {"fecha": "2026-12-26", "hora_inicio": "", "hora_fin": "", "horario_texto": "Sábado; hora no publicada en la fuente"}
+   ],
+   "verificacion": "Reportado por un medio",
+   "fuentes": [
+    {"nombre": "Block Club Chicago, 2 dic 2026", "url": "https://blockclubchicago.org/2026/12/02/protesters-move-from-broadview-to-downtown-as-ice-shifts-weekend-operations-organizers-say/"}
+   ],
+   "nota": "Block Club Chicago informa que los organizadores anunciaron protestas todos los sábados en las próximas semanas. No se localizó el anuncio original con hora.",
+   "fecha_consulta": "2026-12-09"
+  },
+  {
+   "id": "M-04",
+   "titulo": "Reunión comunitaria: balance de las vigilancias en las cárceles Elmwood y Main",
+   "organizador": "HERO Tent",
+   "tipo": "Reunión de organización",
+   "enfoque_ice": "Principal",
+   "region": "Condado de Santa Clara",
+   "ciudad": "San Jose",
+   "estado": "CA",
+   "lugar": "Centro Aztlan Chicomoztoc",
+   "direccion": "47 E William St, San Jose, CA",
+   "lat": 37.3297,
+   "lon": -121.8830,
+   "precision_geo": "Aproximada (asignada a mano)",
+   "zona_horaria": "America/Los_Angeles",
+   "fechas": [{"fecha": "2026-12-12", "hora_inicio": "11:00", "hora_fin": ""}],
+   "verificacion": "Anunciado por el organizador (redes o sitio oficial)",
+   "fuentes": [
+    {"nombre": "HERO Tent en Instagram, 8 dic 2026", "url": "https://www.instagram.com/hero_tent/p/Dgt4aBaFrEC/"}
+   ],
+   "nota": "",
+   "fecha_consulta": "2026-12-09"
+  },
+  {
+   "id": "M-05",
+   "titulo": "Clases gratuitas de defensa personal",
+   "organizador": "HERO Tent",
+   "tipo": "Taller / Conozca sus derechos",
+   "enfoque_ice": "Secundario",
+   "region": "Condado de Santa Clara",
+   "ciudad": "San Jose",
+   "estado": "CA",
+   "lugar": "Birch + Iron Fitness",
+   "direccion": "1525 Meridian Ave, San Jose, CA 95125",
+   "lat": 37.2958,
+   "lon": -121.9137,
+   "precision_geo": "Aproximada (asignada a mano)",
+   "zona_horaria": "America/Los_Angeles",
+   "fechas": [
+    {"fecha": "2026-12-10", "hora_inicio": "19:00", "hora_fin": ""},
+    {"fecha": "2026-12-17", "hora_inicio": "19:00", "hora_fin": ""}
+   ],
+   "verificacion": "Anunciado por el organizador (redes o sitio oficial)",
+   "fuentes": [
+    {"nombre": "HERO Tent en Instagram, calendario mensual de capacitaciones, 2 dic 2026", "url": "https://www.instagram.com/hero_tent/p/DgdX78lEsiu/"}
+   ],
+   "nota": "El cartel dice \"Thursdays @ 7 PM\". Se incluyen solo dos jueves; confirmar las fechas de fin de año en el calendario del organizador.",
+   "fecha_consulta": "2026-12-09"
+  },
+  {
+   "id": "P-01",
+   "permanente": true,
+   "titulo": "Vigilancia comunitaria contra ICE (Emergency Community Patrols) en la cárcel Elmwood",
+   "organizador": "HERO Tent",
+   "tipo": "Observación / vigilancia (ICE Watch)",
+   "enfoque_ice": "Principal",
+   "region": "Condado de Santa Clara",
+   "ciudad": "Milpitas",
+   "estado": "CA",
+   "lugar": "Elmwood Correctional Facility",
+   "direccion": "Milpitas, CA",
+   "lat": 37.4183,
+   "lon": -121.9009,
+   "precision_geo": "Aproximada (asignada a mano)",
+   "zona_horaria": "America/Los_Angeles",
+   "horario_texto": "Todos los días, 10 p. m. a 2 a. m.",
+   "verificacion": "Anunciado por el organizador (redes o sitio oficial)",
+   "fuentes": [
+    {"nombre": "HERO Tent en Instagram, 27 nov 2026 (cambio de horario)", "url": "https://www.instagram.com/hero_tent/p/DgRuNUfNz8i/"},
+    {"nombre": "HERO Tent en Instagram, 13 nov 2026", "url": "https://www.instagram.com/hero_tent/reel/Dfs4_QDBwRR/"}
+   ],
+   "nota": "El 13 nov el horario anunciado era 8 p. m. a 2 a. m.; el cartel del 27 nov indica 10 p. m. a 2 a. m.",
+   "fecha_consulta": "2026-12-09"
+  },
+  {
+   "id": "P-02",
+   "permanente": true,
+   "titulo": "Línea de respuesta rápida del condado de San Mateo: (203) 666-4472",
+   "organizador": "Faith in Action Bay Area (Fe en Acción)",
+   "tipo": "Respuesta rápida / línea de ayuda",
+   "enfoque_ice": "Principal",
+   "region": "Condado de San Mateo",
+   "ciudad": "Redwood City",
+   "estado": "CA",
+   "lugar": "Oficina de Faith in Action Bay Area",
+   "direccion": "820 Cassia St, Redwood City, CA 94063",
+   "lat": 37.4787,
+   "lon": -122.2196,
+   "precision_geo": "Aproximada (oficina del organizador; la línea cubre todo el condado)",
+   "zona_horaria": "America/Los_Angeles",
+   "horario_texto": "Permanente. Voluntariado: formulario en el sitio del organizador.",
+   "verificacion": "Anunciado por el organizador (redes o sitio oficial)",
+   "fuentes": [
+    {"nombre": "Faith in Action Bay Area, Rapid Response", "url": "https://www.faithinactionba.org/rapid-response"},
+    {"nombre": "Faith in Action Bay Area en Instagram", "url": "https://www.instagram.com/fiabayarea/"}
+   ],
+   "nota": "La organización publica alertas de arrestos de ICE en el condado (por ejemplo, Daly City, 5 y 9 dic 2026) y pide llamar a la línea si alguien es detenido.",
+   "fecha_consulta": "2026-12-09"
+  },
+  {
+   "id": "P-03",
+   "permanente": true,
+   "titulo": "Acompañamiento a tribunales de inmigración y citas con ICE en San Francisco",
+   "organizador": "Faith in Action Bay Area (Fe en Acción)",
+   "tipo": "Acompañamiento / tribunal",
+   "enfoque_ice": "Principal",
+   "region": "San Francisco",
+   "ciudad": "San Francisco",
+   "estado": "CA",
+   "lugar": "Centro de San Francisco (tribunales de inmigración y oficinas de ICE)",
+   "direccion": "Centro de San Francisco",
+   "lat": 37.7946,
+   "lon": -122.4020,
+   "precision_geo": "Aproximada (zona centro; la fuente no da dirección)",
+   "zona_horaria": "America/Los_Angeles",
+   "horario_texto": "Días laborables. Solicitar acompañamiento: (203) 666-4472.",
+   "verificacion": "Anunciado por el organizador (redes o sitio oficial)",
+   "fuentes": [
+    {"nombre": "Faith in Action Bay Area, Accompaniment", "url": "https://www.faithinactionba.org/accompaniment"}
+   ],
+   "nota": "Voluntarios con español conversacional y disponibilidad entre semana. No dan asesoría legal.",
+   "fecha_consulta": "2026-12-09"
+  }
+ ]
+}

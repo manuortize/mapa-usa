@@ -204,10 +204,12 @@ function initCasos({ data, projection, path, states, gCasos, zoomTo, getK, onOpe
       </div>
       ${p.sin_verificar ? `<div class="pp-warn"><b>⚠ Pendiente de verificar:</b> ${esc(p.sin_verificar)}</div>` : ""}
       ${p.resumen ? `<p class="caso-resumen">${esc(p.resumen)}</p>` : ""}
-      ${p.impacto || p.encuestadoras ? `<div class="caso-impacto">
+      ${p.impacto || (p.encuestadoras && p.encuestadoras.length) ? `<div class="caso-impacto">
         <h4>Impacto en la opinión pública</h4>
         ${p.impacto ? `<p>${esc(p.impacto)}</p>` : ""}
-        ${p.encuestadoras ? `<small>Encuestadoras: ${esc(p.encuestadoras)}</small>` : ""}
+        ${p.encuestadoras && p.encuestadoras.length ? `<small>Encuestadoras: ${
+          // Cada encuestadora enlaza a su publicación ({nombre, url}); se admite también texto plano
+          (Array.isArray(p.encuestadoras) ? p.encuestadoras.map((e) => link(e.url, e.nombre)).join("; ") : esc(p.encuestadoras))}</small>` : ""}
       </div>` : ""}
       ${fuentesHtml(p)}
       ${videosApi ? videosApi.casoHtml(p.id) : ""}

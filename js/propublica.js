@@ -164,7 +164,7 @@ function initPropublica({ data, projection, path, states, gPp, zoomTo, getK, get
         <div class="pp-src">${d.fuentes.map((u) => link(u, host(u))).join(" · ")}</div>
         ${/Barrio|Varios|estado|Condado|Planta/.test(d.precision) ? `<div class="caso-precision">${esc(d.precision)}</div>` : ""}
       </li>`).join("")}</ol>
-      <div class="caso-precision">Punto en el centro de la localidad (Census Gazetteer). Fuente de los datos: ${link(URL_PP, "ProPublica")}.</div>`);
+      <div class="caso-precision">Punto en el centro de la localidad (${link("https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html", "Census Gazetteer")}). Fuente de los datos: ${link(URL_PP, "ProPublica")}.</div>`);
     bindSwitch();
     panel.select(".pp-close").on("click", () => { active = null; renderMarks(); showIndex(); });
   }

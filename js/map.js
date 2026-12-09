@@ -22,6 +22,7 @@ const gIce = root.append("g").attr("class", "ice");
 const gLabels = root.append("g").attr("class", "labels");
 const gPp = root.append("g").attr("class", "pp");
 const gMu = root.append("g").attr("class", "mu"); // capa "Muertes vinculadas a ICE" (js/muertes.js) // capa "Recuento ProPublica" (js/propublica.js), bajo los casos
+const gIo = root.append("g").attr("class", "io"); // sección "Calendario ICE Out" (js/calendario.js)
 const gCasos = root.append("g").attr("class", "casos"); // encima de las etiquetas para que no tapen los números
 const gCd = root.append("g").attr("class", "cd"); // capa "Ciudadanos detenidos" (js/ciudadanos.js), encima de todo
 const tooltip = d3.select("#tooltip");
@@ -38,6 +39,7 @@ let cdLayer = null; // capa "Ciudadanos detenidos" (js/ciudadanos.js)
 let linea = null; // línea del tiempo lineal (js/linea.js)
 let ppLayer = null; // capa "Recuento ProPublica" (js/propublica.js)
 let muLayer = null; // capa "Muertes vinculadas a ICE" (js/muertes.js)
+let ioLayer = null; // sección "Calendario ICE Out" (js/calendario.js)
 let layout = null; // modos y panel único (js/layout.js)
 let k = 1; // zoom actual
 let onZoomEnd = null; // se define en init()
@@ -53,6 +55,7 @@ const zoom = d3.zoom()
     if (cdLayer) cdLayer.onZoom();
     if (ppLayer) ppLayer.onZoom();
     if (muLayer) muLayer.onZoom();
+    if (ioLayer) ioLayer.onZoom();
     styleLabels();
   })
   .on("end", (e) => onZoomEnd && onZoomEnd(e.transform));
@@ -71,8 +74,9 @@ Promise.all([
   d3.json("data/Ciudadanos_ProPublica_519.json"),
   d3.json("data/Muertes_operativos_ICE.geojson"),
   d3.json("data/Muertes_totales_por_fuente.json"),
-]).then(([us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ciudadanos, propublica, muertes, muertesTot]) =>
-  init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ciudadanos, propublica, muertes, muertesTot))
+  d3.json("data/calendario/Calendario_ICE_Out.geojson"),
+]).then(([us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ciudadanos, propublica, muertes, muertesTot, calendario]) =>
+  init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ciudadanos, propublica, muertes, muertesTot, calendario))
   .catch((err) => {
     d3.select("#caso-panel").html(`<p style="color:#b91c1c">Error cargando datos. ¿Abriste el mapa con el servidor local (<code>./servir.sh</code>)?<br>${err}</p>`);
   });
@@ -124,7 +128,7 @@ function renderRelief(relief, projection, x0, y0, x1, y1, scale, strength = 1) {
   return c.toDataURL();
 }
 
-function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ciudadanos, propublica, muertes, muertesTot) {
+function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ciudadanos, propublica, muertes, muertesTot, calendario) {
   const states = topojson.feature(us, us.objects.states).features
     .sort((a, b) => d3.ascending(a.properties.name, b.properties.name));
   const counties = topojson.feature(us, us.objects.counties).features;
@@ -252,6 +256,9 @@ function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ci
     onOpen: () => { if (iceLayer) iceLayer.close(); },
   });
 
+  // ---------- Sección "Calendario ICE Out" (js/calendario.js; capa apagada al inicio) ----------
+  ioLayer = initCalendario({ data: calendario, projection, gIo, zoomTo, getK: () => k });
+
   // ---------- Vista "Infografía" de cada capa y sección (js/infografia.js) ----------
   initInfografias({ ice, casos, ciudadanos, propublica, fuentes, videos, opinion, casosLayer, cdLayer });
 
@@ -265,7 +272,7 @@ function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ci
   initTour({ layout, casosLayer, iceLayer, zoomTo });
 
   // ---------- Menú único (js/menu.js): todas las capas, secciones y controles ----------
-  initMenu({ layout, ice, casos, ciudadanos, propublica, muertes, muertesTot, fuentes, videos, opinion, muLayer });
+  initMenu({ layout, ice, casos, ciudadanos, propublica, muertes, muertesTot, fuentes, videos, opinion, muLayer, ioLayer });
 
   // En "California" avanza de mes en mes; en los otros modos salta a la fecha del caso anterior o siguiente
   function stepTime(dir) {

@@ -245,7 +245,8 @@ function initInfografias({ ice, casos, ciudadanos, propublica, fuentes, videos, 
             <div class="ig-card-h"><span class="ig-num">${p.orden}</span><div><b>${esc(p.titulo)}</b>
               <span class="ig-meta">${esc(p.fecha_texto)} · ${esc(p.lugar)}</span></div></div>
             ${p.impacto ? `<p class="ig-imp">${esc(p.impacto)}</p>` : ""}
-            <p class="ig-enc">${p.encuestadoras ? `Encuestadoras: <b>${esc(p.encuestadoras)}</b>` : "Encuestadora: no consta en el archivo"}</p>
+            <p class="ig-enc">${p.encuestadoras && p.encuestadoras.length ? `Encuestadoras: <b>${Array.isArray(p.encuestadoras)
+              ? p.encuestadoras.map((e) => link(e.url, e.nombre)).join("; ") : esc(p.encuestadoras)}</b>` : "Encuestadora: no consta en el archivo"}</p>
           </article>`).join("")}</div>`, "Texto del campo «impacto» de cada caso, con sus encuestadoras."),
       after: [drawCasosTl],
       verifTitle: "Verificación",

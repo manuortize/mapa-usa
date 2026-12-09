@@ -81,6 +81,8 @@ function initLinea({ getMonth, setMonth, onUserInput = () => {} }) {
     focus.classList.toggle("is-item", !!(hover && hover.nodeType === 1));
     // Eje y cursor
     grid.style.setProperty("--tl-m", m);
+    // Eje estrecho (menú ancho o pantalla pequeña): solo se rotula un mes de cada tres
+    grid.classList.toggle("tl-narrow", axis.clientWidth / TL_MONTHS < 30);
     monthEls.forEach((el, i) => { el.classList.toggle("cur", i === m); el.classList.toggle("future", i > m); });
   }
   function showMonthHover(m) {
@@ -108,6 +110,7 @@ function initLinea({ getMonth, setMonth, onUserInput = () => {} }) {
   document.addEventListener("change", later);
   new MutationObserver(later).observe(document.body, { attributes: true, attributeFilter: ["data-mode"] });
 
+  window.addEventListener("resize", () => setTimeout(render, 0));
   render();
   return { update: render };
 }
