@@ -1,6 +1,6 @@
 {
  "titulo": "Opinión pública: inmigración y Trump",
- "fecha": "2026-12-08",
+ "fecha": "2026-12-09",
  "nota": "Uso interno DAL. Mismos campos que Fuentes_opinion_publica_ICE.json, más tipo_afirmacion. Cada serie usa una sola encuestadora: no unir en una línea datos de encuestadoras distintas. Revisar los enlaces antes de publicar.",
  "categorias": [
   "Percepción de la inmigración",
@@ -43,13 +43,14 @@
   {
    "id": "H-3",
    "titulo": "Aprobación general de Trump",
-   "texto": "Gallup: de 47 % (enero de 2025) a 36 % (diciembre de 2025); Gallup dejó de medir la aprobación presidencial en 2026. Marist: 39 % (enero de 2026) y 36 % (junio de 2026), la más baja de su segundo mandato. Economist/YouGov: 35 % entre votantes registrados (20-23 nov 2026), la más baja de sus dos mandatos.",
+   "texto": "Gallup: de 47 % (enero de 2025) a 36 % (diciembre de 2025); Gallup dejó de medir la aprobación presidencial en 2026. Marist: 39 % (enero de 2026) y 36 % (junio de 2026), la más baja de su segundo mandato. Economist/YouGov: 35 % entre votantes registrados (20-23 nov 2026), la más baja de sus dos mandatos. Reuters/Ipsos: 32 % entre adultos (2-7 dic 2026), sin cambios en cinco encuestas seguidas.",
    "fuentes_ids": [
     "O-04",
     "O-05",
     "O-06",
     "O-07",
-    "O-08"
+    "O-08",
+    "O-12"
    ],
    "tipo_afirmacion": "Evidencia",
    "advertencia": "Las cifras vienen de encuestadoras distintas, con métodos y poblaciones distintas; no son una serie continua."
@@ -57,12 +58,13 @@
   {
    "id": "H-4",
    "titulo": "Aprobación de Trump en inmigración",
-   "texto": "Gallup (jun 2025): 35 % aprueba y 62 % desaprueba. Reuters/Ipsos: 50 % aprobaba en febrero de 2025 y 39 % en enero de 2026. NBC News/SurveyMonkey: la desaprobación fuerte pasó de 34 % (abril) y 38 % (verano de 2025) a 49 % (27 ene-6 feb 2026).",
+   "texto": "Gallup (jun 2025): 35 % aprueba y 62 % desaprueba. Reuters/Ipsos: 50 % aprobaba en febrero de 2025, 39 % en enero de 2026 y 37 % en diciembre de 2026 (55 % desaprueba); sigue siendo su tema mejor valorado. NBC News/SurveyMonkey: la desaprobación fuerte pasó de 34 % (abril) y 38 % (verano de 2025) a 49 % (27 ene-6 feb 2026).",
    "fuentes_ids": [
     "O-02",
     "O-09",
     "O-10",
-    "O-11"
+    "O-11",
+    "O-12"
    ],
    "tipo_afirmacion": "Evidencia",
    "advertencia": null
@@ -215,6 +217,14 @@
      "aprueba": 35,
      "desaprueba": 63,
      "fuente_id": "O-08"
+    },
+    {
+     "encuestadora": "Reuters/Ipsos",
+     "campo": "2-7 dic 2026",
+     "poblacion": "Adultos",
+     "aprueba": 32,
+     "desaprueba": 66,
+     "fuente_id": "O-12"
     }
    ]
   },
@@ -241,6 +251,13 @@
      "aprueba": 39,
      "desaprueba": 53,
      "fuente_id": "O-10"
+    },
+    {
+     "encuestadora": "Reuters/Ipsos",
+     "campo": "2-7 dic 2026",
+     "aprueba": 37,
+     "desaprueba": 55,
+     "fuente_id": "O-12"
     }
    ]
   },
@@ -450,6 +467,23 @@
    "url": "https://www.ipsos.com/en-us/where-americans-stand-immigration",
    "verificado": true,
    "nota_verificacion": "Página leída; las cifras exactas están en gráficos no legibles como texto.",
+   "casos_relacionados": [],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "O-12",
+   "categoria": "Aprobación de Trump en inmigración",
+   "tipo": "Encuesta",
+   "tipo_afirmacion": "Evidencia",
+   "titulo": "Trump approval holds steady, rating on economy edges higher, Reuters/Ipsos poll finds",
+   "medio": "Reuters",
+   "autor": null,
+   "fecha": "2026-12-07",
+   "resumen": "Encuesta del 2 al 7 dic 2026, 4.136 adultos (margen ±2 puntos). Aprobación general: 32 % aprueba y 66 % desaprueba, igual en cinco encuestas seguidas desde el 22-26 oct. Inmigración, su mejor tema: 37 % aprueba y 55 % desaprueba (50 % aprobaba tras la toma de posesión de 2025).",
+   "url": "https://www.usnews.com/news/politics/articles/2026-12-07/trump-approval-holds-steady-rating-on-economy-edges-higher-reuters-ipsos-poll-finds",
+   "verificado": true,
+   "nota_verificacion": "Añadido el 9 dic 2026. Cifras coincidentes en las reproducciones de Reuters en U.S. News, The Korea Times y Express Tribune; no se localizó la URL original de Reuters.",
    "casos_relacionados": [],
    "muro_de_pago": false,
    "url_alternativa": null

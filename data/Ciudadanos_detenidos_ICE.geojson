@@ -2,7 +2,7 @@
  "type": "FeatureCollection",
  "name": "Ciudadanos_detenidos_ICE",
  "metadata": {
-  "titulo": "Ciudadanos estadounidenses detenidos por ICE y otras agencias del DHS (enero 2025 – 8 diciembre 2026)",
+  "titulo": "Ciudadanos estadounidenses detenidos por ICE y otras agencias del DHS (enero 2025 – 9 diciembre 2026)",
   "fecha": "2026-12-09",
   "nota": "Casos con nombre verificados en prensa, ProPublica, ACLU o el informe del Senado. No es un conteo completo: ProPublica documenta 519 casos hasta el 21 oct 2026. Coordenadas aproximadas. Uso interno DAL.",
   "valores_verificacion": [
@@ -1953,6 +1953,52 @@
      {
       "nombre": "FOX 13 Seattle (primer reporte)",
       "url": "https://www.fox13seattle.com/news/ice-arrest-delta-flight-seattle"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.0447,
+     39.7608
+    ]
+   },
+   "properties": {
+    "id": "CD-47",
+    "titulo": "José Gutiérrez",
+    "edad": "31",
+    "fecha_inicio": "2026-12-03",
+    "fecha_fin": "2026-12-03",
+    "fecha_texto": "3 de diciembre de 2026",
+    "lugar": "Calle residencial de West Highland, Denver",
+    "estado": "CO",
+    "agencia": "ICE",
+    "precision_geo": "Barrio (aproximada)",
+    "resumen": "Trabajador de calle de la Colorado Coalition for the Homeless. Mientras buscaba a una persona sin hogar, agentes chocaron su auto con sus vehículos, lo sacaron y lo esposaron. ICE dice que buscaba a un hombre ya deportado con el mismo nombre y fecha de nacimiento.",
+    "duracion": "5-10 minutos (según él)",
+    "resultado": "Liberado en el lugar.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Nacido en Denver; ICE reconoce que no era la persona buscada",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Añadido el 9 dic 2026. Algunos agregadores dan el 6 dic; The Colorado Sun dice jueves 3 dic. Él dice que seis de los ocho agentes llevaban máscara.",
+    "orden": 47,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "The Colorado Sun, 7 dic 2026",
+      "url": "https://coloradosun.com/2026/12/07/ice-detained-us-citizen-denver/"
+     },
+     {
+      "nombre": "The Colorado Sun, 8 dic 2026 (respuesta de ICE)",
+      "url": "https://coloradosun.com/2026/12/08/ice-denver-detention-us-citizen-mistaken-identity/"
+     },
+     {
+      "nombre": "Axios Denver, 7 dic 2026",
+      "url": "https://www.axios.com/2026/12/07/denver-ice-detains-homeless-outreach-worker-us-citizen"
      }
     ]
    }

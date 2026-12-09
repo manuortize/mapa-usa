@@ -2,9 +2,9 @@
  "type": "FeatureCollection",
  "name": "Muertes_operativos_ICE",
  "metadata": {
-  "titulo": "Muertes vinculadas a operativos de ICE y de agentes de inmigración (20 ene 2025 – 8 dic 2026)",
+  "titulo": "Muertes vinculadas a operativos de ICE y de agentes de inmigración (20 ene 2025 – 9 dic 2026)",
   "fecha": "2026-12-09",
-  "nota": "No hay un total oficial único. Tres categorías que no deben sumarse sin revisar: algunas fuentes cuentan un mismo caso en dos categorías (The Guardian cuenta a Josué Castro Rivera como muerte bajo custodia; aquí aparece solo en 'Otras muertes'). Los puntos de custodia de 2026 llegan hasta el 24 oct; la carta del Congreso del 2 dic habla de 31 muertes en 2026 y aquí hay 29 con nombre. Coordenadas aproximadas. Uso interno DAL.",
+  "nota": "No hay un total oficial único. Tres categorías que no deben sumarse sin revisar: algunas fuentes cuentan un mismo caso en dos categorías (The Guardian cuenta a Josué Castro Rivera como muerte bajo custodia; aquí aparece solo en 'Otras muertes'). Los puntos de custodia de 2026 llegan hasta el 24 oct; la carta del Congreso del 2 dic habla de 31 muertes en 2026 y aquí hay 30 con nombre. Coordenadas aproximadas. Uso interno DAL.",
   "valores_verificacion": [
    "Verificado (2 o más fuentes)",
    "Verificado (1 fuente oficial o de investigación)",
@@ -2875,13 +2875,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -82.009,
+     30.8308
+    ]
+   },
+   "properties": {
+    "id": "CU-61",
+    "orden": 73,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Luis Sandoval",
+    "edad": "48",
+    "nacionalidad": "Salvadoreña",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-10-23",
+    "fecha_texto": "2026-10-23",
+    "lugar": "Folkston D. Ray James ICE Processing Center, Folkston",
+    "estado": "GA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Arrestado por ICE Newark el 2 oct y trasladado a Folkston el 8 oct, a la espera de su primera audiencia. El personal lo encontró con una ligadura en el cuello hacia las 2 a. m.; murió a las 2:28. Causa oficial pendiente de autopsia. Segunda muerte reconocida en ese centro, en plena huelga de hambre.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Añadido el 9 dic 2026. No consta si participaba en la huelga de hambre.",
+    "fuentes": [
+     {
+      "nombre": "ICE, comunicado, 24 oct 2026",
+      "url": "https://www.ice.gov/news/releases/criminal-alien-el-salvador-dies-ice-custody-georgia"
+     },
+     {
+      "nombre": "WABE, oct 2026",
+      "url": "https://www.wabe.org/immigrant-dies-at-georgias-largest-ice-detention-center-after-louisiana-transfer/"
+     },
+     {
+      "nombre": "Straight Arrow News, oct 2026",
+      "url": "https://san.com/cc/salvadoran-man-dies-at-a-georgia-ice-facility-amid-hunger-strike/"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -116.9708,
      32.5733
     ]
    },
    "properties": {
     "id": "CU-60",
-    "orden": 73,
+    "orden": 74,
     "categoria": "Muertes bajo custodia de ICE",
     "titulo": "Guillermo Pascual Verganza",
     "edad": "43",
@@ -2924,7 +2967,7 @@
    },
    "properties": {
     "id": "OM-05",
-    "orden": 74,
+    "orden": 75,
     "categoria": "Otras muertes durante operativos",
     "titulo": "Conductor sin identificar (ajeno al operativo)",
     "edad": "",
