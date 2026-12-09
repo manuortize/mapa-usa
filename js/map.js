@@ -263,6 +263,9 @@ function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ci
   });
   initTour({ layout, casosLayer, iceLayer, zoomTo });
 
+  // ---------- Menú único (js/menu.js): todas las capas, secciones y controles ----------
+  initMenu({ layout, ice, casos, ciudadanos, propublica, muertes, muertesTot, fuentes, videos, opinion, muLayer });
+
   // En "California" avanza de mes en mes; en los otros modos salta a la fecha del caso anterior o siguiente
   function stepTime(dir) {
     const m = iceLayer.getMonth();
