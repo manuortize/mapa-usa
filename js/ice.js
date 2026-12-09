@@ -35,6 +35,11 @@ const isCoarse = (p) => /centroide/i.test(p.precision_geo || "");
 const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const link = (url, text) => /^https?:\/\//i.test(url || "")
   ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(text || url)}</a>` : esc(text);
+// Texto escapado con enlaces dentro de la frase: enlaces = [{texto, url}]; enlaza la primera aparición de cada texto
+const linkify = (text, enlaces = []) => (enlaces || []).reduce((h, e) => {
+  const t = esc(e.texto || ""), i = t ? h.indexOf(t) : -1;
+  return i < 0 ? h : h.slice(0, i) + link(e.url, e.texto) + h.slice(i + t.length);
+}, esc(text));
 const row = (label, v, cls = "") => v ? `<div class="pp-row ${cls}"><span>${label}</span>${esc(v)}</div>` : "";
 
 // onMonth(m): avisa al mover la línea del tiempo; label(m, nEv, total): texto del contador (por modo)

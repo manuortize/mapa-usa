@@ -244,8 +244,8 @@ function initInfografias({ ice, casos, ciudadanos, propublica, fuentes, videos, 
         + sec("Impacto en la opinión pública", `<div class="ig-cards">${cs.map((p) => `<article class="ig-card">
             <div class="ig-card-h"><span class="ig-num">${p.orden}</span><div><b>${esc(p.titulo)}</b>
               <span class="ig-meta">${esc(p.fecha_texto)} · ${esc(p.lugar)}</span></div></div>
-            ${p.que_paso ? `<p class="ig-que"><b>Qué pasó:</b> ${esc(p.que_paso)}</p>` : ""}
-            ${p.impacto ? `<p class="ig-imp"><b>Impacto en la opinión pública:</b> ${esc(p.impacto)}</p>` : ""}
+            ${p.que_paso ? `<p class="ig-que"><b>Qué pasó:</b> ${linkify(p.que_paso, p.enlaces_texto)}</p>` : ""}
+            ${p.impacto ? `<p class="ig-imp"><b>Impacto en la opinión pública:</b> ${linkify(p.impacto, p.enlaces_texto)}</p>` : ""}
             <p class="ig-enc">${p.encuestadoras && p.encuestadoras.length ? `Encuestadoras: <b>${Array.isArray(p.encuestadoras)
               ? p.encuestadoras.map((e) => link(e.url, e.nombre)).join("; ") : esc(p.encuestadoras)}</b>` : "Encuestadora: no consta en el archivo"}</p>
           </article>`).join("")}</div>`, "Qué pasó, cuándo y dónde; después, el impacto en la opinión pública de cada caso, con sus encuestadoras."),
