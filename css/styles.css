@@ -487,6 +487,9 @@ body.touring #btn-tour { box-shadow: 0 0 0 3px rgba(180, 83, 9, 0.25); }
 .cd-filters input { margin: 0; accent-color: var(--c-cd); }
 .cd-counter { margin: 6px 0 2px; font-size: 11.5px; line-height: 1.4; color: var(--ink); }
 .cd-counter a { color: var(--c-cd-dark); }
+.cd-open-list { width: 100%; margin-top: 4px; padding: 5px 8px; font: inherit; font-size: 12px; font-weight: 600; color: #fff;
+  background: var(--c-cd); border: none; border-radius: 5px; cursor: pointer; }
+.cd-open-list:hover { background: var(--c-cd-dark); }
 
 /* Puntos en la línea del tiempo (debajo del control deslizante) */
 #tl-cd { position: relative; height: 12px; margin-top: 2px; }

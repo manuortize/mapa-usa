@@ -64,7 +64,9 @@ function initCiudadanos({ data, projection, gCd, zoomTo, getK, getMonth, setMont
         </div>
       </details>
       <p class="cd-counter" id="cd-counter"></p>
+      <button type="button" class="cd-open-list" id="cd-open-list">Ver lista de casos →</button>
     </div>`);
+  legend.select("#cd-open-list").on("click", () => { if (active) close(); Side.show("ciudadanos"); });
   legend.select("#cd-on").on("change", function () { F.on = this.checked; render(); });
   legend.select("#cd-solo-dep").on("change", function () { F.soloDeportados = this.checked; render(); });
   legend.selectAll(".cd-verif").on("change", function () {
@@ -108,6 +110,7 @@ function initCiudadanos({ data, projection, gCd, zoomTo, getK, getMonth, setMont
     legend.select(".cd-legend-body").style("display", F.on ? null : "none");
     const vis = renderMarks();
     // Contador de la leyenda: casos visibles cuya verificación no es "No verificado"
+    legend.select("#cd-open-list").text(`Ver lista de casos (${vis.length}) →`);
     legend.select("#cd-counter").html(`Ciudadanos detenidos con nombre: <b>${countVerified(vis)} verificados</b>
       (de 519 documentados por ${link(CD_PROPUBLICA, "ProPublica")} hasta el 21 oct 2026)`);
     renderTimeline();
