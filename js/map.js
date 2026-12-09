@@ -251,6 +251,9 @@ function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ci
     onOpen: () => { if (iceLayer) iceLayer.close(); },
   });
 
+  // ---------- Vista "Infografía" de cada capa y sección (js/infografia.js) ----------
+  initInfografias({ ice, casos, ciudadanos, propublica, fuentes, videos, opinion, casosLayer, cdLayer });
+
   // ---------- Modos, recorrido y botones ‹ › de la línea del tiempo ----------
   layout = initLayout({
     zoomTo,

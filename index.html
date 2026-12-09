@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ICE, 2025–2026: lo que pasó y cómo cambió la opinión pública</title>
-  <link rel="stylesheet" href="css/styles.css?v=5">
+  <link rel="stylesheet" href="css/styles.css?v=6">
 </head>
 <body data-mode="casos">
   <!-- Barra superior oscura: marca, secciones, buscador, historia y ayuda -->
@@ -133,6 +133,8 @@
         <button type="button" data-pane="fuentes" id="tab-fuentes">Fuentes</button>
         <button type="button" data-pane="videos" id="tab-videos">Videos</button>
       </div>
+      <!-- Selector "Mapa | Infografía" o "Lista | Infografía" del pane abierto (js/infografia.js) -->
+      <div id="side-view" class="cd-switch side-view" role="group" aria-label="Vista" hidden></div>
       <div id="side-body">
         <div id="caso-panel" class="pane" data-pane="caso" role="tabpanel" aria-labelledby="tab-caso"></div>
         <div id="crono-panel" class="pane" data-pane="crono" role="tabpanel" aria-labelledby="tab-crono" hidden>
@@ -176,6 +178,18 @@
     </div>
   </div>
 
+  <!-- Infografía de cada capa y sección (js/infografia.js); mismo diseño que la de Muertes -->
+  <div id="ig-info" class="mu-info" role="dialog" aria-modal="true" aria-label="Infografía" hidden>
+    <div class="mu-info-win">
+      <div class="mu-info-bar">
+        <span>Infografía</span>
+        <button type="button" class="mu-info-png">Descargar PNG</button>
+        <button type="button" class="mu-info-close">Volver al mapa ✕</button>
+      </div>
+      <article id="ig-info-sheet" class="mu-sheet ig-sheet"></article>
+    </div>
+  </div>
+
   <!-- Guía "Cómo leer" -->
   <div id="help" class="dialog" role="dialog" aria-modal="false" aria-labelledby="help-title" hidden>
     <button type="button" class="pp-close" aria-label="Cerrar">×</button>
@@ -197,18 +211,19 @@
 
   <script src="lib/d3.min.js"></script>
   <script src="lib/topojson-client.min.js"></script>
-  <script src="js/ice.js?v=5"></script>
-  <script src="js/layout.js?v=5"></script>
-  <script src="js/fuentes-comun.js?v=5"></script>
-  <script src="js/fuentes.js?v=5"></script>
-  <script src="js/videos.js?v=5"></script>
-  <script src="js/opinion.js?v=5"></script>
-  <script src="js/casos.js?v=5"></script>
-  <script src="js/ciudadanos.js?v=5"></script>
-  <script src="js/propublica.js?v=5"></script>
+  <script src="js/ice.js?v=6"></script>
+  <script src="js/layout.js?v=6"></script>
+  <script src="js/fuentes-comun.js?v=6"></script>
+  <script src="js/fuentes.js?v=6"></script>
+  <script src="js/videos.js?v=6"></script>
+  <script src="js/opinion.js?v=6"></script>
+  <script src="js/casos.js?v=6"></script>
+  <script src="js/ciudadanos.js?v=6"></script>
+  <script src="js/propublica.js?v=6"></script>
   <script src="lib/html2canvas.min.js"></script>
-  <script src="js/muertes.js?v=5"></script>
-  <script src="js/tour.js?v=5"></script>
-  <script src="js/map.js?v=5"></script>
+  <script src="js/muertes.js?v=6"></script>
+  <script src="js/infografia.js?v=6"></script>
+  <script src="js/tour.js?v=6"></script>
+  <script src="js/map.js?v=6"></script>
 </body>
 </html>
