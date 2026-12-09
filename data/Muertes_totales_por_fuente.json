@@ -1,0 +1,131 @@
+{
+ "titulo": "Muertes vinculadas a operativos de ICE: cifras por fuente",
+ "fecha": "2026-12-09",
+ "nota": "No hay un total oficial único. Cada cifra se presenta tal como la da su fuente; no se suman categorías.",
+ "categorias": [
+  {
+   "categoria": "Muertes bajo custodia de ICE",
+   "cifras": [
+    {
+     "periodo": "Año calendario 2025",
+     "valor": 31,
+     "fuente": "CBS News (act. 1 may 2026)",
+     "url": "https://www.cbsnews.com/news/ice-detainee-deaths-2026/"
+    },
+    {
+     "periodo": "Año calendario 2025",
+     "valor": 31,
+     "fuente": "UCLA Law Behind Bars Data Project (act. nov 2026)",
+     "url": "https://uclaprisondata.org/ice-deaths-in-custody"
+    },
+    {
+     "periodo": "Año calendario 2025",
+     "valor": 31,
+     "fuente": "Carta de Raskin y Jayapal (demócratas, Comité Judicial de la Cámara), 2 dic 2026",
+     "url": "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-02-raskin-jayapal-to-mullin-dhs-venturella-ice-re-deaths-in-detention.pdf"
+    },
+    {
+     "periodo": "Año calendario 2025",
+     "valor": 32,
+     "fuente": "The Guardian (lista actualizada; incluye a Josué Castro Rivera, muerto al huir, y a dos víctimas del ataque a la oficina de ICE en Dallas)",
+     "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+    },
+    {
+     "periodo": "2025",
+     "valor": 33,
+     "fuente": "TIME, 19 nov 2026, citando registros de ICE (no aclara si es año calendario o fiscal)",
+     "url": "https://time.com/article/2026/11/19/democratic-senator-ICE-deaths-bill/"
+    },
+    {
+     "periodo": "Año fiscal 2026 (1 oct 2025 – 30 sep 2026)",
+     "valor": 37,
+     "fuente": "Detention Watch Network, 2 nov 2026 (cita a Bloomberg Law)",
+     "url": "https://www.detentionwatchnetwork.org/resources/analysis/2026/lives-lost-ice-custody-reach-record-high-under-trump"
+    },
+    {
+     "periodo": "Año fiscal 2026",
+     "valor": 36,
+     "fuente": "NationofChange, 30 oct 2026 (recuento de la página de ICE)",
+     "url": "https://www.nationofchange.org/2026/10/30/ice-lists-36-detainee-deaths-in-fiscal-2026-most-since-2018/"
+    },
+    {
+     "periodo": "2026 hasta el 19 nov",
+     "valor": 29,
+     "fuente": "TIME, citando registros de ICE",
+     "url": "https://time.com/article/2026/11/19/democratic-senator-ICE-deaths-bill/"
+    },
+    {
+     "periodo": "2026 hasta el 2 dic",
+     "valor": 31,
+     "fuente": "Carta de Raskin y Jayapal, 2 dic 2026",
+     "url": "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-02-raskin-jayapal-to-mullin-dhs-venturella-ice-re-deaths-in-detention.pdf"
+    },
+    {
+     "periodo": "Segundo mandato de Trump",
+     "valor": 60,
+     "fuente": "Detention Watch Network, 2 nov 2026",
+     "url": "https://www.detentionwatchnetwork.org/resources/analysis/2026/lives-lost-ice-custody-reach-record-high-under-trump"
+    },
+    {
+     "periodo": "Segundo mandato de Trump, hasta el 2 dic 2026",
+     "valor_texto": "más de 60",
+     "fuente": "Carta de Raskin y Jayapal",
+     "url": "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-12-02-raskin-jayapal-to-mullin-dhs-venturella-ice-re-deaths-in-detention.pdf"
+    }
+   ],
+   "discrepancias": "2025: 31 (CBS, UCLA, Congreso) frente a 32 (The Guardian) y 33 (TIME). Año fiscal 2026: 37 frente a 36. 2026: 29 al 19 nov (TIME) y 31 al 2 dic (Congreso). En el mapa hay 60 casos con nombre: 31 de 2025 y 29 de 2026 hasta el 24 oct."
+  },
+  {
+   "categoria": "Disparos de agentes de inmigración (ICE y CBP)",
+   "cifras": [
+    {
+     "periodo": "20 ene 2025 – 7 dic 2026",
+     "valor": 9,
+     "detalle": "muertos; 14 heridos; al menos 31 tiroteos",
+     "fuente": "CBS News, ICE shooting tracker (act. 7 dic 2026)",
+     "url": "https://www.cbsnews.com/projects/2026/ice-shooting-tracker/"
+    },
+    {
+     "periodo": "Hasta el 24 sep 2026",
+     "valor": 8,
+     "detalle": "muertos de 21 personas baleadas",
+     "fuente": "ABC News",
+     "url": "https://abcnews.com/Politics/federal-immigration-agents-shot-21-people-trumps-2nd/story?id=136692795"
+    },
+    {
+     "periodo": "Hasta el 17 jul 2026",
+     "valor": 7,
+     "detalle": "\"al menos siete\"",
+     "fuente": "Reuters factbox",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/07/17/factbox-the-people-killed-by-u-s-immigration-agents-during-trump-s-second-term"
+    },
+    {
+     "periodo": "Desde mar 2025 hasta el 3 dic 2026, solo agentes de ICE",
+     "valor": 7,
+     "detalle": "\"al menos siete\", tres de ellos ciudadanos",
+     "fuente": "Texas Tribune",
+     "url": "https://www.texastribune.org/2026/12/03/texas-ice-shooting-vehicle-deaths-south-padre/"
+    }
+   ],
+   "discrepancias": "CBS dice 9, pero en su texto solo identifica a 8 (4 ciudadanos y \"al menos 4\" no ciudadanos). Keith Porter, muerto por un agente de ICE fuera de servicio, no está en el conteo de Reuters; no consta si CBS lo incluye. El mapa tiene 9 puntos: los 8 casos de Reuters, CBS y HRW, más Porter (marcado)."
+  },
+  {
+   "categoria": "Otras muertes durante operativos (caídas, atropellos)",
+   "cifras": [
+    {
+     "periodo": "Hasta el 14 jul 2026",
+     "valor_texto": "al menos 10, incluidos los tiroteos",
+     "fuente": "AP vía WLRN",
+     "url": "https://www.wlrn.org/immigration/2026-07-14/man-fleeing-immigration-officers-in-florida-is-struck-and-killed-by-tractor-trailer-police-say"
+    },
+    {
+     "periodo": "Hasta el 13 jul 2026",
+     "valor_texto": "al menos 9, incluidos los tiroteos",
+     "fuente": "Al Jazeera/AP",
+     "url": "https://www.aljazeera.com/news/2026/7/13/nine-deaths-tied-to-trumps-immigration-enforcement-operations-in-us"
+    }
+   ],
+   "discrepancias": "No hay un recuento propio de esta categoría en medios de primer nivel. El mapa tiene 5 casos con nombre o descripción, incluido un conductor ajeno al operativo muerto en Jacksonville el 8 dic 2026."
+  }
+ ]
+}

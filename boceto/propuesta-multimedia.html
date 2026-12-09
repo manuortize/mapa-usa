@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Propuesta · interfaz multimedia del mapa</title>
+<style>
+  :root {
+    --ink: #1f2328; --muted: #6b6b66; --line: #e3e3df; --bg: #f3f3f1;
+    --chrome: #15171c; --chrome-2: #22252c; --chrome-line: #33363e; --chrome-ink: #f2f2f0; --chrome-muted: #9a9ca3;
+    --caso: #b45309; --cd: #6d3fc9; --cal: #c8102e; --op: #2b6a99; --note: #e85d75;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.5 "Helvetica Neue", Helvetica, system-ui, sans-serif; }
+  .page { max-width: 1320px; margin: 0 auto; padding: 36px 24px 90px; }
+  .page > h1 { font-size: 28px; font-weight: 600; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .lead { color: var(--muted); margin: 0 0 18px; max-width: 860px; font-size: 15px; }
+  .summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 0 0 44px; }
+  .summary div { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  .summary b { display: block; font-size: 14.5px; margin-bottom: 3px; }
+  .summary span { color: var(--muted); font-size: 13px; }
+  section { margin-bottom: 64px; }
+  section > h2 { font-size: 20px; font-weight: 600; margin: 0 0 4px; }
+  section > p.sub { color: var(--muted); margin: 0 0 16px; max-width: 900px; }
+  .row { display: flex; gap: 26px; align-items: flex-start; }
+  .notes { flex: 1; min-width: 230px; }
+  .notes ol { margin: 0; padding: 0; list-style: none; counter-reset: n; }
+  .notes li { counter-increment: n; position: relative; padding: 0 0 13px 34px; font-size: 13.5px; }
+  .notes li::before { content: counter(n); position: absolute; left: 0; top: -1px; width: 22px; height: 22px; border-radius: 50%; background: var(--note); color: #fff; font-weight: 700; font-size: 12px; display: grid; place-items: center; }
+  .notes li b { display: block; }
+  .pin { position: absolute; z-index: 30; width: 22px; height: 22px; border-radius: 50%; background: var(--note); color: #fff; font: 700 12px/22px "Helvetica Neue", sans-serif; text-align: center; box-shadow: 0 0 0 3px rgba(232, 93, 117, 0.3); }
+
+  /* ---------- Marco de navegador ---------- */
+  .browser { flex-shrink: 0; width: 960px; background: #fff; border-radius: 10px; box-shadow: 0 12px 44px rgba(0,0,0,.16); overflow: hidden; border: 1px solid #cfcfca; }
+  .bar { height: 26px; background: #e6e6e3; display: flex; align-items: center; gap: 6px; padding: 0 10px; }
+  .bar i { width: 10px; height: 10px; border-radius: 50%; background: #c9c9c5; }
+  .bar span { margin-left: 14px; font-size: 11px; color: #8a8a85; background: #fff; padding: 1px 10px; border-radius: 4px; }
+  .app { position: relative; height: 600px; display: grid; grid-template-rows: 50px 1fr 112px; grid-template-columns: minmax(0, 1fr); background: var(--chrome); }
+
+  /* Barra superior oscura */
+  .top { display: flex; align-items: center; gap: 10px; min-width: 0; padding: 0 14px; background: var(--chrome); color: var(--chrome-ink); border-bottom: 1px solid var(--chrome-line); }
+  .logo { display: flex; align-items: center; gap: 8px; line-height: 1.15; white-space: nowrap; }
+  .logo .mark { width: 26px; height: 26px; border-radius: 6px; background: linear-gradient(135deg, var(--cal), var(--caso) 55%, var(--cd)); }
+  .logo b { display: block; font-size: 13.5px; }
+  .logo small { color: var(--chrome-muted); font-size: 10.5px; }
+  .nav { display: flex; gap: 2px; margin-left: 4px; }
+  .nav span { font-size: 12.5px; padding: 6px 11px; border-radius: 7px; color: var(--chrome-muted); white-space: nowrap; }
+  .nav span.on { background: var(--chrome-2); color: #fff; font-weight: 600; box-shadow: inset 0 -2px 0 var(--caso); }
+  .search { margin-left: auto; width: 150px; white-space: nowrap; overflow: hidden; height: 30px; border-radius: 8px; background: var(--chrome-2); border: 1px solid var(--chrome-line); color: var(--chrome-muted); font-size: 12px; display: flex; align-items: center; padding: 0 10px; gap: 6px; }
+  .cta { height: 30px; border-radius: 8px; background: var(--caso); color: #fff; font-size: 12.5px; font-weight: 600; display: flex; align-items: center; padding: 0 12px; gap: 6px; white-space: nowrap; }
+  .icon-btn { width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--chrome-line); color: var(--chrome-ink); display: grid; place-items: center; font-size: 13px; }
+
+  /* Escenario: mapa + paneles */
+  .stage { position: relative; display: flex; min-height: 0; background: #dfe3e8; }
+  .map { position: relative; flex: 1; background: url(mapa-base-v2.png) center / cover no-repeat; overflow: hidden; }
+  .map.zoom-mw { background-size: 260%; background-position: 61% 30%; }
+  .map.dim::after { content: ""; position: absolute; inset: 0; background: rgba(21, 23, 28, 0.35); }
+  .card { position: absolute; background: rgba(255,255,255,.97); border-radius: 10px; box-shadow: 0 4px 18px rgba(0,0,0,.16); }
+
+  /* Panel de capas */
+  .layers { left: 12px; top: 12px; width: 236px; padding: 10px 12px 12px; font-size: 12px; }
+  .layers h4 { margin: 0 0 6px; font-size: 10.5px; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); display: flex; justify-content: space-between; }
+  .layer { display: flex; align-items: center; gap: 8px; padding: 7px 0; border-top: 1px solid #efefec; }
+  .layer:first-of-type { border-top: none; }
+  .layer .ic { width: 22px; height: 22px; border-radius: 6px; display: grid; place-items: center; color: #fff; font-size: 11px; font-weight: 700; flex-shrink: 0; }
+  .layer .t { flex: 1; line-height: 1.25; }
+  .layer .t b { display: block; font-size: 12.5px; }
+  .layer .t small { color: var(--muted); font-size: 10.5px; }
+  .sw-toggle { width: 30px; height: 17px; border-radius: 9px; background: #cfcfca; position: relative; flex-shrink: 0; }
+  .sw-toggle::after { content: ""; position: absolute; top: 2px; left: 2px; width: 13px; height: 13px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,.3); }
+  .sw-toggle.on { background: var(--c, #222); }
+  .sw-toggle.on::after { left: 15px; }
+  .sub-legend { margin: 2px 0 4px 30px; padding: 6px 8px; background: #f6f3fd; border-radius: 6px; font-size: 10.5px; line-height: 1.6; color: #3f2a6b; }
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+  .chip { font-size: 10px; padding: 1px 7px; border-radius: 10px; border: 1px solid #d9cdf3; background: #fff; color: #3f1f86; }
+  .chip.on { background: var(--cd); border-color: var(--cd); color: #fff; }
+
+  /* Controles del mapa */
+  .mapctl { right: 12px; bottom: 12px; display: flex; flex-direction: column; overflow: hidden; }
+  .mapctl span { width: 34px; height: 32px; display: grid; place-items: center; font-size: 15px; border-top: 1px solid #ececea; }
+  .mapctl span:first-child { border-top: none; }
+  .natl { right: 56px; bottom: 12px; font-size: 12px; padding: 7px 11px; font-weight: 600; }
+
+  /* Marcadores de ejemplo y tarjeta flotante */
+  .hover-card { padding: 8px 10px; font-size: 11.5px; width: 190px; line-height: 1.4; }
+  .hover-card b { font-size: 12.5px; }
+  .hover-card .mini { display: flex; gap: 6px; margin-top: 4px; color: var(--muted); font-size: 10.5px; }
+  .ping { position: absolute; width: 38px; height: 38px; margin: -19px 0 0 -19px; border-radius: 50%; border: 2px solid var(--cd); box-shadow: 0 0 0 7px rgba(109,63,201,.2); }
+
+  /* Panel derecho: lista o ficha */
+  .drawer { width: 300px; flex-shrink: 0; background: #fff; border-left: 1px solid var(--line); display: flex; flex-direction: column; min-height: 0; }
+  .seg { display: flex; margin: 10px 12px 6px; background: #f1f1ef; border-radius: 8px; padding: 3px; }
+  .seg span { flex: 1; text-align: center; font-size: 11.5px; padding: 5px 0; border-radius: 6px; color: #55554f; }
+  .seg span.on { background: #fff; color: var(--ink); font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+  .filterbar { display: flex; gap: 5px; padding: 0 12px 8px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+  .list { overflow: hidden; flex: 1; }
+  .item { display: flex; gap: 9px; padding: 9px 12px; border-bottom: 1px solid #f1f1ef; align-items: flex-start; }
+  .item.on { background: #f6f3fd; box-shadow: inset 3px 0 0 var(--cd); }
+  .thumb { width: 44px; height: 44px; border-radius: 7px; flex-shrink: 0; background: linear-gradient(135deg, #e9e3f8, #cbbbef); display: grid; place-items: center; color: #6d3fc9; font-size: 15px; }
+  .item b { display: block; font-size: 12.5px; line-height: 1.3; }
+  .item small { color: var(--muted); font-size: 10.5px; }
+  .badge { display: inline-block; font-size: 9.5px; padding: 0 6px; border-radius: 8px; margin-top: 2px; }
+  .b-v2 { background: #e6f4ea; color: #1e6b34; } .b-v1 { background: #fff8db; color: #6b5200; } .b-nv { background: #eeeeec; color: #55554f; }
+
+  /* Ficha multimedia */
+  .detail { overflow: hidden; flex: 1; }
+  .hero { height: 150px; position: relative; background: linear-gradient(160deg, #2b2050, #6d3fc9); color: #fff; padding: 12px 14px; display: flex; flex-direction: column; justify-content: flex-end; }
+  .hero .play { position: absolute; right: 14px; top: 14px; width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,.18); display: grid; place-items: center; font-size: 15px; border: 1px solid rgba(255,255,255,.4); }
+  .hero small { opacity: .8; font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; }
+  .hero b { font-size: 17px; line-height: 1.2; }
+  .hero .media-note { position: absolute; left: 14px; top: 12px; font-size: 10px; opacity: .75; }
+  .alert { margin: 10px 12px 0; padding: 7px 9px; border-radius: 6px; background: #fff1e6; border-left: 3px solid #d9480f; font-size: 11px; color: #5c2a00; }
+  .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 10px 12px 0; }
+  .facts div { background: #f6f6f4; border-radius: 7px; padding: 6px 7px; font-size: 11px; line-height: 1.3; }
+  .facts span { display: block; font-size: 9px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: #8a8a85; }
+  .detail p { margin: 9px 12px 0; font-size: 11.5px; line-height: 1.5; color: #333; }
+  .srcs { padding: 8px 12px 0; display: flex; flex-direction: column; gap: 5px; }
+  .src { display: flex; gap: 8px; align-items: center; border: 1px solid var(--line); border-radius: 7px; padding: 5px 7px; font-size: 11px; }
+  .src i { width: 22px; height: 22px; border-radius: 5px; background: #eee; display: grid; place-items: center; font-style: normal; font-size: 9px; font-weight: 700; color: #555; }
+  .pager { margin-top: auto; display: flex; justify-content: space-between; padding: 9px 12px; border-top: 1px solid var(--line); font-size: 11.5px; font-weight: 600; color: #3f1f86; }
+
+  /* Línea del tiempo tipo reproductor */
+  .dock { background: var(--chrome); color: var(--chrome-ink); display: grid; grid-template-columns: 150px 1fr; gap: 0; border-top: 1px solid var(--chrome-line); }
+  .player { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 6px; padding: 0 14px; border-right: 1px solid var(--chrome-line); }
+  .player .now { font-size: 20px; font-weight: 700; letter-spacing: -.01em; }
+  .player .now small { display: block; font-size: 10px; font-weight: 400; color: var(--chrome-muted); letter-spacing: 0; }
+  .player .ctl { display: flex; gap: 6px; align-items: center; }
+  .player .ctl span { width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--chrome-line); display: grid; place-items: center; font-size: 11px; }
+  .player .ctl span.big { width: 36px; height: 36px; background: #fff; color: var(--chrome); border: none; font-size: 13px; }
+  .player .ctl em { font-style: normal; font-size: 10.5px; color: var(--chrome-muted); margin-left: 2px; }
+  .tracks { position: relative; padding: 10px 16px 8px 92px; }
+  .years { position: absolute; left: 92px; right: 16px; top: 4px; display: flex; justify-content: space-between; font-size: 9.5px; color: var(--chrome-muted); }
+  .lane { position: relative; height: 22px; margin-top: 6px; border-radius: 4px; background: var(--chrome-2); }
+  .lane:first-of-type { margin-top: 14px; }
+  .lane label { position: absolute; left: -84px; top: 3px; width: 78px; font-size: 10.5px; color: var(--chrome-ink); display: flex; align-items: center; gap: 5px; white-space: nowrap; }
+  .lane label i { width: 8px; height: 8px; border-radius: 50%; }
+  .dotl { position: absolute; top: 50%; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: 50%; }
+  .dotn { position: absolute; top: 50%; width: 15px; height: 15px; margin: -7.5px 0 0 -7.5px; border-radius: 50%; background: var(--caso); color: #fff; font-size: 8.5px; font-weight: 700; display: grid; place-items: center; box-shadow: 0 0 0 1.5px var(--chrome); }
+  .playhead { position: absolute; top: 10px; bottom: 4px; width: 2px; background: #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.4); }
+  .playhead::before { content: ""; position: absolute; top: -4px; left: -5px; width: 12px; height: 12px; border-radius: 50%; background: #fff; }
+  .played { position: absolute; top: 14px; bottom: 4px; left: 92px; background: rgba(255,255,255,.05); border-right: 0; pointer-events: none; }
+
+  /* Historia guiada */
+  .story { left: 18px; top: 18px; bottom: 18px; width: 360px; padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+  .story .img { height: 150px; background: linear-gradient(160deg, #3b1f0a, #b45309); position: relative; color: #fff; display: grid; place-items: center; font-size: 12px; }
+  .story .img .play { width: 46px; height: 46px; border-radius: 50%; background: rgba(255,255,255,.2); border: 1px solid rgba(255,255,255,.5); display: grid; place-items: center; font-size: 17px; }
+  .story .img small { position: absolute; left: 12px; bottom: 9px; font-size: 10px; opacity: .8; }
+  .story .body { padding: 14px 16px; flex: 1; }
+  .story .step { font-size: 10.5px; letter-spacing: .07em; text-transform: uppercase; color: var(--caso); font-weight: 700; }
+  .story h3 { margin: 4px 0 6px; font-size: 21px; line-height: 1.2; }
+  .story p { margin: 0 0 8px; font-size: 12.5px; color: #333; }
+  .story .stat { display: flex; gap: 10px; margin-top: 8px; }
+  .story .stat div { flex: 1; background: #fdf4e7; border-radius: 8px; padding: 7px 9px; font-size: 10.5px; color: #7c3a06; }
+  .story .stat b { display: block; font-size: 20px; color: var(--caso); }
+  .story .foot { display: flex; align-items: center; gap: 8px; padding: 10px 16px; border-top: 1px solid var(--line); }
+  .story .prog { flex: 1; height: 4px; border-radius: 2px; background: #eee; overflow: hidden; }
+  .story .prog i { display: block; height: 100%; width: 30%; background: var(--caso); }
+  .btn2 { font-size: 12px; font-weight: 600; padding: 7px 12px; border-radius: 7px; border: 1px solid #d9d9d5; background: #fff; }
+  .btn2.primary { background: var(--caso); border-color: var(--caso); color: #fff; }
+  .chapters { right: 18px; top: 18px; padding: 10px 12px; font-size: 11px; width: 190px; line-height: 1.9; }
+  .chapters b { font-size: 10px; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+  .chapters div { display: flex; gap: 7px; align-items: center; color: #8a8a85; }
+  .chapters div.done { color: #333; } .chapters div.on { color: var(--caso); font-weight: 700; }
+  .chapters i { width: 16px; height: 16px; border-radius: 50%; border: 1.5px solid currentColor; display: grid; place-items: center; font-style: normal; font-size: 8.5px; }
+  .chapters div.done i, .chapters div.on i { background: currentColor; color: #fff; }
+  .chapters div.done i::after { content: "✓"; color: #fff; }
+
+  /* Móvil */
+  .phones { display: flex; gap: 28px; align-items: flex-start; }
+  .phone { width: 300px; height: 620px; border-radius: 34px; background: #111; padding: 10px; box-shadow: 0 12px 40px rgba(0,0,0,.2); flex-shrink: 0; }
+  .screen { position: relative; width: 100%; height: 100%; border-radius: 26px; overflow: hidden; background: var(--chrome); display: grid; grid-template-rows: 46px 1fr 56px; }
+  .m-top { display: flex; align-items: center; gap: 8px; padding: 0 12px; color: #fff; font-size: 13px; font-weight: 700; }
+  .m-top .mark { width: 22px; height: 22px; border-radius: 5px; background: linear-gradient(135deg, var(--cal), var(--caso) 55%, var(--cd)); }
+  .m-top .s { margin-left: auto; width: 30px; height: 30px; border-radius: 8px; background: var(--chrome-2); display: grid; place-items: center; font-size: 13px; color: var(--chrome-muted); }
+  .m-map { position: relative; background: url(mapa-base-v2.png) 30% 40% / 230% no-repeat #dfe3e8; overflow: hidden; }
+  .m-fab { position: absolute; right: 10px; top: 10px; display: flex; flex-direction: column; gap: 6px; }
+  .m-fab span { width: 38px; height: 38px; border-radius: 10px; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.2); display: grid; place-items: center; font-size: 14px; }
+  .m-sheet { position: absolute; left: 0; right: 0; bottom: 0; height: 52%; background: #fff; border-radius: 16px 16px 0 0; box-shadow: 0 -4px 18px rgba(0,0,0,.18); padding: 6px 0 0; }
+  .m-sheet .grab { width: 40px; height: 4px; border-radius: 2px; background: #d0d0cc; margin: 0 auto 6px; }
+  .m-mini-tl { margin: 0 12px 6px; height: 26px; border-radius: 6px; background: var(--chrome); position: relative; display: flex; align-items: center; padding-left: 30px; color: #fff; font-size: 10px; }
+  .m-mini-tl::before { content: "▶"; position: absolute; left: 9px; font-size: 10px; }
+  .m-nav { display: grid; grid-template-columns: repeat(4, 1fr); background: var(--chrome); border-top: 1px solid var(--chrome-line); }
+  .m-nav span { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; font-size: 9.5px; color: var(--chrome-muted); }
+  .m-nav span b { font-size: 15px; font-weight: 400; }
+  .m-nav span.on { color: #fff; }
+
+  /* Tablas finales */
+  table { border-collapse: collapse; width: 100%; background: #fff; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); font-size: 13px; }
+  th, td { text-align: left; padding: 9px 12px; border-top: 1px solid var(--line); vertical-align: top; }
+  th { background: #f8f8f6; font-size: 11.5px; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); border-top: none; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .box { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; }
+  .box h3 { margin: 0 0 6px; font-size: 15px; }
+  .box ul, .box ol { margin: 0; padding-left: 18px; font-size: 13.5px; }
+  .box li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>Propuesta: el mapa como interfaz multimedia</h1>
+  <p class="lead">Ahora los controles flotan sueltos sobre el mapa (botones, dos leyendas y la línea del tiempo) y se tapan entre sí. Además, el panel derecho tiene seis pestañas que no caben. La propuesta ordena la pantalla como la de un reproductor de video o una web interactiva: <b>todo control tiene un sitio fijo y siempre visible</b>, el mapa ocupa el centro y el tiempo se maneja como en un reproductor.</p>
+
+  <div class="summary">
+    <div><b>1 · Marco oscuro fijo</b><span>Una barra superior con las secciones, la búsqueda y el botón "Ver la historia", y un reproductor abajo con la línea del tiempo. Nada queda encima de los datos.</span></div>
+    <div><b>2 · Un solo panel de capas</b><span>California, Casos y Ciudadanos se encienden con interruptores en una tarjeta. Cada capa despliega ahí su leyenda y sus filtros. Desaparecen los "modos" y las leyendas sueltas.</span></div>
+    <div><b>3 · Ficha multimedia a la derecha</b><span>El panel derecho muestra una lista con buscador o la ficha del caso, con cabecera visual, datos clave, fuentes en tarjetas y botones ‹ › grandes.</span></div>
+  </div>
+
+  <!-- ==================== 1. EXPLORAR ==================== -->
+  <section>
+    <h2>1 · Escritorio: explorar</h2>
+    <p class="sub">Vista inicial. El mapa queda limpio en el centro, rodeado por cuatro zonas fijas: secciones arriba, capas a la izquierda, lista a la derecha y tiempo abajo.</p>
+    <div class="row">
+      <div class="browser">
+        <div class="bar"><i></i><i></i><i></i><span>localhost:8000</span></div>
+        <div class="app">
+          <div class="top">
+            <div class="logo"><div class="mark"></div><div><b>ICE, 2025–2026</b><small>Lo que pasó y cómo cambió la opinión pública</small></div></div>
+            <div class="nav"><span class="on">Explorar</span><span>Historia</span><span>Opinión</span><span>Fuentes y videos</span></div>
+            <div class="search">⌕ Buscar…</div>
+            <div class="cta">▶ Ver la historia</div>
+            <div class="icon-btn">ⓘ</div>
+          </div>
+          <div class="stage">
+            <div class="map">
+              <div class="card layers">
+                <h4>Capas <span>3 activas</span></h4>
+                <div class="layer"><div class="ic" style="background:var(--caso)">10</div><div class="t"><b>Casos emblemáticos</b><small>10 casos nacionales</small></div><div class="sw-toggle on" style="--c:var(--caso)"></div></div>
+                <div class="layer"><div class="ic" style="background:var(--cd)">46</div><div class="t"><b>Ciudadanos detenidos</b><small>45 verificados · de 519 (ProPublica)</small></div><div class="sw-toggle on" style="--c:var(--cd)"></div></div>
+                <div class="sub-legend">
+                  ● 2+ fuentes · ◌ 1 fuente · ◌! parcial · <span style="color:#777">●?</span> no verificado · ◎ deportado
+                  <div class="chips"><span class="chip">Solo deportados</span><span class="chip on">2+ fuentes</span><span class="chip on">1 fuente</span><span class="chip on">Parcial</span><span class="chip on">No verif.</span></div>
+                </div>
+                <div class="layer"><div class="ic" style="background:var(--cal)">57</div><div class="t"><b>California: eventos y grupos</b><small>57 eventos · 20 grupos</small></div><div class="sw-toggle" style="--c:var(--cal)"></div></div>
+              </div>
+              <div class="card hover-card" style="left:440px; top:150px"><b>Aliya Rahman</b><br>13 ene 2026 · Minneapolis, MN<div class="mini"><span class="badge b-v2">2+ fuentes</span><span>Clic para abrir la ficha</span></div></div>
+              <div class="card natl">⤢ Vista nacional</div>
+              <div class="card mapctl"><span>+</span><span>−</span><span>⛶</span></div>
+              <span class="pin" style="left:252px; top:6px">2</span>
+              <span class="pin" style="left:420px; top:138px">3</span>
+              <span class="pin" style="right:48px; bottom:94px">4</span>
+            </div>
+            <div class="drawer">
+              <div class="seg"><span>Casos</span><span class="on">Ciudadanos</span><span>California</span></div>
+              <div class="filterbar"><span class="chip on">Todos 46</span><span class="chip">Deportados 5</span><span class="chip">IL</span><span class="chip">MN</span><span class="chip">CA</span></div>
+              <div class="list">
+                <div class="item"><div class="thumb">◉</div><div><b>Julio Noriega</b><small>31 ene 2025 · Berwyn, IL</small><br><span class="badge b-v1">1 fuente</span></div></div>
+                <div class="item"><div class="thumb">◉</div><div><b>Jensy Machado</b><small>5 mar 2025 · Manassas, VA</small><br><span class="badge b-v2">2+ fuentes</span></div></div>
+                <div class="item on"><div class="thumb">◎</div><div><b>V.M.L. (niña de 2 años)</b><small>22–25 abr 2025 · Nueva Orleans, LA</small><br><span class="badge b-v2">2+ fuentes</span> <span class="badge" style="background:#f3eefd;color:#3f1f86">deportada</span></div></div>
+                <div class="item"><div class="thumb">◉</div><div><b>Ras Baraka</b><small>9 may 2025 · Newark, NJ</small><br><span class="badge b-v2">2+ fuentes</span></div></div>
+                <div class="item"><div class="thumb">◉</div><div><b>Alex Padilla</b><small>12 jun 2025 · Los Ángeles, CA</small><br><span class="badge b-v2">2+ fuentes</span></div></div>
+                <div class="item"><div class="thumb" style="background:#eee;color:#777">?</div><div><b>Henrique R. Vasconcelos Costa</b><small>10 nov 2026 · Aeropuerto Sea-Tac, WA</small><br><span class="badge b-nv">ciudadanía no verificada</span></div></div>
+              </div>
+            </div>
+            <span class="pin" style="right:278px; top:8px">5</span>
+          </div>
+          <div class="dock">
+            <div class="player">
+              <div class="now">dic 2026<small>todo el periodo</small></div>
+              <div class="ctl"><span>‹</span><span class="big">▶</span><span>›</span><em>1×</em></div>
+            </div>
+            <div class="tracks">
+              <div class="years"><span>ene 2025</span><span>jul 2025</span><span>ene 2026</span><span>jul 2026</span><span>dic 2026</span></div>
+              <div class="lane"><label><i style="background:var(--caso)"></i>Casos</label>
+                <span class="dotn" style="left:9%">1</span><span class="dotn" style="left:11%">2</span><span class="dotn" style="left:22%">3</span><span class="dotn" style="left:35%">4</span><span class="dotn" style="left:37%">5</span><span class="dotn" style="left:2%;background:#8a5a2b">6</span><span class="dotn" style="left:52%">7</span><span class="dotn" style="left:54%">8</span><span class="dotn" style="left:56%">9</span><span class="dotn" style="left:79%">10</span></div>
+              <div class="lane"><label><i style="background:var(--cd)"></i>Ciudadanos</label>
+                <span class="dotl" style="left:4%;background:var(--cd)"></span><span class="dotl" style="left:8%;background:var(--cd)"></span><span class="dotl" style="left:13%;background:var(--cd)"></span><span class="dotl" style="left:14%;background:var(--cd)"></span><span class="dotl" style="left:15%;background:var(--cd)"></span><span class="dotl" style="left:17%;background:var(--cd)"></span><span class="dotl" style="left:20%;background:var(--cd)"></span><span class="dotl" style="left:22%;background:var(--cd)"></span><span class="dotl" style="left:23%;background:var(--cd)"></span><span class="dotl" style="left:24%;background:var(--cd)"></span><span class="dotl" style="left:26%;background:var(--cd)"></span><span class="dotl" style="left:27%;background:var(--cd)"></span><span class="dotl" style="left:29%;background:var(--cd)"></span><span class="dotl" style="left:31%;background:var(--cd)"></span><span class="dotl" style="left:35%;background:var(--cd)"></span><span class="dotl" style="left:39%;background:var(--cd)"></span><span class="dotl" style="left:40%;background:var(--cd)"></span><span class="dotl" style="left:41%;background:var(--cd)"></span><span class="dotl" style="left:45%;background:var(--cd)"></span><span class="dotl" style="left:48%;background:var(--cd)"></span><span class="dotl" style="left:50%;background:var(--cd)"></span><span class="dotl" style="left:51%;background:var(--cd)"></span><span class="dotl" style="left:53%;background:var(--cd)"></span><span class="dotl" style="left:63%;background:var(--cd)"></span><span class="dotl" style="left:91%;background:var(--cd)"></span><span class="dotl" style="left:95%;background:#9a9a96"></span></div>
+              <div class="lane" style="opacity:.45"><label><i style="background:var(--cal)"></i>California</label>
+                <span class="dotl" style="left:1%;background:var(--cal)"></span><span class="dotl" style="left:3%;background:var(--cal)"></span><span class="dotl" style="left:21%;background:var(--cal)"></span><span class="dotl" style="left:22%;background:var(--cal)"></span><span class="dotl" style="left:23%;background:var(--cal)"></span><span class="dotl" style="left:25%;background:var(--cal)"></span><span class="dotl" style="left:27%;background:var(--cal)"></span><span class="dotl" style="left:44%;background:var(--cal)"></span><span class="dotl" style="left:68%;background:var(--cal)"></span><span class="dotl" style="left:87%;background:var(--cal)"></span><span class="dotl" style="left:89%;background:var(--cal)"></span><span class="dotl" style="left:92%;background:var(--cal)"></span></div>
+              <div class="playhead" style="right:16px"></div>
+            </div>
+          </div>
+          <span class="pin" style="left:356px; top:-6px">1</span>
+          <span class="pin" style="left:6px; bottom:84px">6</span>
+          <span class="pin" style="left:240px; bottom:84px">7</span>
+        </div>
+      </div>
+      <div class="notes"><ol>
+        <li><b>Secciones arriba, siempre visibles</b>Explorar, Historia, Opinión y Fuentes y videos sustituyen a los modos y a las pestañas que no caben. A la derecha, el buscador y el botón "Ver la historia".</li>
+        <li><b>Un solo panel de capas</b>Cada capa tiene un interruptor, su color y su total. Al encenderla se despliegan ahí su leyenda y sus filtros, así que no hay leyendas sueltas por el mapa.</li>
+        <li><b>Tarjeta al pasar el cursor</b>Muestra nombre, fecha, lugar y verificación, y con un clic se abre la ficha.</li>
+        <li><b>Controles del mapa agrupados</b>Acercar, alejar, pantalla completa y "Vista nacional" van juntos abajo a la derecha, como en los mapas web habituales.</li>
+        <li><b>Lista con buscador</b>Arriba, un selector Casos | Ciudadanos | California. Debajo, filtros rápidos en chips y una miniatura por caso. La lista y el mapa están sincronizados.</li>
+        <li><b>Reproductor del tiempo</b>Muestra la fecha en grande y tiene ▶ / pausa, ‹ › y velocidad. Ahora el tiempo se puede reproducir, como un video.</li>
+        <li><b>Una pista por capa</b>Cada capa tiene su fila, como en un editor de video. Ya no se apilan los puntos y cada hito se distingue. Las capas apagadas se ven atenuadas.</li>
+      </ol></div>
+    </div>
+  </section>
+
+  <!-- ==================== 2. FICHA ==================== -->
+  <section>
+    <h2>2 · Escritorio: ficha de un caso</h2>
+    <p class="sub">Al elegir un caso, el mapa vuela hasta él y el panel derecho muestra la ficha. El ejemplo es CD-46, el caso con ciudadanía no verificada.</p>
+    <div class="row">
+      <div class="browser">
+        <div class="bar"><i></i><i></i><i></i><span>localhost:8000/#CD-46</span></div>
+        <div class="app">
+          <div class="top">
+            <div class="logo"><div class="mark"></div><div><b>ICE, 2025–2026</b><small>Lo que pasó y cómo cambió la opinión pública</small></div></div>
+            <div class="nav"><span class="on">Explorar</span><span>Historia</span><span>Opinión</span><span>Fuentes y videos</span></div>
+            <div class="search">⌕ Buscar…</div>
+            <div class="cta">▶ Ver la historia</div>
+            <div class="icon-btn">ⓘ</div>
+          </div>
+          <div class="stage">
+            <div class="map" style="background-size:330%; background-position:14% 4%">
+              <div class="card layers" style="width:200px">
+                <h4>Capas <span>▸</span></h4>
+                <div class="layer"><div class="ic" style="background:var(--caso)">10</div><div class="t"><b>Casos</b></div><div class="sw-toggle on" style="--c:var(--caso)"></div></div>
+                <div class="layer"><div class="ic" style="background:var(--cd)">46</div><div class="t"><b>Ciudadanos</b></div><div class="sw-toggle on" style="--c:var(--cd)"></div></div>
+                <div class="layer"><div class="ic" style="background:var(--cal)">57</div><div class="t"><b>California</b></div><div class="sw-toggle" style="--c:var(--cal)"></div></div>
+              </div>
+              <span class="ping" style="left:268px; top:160px"></span>
+              <div class="card natl">⤢ Vista nacional</div>
+              <div class="card mapctl"><span>+</span><span>−</span><span>⛶</span></div>
+              <span class="pin" style="left:212px; top:12px">1</span>
+              <span class="pin" style="left:296px; top:128px">2</span>
+            </div>
+            <div class="drawer" style="width:330px">
+              <div class="detail" style="display:flex; flex-direction:column">
+                <div class="hero" style="background:linear-gradient(160deg,#3a3a3e,#8a8a90)">
+                  <span class="media-note">✕ cerrar · ‹ volver a la lista</span>
+                  <div class="play">▶</div>
+                  <small>Ciudadano detenido · CD-46</small>
+                  <b>Henrique Rodrigues Vasconcelos Costa</b>
+                </div>
+                <div class="alert"><b>Ciudadanía no verificada:</b> las fuentes se contradicen. <u>Ver nota</u></div>
+                <div class="facts"><div><span>Fecha</span>10 nov – 4 dic 2026</div><div><span>Lugar</span>Aeropuerto Sea-Tac, WA</div><div><span>Agencia</span>ICE</div></div>
+                <div class="facts"><div><span>Duración</span>24 días</div><div><span>Resultado</span>Salida voluntaria</div><div style="background:#f3eefd"><span>Deportado</span>Sí, a Brasil</div></div>
+                <p>Arrestado en la pasarela al llegar de Maui en un vuelo de Delta; detenido en Washington y Luisiana…</p>
+                <div class="srcs"><div class="src"><i>F13</i>FOX 13 Seattle ↗</div><div class="src"><i>F13</i>FOX 13 Seattle (primer reporte) ↗</div></div>
+                <div class="pager"><span>‹ CD-45</span><span style="color:#8a8a85;font-weight:400">46 / 46</span><span style="color:#ccc">CD-47 ›</span></div>
+              </div>
+            </div>
+            <span class="pin" style="right:300px; top:16px">3</span>
+            <span class="pin" style="right:12px; top:190px">4</span>
+            <span class="pin" style="right:300px; bottom:12px">5</span>
+          </div>
+          <div class="dock">
+            <div class="player">
+              <div class="now">nov 2026<small>CD-46 · 10 nov 2026</small></div>
+              <div class="ctl"><span>‹</span><span class="big">▶</span><span>›</span><em>1×</em></div>
+            </div>
+            <div class="tracks">
+              <div class="years"><span>ene 2025</span><span>jul 2025</span><span>ene 2026</span><span>jul 2026</span><span>dic 2026</span></div>
+              <div class="lane" style="opacity:.5"><label><i style="background:var(--caso)"></i>Casos</label><span class="dotn" style="left:9%">1</span><span class="dotn" style="left:37%">5</span><span class="dotn" style="left:54%">8</span><span class="dotn" style="left:79%">10</span></div>
+              <div class="lane"><label><i style="background:var(--cd)"></i>Ciudadanos</label><span class="dotl" style="left:10%;background:var(--cd)"></span><span class="dotl" style="left:30%;background:var(--cd)"></span><span class="dotl" style="left:50%;background:var(--cd)"></span><span class="dotl" style="left:63%;background:var(--cd)"></span><span class="dotl" style="left:91%;background:var(--cd)"></span><span class="dotl" style="left:95%;background:#9a9a96;width:13px;height:13px;margin:-6.5px 0 0 -6.5px;box-shadow:0 0 0 2px #fff"></span></div>
+              <div class="lane" style="opacity:.45"><label><i style="background:var(--cal)"></i>California</label></div>
+              <div class="playhead" style="left:calc(92px + (100% - 108px) * .95)"></div>
+            </div>
+          </div>
+          <span class="pin" style="left:6px; bottom:84px">6</span>
+        </div>
+      </div>
+      <div class="notes"><ol>
+        <li><b>Las capas se pliegan</b>Con una ficha abierta, el panel de capas se reduce a los interruptores para dejar sitio.</li>
+        <li><b>El mapa vuela y señala</b>El punto elegido se marca con un anillo que pulsa.</li>
+        <li><b>Cabecera multimedia</b>Una banda de color o foto con el nombre grande. El botón ▶ abre el video relacionado si existe en <code>Fuentes_videos_ICE.json</code>; si no, no aparece. No se inventan imágenes.</li>
+        <li><b>Lo esencial en tarjetas</b>El aviso de verificación va arriba, después fecha, lugar y agencia, y debajo duración, resultado y deportación. El texto largo y las fuentes van después, como tarjetas que abren en una pestaña nueva.</li>
+        <li><b>Paso a paso con ‹ ›</b>Los botones grandes pasan al caso anterior o al siguiente. La dirección cambia (<code>#CD-46</code>), así que se puede compartir el enlace de un caso.</li>
+        <li><b>El reproductor sigue la ficha</b>Salta a la fecha del caso y resalta su punto en la pista correspondiente.</li>
+      </ol></div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. HISTORIA ==================== -->
+  <section>
+    <h2>3 · Escritorio: historia guiada</h2>
+    <p class="sub">El "Recorrido paso a paso" pasa a ser una sección propia, Historia, con formato de reportaje: capítulos, tarjeta grande con imagen o video, una cifra destacada y botones grandes. El mapa acompaña de fondo.</p>
+    <div class="row">
+      <div class="browser">
+        <div class="bar"><i></i><i></i><i></i><span>localhost:8000/#historia/3</span></div>
+        <div class="app">
+          <div class="top">
+            <div class="logo"><div class="mark"></div><div><b>ICE, 2025–2026</b><small>Lo que pasó y cómo cambió la opinión pública</small></div></div>
+            <div class="nav"><span>Explorar</span><span class="on">Historia</span><span>Opinión</span><span>Fuentes y videos</span></div>
+            <div class="search">⌕ Buscar…</div>
+            <div class="icon-btn">ⓘ</div>
+          </div>
+          <div class="stage">
+            <div class="map dim" style="background-size:210%; background-position:2% 62%">
+              <div class="card story" style="z-index:2">
+                <div class="img"><div class="play">▶</div><small>Video: Los Ángeles, 6 jun 2025 (de Fuentes_videos_ICE.json)</small></div>
+                <div class="body">
+                  <div class="step">Capítulo 3 de 10 · junio 2025</div>
+                  <h3>Redadas en Los Ángeles y despliegue militar</h3>
+                  <p>Redadas en el Fashion District y en Home Depot de Westlake desatan protestas. Trump federaliza la Guardia Nacional de California…</p>
+                  <div class="stat"><div><b>16</b>ciudadanos detenidos en California (capa Ciudadanos)</div><div><b>700</b>marines activados sin consentimiento del estado</div></div>
+                </div>
+                <div class="foot"><span class="btn2">‹ Anterior</span><div class="prog"><i></i></div><span class="btn2 primary">Siguiente ›</span></div>
+              </div>
+              <div class="card chapters" style="z-index:2">
+                <b>Capítulos</b>
+                <div class="done"><i></i>Inicio</div>
+                <div class="done"><i></i>CECOT y Abrego García</div>
+                <div class="on"><i>3</i>Los Ángeles</div>
+                <div><i>4</i>Hyundai, Georgia</div>
+                <div><i>5</i>Midway Blitz</div>
+                <div><i>6</i>Opinión: el giro</div>
+                <div><i>…</i>…</div>
+                <div><i>10</i>Hoy</div>
+              </div>
+              <span class="pin" style="left:6px; top:4px; z-index:3">1</span>
+              <span class="pin" style="left:120px; top:200px; z-index:3">2</span>
+              <span class="pin" style="left:350px; bottom:22px; z-index:3">3</span>
+              <span class="pin" style="right:200px; top:4px; z-index:3">4</span>
+            </div>
+          </div>
+          <div class="dock">
+            <div class="player"><div class="now">jun 2025<small>capítulo 3</small></div><div class="ctl"><span>‹</span><span class="big">❚❚</span><span>›</span><em>auto</em></div></div>
+            <div class="tracks">
+              <div class="years"><span>ene 2025</span><span>jul 2025</span><span>ene 2026</span><span>jul 2026</span><span>dic 2026</span></div>
+              <div class="lane"><label><i style="background:var(--caso)"></i>Capítulos</label><span class="dotn" style="left:2%">1</span><span class="dotn" style="left:10%">2</span><span class="dotn" style="left:22%; box-shadow:0 0 0 3px #fff">3</span><span class="dotn" style="left:35%">4</span><span class="dotn" style="left:37%">5</span><span class="dotn" style="left:45%">6</span><span class="dotn" style="left:79%">10</span></div>
+              <div class="lane" style="opacity:.5"><label><i style="background:var(--cd)"></i>Ciudadanos</label></div>
+              <div class="lane" style="opacity:.5"><label><i style="background:var(--cal)"></i>California</label></div>
+              <div class="playhead" style="left:calc(92px + (100% - 108px) * .22)"></div>
+            </div>
+          </div>
+          <span class="pin" style="left:6px; bottom:84px">5</span>
+        </div>
+      </div>
+      <div class="notes"><ol>
+        <li><b>Mapa atenuado de fondo</b>Encuadra cada capítulo y destaca solo lo que se cuenta en ese paso.</li>
+        <li><b>Tarjeta tipo reportaje</b>Lleva un video o una foto de las fuentes del mapa, un titular grande, un texto corto y una o dos cifras destacadas. Las cifras salen de los JSON del mapa, sin inventar ninguna.</li>
+        <li><b>Botones grandes</b>Anterior y Siguiente, con una barra de progreso. También funcionan con las flechas del teclado.</li>
+        <li><b>Índice de capítulos</b>Se puede saltar a cualquier capítulo, y los ya vistos se marcan.</li>
+        <li><b>Modo automático opcional</b>El reproductor de abajo puede avanzar los capítulos solo, como una presentación. Se pausa con ❚❚.</li>
+      </ol></div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. MÓVIL ==================== -->
+  <section>
+    <h2>4 · Móvil</h2>
+    <p class="sub">La misma estructura en una columna: barra de navegación inferior (como una app), el mapa a pantalla completa y una hoja deslizable con la lista o la ficha.</p>
+    <div class="row">
+      <div class="phones">
+        <div class="phone"><div class="screen">
+          <div class="m-top"><div class="mark"></div>ICE, 2025–2026<div class="s">⌕</div></div>
+          <div class="m-map">
+            <div class="m-fab"><span>◫</span><span>⤢</span></div>
+            <div class="m-sheet">
+              <div class="grab"></div>
+              <div class="m-mini-tl">dic 2026 · todo el periodo</div>
+              <div class="seg" style="margin:0 12px 4px"><span>Casos</span><span class="on">Ciudadanos</span><span>Calif.</span></div>
+              <div class="item"><div class="thumb">◉</div><div><b>Julio Noriega</b><small>31 ene 2025 · Berwyn, IL</small></div></div>
+              <div class="item"><div class="thumb">◉</div><div><b>Jensy Machado</b><small>5 mar 2025 · Manassas, VA</small></div></div>
+              <div class="item"><div class="thumb">◉</div><div><b>José Hermosillo</b><small>8–17 abr 2025 · Tucson, AZ</small></div></div>
+            </div>
+          </div>
+          <div class="m-nav"><span class="on"><b>◎</b>Explorar</span><span><b>▶</b>Historia</span><span><b>▤</b>Opinión</span><span><b>❐</b>Fuentes</span></div>
+        </div></div>
+        <div class="phone"><div class="screen">
+          <div class="m-top"><div class="mark"></div>ICE, 2025–2026<div class="s">⌕</div></div>
+          <div class="m-map" style="background-position:12% 6%; background-size:420%">
+            <div class="m-fab"><span>◫</span><span>⤢</span></div>
+            <span class="ping" style="left:120px; top:70px"></span>
+            <div class="m-sheet" style="height:64%; padding:0; overflow:hidden">
+              <div class="hero" style="height:96px; border-radius:16px 16px 0 0; background:linear-gradient(160deg,#3a3a3e,#8a8a90)"><small>CD-46</small><b style="font-size:14px">Henrique Rodrigues Vasconcelos Costa</b></div>
+              <div class="alert" style="margin:8px 10px 0">Ciudadanía no verificada: las fuentes se contradicen.</div>
+              <div class="facts" style="padding:8px 10px 0"><div><span>Duración</span>24 días</div><div><span>Resultado</span>Salida vol.</div><div><span>Deport.</span>Brasil</div></div>
+              <div class="pager" style="border-top:1px solid var(--line); margin-top:10px"><span>‹ CD-45</span><span style="color:#8a8a85;font-weight:400">46/46</span><span></span></div>
+            </div>
+          </div>
+          <div class="m-nav"><span class="on"><b>◎</b>Explorar</span><span><b>▶</b>Historia</span><span><b>▤</b>Opinión</span><span><b>❐</b>Fuentes</span></div>
+        </div></div>
+      </div>
+      <div class="notes"><ol>
+        <li><b>Navegación inferior</b>Las cuatro secciones quedan al alcance del pulgar.</li>
+        <li><b>Botones flotantes</b>◫ abre el panel de capas como una hoja y ⤢ lleva a la vista nacional.</li>
+        <li><b>Hoja deslizable</b>Tiene tres alturas: mini (solo el reproductor), media (lista) y completa (ficha).</li>
+        <li><b>Reproductor compacto</b>Una barra de una línea con ▶ y la fecha. Al tocarla se abre la línea del tiempo completa.</li>
+      </ol></div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. QUÉ CAMBIA ==================== -->
+  <section>
+    <h2>5 · Qué cambia respecto al mapa actual</h2>
+    <table>
+      <tr><th style="width:24%">Elemento</th><th style="width:38%">Ahora</th><th>Propuesta</th></tr>
+      <tr><td>Navegación</td><td>Tres "modos" arriba y seis pestañas en el panel (la última no cabe)</td><td>Cuatro secciones fijas en la barra oscura: Explorar, Historia, Opinión, Fuentes y videos</td></tr>
+      <tr><td>Capas</td><td>Dependen del modo, salvo Ciudadanos, que tiene un recuadro propio</td><td>Un panel de capas con interruptores. Las tres capas funcionan igual</td></tr>
+      <tr><td>Leyendas</td><td>Dos recuadros sueltos sobre el mapa que tapan datos</td><td>Dentro del panel de capas, bajo cada capa encendida</td></tr>
+      <tr><td>Línea del tiempo</td><td>Flota sobre el mapa, con los hitos apilados</td><td>Reproductor fijo abajo, con una pista por capa, ▶ / pausa y la fecha grande</td></tr>
+      <tr><td>Listas</td><td>Cronología, Caso y Ciudadanos en pestañas distintas</td><td>Una sola lista con selector Casos | Ciudadanos | California, buscador y chips de filtro</td></tr>
+      <tr><td>Ficha</td><td>Texto largo en el panel</td><td>Cabecera visual, datos en tarjetas, fuentes como tarjetas, ‹ › grandes y enlace propio (#CD-46)</td></tr>
+      <tr><td>Recorrido</td><td>Una tarjeta pequeña sobre el mapa</td><td>Sección Historia en formato reportaje, con capítulos y modo automático opcional</td></tr>
+      <tr><td>Búsqueda</td><td>No existe; solo hay selectores de estado, condado y ciudad en "Explorar"</td><td>Un buscador único de personas, ciudades, casos y estados</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <div class="two">
+      <div class="box">
+        <h3>Qué se mantiene</h3>
+        <ul>
+          <li>Todos los datos, las fichas y las reglas de verificación actuales. No se añade ni se inventa ningún dato.</li>
+          <li>El estilo del mapa: el relieve suave, la tierra clara y los colores de cada capa (naranja para los casos, violeta para los ciudadanos y rojo para California).</li>
+          <li>D3, sin bundler y sin dependencias nuevas. Sigue funcionando sin internet.</li>
+          <li>Los clusters, el abanico, los avisos de "no verificado" y el contador frente a ProPublica.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Cómo se haría (por fases)</h3>
+        <ol>
+          <li><b>Marco:</b> la barra superior oscura, el reproductor abajo y el mapa en el centro. Se quitan los controles flotantes.</li>
+          <li><b>Capas:</b> el panel con interruptores. Las leyendas y los filtros de cada capa entran en él.</li>
+          <li><b>Panel derecho:</b> la lista unificada con buscador y la ficha con cabecera, tarjetas y ‹ ›, con enlace propio (#id).</li>
+          <li><b>Reproductor:</b> las pistas por capa, ▶ / pausa y la velocidad.</li>
+          <li><b>Historia:</b> los capítulos en formato reportaje, reutilizando <code>tour.js</code>.</li>
+          <li><b>Móvil:</b> la navegación inferior y la hoja de tres alturas.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+</div>
+</body>
+</html>

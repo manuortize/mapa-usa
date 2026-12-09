@@ -155,6 +155,7 @@ function initCasos({ data, projection, path, states, gCasos, zoomTo, getK, onOpe
     if (!visible) setVisible(true);
     active = d;
     if (onOpen) onOpen();
+    history.replaceState(null, "", `#${d.p.id}`);
     panel.html(panelHtml(d));
     if (tab) Side.show("caso");
     panel.node().scrollTop = 0;
@@ -171,13 +172,14 @@ function initCasos({ data, projection, path, states, gCasos, zoomTo, getK, onOpe
   // Sin caso elegido, la pestaña muestra el índice de los 10 casos
   function close() {
     active = null;
+    if (/^#CE-/.test(location.hash)) history.replaceState(null, "", location.pathname + location.search);
     showIndex();
     render();
   }
   function showIndex() {
     panel.html(`<div class="pp-tag caso-tag">Casos emblemáticos</div>
       <h3>Diez casos que marcaron la opinión pública</h3>
-      <p class="caso-intro">Elige un caso en el mapa, en la línea del tiempo o en esta lista. También puedes seguir el <b>recorrido paso a paso</b>.</p>
+      <p class="caso-intro">Elige un caso en el mapa, en la línea del tiempo o en esta lista. También puedes seguir la <b>historia</b> capítulo a capítulo.</p>
       <ol class="caso-index">${casos.map((c) => `<li><button type="button" data-id="${esc(c.p.id)}" class="${isFuture(c) ? "future" : ""}">
         <span class="n">${esc(c.orden)}</span><span class="t">${esc(c.p.titulo)}<small>${esc(c.p.fecha_texto)} · ${esc(c.p.lugar.split(/[,(·]/)[0].trim())}</small></span></button></li>`).join("")}</ol>`);
     panel.selectAll(".caso-index button").on("click", function () { open(casos.find((c) => c.p.id === this.dataset.id), { fly: true }); });
@@ -260,8 +262,11 @@ function initCasos({ data, projection, path, states, gCasos, zoomTo, getK, onOpe
 
   function setVisible(v) {
     visible = v;
+    d3.select("#casos-on").property("checked", v);
+    d3.select("#layer-casos").classed("off", !v);
     if (!v) close(); else render();
   }
+  d3.select("#casos-on").on("change", function () { setVisible(this.checked); });
 
   // Encuadre de varios casos (para el recorrido); el recuadro de El Salvador y los casos "nacionales" amplían a todo el país
   function boundsOf(ids) {

@@ -12,7 +12,7 @@ const CD_VERIF = [
 ];
 const CD_PROPUBLICA = "https://projects.propublica.org/american-citizens-detained-dhs-civil-rights/";
 
-function initCiudadanos({ data, projection, gCd, zoomTo, getK, getMonth, setMonth, onOpen = () => {} }) {
+function initCiudadanos({ data, projection, gCd, zoomTo, getK, getMonth, setMonth, onOpen = () => {}, switchHtml = () => "" }) {
   const panel = d3.select("#cd-panel");
   const legend = d3.select("#legend-cd");
   const tlRow = d3.select("#tl-cd");
@@ -46,8 +46,9 @@ function initCiudadanos({ data, projection, gCd, zoomTo, getK, getMonth, setMont
   // Símbolos en dos columnas (texto completo en el title); filtros en un desplegable para no tapar el mapa
   const sym = (svg, short, full) => `<div class="cd-sym" title="${esc(full)}"><svg width="20" height="18" aria-hidden="true">${svg}</svg>${short}</div>`;
   legend.html(`
-    <label class="cd-toggle"><input type="checkbox" id="cd-on" checked><i class="sw sw-cd"></i><b>Ciudadanos detenidos</b></label>
-    <div class="cd-legend-body">
+    <label class="layer-h"><input type="checkbox" id="cd-on" class="switch" checked><b class="ic ic-cd">${items.length}</b>
+      <span>Ciudadanos con nombre<small>${countVerified(items)} verificados · con ficha propia</small></span></label>
+    <div class="cd-legend-body layer-b">
       <div class="cd-syms">
         ${sym('<circle cx="10" cy="9" r="5" class="cd-dot cd-v2"/>', "2+ fuentes", "Verificado con 2 o más fuentes: borde sólido")}
         ${sym('<circle cx="10" cy="9" r="5" class="cd-dot cd-v1"/>', "1 fuente", "Verificado con 1 fuente oficial o de investigación: borde punteado")}
@@ -108,6 +109,7 @@ function initCiudadanos({ data, projection, gCd, zoomTo, getK, getMonth, setMont
   // render(): todo (filtros, fecha, contador, línea del tiempo y lista del panel); renderMarks(): solo el mapa (zoom)
   function render() {
     legend.select(".cd-legend-body").style("display", F.on ? null : "none");
+    d3.select("#layer-cd").classed("off", !F.on);
     const vis = renderMarks();
     // Contador de la leyenda: casos visibles cuya verificación no es "No verificado"
     legend.select("#cd-open-list").text(`Ver lista de casos (${vis.length}) →`);
@@ -201,6 +203,7 @@ function initCiudadanos({ data, projection, gCd, zoomTo, getK, getMonth, setMont
     if (d.month > month && setMonth) setMonth(d.month); // avisa a todas las capas (llama a setMonth de esta)
     active = d;
     onOpen();
+    history.replaceState(null, "", `#${d.id}`);
     panel.html(panelHtml(d));
     Side.show("ciudadanos");
     panel.node().scrollTop = 0;
@@ -216,23 +219,25 @@ function initCiudadanos({ data, projection, gCd, zoomTo, getK, getMonth, setMont
     if (fly) zoomTo([[d.x - 25, d.y - 16], [d.x + 25, d.y + 16]]);
   }
 
-  function close() { active = null; render(); }
+  const clearHash = () => { if (/^#CD-/.test(location.hash)) history.replaceState(null, "", location.pathname + location.search); };
+  function close() { active = null; clearHash(); render(); }
 
-  function closeQuiet() { active = null; renderMarks(); renderTimeline(); showIndex(); }
+  function closeQuiet() { active = null; clearHash(); renderMarks(); renderTimeline(); showIndex(); }
 
   // Sin caso elegido: introducción, contador y lista cronológica (o los casos de un grupo que no se separa)
   function showIndex(list = null) {
     const vis = list || visibleItems();
-    panel.html(`<div class="pp-tag cd-tag">Ciudadanos detenidos</div>
+    panel.html(`${list ? "" : switchHtml()}<div class="pp-tag cd-tag">Ciudadanos detenidos</div>
       <h3>${list ? `${list.length} casos en el mismo punto` : "Ciudadanos estadounidenses detenidos por ICE y el DHS"}</h3>
       ${list ? "" : `<p class="caso-intro">Casos con nombre verificados en prensa, ProPublica, ACLU o el informe del Senado. No es un conteo completo:
-        ${link(CD_PROPUBLICA, "ProPublica")} documenta 519 casos hasta el 21 oct 2026. Elige un caso en el mapa, en la línea del tiempo o en esta lista.</p>
+        ${link(CD_PROPUBLICA, "ProPublica")} documenta 519 casos hasta el 21 oct 2026 (en «Recuento ProPublica»). Elige un caso en el mapa, en la línea del tiempo o en esta lista.</p>
         <p class="cd-index-count">${countVerified(vis)} verificados visibles${vis.some((d) => d.verif.key === "nv") ? " · 1 caso con ciudadanía disputada (no se cuenta)" : ""}</p>`}
       <ol class="cd-index">${vis.map((d) => `<li><button type="button" data-id="${esc(d.id)}">
         <svg width="20" height="20" aria-hidden="true">${d.deportado ? '<circle cx="10" cy="10" r="8.5" class="cd-ring"/>' : ""}<circle cx="10" cy="10" r="5" class="cd-dot ${d.verif.cls}"/>${d.verif.key === "nv" ? '<text x="10" y="10" dy="0.35em" class="cd-q">?</text>' : ""}${d.verif.key === "par" ? '<text x="15" y="6" class="cd-flag">!</text>' : ""}</svg>
         <span class="t">${esc(d.p.titulo)}<small>${esc(d.p.fecha_texto)} · ${esc(d.p.lugar)}, ${esc(d.p.estado)}</small></span></button></li>`).join("")}</ol>
       ${vis.length ? "" : '<p class="fu-empty">Ningún caso con los filtros y la fecha actuales.</p>'}`);
     panel.selectAll(".cd-index button").on("click", function () { open(byId.get(this.dataset.id), { fly: true }); });
+    panel.selectAll(".cd-switch button").on("click", function () { Side.show(this.dataset.pane); });
   }
 
   function panelHtml(d) {
@@ -279,6 +284,7 @@ function initCiudadanos({ data, projection, gCd, zoomTo, getK, getMonth, setMont
   return {
     onZoom: renderMarks,
     close() { if (active) closeQuiet(); },
+    refreshIndex() { if (!active) showIndex(); },
     setMonth(m) { month = m; render(); },
     openById(id) { const d = byId.get(id); if (d) open(d, { fly: true }); return !!d; },
     get active() { return active && active.id; },

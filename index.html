@@ -4,23 +4,29 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ICE, 2025–2026: lo que pasó y cómo cambió la opinión pública</title>
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=5">
 </head>
 <body data-mode="casos">
-  <!-- Barra superior: título, modos y herramientas -->
+  <!-- Barra superior oscura: marca, secciones, buscador, historia y ayuda -->
   <header id="topbar">
     <div class="brand">
-      <h1>ICE, 2025–2026</h1>
-      <p>Lo que pasó y cómo cambió la opinión pública</p>
+      <i class="brand-mark" aria-hidden="true"></i>
+      <div><h1>ICE, 2025–2026</h1><p>Lo que pasó y cómo cambió la opinión pública</p></div>
     </div>
-    <nav class="modes" role="tablist" aria-label="Modo del mapa">
-      <button type="button" role="tab" data-mode="california"><i class="dot dot-cal"></i>California</button>
-      <button type="button" role="tab" data-mode="casos"><i class="dot dot-caso"></i><span class="long">Casos nacionales</span><span class="short">Casos</span></button>
-      <button type="button" role="tab" data-mode="opinion"><i class="dot dot-op"></i><span class="long">Opinión pública</span><span class="short">Opinión</span></button>
+    <nav class="nav" aria-label="Secciones">
+      <button type="button" data-nav="explorar">Explorar</button>
+      <button type="button" data-nav="historia">Historia</button>
+      <button type="button" data-nav="opinion">Opinión</button>
+      <button type="button" data-nav="fuentes"><span class="long">Fuentes y videos</span><span class="short">Fuentes</span></button>
+      <button type="button" data-nav="muertes" class="nav-mu" aria-controls="mu-panel"><i class="nav-dot" aria-hidden="true"></i>Muertes</button>
     </nav>
+    <div class="search" role="search">
+      <input type="search" id="search" placeholder="Buscar persona, caso, ciudad o estado…" autocomplete="off" aria-label="Buscar" aria-controls="search-results" aria-expanded="false">
+      <ul id="search-results" role="listbox" hidden></ul>
+    </div>
     <div class="tools">
       <div class="menu">
-        <button type="button" id="btn-explore" class="tool" aria-expanded="false" aria-controls="explore"><span class="long">Explorar ▾</span><span class="short" aria-hidden="true">☰</span></button>
+        <button type="button" id="btn-explore" class="tool" aria-expanded="false" aria-controls="explore" title="Elegir estado, condado o ciudad"><span aria-hidden="true">◎</span><span class="long"> Lugar ▾</span></button>
         <div id="explore" class="dropdown" hidden>
           <label for="sel-state">Estado</label>
           <select id="sel-state"><option value="">— Todos los estados —</option></select>
@@ -32,37 +38,84 @@
           <div id="info"></div>
         </div>
       </div>
-      <button type="button" id="btn-help" class="tool" aria-expanded="false" aria-controls="help"><span aria-hidden="true">ⓘ</span><span class="long"> Cómo leer</span></button>
+      <button type="button" id="btn-tour" class="cta">▶ Ver la historia</button>
+      <button type="button" id="btn-help" class="tool" aria-expanded="false" aria-controls="help" aria-label="Cómo leer este mapa"><span aria-hidden="true">ⓘ</span></button>
     </div>
   </header>
 
   <div id="app">
     <main id="map-wrap">
+      <div id="map-stage">
       <svg id="map" aria-label="Mapa de Estados Unidos"></svg>
 
-      <div class="map-tools">
+      <!-- Panel de capas: cada capa con su interruptor, su leyenda y sus filtros -->
+      <details id="layers" class="layers-card" open>
+        <summary>Capas <span id="layers-count"></span></summary>
+        <div class="layers-body">
+          <section class="layer" id="layer-casos">
+            <label class="layer-h"><input type="checkbox" id="casos-on" class="switch" checked><b class="ic ic-caso">10</b><span>Casos emblemáticos<small>10 casos nacionales</small></span></label>
+            <div class="layer-b">
+              <div class="lg-row"><i class="sw sw-caso"></i>Caso emblemático</div>
+              <div class="lg-row"><i class="sw sw-caso sw-small"></i>Lugar adicional</div>
+            </div>
+          </section>
+          <section class="layer" id="layer-cd"><div id="legend-cd"></div></section>
+          <section class="layer" id="layer-pp"><div id="legend-pp"></div></section>
+          <section class="layer" id="layer-mu"><div id="legend-mu"></div></section>
+          <section class="layer" id="layer-cal">
+            <label class="layer-h"><input type="checkbox" id="cal-on" class="switch"><b class="ic ic-cal" id="cal-n">57</b><span>California<small>Eventos de ICE y grupos de resistencia</small></span></label>
+            <div class="layer-b">
+              <div class="lg-row"><i class="sw cat-operativo"></i>Operativo federal</div>
+              <div class="lg-row"><i class="sw cat-resistencia"></i>Resistencia / respuesta</div>
+              <div class="lg-row"><i class="sw cat-contexto"></i>Contexto</div>
+              <div class="lg-row"><i class="sw sw-gr"></i>Grupo de resistencia</div>
+              <div class="lg-row"><i class="sw sw-unc"></i>Sin confirmar</div>
+              <div class="lg-row"><i class="sw sw-halo"></i>Ubicación general</div>
+              <button type="button" class="cd-open-list cal-open-list" id="cal-open-list">Ver cronología y filtros →</button>
+            </div>
+          </section>
+        </div>
+      </details>
+
+      <!-- Controles del mapa -->
+      <div class="map-ctl">
         <button type="button" id="btn-national" class="btn">⤢ Vista nacional</button>
-        <button type="button" id="btn-tour" class="btn primary">Recorrido paso a paso</button>
+        <div class="zoom-btns"><button type="button" id="zoom-in" aria-label="Acercar">+</button><button type="button" id="zoom-out" aria-label="Alejar">−</button></div>
       </div>
-      <details id="legend" class="map-legend" open><summary>Leyenda</summary><div id="legend-body"></div></details>
-      <details id="legend-cd-box" class="map-legend cd-legend" open><summary>Capa · Ciudadanos detenidos</summary><div id="legend-cd"></div></details>
 
-      <div id="tooltip" hidden></div>
       <div id="ice-popup" hidden></div>
-
-      <div id="timeline">
-        <div class="tl-steps">
-          <button type="button" id="tl-prev" aria-label="Anterior">‹</button>
-          <button type="button" id="tl-next" aria-label="Siguiente">›</button>
-        </div>
-        <div class="tl-track">
-          <div id="tl-hitos"></div>
-          <input type="range" id="tl-range" step="1" aria-label="Mes">
-          <div id="tl-cd" aria-label="Ciudadanos detenidos en la línea del tiempo"></div>
-          <div class="tl-ends"><span id="tl-start"></span><span id="tl-end"></span></div>
-        </div>
-        <div id="tl-label"></div>
       </div>
+
+      <!-- Reproductor del tiempo: fecha, ▶/pausa, ‹ › y una pista por capa -->
+      <div id="timeline">
+        <div class="tl-player">
+          <div id="tl-label"></div>
+          <div class="tl-steps">
+            <button type="button" id="tl-prev" aria-label="Anterior">‹</button>
+            <button type="button" id="tl-play" aria-label="Reproducir la línea del tiempo">▶</button>
+            <button type="button" id="tl-next" aria-label="Siguiente">›</button>
+          </div>
+        </div>
+        <div class="tl-lanes">
+          <div class="tl-names" aria-hidden="true">
+            <span class="n-casos"><i class="sw sw-caso"></i>Casos</span>
+            <span class="n-mes">Mes</span>
+            <span class="n-cd"><i class="sw sw-cd"></i>Con nombre</span>
+            <span class="n-pp"><i class="sw sw-pp"></i>ProPublica</span>
+            <span class="n-mu"><i class="sw sw-mu"></i>Muertes</span>
+            <span class="n-end"></span>
+          </div>
+          <div class="tl-track">
+            <div id="tl-hitos"></div>
+            <input type="range" id="tl-range" step="1" aria-label="Mes">
+            <div id="tl-cd" aria-label="Ciudadanos detenidos en la línea del tiempo"></div>
+            <div id="tl-pp" aria-label="Recuento de ProPublica por mes"></div>
+            <div id="tl-mu" aria-label="Muertes vinculadas a ICE en la línea del tiempo"></div>
+            <div class="tl-ends"><span id="tl-start"></span><span id="tl-end"></span></div>
+          </div>
+        </div>
+      </div>
+      <div id="tooltip" hidden></div>
     </main>
 
     <!-- Tarjeta del recorrido paso a paso (js/tour.js) -->
@@ -72,13 +125,14 @@
     <aside id="side" aria-label="Información">
       <button type="button" id="sheet-handle" aria-label="Ampliar el panel" aria-expanded="false"><i></i></button>
       <nav class="side-tabs" role="tablist" aria-label="Contenido">
-        <button type="button" role="tab" id="tab-caso" data-pane="caso">Caso</button>
-        <button type="button" role="tab" id="tab-crono" data-pane="crono">Cronología</button>
-        <button type="button" role="tab" id="tab-ciudadanos" data-pane="ciudadanos">Ciudadanos</button>
-        <button type="button" role="tab" id="tab-fuentes" data-pane="fuentes">Fuentes</button>
-        <button type="button" role="tab" id="tab-videos" data-pane="videos">Videos</button>
-        <button type="button" role="tab" id="tab-opinion" data-pane="opinion">Opinión</button>
+        <button type="button" role="tab" id="tab-caso" data-pane="caso">Casos</button>
+        <button type="button" role="tab" id="tab-ciudadanos" data-pane="ciudadanos" data-panes="ciudadanos propublica">Ciudadanos</button>
+        <button type="button" role="tab" id="tab-crono" data-pane="crono">California</button>
       </nav>
+      <div id="side-sub" class="cd-switch side-sub" role="group" aria-label="Fuentes y videos" hidden>
+        <button type="button" data-pane="fuentes" id="tab-fuentes">Fuentes</button>
+        <button type="button" data-pane="videos" id="tab-videos">Videos</button>
+      </div>
       <div id="side-body">
         <div id="caso-panel" class="pane" data-pane="caso" role="tabpanel" aria-labelledby="tab-caso"></div>
         <div id="crono-panel" class="pane" data-pane="crono" role="tabpanel" aria-labelledby="tab-crono" hidden>
@@ -101,11 +155,25 @@
           <ul id="ice-list"></ul>
         </div>
         <div id="cd-panel" class="pane" data-pane="ciudadanos" role="tabpanel" aria-labelledby="tab-ciudadanos" hidden></div>
+        <div id="pp-panel" class="pane" data-pane="propublica" role="tabpanel" aria-labelledby="tab-ciudadanos" hidden></div>
+        <div id="mu-panel" class="pane" data-pane="muertes" role="tabpanel" aria-label="Muertes vinculadas a ICE" hidden></div>
         <div id="fuentes-panel" class="pane" data-pane="fuentes" role="tabpanel" aria-labelledby="tab-fuentes" hidden></div>
         <div id="videos-panel" class="pane" data-pane="videos" role="tabpanel" aria-labelledby="tab-videos" hidden></div>
-        <div id="opinion-panel" class="pane" data-pane="opinion" role="tabpanel" aria-labelledby="tab-opinion" hidden></div>
+        <div id="opinion-panel" class="pane" data-pane="opinion" role="tabpanel" aria-label="Opinión pública" hidden></div>
       </div>
     </aside>
+  </div>
+
+  <!-- Infografía "Muertes vinculadas a ICE" (js/muertes.js) -->
+  <div id="mu-info" class="mu-info" role="dialog" aria-modal="true" aria-label="Infografía: muertes vinculadas a ICE, cifras por fuente" hidden>
+    <div class="mu-info-win">
+      <div class="mu-info-bar">
+        <span>Infografía · Muertes vinculadas a ICE</span>
+        <button type="button" class="mu-info-png">Descargar PNG</button>
+        <button type="button" class="mu-info-close">Volver al mapa ✕</button>
+      </div>
+      <article id="mu-info-sheet" class="mu-sheet"></article>
+    </div>
   </div>
 
   <!-- Guía "Cómo leer" -->
@@ -113,28 +181,34 @@
     <button type="button" class="pp-close" aria-label="Cerrar">×</button>
     <h2 id="help-title">Cómo leer este mapa</h2>
     <ul>
-      <li><b>Tres modos.</b> <i>California</i> muestra los eventos de ICE y los grupos de resistencia en el estado. <i>Casos nacionales</i>, los 10 casos que más pesaron en la opinión pública. <i>Opinión pública</i>, las encuestas. Lo que no pertenece al modo se ve atenuado.</li>
-      <li><b>Recorrido paso a paso.</b> Cuenta la historia en orden, en 10 pasos. Avanza solo cuando pulsas “Siguiente” o la flecha →, y puedes salir en cualquier paso.</li>
-      <li><b>Línea del tiempo.</b> Arrastra el control o usa ‹ › para ir de fecha en fecha. Los casos posteriores a la fecha elegida se atenúan.</li>
-      <li><b>Ciudadanos detenidos.</b> Capa aparte que se enciende y apaga en la leyenda: ciudadanos estadounidenses detenidos por ICE y el DHS. El borde indica cuánto está verificado cada caso, el aro exterior marca a los deportados y los casos cercanos se agrupan con un número.</li>
+      <li><b>Secciones.</b> <i>Explorar</i> es el mapa con sus capas. <i>Historia</i> cuenta lo ocurrido en 10 capítulos. <i>Opinión</i> reúne las encuestas y <i>Fuentes y videos</i>, todos los enlaces.</li>
+      <li><b>Capas.</b> En el panel de la izquierda se enciende y apaga cada capa: casos emblemáticos, ciudadanos detenidos con nombre, el recuento de ProPublica y los eventos de California. Cada una lleva ahí su leyenda y sus filtros.</li>
+      <li><b>Historia.</b> Avanza solo cuando pulsas “Siguiente” o la flecha →, y puedes salir en cualquier capítulo.</li>
+      <li><b>Línea del tiempo.</b> Abajo, como un reproductor: ▶ avanza mes a mes, ‹ › salta de fecha en fecha y también se puede arrastrar. Cada capa tiene su pista. Los casos posteriores a la fecha elegida se atenúan.</li>
+      <li><b>Ciudadanos detenidos.</b> <i>Con nombre</i>: 46 casos con ficha; el borde indica cuánto está verificado, el aro exterior marca a los deportados y los casos cercanos se agrupan con un número. <i>Recuento ProPublica</i>: los 519 ciudadanos (302 incidentes) que documenta ProPublica, casi todos sin nombre; el tamaño del círculo indica cuántos hubo en cada localidad.</li>
+      <li><b>Muertes vinculadas a ICE.</b> Botón «Muertes» de la barra superior o interruptor en el panel de capas. Tres categorías con forma y color propios (disparos de agentes, otras muertes durante operativos y muertes bajo custodia), borde según la verificación y aro para ciudadanos de EE. UU. Son casos con nombre, no un conteo completo: la <i>Infografía</i> muestra la cifra de cada fuente sin sumarlas.</li>
+      <li><b>Buscador.</b> Encuentra personas, casos, localidades del recuento de ProPublica, estados y ciudades.</li>
       <li><b>Ubicaciones aproximadas.</b> Ningún punto marca una dirección exacta. Los de “ubicación general” llevan un halo punteado, y cada ficha indica su precisión.</li>
       <li><b>Tipo de afirmación.</b> Las fuentes se marcan como <i>Evidencia</i>, <i>Opinión experta</i> o <i>Dato oficial no verificado</i>.</li>
       <li><b>Encuestas.</b> Una línea une solo datos de una misma encuestadora. Que un caso y un cambio de opinión coincidan en el tiempo no prueba que uno cause el otro.</li>
     </ul>
-    <p class="credits">Datos: US Census Bureau vía <code>us-atlas</code>; ciudades (top 1000) de plotly/datasets; relieve de Natural Earth. Capa ICE: <code>California_ICE_mapa.geojson</code>. Casos: <code>Casos_emblematicos_ICE.geojson</code>. Ciudadanos detenidos: <code>Ciudadanos_detenidos_ICE.geojson</code>. Fuentes: <code>Fuentes_opinion_publica_ICE.json</code>, <code>Fuentes_videos_ICE.json</code> y <code>Opinion_inmigracion_Trump.json</code>.</p>
+    <p class="credits">Datos: US Census Bureau vía <code>us-atlas</code>; ciudades (top 1000) de plotly/datasets; relieve de Natural Earth. Capa ICE: <code>California_ICE_mapa.geojson</code>. Casos: <code>Casos_emblematicos_ICE.geojson</code>. Ciudadanos detenidos: <code>Ciudadanos_detenidos_ICE.geojson</code> y recuento de ProPublica (<code>Ciudadanos_ProPublica_519.json</code>, coordenadas del Census Gazetteer 2024). Muertes: <code>Muertes_operativos_ICE.geojson</code> y <code>Muertes_totales_por_fuente.json</code>; exportación PNG con html2canvas. Fuentes: <code>Fuentes_opinion_publica_ICE.json</code>, <code>Fuentes_videos_ICE.json</code> y <code>Opinion_inmigracion_Trump.json</code>.</p>
   </div>
 
   <script src="lib/d3.min.js"></script>
   <script src="lib/topojson-client.min.js"></script>
-  <script src="js/ice.js"></script>
-  <script src="js/layout.js"></script>
-  <script src="js/fuentes-comun.js"></script>
-  <script src="js/fuentes.js"></script>
-  <script src="js/videos.js"></script>
-  <script src="js/opinion.js"></script>
-  <script src="js/casos.js"></script>
-  <script src="js/ciudadanos.js"></script>
-  <script src="js/tour.js"></script>
-  <script src="js/map.js"></script>
+  <script src="js/ice.js?v=5"></script>
+  <script src="js/layout.js?v=5"></script>
+  <script src="js/fuentes-comun.js?v=5"></script>
+  <script src="js/fuentes.js?v=5"></script>
+  <script src="js/videos.js?v=5"></script>
+  <script src="js/opinion.js?v=5"></script>
+  <script src="js/casos.js?v=5"></script>
+  <script src="js/ciudadanos.js?v=5"></script>
+  <script src="js/propublica.js?v=5"></script>
+  <script src="lib/html2canvas.min.js"></script>
+  <script src="js/muertes.js?v=5"></script>
+  <script src="js/tour.js?v=5"></script>
+  <script src="js/map.js?v=5"></script>
 </body>
 </html>

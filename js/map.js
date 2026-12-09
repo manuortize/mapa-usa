@@ -20,6 +20,8 @@ const gBorders = root.append("g");
 const gCities = root.append("g");
 const gIce = root.append("g").attr("class", "ice");
 const gLabels = root.append("g").attr("class", "labels");
+const gPp = root.append("g").attr("class", "pp");
+const gMu = root.append("g").attr("class", "mu"); // capa "Muertes vinculadas a ICE" (js/muertes.js) // capa "Recuento ProPublica" (js/propublica.js), bajo los casos
 const gCasos = root.append("g").attr("class", "casos"); // encima de las etiquetas para que no tapen los números
 const gCd = root.append("g").attr("class", "cd"); // capa "Ciudadanos detenidos" (js/ciudadanos.js), encima de todo
 const tooltip = d3.select("#tooltip");
@@ -33,6 +35,8 @@ const current = { state: null, county: null, city: null };
 let iceLayer = null; // capa ICE (js/ice.js)
 let casosLayer = null; // capa "Casos emblemáticos" (js/casos.js)
 let cdLayer = null; // capa "Ciudadanos detenidos" (js/ciudadanos.js)
+let ppLayer = null; // capa "Recuento ProPublica" (js/propublica.js)
+let muLayer = null; // capa "Muertes vinculadas a ICE" (js/muertes.js)
 let layout = null; // modos y panel único (js/layout.js)
 let k = 1; // zoom actual
 let onZoomEnd = null; // se define en init()
@@ -46,6 +50,8 @@ const zoom = d3.zoom()
     if (iceLayer) iceLayer.onZoom();
     if (casosLayer) casosLayer.onZoom();
     if (cdLayer) cdLayer.onZoom();
+    if (ppLayer) ppLayer.onZoom();
+    if (muLayer) muLayer.onZoom();
     styleLabels();
   })
   .on("end", (e) => onZoomEnd && onZoomEnd(e.transform));
@@ -61,8 +67,11 @@ Promise.all([
   d3.json("data/Fuentes_videos_ICE.json"),
   d3.json("data/Opinion_inmigracion_Trump.json"),
   d3.json("data/Ciudadanos_detenidos_ICE.geojson"),
-]).then(([us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ciudadanos]) =>
-  init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ciudadanos))
+  d3.json("data/Ciudadanos_ProPublica_519.json"),
+  d3.json("data/Muertes_operativos_ICE.geojson"),
+  d3.json("data/Muertes_totales_por_fuente.json"),
+]).then(([us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ciudadanos, propublica, muertes, muertesTot]) =>
+  init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ciudadanos, propublica, muertes, muertesTot))
   .catch((err) => {
     d3.select("#caso-panel").html(`<p style="color:#b91c1c">Error cargando datos. ¿Abriste el mapa con el servidor local (<code>./servir.sh</code>)?<br>${err}</p>`);
   });
@@ -114,7 +123,7 @@ function renderRelief(relief, projection, x0, y0, x1, y1, scale, strength = 1) {
   return c.toDataURL();
 }
 
-function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ciudadanos) {
+function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ciudadanos, propublica, muertes, muertesTot) {
   const states = topojson.feature(us, us.objects.states).features
     .sort((a, b) => d3.ascending(a.properties.name, b.properties.name));
   const counties = topojson.feature(us, us.objects.counties).features;
@@ -192,7 +201,7 @@ function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ci
   // El contador cambia según el modo: eventos en "California", casos en los otros dos
   iceLayer = initIce({
     ice, projection, svg, root, gIce, zoomTo, getK: () => k,
-    onMonth: (m) => { if (casosLayer) casosLayer.setMonth(m); if (cdLayer) cdLayer.setMonth(m); },
+    onMonth: (m) => { if (casosLayer) casosLayer.setMonth(m); if (cdLayer) cdLayer.setMonth(m); if (ppLayer) ppLayer.setMonth(m); if (muLayer) muLayer.setMonth(m); },
     label: (m, nEv, total) => `Hasta <b>${monthLabel(m)}</b><span>`
       + (document.body.dataset.mode !== "california" && casosLayer ? `${casosLayer.count()} de ${casosLayer.total} casos` : `${nEv} de ${total} eventos`) + "</span>",
   });
@@ -223,7 +232,23 @@ function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ci
   cdLayer = initCiudadanos({
     data: ciudadanos, projection, gCd, zoomTo, getK: () => k,
     getMonth: () => iceLayer.getMonth(), setMonth: (m) => iceLayer.setMonth(m),
-    onOpen: () => iceLayer && iceLayer.close(),
+    onOpen: () => { if (iceLayer) iceLayer.close(); if (ppLayer) ppLayer.close(); },
+    switchHtml: () => (ppLayer ? ppLayer.switchHtml("ciudadanos") : ""),
+  });
+
+  // ---------- Capa "Recuento ProPublica" (519 ciudadanos en 302 incidentes; comparte la leyenda de Ciudadanos) ----------
+  ppLayer = initPropublica({
+    data: propublica, projection, path, states, gPp, zoomTo, getK: () => k,
+    getMonth: () => iceLayer.getMonth(), setMonth: (m) => iceLayer.setMonth(m),
+    onOpen: () => { if (iceLayer) iceLayer.close(); if (cdLayer) cdLayer.close(); if (casosLayer) casosLayer.close(); },
+  });
+  cdLayer.refreshIndex();
+
+  // ---------- Capa "Muertes vinculadas a ICE" (apagada al inicio; botón "Muertes" de la barra superior) ----------
+  muLayer = initMuertes({
+    data: muertes, totales: muertesTot, projection, path, states, gMu, zoomTo, getK: () => k,
+    getMonth: () => iceLayer.getMonth(), setMonth: (m) => iceLayer.setMonth(m),
+    onOpen: () => { if (iceLayer) iceLayer.close(); },
   });
 
   // ---------- Modos, recorrido y botones ‹ › de la línea del tiempo ----------
@@ -243,8 +268,86 @@ function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ci
     const next = dir > 0 ? stops.find((s) => s > m) : stops.reverse().find((s) => s < m);
     if (next !== undefined) iceLayer.setMonth(next);
   }
-  d3.select("#tl-prev").on("click", () => stepTime(-1));
-  d3.select("#tl-next").on("click", () => stepTime(1));
+  d3.select("#tl-prev").on("click", () => { stopPlay(); stepTime(-1); });
+  d3.select("#tl-next").on("click", () => { stopPlay(); stepTime(1); });
+
+  // ▶ / ❚❚: avanza un mes cada 0,9 s hasta el final (si ya está al final, empieza en enero de 2025)
+  let playTimer = null;
+  const btnPlay = d3.select("#tl-play");
+  function stopPlay() {
+    clearInterval(playTimer); playTimer = null;
+    btnPlay.text("▶").attr("aria-label", "Reproducir la línea del tiempo").classed("on", false);
+  }
+  btnPlay.on("click", () => {
+    if (playTimer) return stopPlay();
+    if (iceLayer.getMonth() >= TL_MONTHS - 1) iceLayer.setMonth(0);
+    btnPlay.text("❚❚").attr("aria-label", "Pausar").classed("on", true);
+    playTimer = setInterval(() => {
+      const m = iceLayer.getMonth() + 1;
+      if (m > TL_MONTHS - 1) return stopPlay();
+      iceLayer.setMonth(m);
+      if (m === TL_MONTHS - 1) stopPlay();
+    }, 900);
+  });
+  d3.select("#tl-range").on("pointerdown.play keydown.play", stopPlay);
+
+  // ---------- Controles del mapa: acercar / alejar ----------
+  d3.select("#zoom-in").on("click", () => svg.transition().duration(300).call(zoom.scaleBy, 1.8));
+  d3.select("#zoom-out").on("click", () => svg.transition().duration(300).call(zoom.scaleBy, 1 / 1.8));
+
+  // ---------- Buscador: personas, casos, localidades de ProPublica, estados y ciudades ----------
+  const norm = (t) => String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const searchIndex = [
+    ...casos.features.map((f) => ({ tipo: "Caso", cls: "caso", label: `${f.properties.orden}. ${f.properties.titulo}`,
+      sub: f.properties.fecha_texto, key: `${f.properties.titulo} ${f.properties.lugar} ${f.properties.id}`, go: () => casosLayer.openById(f.properties.id) })),
+    ...ciudadanos.features.map((f) => ({ tipo: "Ciudadano", cls: "cd", label: f.properties.titulo,
+      sub: `${f.properties.fecha_texto} · ${f.properties.lugar}, ${f.properties.estado}`, key: `${f.properties.titulo} ${f.properties.lugar} ${f.properties.id}`, go: () => cdLayer.openById(f.properties.id) })),
+    ...ppLayer.places().map((pl) => ({ tipo: "ProPublica", cls: "pp", label: pl.lugar,
+      sub: `${pl.n} ${pl.n === 1 ? "ciudadano detenido" : "ciudadanos detenidos"}`, key: pl.lugar, go: () => ppLayer.openPlace(pl.lugar) })),
+    ...muLayer.list().map((r) => ({ tipo: "Muerte", cls: "mu", label: r.titulo, sub: r.sub, key: r.key, go: () => muLayer.openById(r.id) })),
+    ...states.map((st) => ({ tipo: "Estado", cls: "lugar", label: st.properties.name, sub: "", key: st.properties.name, go: () => selectState(st.id) })),
+    ...cities.map((c) => ({ tipo: "Ciudad", cls: "lugar", label: `${c.name}, ${c.stateName}`, sub: `${fmt(c.pop)} hab.`, key: `${c.name} ${c.stateName}`, go: () => selectCity(c.id) })),
+  ].map((r) => ({ ...r, n: norm(r.key) }));
+  const sInput = d3.select("#search"), sList = d3.select("#search-results");
+  let sHits = [], sSel = 0;
+  function searchRender() {
+    const q = norm(sInput.property("value").trim());
+    sHits = q.length < 2 ? [] : searchIndex.filter((r) => r.n.includes(q))
+      .sort((a, b) => (b.n.startsWith(q) - a.n.startsWith(q)) || 0).slice(0, 9);
+    sSel = 0;
+    sList.property("hidden", !q || q.length < 2).html(sHits.length ? sHits.map((r, i) => `<li role="option" data-i="${i}" class="${i === sSel ? "sel" : ""}">
+      <span class="s-tag s-${r.cls}">${r.tipo}</span><span class="s-t">${esc(r.label)}${r.sub ? `<small>${esc(r.sub)}</small>` : ""}</span></li>`).join("")
+      : '<li class="s-empty">Sin resultados</li>');
+    sInput.attr("aria-expanded", String(!sList.property("hidden")));
+    sList.selectAll("li[data-i]").on("mousedown", function (e) { e.preventDefault(); choose(+this.dataset.i); });
+  }
+  function choose(i) {
+    const r = sHits[i]; if (!r) return;
+    sList.property("hidden", true); sInput.property("value", "").attr("aria-expanded", "false"); sInput.node().blur();
+    if (layout.mode === "opinion") layout.setMode("casos", { fly: false, tab: false });
+    r.go();
+  }
+  sInput.on("input", searchRender)
+    .on("keydown", (e) => {
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+        sSel = (sSel + (e.key === "ArrowDown" ? 1 : -1) + sHits.length) % Math.max(1, sHits.length);
+        sList.selectAll("li[data-i]").classed("sel", function () { return +this.dataset.i === sSel; }); e.preventDefault();
+      } else if (e.key === "Enter") { choose(sSel); e.preventDefault(); }
+      else if (e.key === "Escape") { sList.property("hidden", true); sInput.node().blur(); }
+    })
+    .on("blur", () => setTimeout(() => sList.property("hidden", true), 150))
+    .on("focus", () => { if (sInput.property("value").trim().length >= 2) searchRender(); });
+  sInput.on("click", (e) => e.stopPropagation());
+
+  // ---------- Enlace propio por caso: #CE-03 abre el caso, #CD-46 el ciudadano ----------
+  const openHash = () => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (/^CE-/.test(id)) casosLayer.openById(id);
+    else if (/^CD-/.test(id)) cdLayer.openById(id);
+    else if (/^(DA|OM|CU)-/.test(id)) muLayer.openById(id);
+  };
+  if (location.hash) setTimeout(openHash, 50);
+  window.addEventListener("hashchange", openHash);
 
   function drawCounties(stateId) {
     const data = stateId ? countiesByState.get(stateId) || [] : [];
@@ -395,6 +498,8 @@ function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ci
     if (iceLayer) iceLayer.close();
     if (casosLayer) casosLayer.close();
     if (cdLayer) cdLayer.close();
+    if (ppLayer) ppLayer.close();
+    if (muLayer) muLayer.close();
     selState.property("value", "");
     updateStateStyles(); drawCounties(null); drawCities(); fillCountySelect(); fillCitySelect();
     svg.transition().duration(750).call(zoom.transform, d3.zoomIdentity);

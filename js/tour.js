@@ -62,11 +62,11 @@ function initTour({ layout, casosLayer, iceLayer, zoomTo, steps = TOUR_STEPS }) 
 
   function render() {
     d3.select("body").classed("touring", i >= 0);
-    btn.text(i >= 0 ? `Recorrido: paso ${i + 1} de ${steps.length}` : "Recorrido paso a paso").attr("aria-pressed", String(i >= 0));
+    btn.text(i >= 0 ? `Capítulo ${i + 1} de ${steps.length}` : "▶ Ver la historia").attr("aria-pressed", String(i >= 0));
     if (i < 0) { card.property("hidden", true).html(""); return; }
     const s = steps[i], last = i === steps.length - 1;
     card.property("hidden", false).html(`
-      <div class="tc-k">Recorrido · paso ${i + 1} de ${steps.length} <button type="button" class="tc-exit">Salir ✕</button></div>
+      <div class="tc-k">Historia · capítulo ${i + 1} de ${steps.length} <button type="button" class="tc-exit">Salir ✕</button></div>
       <div class="tc-date">${esc(s.fecha)} · ${esc(MODES[s.mode].label)}</div>
       <h2>${esc(s.titulo)}</h2>
       <p>${esc(s.texto)}</p>

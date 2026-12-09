@@ -1,0 +1,2952 @@
+{
+ "type": "FeatureCollection",
+ "name": "Muertes_operativos_ICE",
+ "metadata": {
+  "titulo": "Muertes vinculadas a operativos de ICE y de agentes de inmigración (20 ene 2025 – 8 dic 2026)",
+  "fecha": "2026-12-09",
+  "nota": "No hay un total oficial único. Tres categorías que no deben sumarse sin revisar: algunas fuentes cuentan un mismo caso en dos categorías (The Guardian cuenta a Josué Castro Rivera como muerte bajo custodia; aquí aparece solo en 'Otras muertes'). Los puntos de custodia de 2026 llegan hasta el 24 oct; la carta del Congreso del 2 dic habla de 31 muertes en 2026 y aquí hay 29 con nombre. Coordenadas aproximadas. Uso interno DAL.",
+  "valores_verificacion": [
+   "Verificado (2 o más fuentes)",
+   "Verificado (1 fuente oficial o de investigación)",
+   "Parcial (las fuentes difieren en algún dato)",
+   "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)"
+  ],
+  "categorias": [
+   "Disparos de agentes de inmigración",
+   "Otras muertes durante operativos",
+   "Muertes bajo custodia de ICE"
+  ]
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.2781,
+     25.8576
+    ]
+   },
+   "properties": {
+    "id": "CU-01",
+    "orden": 1,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Genry Ruiz Guillén",
+    "edad": "29",
+    "nacionalidad": "Hondureña",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-01-23",
+    "fecha_texto": "2025-01-23",
+    "lugar": "Hospital, Hialeah",
+    "estado": "FL",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Dificultad respiratoria, según ICE.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.074,
+     33.4484
+    ]
+   },
+   "properties": {
+    "id": "CU-02",
+    "orden": 2,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Serawit Gezahegn Dejene",
+    "edad": "45",
+    "nacionalidad": "Etíope",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-01-29",
+    "fecha_texto": "2025-01-29",
+    "lugar": "Hospital, Phoenix",
+    "estado": "AZ",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Causa no informada.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.1918,
+     25.7617
+    ]
+   },
+   "properties": {
+    "id": "CU-03",
+    "orden": 3,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Maksym Chernyak",
+    "edad": "44",
+    "nacionalidad": "Ucraniana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-02-20",
+    "fecha_texto": "2025-02-20",
+    "lugar": "Hospital, Miami",
+    "estado": "FL",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Aparente derrame cerebral.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.1057,
+     18.4655
+    ]
+   },
+   "properties": {
+    "id": "CU-04",
+    "orden": 4,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Juan Alexis Tineo-Martínez",
+    "edad": "44",
+    "nacionalidad": "Dominicana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-02-23",
+    "fecha_texto": "2025-02-23",
+    "lugar": "Hospital Centro Médico, San Juan",
+    "estado": "PR",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Causa no informada.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.1681,
+     26.1118
+    ]
+   },
+   "properties": {
+    "id": "DA-01",
+    "orden": 5,
+    "categoria": "Disparos de agentes de inmigración",
+    "titulo": "Ruben Ray Martinez",
+    "edad": "23",
+    "nacionalidad": "Estadounidense",
+    "ciudadano_eeuu": "Sí",
+    "fecha_inicio": "2025-03-15",
+    "fecha_texto": "15 de marzo de 2025",
+    "lugar": "South Padre Island",
+    "estado": "TX",
+    "agencia": "ICE (HSI)",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Un agente de HSI le dispara durante un control de tráfico. DHS dijo que atropelló a un agente; los videos de cámaras corporales publicados después no muestran con claridad un choque. La muerte se conoció casi un año después, por documentos obtenidos en una demanda de American Oversight.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "AP vía MPR News, 21 feb 2026",
+      "url": "https://www.mprnews.org/story/2026/02/21/texas-man-fatally-shot-by-federal-immigration-agent-during-stop-records-show"
+     },
+     {
+      "nombre": "Reuters factbox, 17 jul 2026 (copia Internazionale)",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/07/17/factbox-the-people-killed-by-u-s-immigration-agents-during-trump-s-second-term"
+     },
+     {
+      "nombre": "Texas Tribune, 3 dic 2026",
+      "url": "https://www.texastribune.org/2026/12/03/texas-ice-shooting-vehicle-deaths-south-padre/"
+     },
+     {
+      "nombre": "CBS News, ICE shooting tracker (act. 7 dic 2026)",
+      "url": "https://www.cbsnews.com/projects/2026/ice-shooting-tracker/"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -91.7713,
+     37.9514
+    ]
+   },
+   "properties": {
+    "id": "CU-05",
+    "orden": 6,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Brayan Garzón-Rayo",
+    "edad": "27",
+    "nacionalidad": "Colombiana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-04-08",
+    "fecha_texto": "2025-04-08",
+    "lugar": "Cárcel del condado de Phelps, Rolla",
+    "estado": "MO",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "La familia fue informada de un suicidio; ICE no lo ha confirmado.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.485,
+     31.7619
+    ]
+   },
+   "properties": {
+    "id": "CU-06",
+    "orden": 7,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Nhon Ngoc Nguyen",
+    "edad": "55",
+    "nacionalidad": "No consta",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-04-16",
+    "fecha_texto": "2025-04-16",
+    "lugar": "Hospital, El Paso",
+    "estado": "TX",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Neumonía aguda, según ICE.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.1248,
+     26.2379
+    ]
+   },
+   "properties": {
+    "id": "CU-07",
+    "orden": 8,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Marie Ange Blaise",
+    "edad": "44",
+    "nacionalidad": "Haitiana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-04-25",
+    "fecha_texto": "2025-04-25",
+    "lugar": "Broward Transitional Center, Pompano Beach",
+    "estado": "FL",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Causa no publicada.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.7991,
+     32.0507
+    ]
+   },
+   "properties": {
+    "id": "CU-08",
+    "orden": 9,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Abelardo Avellaneda Delgado",
+    "edad": "68",
+    "nacionalidad": "Mexicana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-05-05",
+    "fecha_texto": "2025-05-05",
+    "lugar": "En traslado hacia el centro Stewart",
+    "estado": "GA",
+    "agencia": "ICE",
+    "precision_geo": "Destino del traslado (Lumpkin)",
+    "resumen": "En investigación.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.7991,
+     32.0507
+    ]
+   },
+   "properties": {
+    "id": "CU-09",
+    "orden": 10,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Jesús Molina-Veya",
+    "edad": "45",
+    "nacionalidad": "Mexicana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-06-07",
+    "fecha_texto": "2025-06-07",
+    "lugar": "Centro de detención Stewart, Lumpkin",
+    "estado": "GA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Aparente suicidio, según ICE.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.1918,
+     25.7617
+    ]
+   },
+   "properties": {
+    "id": "CU-10",
+    "orden": 11,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Johnny Noviello",
+    "edad": "49",
+    "nacionalidad": "No consta",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-06-23",
+    "fecha_texto": "2025-06-23",
+    "lugar": "Centro de detención federal, Miami",
+    "estado": "FL",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "En investigación.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.76,
+     27.99
+    ]
+   },
+   "properties": {
+    "id": "CU-11",
+    "orden": 12,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Isidro Pérez",
+    "edad": "75",
+    "nacionalidad": "Cubana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-06-26",
+    "fecha_texto": "2025-06-26",
+    "lugar": "Hospital en Florida",
+    "estado": "FL",
+    "agencia": "ICE",
+    "precision_geo": "Estado (centroide)",
+    "resumen": "Causa indeterminada.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.0376,
+     34.2164
+    ]
+   },
+   "properties": {
+    "id": "OM-01",
+    "orden": 13,
+    "categoria": "Otras muertes durante operativos",
+    "titulo": "Jaime Alanís",
+    "edad": "57",
+    "nacionalidad": "Mexicana (familia en México)",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-07-12",
+    "fecha_texto": "Cae el 10 y muere el 12 de julio de 2025",
+    "lugar": "Glass House Farms, Camarillo",
+    "estado": "CA",
+    "agencia": "DHS (ICE y CBP)",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Cae unos 9 metros desde el techo de un invernadero durante una redada en una granja de cannabis y muere dos días después. DHS dice que no estaba bajo custodia ni era perseguido.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "KQED/AP, 13 jul 2025",
+      "url": "https://www.kqed.org/news/12047860/california-farmworker-dies-after-falling-from-greenhouse-roof-during-ice-raid"
+     },
+     {
+      "nombre": "Al Jazeera/AP, 13 jul 2026",
+      "url": "https://www.aljazeera.com/news/2026/7/13/nine-deaths-tied-to-trumps-immigration-enforcement-operations-in-us"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.3364,
+     29.5652
+    ]
+   },
+   "properties": {
+    "id": "CU-12",
+    "orden": 14,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Tien Xuan Phan",
+    "edad": "55",
+    "nacionalidad": "No consta",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-07-19",
+    "fecha_texto": "2025-07-19",
+    "lugar": "Hospital Methodist, Live Oak",
+    "estado": "TX",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "En investigación.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.8,
+     40.9
+    ]
+   },
+   "properties": {
+    "id": "CU-13",
+    "orden": 15,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Chaofeng Ge",
+    "edad": "32",
+    "nacionalidad": "China",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-08-05",
+    "fecha_texto": "2025-08-05",
+    "lugar": "Pensilvania (ciudad no informada)",
+    "estado": "PA",
+    "agencia": "ICE",
+    "precision_geo": "Estado (centroide)",
+    "resumen": "Suicidio, según ICE y la policía estatal.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -117.9989,
+     34.1443
+    ]
+   },
+   "properties": {
+    "id": "OM-02",
+    "orden": 16,
+    "categoria": "Otras muertes durante operativos",
+    "titulo": "Carlos Roberto Montoya",
+    "edad": "52",
+    "nacionalidad": "Guatemalteca",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-08-14",
+    "fecha_texto": "14 de agosto de 2025",
+    "lugar": "Autopista 210, junto al Home Depot de Monrovia",
+    "estado": "CA",
+    "agencia": "DHS",
+    "precision_geo": "Calle (aproximada)",
+    "resumen": "Huye a pie de un operativo en un Home Depot y lo atropella un SUV en la autopista. DHS dice que ningún agente lo perseguía; testigos dicen lo contrario.",
+    "verificacion": "Parcial (las fuentes difieren en algún dato)",
+    "nota": "Nombre: ABC7 dice Carlos Roberto Montoya; Al Jazeera/AP, Roberto Carlos Montoya Valdez.",
+    "fuentes": [
+     {
+      "nombre": "ABC7 Los Ángeles (Monrovia)",
+      "url": "https://abc7.com/post/monrovia-vigil-honor-man-fatally-struck-freeway-fleeing-ice-immigration-raid-home-depot/17548656/"
+     },
+     {
+      "nombre": "Al Jazeera/AP, 13 jul 2026",
+      "url": "https://www.aljazeera.com/news/2026/7/13/nine-deaths-tied-to-trumps-immigration-enforcement-operations-in-us"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.3873,
+     33.0314
+    ]
+   },
+   "properties": {
+    "id": "CU-14",
+    "orden": 17,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Lorenzo Antonio Batrez Vargas",
+    "edad": "32",
+    "nacionalidad": "Mexicana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-08-31",
+    "fecha_texto": "2025-08-31",
+    "lugar": "Complejo correccional Central Arizona, Florence",
+    "estado": "AZ",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "En investigación.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.8315,
+     33.4152
+    ]
+   },
+   "properties": {
+    "id": "CU-15",
+    "orden": 18,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Óscar Rascón Duarte",
+    "edad": "58",
+    "nacionalidad": "Mexicana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-09-08",
+    "fecha_texto": "2025-09-08",
+    "lugar": "Promise Hospital, Mesa",
+    "estado": "AZ",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Alzheimer, cáncer renal y hepatitis C, según ICE.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.8656,
+     41.9353
+    ]
+   },
+   "properties": {
+    "id": "DA-02",
+    "orden": 19,
+    "categoria": "Disparos de agentes de inmigración",
+    "titulo": "Silverio Villegas González",
+    "edad": "38",
+    "nacionalidad": "Mexicana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-09-12",
+    "fecha_texto": "12 de septiembre de 2025",
+    "lugar": "Franklin Park (suburbio de Chicago)",
+    "estado": "IL",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Un agente de ICE le dispara mientras intentaba detener su vehículo. DHS dice que arrastró a un agente con el auto.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "La edad (38) y la nacionalidad vienen de Reuters; CBS Chicago no las da.",
+    "fuentes": [
+     {
+      "nombre": "CBS Chicago, 12 sep 2025",
+      "url": "https://www.cbsnews.com/chicago/news/ice-shooting-franklin-park-illinois/"
+     },
+     {
+      "nombre": "Reuters factbox, 17 jul 2026 (copia Internazionale)",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/07/17/factbox-the-people-killed-by-u-s-immigration-agents-during-trump-s-second-term"
+     },
+     {
+      "nombre": "Al Jazeera/AP, 13 jul 2026",
+      "url": "https://www.aljazeera.com/news/2026/7/13/nine-deaths-tied-to-trumps-immigration-enforcement-operations-in-us"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.559,
+     40.714
+    ]
+   },
+   "properties": {
+    "id": "CU-16",
+    "orden": 20,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Santos Banegas Reyes",
+    "edad": "42",
+    "nacionalidad": "Hondureña",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-09-18",
+    "fecha_texto": "2025-09-18",
+    "lugar": "Centro correccional del condado de Nassau",
+    "estado": "NY",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Insuficiencia hepática, según ICE; la familia lo disputa.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -117.4092,
+     34.5828
+    ]
+   },
+   "properties": {
+    "id": "CU-17",
+    "orden": 21,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Ismael Ayala-Uribe",
+    "edad": "39",
+    "nacionalidad": "Mexicana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-09-22",
+    "fecha_texto": "2025-09-22",
+    "lugar": "Hospital, tras el centro de Adelanto",
+    "estado": "CA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "En investigación.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.797,
+     32.7767
+    ]
+   },
+   "properties": {
+    "id": "CU-18",
+    "orden": 22,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Norlan Guzmán-Fuentes",
+    "edad": "37",
+    "nacionalidad": "Salvadoreña",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-09-24",
+    "fecha_texto": "2025-09-24",
+    "lugar": "Oficina de campo de ICE, Dallas",
+    "estado": "TX",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Asesinado por un tirador que atacó la oficina de ICE.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.797,
+     32.7767
+    ]
+   },
+   "properties": {
+    "id": "CU-19",
+    "orden": 23,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Miguel Ángel García Medina",
+    "edad": "31",
+    "nacionalidad": "Mexicana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-09-29",
+    "fecha_texto": "2025-09-29",
+    "lugar": "Zona de Dallas",
+    "estado": "TX",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Muere cinco días después del ataque a la oficina de ICE.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -115.5631,
+     32.792
+    ]
+   },
+   "properties": {
+    "id": "CU-20",
+    "orden": 24,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Huabing Xie",
+    "edad": "No consta",
+    "nacionalidad": "China",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-09-29",
+    "fecha_texto": "2025-09-29",
+    "lugar": "El Centro Regional Medical Center",
+    "estado": "CA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Aparente convulsión.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.0418,
+     37.9814
+    ]
+   },
+   "properties": {
+    "id": "CU-21",
+    "orden": 25,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Leo Cruz-Silva",
+    "edad": "34",
+    "nacionalidad": "Mexicana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-10-04",
+    "fecha_texto": "2025-10-04",
+    "lugar": "Cárcel del condado de Ste. Genevieve",
+    "estado": "MO",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Aparente suicidio, según ICE.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.49,
+     25.75
+    ]
+   },
+   "properties": {
+    "id": "CU-22",
+    "orden": 26,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Hasan Ali Moh'D Saleh",
+    "edad": "67",
+    "nacionalidad": "Jordana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-10-11",
+    "fecha_texto": "2025-10-11",
+    "lugar": "Hospital, tras el centro Krome, Miami-Dade",
+    "estado": "FL",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Paro cardiaco (preliminar).",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.215,
+     36.836
+    ]
+   },
+   "properties": {
+    "id": "OM-03",
+    "orden": 27,
+    "categoria": "Otras muertes durante operativos",
+    "titulo": "Josué Castro Rivera",
+    "edad": "24",
+    "nacionalidad": "Hondureña",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-10-23",
+    "fecha_texto": "23 de octubre de 2025",
+    "lugar": "I-264 en Military Highway, Norfolk",
+    "estado": "VA",
+    "agencia": "ICE",
+    "precision_geo": "Calle (aproximada)",
+    "resumen": "Huye a pie tras un control de tráfico de ICE y lo atropella un vehículo en la interestatal. DHS dice que \"se resistió\" y huyó.",
+    "verificacion": "Parcial (las fuentes difieren en algún dato)",
+    "nota": "Edad: AP dice 24, The Guardian 25. The Guardian lo cuenta también como muerte bajo custodia; aquí aparece una sola vez.",
+    "fuentes": [
+     {
+      "nombre": "AP vía PBS NewsHour, 27 oct 2025",
+      "url": "https://www.pbs.org/newshour/nation/man-struck-dead-by-vehicle-on-virginia-highway-after-trying-to-flee-immigration-agents"
+     },
+     {
+      "nombre": "Al Jazeera/AP, 13 jul 2026",
+      "url": "https://www.aljazeera.com/news/2026/7/13/nine-deaths-tied-to-trumps-immigration-enforcement-operations-in-us"
+     },
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -117.2928,
+     34.5362
+    ]
+   },
+   "properties": {
+    "id": "CU-23",
+    "orden": 28,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Gabriel García Avilés",
+    "edad": "54",
+    "nacionalidad": "Mexicana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-10-23",
+    "fecha_texto": "2025-10-23",
+    "lugar": "VictorValley Global Medical Center, Victorville",
+    "estado": "CA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Causas naturales y abstinencia de alcohol, según ICE; la familia lo disputa.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.4936,
+     29.4241
+    ]
+   },
+   "properties": {
+    "id": "CU-24",
+    "orden": 29,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Kai Yin Wong",
+    "edad": "63",
+    "nacionalidad": "China",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-10-25",
+    "fecha_texto": "2025-10-25",
+    "lugar": "Hospital, San Antonio",
+    "estado": "TX",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Insuficiencia cardiaca tras cirugía de válvula.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.485,
+     31.7619
+    ]
+   },
+   "properties": {
+    "id": "CU-25",
+    "orden": 30,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Francisco Gaspar-Andrés",
+    "edad": "48",
+    "nacionalidad": "Guatemalteca",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-12-03",
+    "fecha_texto": "2025-12-03",
+    "lugar": "Hospital, El Paso",
+    "estado": "TX",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Sospecha de falla renal y hepática, según ICE.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.6961,
+     26.1906
+    ]
+   },
+   "properties": {
+    "id": "CU-26",
+    "orden": 31,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Pete Sumalo Montejo",
+    "edad": "72",
+    "nacionalidad": "Filipina",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-12-05",
+    "fecha_texto": "2025-12-05",
+    "lugar": "Valley Baptist Medical Center, Harlingen",
+    "estado": "TX",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Choque séptico por neumonía, según ICE.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.3308,
+     32.7555
+    ]
+   },
+   "properties": {
+    "id": "CU-27",
+    "orden": 32,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Shiraz Fatehali Sachwani",
+    "edad": "48",
+    "nacionalidad": "Pakistaní",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-12-06",
+    "fecha_texto": "2025-12-06",
+    "lugar": "Hospital, Fort Worth",
+    "estado": "TX",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Causas naturales, según ICE.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.8203,
+     26.3795
+    ]
+   },
+   "properties": {
+    "id": "DA-03",
+    "orden": 33,
+    "categoria": "Disparos de agentes de inmigración",
+    "titulo": "Hombre mexicano sin identificar",
+    "edad": "31",
+    "nacionalidad": "Mexicana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-12-11",
+    "fecha_texto": "11 de diciembre de 2025",
+    "lugar": "Afueras de Rio Grande City",
+    "estado": "TX",
+    "agencia": "CBP",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Un agente de CBP le dispara tras un forcejeo durante un intento de detención. No se ha publicado su nombre ni hay video.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "Solo encontrado en el factbox de Reuters.",
+    "fuentes": [
+     {
+      "nombre": "Reuters factbox, 17 jul 2026 (copia Internazionale)",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/07/17/factbox-the-people-killed-by-u-s-immigration-agents-during-trump-s-second-term"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -74.1724,
+     40.7357
+    ]
+   },
+   "properties": {
+    "id": "CU-28",
+    "orden": 34,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Jean Wilson Brutus",
+    "edad": "41",
+    "nacionalidad": "Haitiana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-12-12",
+    "fecha_texto": "2025-12-12",
+    "lugar": "Delaney Hall, Newark",
+    "estado": "NJ",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Sospecha de causas naturales, según ICE.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.2206,
+     40.8962
+    ]
+   },
+   "properties": {
+    "id": "CU-29",
+    "orden": 35,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Fouad Saeed Abdulkadir",
+    "edad": "46",
+    "nacionalidad": "Eritrea",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-12-14",
+    "fecha_texto": "2025-12-14",
+    "lugar": "Moshannon Valley Processing Center, Philipsburg",
+    "estado": "PA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Malestar médico, según ICE.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.0715,
+     29.9511
+    ]
+   },
+   "properties": {
+    "id": "CU-30",
+    "orden": 36,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Delvin Francisco Rodríguez",
+    "edad": "39",
+    "nacionalidad": "Nicaragüense",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-12-14",
+    "fecha_texto": "2025-12-14",
+    "lugar": "Hospital, tras el centro de Adams County; Nueva Orleans",
+    "estado": "LA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Hallado sin pulso el 4 dic; muere después.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "Caso que The Guardian sumó al actualizar su lista (31 a 32).",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -85.8517,
+     43.9011
+    ]
+   },
+   "properties": {
+    "id": "CU-31",
+    "orden": 37,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Nenko Stanev Gantchev",
+    "edad": "56",
+    "nacionalidad": "Búlgara",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2025-12-15",
+    "fecha_texto": "2025-12-15",
+    "lugar": "North Lake Processing Center, Baldwin",
+    "estado": "MI",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad",
+    "resumen": "Hallado inconsciente; en investigación.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "The Guardian, lista de muertes bajo custodia 2025 (copia AOL)",
+      "url": "https://www.aol.com/news/2025-ice-deadliest-decades-31-160012161.html"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.5368,
+     34.2283
+    ]
+   },
+   "properties": {
+    "id": "DA-04",
+    "orden": 38,
+    "categoria": "Disparos de agentes de inmigración",
+    "titulo": "Keith Porter",
+    "edad": "43",
+    "nacionalidad": "No consta",
+    "ciudadano_eeuu": "",
+    "fecha_inicio": "2025-12-31",
+    "fecha_texto": "31 de diciembre de 2025",
+    "lugar": "Northridge, Los Ángeles",
+    "estado": "CA",
+    "agencia": "ICE (agente fuera de servicio)",
+    "precision_geo": "Barrio (aproximada)",
+    "resumen": "Un agente de ICE fuera de servicio le dispara frente a su edificio en Nochevieja. DHS dice que Porter le apuntó con un rifle; la familia dice que disparaba al aire para celebrar. LAPD investiga.",
+    "verificacion": "Parcial (las fuentes difieren en algún dato)",
+    "nota": "No fue un operativo: el agente estaba fuera de servicio. Reuters no lo incluye en su conteo; no consta si CBS lo incluye.",
+    "fuentes": [
+     {
+      "nombre": "ABC7 Los Ángeles (Keith Porter)",
+      "url": "https://abc7.com/post/keith-porter-death-advocates-want-legal-action-man-shot-killed-off-duty-ice-agent-northridge/18359155/"
+     },
+     {
+      "nombre": "CBS Los Ángeles (vigilia Northridge)",
+      "url": "https://www.cbsnews.com/losangeles/news/northridge-dhs-agent-deadly-shooting-new-years-eve-community-vigil"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.4,
+     31.85
+    ]
+   },
+   "properties": {
+    "id": "CU-32",
+    "orden": 39,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Geraldo Lunas Campos",
+    "edad": "55",
+    "nacionalidad": "Cubana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-01-03",
+    "fecha_texto": "2026-01-03",
+    "lugar": "Camp East Montana, El Paso",
+    "estado": "TX",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "La autopsia dictaminó homicidio por asfixia.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.456,
+     30.3119
+    ]
+   },
+   "properties": {
+    "id": "CU-33",
+    "orden": 40,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Luis Gustavo Núñez Cáceres",
+    "edad": "42",
+    "nacionalidad": "Hondureña",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-01-05",
+    "fecha_texto": "2026-01-05",
+    "lugar": "HCA Healthcare, Conroe",
+    "estado": "TX",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Insuficiencia cardiaca congestiva.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -116.2156,
+     33.7206
+    ]
+   },
+   "properties": {
+    "id": "CU-34",
+    "orden": 41,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Luis Beltrán Yáñez-Cruz",
+    "edad": "68",
+    "nacionalidad": "Hondureña",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-01-06",
+    "fecha_texto": "2026-01-06",
+    "lugar": "Imperial Regional Detention Facility, Calexico (muere en hospital de Indio)",
+    "estado": "CA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Hospitalizado por dolor en el pecho; causa no informada.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.265,
+     44.94
+    ]
+   },
+   "properties": {
+    "id": "DA-05",
+    "orden": 42,
+    "categoria": "Disparos de agentes de inmigración",
+    "titulo": "Renée Good",
+    "edad": "37",
+    "nacionalidad": "Estadounidense",
+    "ciudadano_eeuu": "Sí",
+    "fecha_inicio": "2026-01-07",
+    "fecha_texto": "7 de enero de 2026",
+    "lugar": "Sur de Minneapolis, a menos de una milla de George Floyd Square",
+    "estado": "MN",
+    "agencia": "ICE",
+    "precision_geo": "Calle (aproximada)",
+    "resumen": "Un agente de ICE le dispara cuando empezaba a avanzar con su auto estacionado. Los videos de testigos la muestran hablando con calma con el agente.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "Reuters factbox, 17 jul 2026 (copia Internazionale)",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/07/17/factbox-the-people-killed-by-u-s-immigration-agents-during-trump-s-second-term"
+     },
+     {
+      "nombre": "CBS News, ICE shooting tracker (act. 7 dic 2026)",
+      "url": "https://www.cbsnews.com/projects/2026/ice-shooting-tracker/"
+     },
+     {
+      "nombre": "Al Jazeera/AP, 13 jul 2026",
+      "url": "https://www.aljazeera.com/news/2026/7/13/nine-deaths-tied-to-trumps-immigration-enforcement-operations-in-us"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.1652,
+     39.9526
+    ]
+   },
+   "properties": {
+    "id": "CU-35",
+    "orden": 43,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Parady La",
+    "edad": "46",
+    "nacionalidad": "Camboyana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-01-09",
+    "fecha_texto": "2026-01-09",
+    "lugar": "Thomas Jefferson University Hospital, Filadelfia",
+    "estado": "PA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Lesión cerebral tras paro cardiaco, atribuida a abstinencia de drogas.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.4,
+     31.85
+    ]
+   },
+   "properties": {
+    "id": "CU-36",
+    "orden": 44,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Víctor Manuel Díaz",
+    "edad": "36",
+    "nacionalidad": "Nicaragüense",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-01-14",
+    "fecha_texto": "2026-01-14",
+    "lugar": "Camp East Montana, El Paso",
+    "estado": "TX",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Presunto suicidio, según ICE; la familia lo disputa.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.3141,
+     33.4365
+    ]
+   },
+   "properties": {
+    "id": "CU-37",
+    "orden": 45,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Heber Sánchez Domínguez",
+    "edad": "34",
+    "nacionalidad": "Mexicana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-01-14",
+    "fecha_texto": "2026-01-14",
+    "lugar": "Robert A. Deyton Detention Facility, Lovejoy",
+    "estado": "GA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Hallado ahorcado en su celda.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.278,
+     44.958
+    ]
+   },
+   "properties": {
+    "id": "DA-06",
+    "orden": 46,
+    "categoria": "Disparos de agentes de inmigración",
+    "titulo": "Alex Pretti",
+    "edad": "37",
+    "nacionalidad": "Estadounidense",
+    "ciudadano_eeuu": "Sí",
+    "fecha_inicio": "2026-01-24",
+    "fecha_texto": "24 de enero de 2026",
+    "lugar": "Nicollet Ave. (\"Eat Street\"), Minneapolis",
+    "estado": "MN",
+    "agencia": "CBP (Border Patrol)",
+    "precision_geo": "Calle (aproximada)",
+    "resumen": "Enfermero de cuidados intensivos del VA. Dos agentes le disparan a corta distancia tras inmovilizarlo; había intentado ayudar a una mujer rociada con gas pimienta.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "Reuters factbox, 17 jul 2026 (copia Internazionale)",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/07/17/factbox-the-people-killed-by-u-s-immigration-agents-during-trump-s-second-term"
+     },
+     {
+      "nombre": "CBS News, ICE shooting tracker (act. 7 dic 2026)",
+      "url": "https://www.cbsnews.com/projects/2026/ice-shooting-tracker/"
+     },
+     {
+      "nombre": "Amnistía Internacional, 29 ene 2026",
+      "url": "https://www.amnesty.org/en/documents/amr51/0665/2026/en/"
+     },
+     {
+      "nombre": "Human Rights Watch, 27 ene 2026",
+      "url": "https://www.hrw.org/es/news/2026/01/27/ee-uu-segunda-muerte-injustificada-a-manos-de-agentes-federales-en-mineapolis"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.1022,
+     40.6609
+    ]
+   },
+   "properties": {
+    "id": "CU-38",
+    "orden": 47,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Lorth Sim",
+    "edad": "59",
+    "nacionalidad": "Camboyana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-02-16",
+    "fecha_texto": "2026-02-16",
+    "lugar": "Miami Correctional Facility, Bunker Hill",
+    "estado": "IN",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Hallado inconsciente en su celda.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.2939,
+     25.7079
+    ]
+   },
+   "properties": {
+    "id": "CU-39",
+    "orden": 48,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Jairo García-Hernández",
+    "edad": "27",
+    "nacionalidad": "Guatemalteca",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-02-16",
+    "fecha_texto": "2026-02-16",
+    "lugar": "Larkin Community Hospital, South Miami",
+    "estado": "FL",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Se desplomó durante la noche; causa no informada.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -117.2928,
+     34.5362
+    ]
+   },
+   "properties": {
+    "id": "CU-40",
+    "orden": 49,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Alberto Gutiérrez-Reyes",
+    "edad": "48",
+    "nacionalidad": "Mexicana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-02-27",
+    "fecha_texto": "2026-02-27",
+    "lugar": "Victor Valley Global Medical Center, Victorville",
+    "estado": "CA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Causa no informada.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -91.4032,
+     31.5604
+    ]
+   },
+   "properties": {
+    "id": "CU-41",
+    "orden": 50,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Pejman Karshenas Najafabadi",
+    "edad": "59",
+    "nacionalidad": "Iraní",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-03-01",
+    "fecha_texto": "2026-03-01",
+    "lugar": "Merit Health Hospital, Natchez",
+    "estado": "MS",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Paro cardiaco.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.3873,
+     33.0314
+    ]
+   },
+   "properties": {
+    "id": "CU-42",
+    "orden": 51,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Emmanuel Clifford Damas",
+    "edad": "56",
+    "nacionalidad": "Haitiana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-03-02",
+    "fecha_texto": "2026-03-02",
+    "lugar": "Florence Correctional Center, Florence",
+    "estado": "AZ",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Infección dental.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.797,
+     32.7767
+    ]
+   },
+   "properties": {
+    "id": "CU-43",
+    "orden": 52,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Mohammad Nazeer Paktyawal",
+    "edad": "41",
+    "nacionalidad": "Afgana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-03-13",
+    "fecha_texto": "2026-03-13",
+    "lugar": "Parkland Hospital, Dallas",
+    "estado": "TX",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "El certificado de defunción cita una reacción alérgica a una sustancia no identificada.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.0934,
+     26.8337
+    ]
+   },
+   "properties": {
+    "id": "CU-44",
+    "orden": 53,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Royer Pérez-Jiménez",
+    "edad": "19",
+    "nacionalidad": "Mexicana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-03-16",
+    "fecha_texto": "2026-03-16",
+    "lugar": "Glades County Detention Center, Moore Haven",
+    "estado": "FL",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Hallado inconsciente; causa no informada.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -117.4092,
+     34.5828
+    ]
+   },
+   "properties": {
+    "id": "CU-45",
+    "orden": 54,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "José Guadalupe Ramos-Solano",
+    "edad": "52",
+    "nacionalidad": "Mexicana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-03-25",
+    "fecha_texto": "2026-03-25",
+    "lugar": "Centro de detención de Adelanto",
+    "estado": "CA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Hallado inconsciente en su litera.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.1022,
+     40.6609
+    ]
+   },
+   "properties": {
+    "id": "CU-46",
+    "orden": 55,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Tuan Van Bui",
+    "edad": "55",
+    "nacionalidad": "Vietnamita",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-04-01",
+    "fecha_texto": "2026-04-01",
+    "lugar": "Miami Correctional Facility, Bunker Hill",
+    "estado": "IN",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Hallado inconsciente.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -92.6413,
+     31.9257
+    ]
+   },
+   "properties": {
+    "id": "CU-47",
+    "orden": 56,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Alejandro Cabrera Clemente",
+    "edad": "49",
+    "nacionalidad": "Mexicana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-04-11",
+    "fecha_texto": "2026-04-11",
+    "lugar": "Winn Correctional Center, Winnfield",
+    "estado": "LA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Hallado inconsciente.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.1918,
+     25.7617
+    ]
+   },
+   "properties": {
+    "id": "CU-48",
+    "orden": 57,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Aled Damien Carbonell-Betancourt",
+    "edad": "27",
+    "nacionalidad": "Cubana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-04-12",
+    "fecha_texto": "2026-04-12",
+    "lugar": "Centro de detención federal, Miami",
+    "estado": "FL",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Presunto suicidio, en investigación.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.7991,
+     32.0507
+    ]
+   },
+   "properties": {
+    "id": "CU-49",
+    "orden": 58,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Denny Adán González",
+    "edad": "33",
+    "nacionalidad": "Cubana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-04-28",
+    "fecha_texto": "2026-04-28",
+    "lugar": "Centro de detención Stewart, Lumpkin",
+    "estado": "GA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Presunto suicidio, según ICE.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "CBS News, muertes bajo custodia 2026 (act. 1 may 2026)",
+      "url": "https://www.cbsnews.com/news/ice-detainee-deaths-2026/"
+     },
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.049,
+     35.1495
+    ]
+   },
+   "properties": {
+    "id": "DA-07",
+    "orden": 59,
+    "categoria": "Disparos de agentes de inmigración",
+    "titulo": "Jonah Neal",
+    "edad": "25",
+    "nacionalidad": "Estadounidense",
+    "ciudadano_eeuu": "Sí",
+    "fecha_inicio": "2026-05-20",
+    "fecha_texto": "20 de mayo de 2026",
+    "lugar": "Memphis",
+    "estado": "TN",
+    "agencia": "ICE (HSI), Memphis Safe Task Force",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Un agente de HSI le dispara tras una llamada al 911 de su madre por una crisis de salud mental. La autopsia revisada por HRW registra una herida de bala en el cuello y la manera de muerte como homicidio.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "CBS lo cuenta como ciudadano estadounidense; HRW no indica su nacionalidad.",
+    "fuentes": [
+     {
+      "nombre": "Human Rights Watch, 8 dic 2026",
+      "url": "https://hrw.org/news/2026/12/08/us-excessive-force-by-ice-as-arrests-mount"
+     },
+     {
+      "nombre": "CBS News, ICE shooting tracker (act. 7 dic 2026)",
+      "url": "https://www.cbsnews.com/projects/2026/ice-shooting-tracker/"
+     },
+     {
+      "nombre": "NPR vía KPBS, 13 jul 2026",
+      "url": "https://www.kpbs.org/news/national/2026/07/13/he-was-having-a-mental-health-crisis-memphis-task-force-agents-came-and-shot-him"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -92.6413,
+     31.9257
+    ]
+   },
+   "properties": {
+    "id": "CU-50",
+    "orden": 60,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Mamuka Artmeladze",
+    "edad": "43",
+    "nacionalidad": "Georgiana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-06-04",
+    "fecha_texto": "2026-06-04",
+    "lugar": "Winn Correctional Center, Winnfield",
+    "estado": "LA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Pendiente de autopsia.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -99.4803,
+     27.5306
+    ]
+   },
+   "properties": {
+    "id": "CU-51",
+    "orden": 61,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Félix Alcorta-Rodríguez",
+    "edad": "63",
+    "nacionalidad": "Mexicana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-06-19",
+    "fecha_texto": "2026-06-19",
+    "lugar": "Webb County Detention Center, Laredo",
+    "estado": "TX",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Causas naturales.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.6961,
+     26.1906
+    ]
+   },
+   "properties": {
+    "id": "CU-52",
+    "orden": 62,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Adrian Andreas Florian",
+    "edad": "85",
+    "nacionalidad": "Alemana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-06-24",
+    "fecha_texto": "2026-06-24",
+    "lugar": "Hospital en Harlingen",
+    "estado": "TX",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Pendiente de autopsia.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.3698,
+     29.7604
+    ]
+   },
+   "properties": {
+    "id": "DA-08",
+    "orden": 63,
+    "categoria": "Disparos de agentes de inmigración",
+    "titulo": "Lorenzo Salgado Araujo",
+    "edad": "52",
+    "nacionalidad": "Mexicana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-07-07",
+    "fecha_texto": "7 de julio de 2026",
+    "lugar": "Houston",
+    "estado": "TX",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Un agente de ICE le dispara tras detener la camioneta en la que llevaba a su cuadrilla al trabajo. ICE dice que intentó atropellar a un agente; los tres pasajeros lo niegan. DHS admitió después que no era la persona buscada.",
+    "verificacion": "Parcial (las fuentes difieren en algún dato)",
+    "nota": "Edad y nacionalidad: AP y HRW dicen 52 años y mexicano; la copia del factbox de Reuters dice 53 y colombiano.",
+    "fuentes": [
+     {
+      "nombre": "AP vía PBS NewsHour, 10 jul 2026",
+      "url": "https://www.pbs.org/newshour/politics/what-to-know-about-the-fatal-shooting-of-lorenzo-salgado-araujo-by-ice"
+     },
+     {
+      "nombre": "Human Rights Watch, 8 dic 2026",
+      "url": "https://hrw.org/news/2026/12/08/us-excessive-force-by-ice-as-arrests-mount"
+     },
+     {
+      "nombre": "Reuters factbox, 17 jul 2026 (copia Internazionale)",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/07/17/factbox-the-people-killed-by-u-s-immigration-agents-during-trump-s-second-term"
+     },
+     {
+      "nombre": "CBS News, ICE shooting tracker (act. 7 dic 2026)",
+      "url": "https://www.cbsnews.com/projects/2026/ice-shooting-tracker/"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -70.4534,
+     43.4926
+    ]
+   },
+   "properties": {
+    "id": "DA-09",
+    "orden": 64,
+    "categoria": "Disparos de agentes de inmigración",
+    "titulo": "Johan Sebastián Durán Guerrero",
+    "edad": "23-26",
+    "nacionalidad": "Colombiana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-07-13",
+    "fecha_texto": "13 de julio de 2026",
+    "lugar": "Biddeford",
+    "estado": "ME",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Agentes de ICE le disparan durante un intento de detener su vehículo. DHS dice que intentó huir y usó el auto como arma; DHS también dijo que no era la persona buscada. Los agentes no llevaban cámaras corporales.",
+    "verificacion": "Parcial (las fuentes difieren en algún dato)",
+    "nota": "Edad: AP dice 26, HRW y Texas Tribune 25, Reuters 23.",
+    "fuentes": [
+     {
+      "nombre": "AP vía Philadelphia Inquirer, 14 jul 2026",
+      "url": "https://www.inquirer.com/news/nation-world/protests-ice-fatal-shooting-maine-johan-duran-guerrero-colombia-immigation-enforcement-mullin-king-trump-20260714.html"
+     },
+     {
+      "nombre": "Human Rights Watch, 8 dic 2026",
+      "url": "https://hrw.org/news/2026/12/08/us-excessive-force-by-ice-as-arrests-mount"
+     },
+     {
+      "nombre": "Reuters factbox, 17 jul 2026 (copia Internazionale)",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/07/17/factbox-the-people-killed-by-u-s-immigration-agents-during-trump-s-second-term"
+     },
+     {
+      "nombre": "CBS News, ICE shooting tracker (act. 7 dic 2026)",
+      "url": "https://www.cbsnews.com/projects/2026/ice-shooting-tracker/"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.0115,
+     30.8308
+    ]
+   },
+   "properties": {
+    "id": "CU-53",
+    "orden": 65,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Jesús Manuel Arenas-Silva",
+    "edad": "45",
+    "nacionalidad": "Venezolana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-07-13",
+    "fecha_texto": "2026-07-13",
+    "lugar": "En traslado de Irwin County a Folkston",
+    "estado": "GA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Sospecha de paro cardiaco.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.42,
+     29.93
+    ]
+   },
+   "properties": {
+    "id": "OM-04",
+    "orden": 66,
+    "categoria": "Otras muertes durante operativos",
+    "titulo": "Hombre mexicano sin identificar",
+    "edad": "28",
+    "nacionalidad": "Mexicana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-07-14",
+    "fecha_texto": "14 de julio de 2026",
+    "lugar": "SR 16, St. Augustine",
+    "estado": "FL",
+    "agencia": "ICE y HSI",
+    "precision_geo": "Calle (aproximada)",
+    "resumen": "Huye de un encuentro con agentes de inmigración y lo atropella un camión. AP lo describe como al menos la décima muerte ligada a encuentros con ICE desde el inicio de la campaña de deportaciones.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "AP vía WLRN, 14 jul 2026",
+      "url": "https://www.wlrn.org/immigration/2026-07-14/man-fleeing-immigration-officers-in-florida-is-struck-and-killed-by-tractor-trailer-police-say"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.0105,
+     33.4735
+    ]
+   },
+   "properties": {
+    "id": "CU-54",
+    "orden": 67,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Prisciliano Trejo Ricano",
+    "edad": "29",
+    "nacionalidad": "Mexicana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-07-24",
+    "fecha_texto": "2026-07-24",
+    "lugar": "Hospital en Augusta",
+    "estado": "GA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Leucemia.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -74.1724,
+     40.7357
+    ]
+   },
+   "properties": {
+    "id": "CU-55",
+    "orden": 68,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Edwin López-Cornejo",
+    "edad": "41",
+    "nacionalidad": "Salvadoreña",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-08-01",
+    "fecha_texto": "2026-08-01",
+    "lugar": "Delaney Hall, Newark",
+    "estado": "NJ",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Pendiente de autopsia.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.7467,
+     15.185
+    ]
+   },
+   "properties": {
+    "id": "CU-56",
+    "orden": 69,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Lian Yong Wei",
+    "edad": "51",
+    "nacionalidad": "China",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-08-23",
+    "fecha_texto": "2026-08-23",
+    "lugar": "Commonwealth Health Care Corporation, Saipán",
+    "estado": "MP",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Causa desconocida.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -92.6413,
+     31.9257
+    ]
+   },
+   "properties": {
+    "id": "CU-57",
+    "orden": 70,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Carlos Josué Marchena-Marchena",
+    "edad": "36",
+    "nacionalidad": "Costarricense",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-09-18",
+    "fecha_texto": "2026-09-18",
+    "lugar": "Winn Correctional Center, Winnfield",
+    "estado": "LA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Causa no informada.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -92.1193,
+     32.5093
+    ]
+   },
+   "properties": {
+    "id": "CU-58",
+    "orden": 71,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Julián Curo-Churata",
+    "edad": "47",
+    "nacionalidad": "Peruana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-09-29",
+    "fecha_texto": "2026-09-29",
+    "lugar": "Ochsner LSU Health, Monroe",
+    "estado": "LA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Paro cardiaco por choque séptico.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -99.4803,
+     27.5306
+    ]
+   },
+   "properties": {
+    "id": "CU-59",
+    "orden": 72,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Emiliano Andrade-Covarrubias",
+    "edad": "56",
+    "nacionalidad": "Mexicana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-10-17",
+    "fecha_texto": "2026-10-17",
+    "lugar": "Rio Grande Processing Center, Laredo",
+    "estado": "TX",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Causa no informada; su hija dice que le negaron medicamentos.",
+    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
+    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "fuentes": [
+     {
+      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
+      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -116.9708,
+     32.5733
+    ]
+   },
+   "properties": {
+    "id": "CU-60",
+    "orden": 73,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Guillermo Pascual Verganza",
+    "edad": "43",
+    "nacionalidad": "Guatemalteca",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-10-24",
+    "fecha_texto": "2026-10-24",
+    "lugar": "Otay Mesa Detention Center, San Diego",
+    "estado": "CA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "En investigación. ICE lo identificó primero como \"Roberto Jiménez Gutiérrez\".",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "fuentes": [
+     {
+      "nombre": "OB Rag (cita comunicado de ICE), oct 2026",
+      "url": "https://obrag.org/2026/10/guatemalan-man-dies-in-ice-custody-at-otay-mesa-detention-center/"
+     },
+     {
+      "nombre": "NBC San Diego, oct 2026",
+      "url": "https://www.nbcsandiego.com/news/local/ice-detainee-death-idd-at-otay-mesa-detention-center/4092921/"
+     },
+     {
+      "nombre": "ICE, Detainee Death Reporting",
+      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.5855,
+     30.2177
+    ]
+   },
+   "properties": {
+    "id": "OM-05",
+    "orden": 74,
+    "categoria": "Otras muertes durante operativos",
+    "titulo": "Conductor sin identificar (ajeno al operativo)",
+    "edad": "",
+    "nacionalidad": "No consta",
+    "ciudadano_eeuu": "",
+    "fecha_inicio": "2026-12-08",
+    "fecha_texto": "8 de diciembre de 2026",
+    "lugar": "Baymeadows Rd. y Philips Hwy., Jacksonville",
+    "estado": "FL",
+    "agencia": "ICE",
+    "precision_geo": "Calle (aproximada)",
+    "resumen": "Dos personas que huían de un control de ICE se saltan un semáforo y chocan con su auto. La Patrulla de Carreteras de Florida dice que los agentes no los perseguían en ese momento.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "Solo un medio local, que cita a la Patrulla de Carreteras de Florida. Hecho de hace un día: puede haber cambios.",
+    "fuentes": [
+     {
+      "nombre": "Jax Today, 8 dic 2026 (cita a la Patrulla de Carreteras de Florida)",
+      "url": "https://jaxtoday.org/2026/12/08/fatal-crash-fleeing-ice-agents"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  }
+ ]
+}
