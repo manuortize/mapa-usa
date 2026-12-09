@@ -1,8 +1,9 @@
-// Capa "Muertes vinculadas a ICE" (data/Muertes_operativos_ICE.geojson, 74 casos con nombre o descripción) e
+// Capa "Muertes vinculadas a ICE" (data/Muertes_operativos_ICE.geojson, casos con nombre o descripción) e
 // infografía de cifras por fuente (data/Muertes_totales_por_fuente.json). Tres categorías con forma y color propios,
 // borde según `verificacion`, aro para ciudadanos de EE. UU., clusters, pista en la línea del tiempo, panel con
 // selector "Mapa | Infografía" (pane "muertes") y botón "Muertes" en la barra superior.
-// No suma categorías ni da un total general: no hay un total oficial único.
+// Las cifras por fuente no se suman (no hay un total oficial único). Sí se cuentan los casos con nombre del archivo
+// del mapa (resumen "Casos en este mapa", summaryHtml), dejando claro que no es el total de muertes.
 // Usa esc(), link(), monthIdx(), fechaLarga(), monthLabel() y TL_MONTHS de js/ice.js, y Side de js/layout.js.
 
 const MU_CATS = [
@@ -214,13 +215,8 @@ function initMuertes({ data, totales, projection, path, states, gMu, zoomTo, get
   }
 
   // ---------- Pista en la línea del tiempo ----------
-  const posOf = (iso) => {
-    const [y, m, d] = String(iso).split("-").map(Number);
-    const days = new Date(y, m, 0).getDate();
-    return Math.max(0, Math.min(1, (monthIdx(iso) + (d - 1) / days) / (TL_MONTHS - 1)));
-  };
   function renderTimeline() {
-    tlRow.style("display", F.on ? null : "none");
+    d3.select(tlRow.node().closest(".tl-lane")).style("display", F.on ? null : "none");
     tlRow.selectAll("button").data(F.on ? items.filter(passes) : [], (d) => d.id).join("button")
       .attr("type", "button")
       .attr("class", (d) => `tl-mu ${d.cat.cls} ${d.verif.cls} sh-${d.cat.shape}`)
@@ -228,9 +224,8 @@ function initMuertes({ data, totales, projection, path, states, gMu, zoomTo, get
       .classed("future", (d) => d.month > month)
       .classed("active", (d) => d === active)
       .attr("aria-label", (d) => `${d.p.titulo}, ${fechaTxt(d)}`)
-      .style("left", (d) => `calc(8px + (100% - 16px) * ${posOf(d.p.fecha_inicio)})`)
-      .on("mousemove", (e, d) => showTip(e, `<b>${esc(d.p.titulo)}</b><br>${esc(fechaTxt(d))} · ${esc(d.cat.label)}`))
-      .on("mouseleave", hideTip)
+      .style("left", (d) => tlLeft(d.p.fecha_inicio))
+      .call(tlData, (d) => ({ m: d.month, fecha: fechaTxt(d), titulo: d.p.titulo, sub: d.cat.label }))
       .on("click", (e, d) => { e.stopPropagation(); open(d, { fly: true }); });
     const tl = document.getElementById("timeline");
     if (tl) document.body.style.setProperty("--tl-h", `${tl.offsetHeight}px`);
@@ -247,13 +242,46 @@ function initMuertes({ data, totales, projection, path, states, gMu, zoomTo, get
   const clearHash = () => { if (/^#(DA|OM|CU)-/.test(location.hash)) history.replaceState(null, "", location.pathname + location.search); };
 
   const iconOf = (d, size = 22) => `<svg width="${size}" height="${size}" aria-hidden="true">${muSvg(d.cat, d.verif, d.cit, size / 2, size / 2)}</svg>`;
+  // ---------- Resumen "Casos en este mapa": todo sale de Muertes_operativos_ICE.geojson ----------
+  // compact = versión del panel lateral; sin compact = bloque grande de la infografía
+  function summaryHtml(compact = false) {
+    const n = items.length;
+    const byCat = new Map(MU_CATS.map((c) => [c.key, items.filter((d) => d.cat === c)]));
+    const nOp = byCat.get("da").length + byCat.get("om").length;
+    const cits = items.filter((d) => d.cit);
+    const citCats = [...new Set(cits.map((d) => d.cat))];
+    const [f0, f1] = d3.extent(items, (d) => d.p.fecha_inicio);
+    const order = ["cu", "da", "om"].map((k) => MU_CATS.find((c) => c.key === k));
+    const verif = MU_VERIF.map((v) => ({ v, n: items.filter((d) => d.verif === v).length })).filter((x) => x.n);
+    const pct = (x) => `${((x / n) * 100).toFixed(2)}%`;
+    return `<section class="mu-sum${compact ? " compact" : ""}" aria-label="Casos de muertes en este mapa">
+      <div class="mu-sum-k">Casos con nombre en este mapa</div>
+      <div class="mu-sum-total"><b>${n}</b><span>muertes vinculadas a ICE<small>del ${esc(fechaLarga(f0))} al ${esc(fechaLarga(f1))}</small></span></div>
+      <div class="mu-sum-cats">${order.map((c) => `<div class="mu-sum-cat ${c.cls}">
+        <b>${byCat.get(c.key).length}</b>
+        <span><svg width="18" height="18" aria-hidden="true">${muSvg(c, MU_VERIF[0], false, 9, 9, 0.9)}</svg>${esc(c.label)}</span></div>`).join("")}</div>
+      <div class="mu-sum-op"><b>${nOp}</b><span>muertes durante operativos <small>(${byCat.get("da").length} por disparos + ${byCat.get("om").length} por otras causas). Las otras ${byCat.get("cu").length} ocurrieron bajo custodia.</small></span></div>
+      <div class="mu-sum-row">
+        <div class="mu-sum-cit"><b>${cits.length}</b><span>ciudadanos estadounidenses${citCats.length === 1 ? ` <small>(todos: ${esc(citCats[0].label.toLowerCase())})</small>` : ""}</span></div>
+        <div class="mu-sum-verif"><span class="mu-sum-vk">Verificación de los ${n} casos</span>
+          <div class="mu-sum-vbar">${verif.map((x) => `<i class="vb-${x.v.key}" style="width:${pct(x.n)}" title="${esc(x.v.label)}: ${x.n}"></i>`).join("")}</div>
+          <div class="mu-sum-vl">${verif.map((x) => `<span><i class="vb-${x.v.key}"></i><b>${x.n}</b> ${esc(x.v.label.toLowerCase())}</span>`).join("")}</div>
+        </div>
+      </div>
+      <p class="mu-sum-note">Son los casos documentados uno por uno en el mapa, no el total de muertes.${compact
+        ? ' Las cifras totales de cada fuente están en la <a href="#" class="mu-see-info">Infografía</a>.'
+        : " Las cifras totales que da cada fuente están abajo, cada una con su periodo."}</p>
+    </section>`;
+  }
+
   function showIndex() {
     const vis = visible();
     panel.html(`${switchHtml()}
       <div class="pp-tag mu-tag">Muertes vinculadas a ICE</div>
       <h3>${esc(meta.titulo || "Muertes vinculadas a ICE")}</h3>
+      ${summaryHtml(true)}
       <p class="caso-intro">${esc(meta.nota || "")}</p>
-      <p class="cd-index-count">Casos con nombre en el mapa: ${vis.length}. No es un conteo completo: las cifras de cada fuente están en la <a href="#" class="mu-see-info">Infografía</a>.</p>
+      <p class="cd-index-count">Mostrados ahora en el mapa (con los filtros y la fecha elegidos): <b>${vis.length}</b> de ${items.length}.</p>
       ${F.on ? "" : '<p class="fu-empty">La capa está apagada. Enciéndela en el panel de capas o con el botón «Muertes».</p>'}
       <ol class="cd-index mu-index">${vis.map((d) => `<li><button type="button" data-id="${esc(d.id)}">${iconOf(d)}
         <span class="t">${esc(d.p.titulo)}<small>${esc(fechaTxt(d))} · ${esc(d.p.lugar)}, ${esc(d.p.estado)}</small></span></button></li>`).join("")}</ol>
@@ -378,11 +406,13 @@ function initMuertes({ data, totales, projection, path, states, gMu, zoomTo, get
     const vc = MU_VERIF.map((v) => `${esc(v.value)}: <b>${items.filter((d) => d.verif === v).length}</b>`).join(" · ");
     sheet.html(`
       <header class="mi-head">
-        <div class="mi-kicker">Muertes vinculadas a ICE · cifras por fuente</div>
+        <div class="mi-kicker">Muertes vinculadas a ICE · casos del mapa y cifras por fuente</div>
         <h2>${esc(totales.titulo)}</h2>
         <div class="mi-date">Datos al ${esc(fechaLarga(totales.fecha))}</div>
         <p class="mi-nota">${esc(totales.nota)}</p>
       </header>
+      ${summaryHtml(false)}
+      <h3 class="mi-blocks-h">Cifras totales según cada fuente</h3>
       <div class="mi-blocks">${blocks}</div>
       <section class="mi-sec">
         <h3>Casos con nombre en el mapa, por fecha</h3>

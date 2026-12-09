@@ -35,6 +35,7 @@ const current = { state: null, county: null, city: null };
 let iceLayer = null; // capa ICE (js/ice.js)
 let casosLayer = null; // capa "Casos emblemáticos" (js/casos.js)
 let cdLayer = null; // capa "Ciudadanos detenidos" (js/ciudadanos.js)
+let linea = null; // línea del tiempo lineal (js/linea.js)
 let ppLayer = null; // capa "Recuento ProPublica" (js/propublica.js)
 let muLayer = null; // capa "Muertes vinculadas a ICE" (js/muertes.js)
 let layout = null; // modos y panel único (js/layout.js)
@@ -201,7 +202,7 @@ function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ci
   // El contador cambia según el modo: eventos en "California", casos en los otros dos
   iceLayer = initIce({
     ice, projection, svg, root, gIce, zoomTo, getK: () => k,
-    onMonth: (m) => { if (casosLayer) casosLayer.setMonth(m); if (cdLayer) cdLayer.setMonth(m); if (ppLayer) ppLayer.setMonth(m); if (muLayer) muLayer.setMonth(m); },
+    onMonth: (m) => { if (casosLayer) casosLayer.setMonth(m); if (cdLayer) cdLayer.setMonth(m); if (ppLayer) ppLayer.setMonth(m); if (muLayer) muLayer.setMonth(m); if (linea) setTimeout(linea.update, 0); },
     label: (m, nEv, total) => `Hasta <b>${monthLabel(m)}</b><span>`
       + (document.body.dataset.mode !== "california" && casosLayer ? `${casosLayer.count()} de ${casosLayer.total} casos` : `${nEv} de ${total} eventos`) + "</span>",
   });
@@ -297,23 +298,39 @@ function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ci
   });
   d3.select("#tl-range").on("pointerdown.play keydown.play", stopPlay);
 
+  // Eje lineal, cursor del mes elegido y franja "fecha y evento" (js/linea.js)
+  linea = initLinea({ getMonth: () => iceLayer.getMonth(), setMonth: (m) => iceLayer.setMonth(m), onUserInput: stopPlay });
+
   // ---------- Controles del mapa: acercar / alejar ----------
   d3.select("#zoom-in").on("click", () => svg.transition().duration(300).call(zoom.scaleBy, 1.8));
   d3.select("#zoom-out").on("click", () => svg.transition().duration(300).call(zoom.scaleBy, 1 / 1.8));
 
   // ---------- Buscador: personas, casos, localidades de ProPublica, estados y ciudades ----------
   const norm = (t) => String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  // Nombres alternativos que anota la nota de un caso, con la fórmula "Nombre: ABC7 dice A; Al Jazeera/AP, B."
+  // (no cambia los datos: solo permite encontrar el caso también por esos nombres)
+  const altNames = (p) => {
+    const m = String(p.nota || "").match(/\bNombres?:\s*([^.]+)/i);
+    if (!m) return [];
+    return m[1].split(";").map((x) => x.trim().replace(/^.*?\bdice\s+/i, "").replace(/^[^,]+,\s*/, "").trim())
+      .filter((n) => n && norm(n) !== norm(p.titulo));
+  };
+  const altById = new Map([...casos.features, ...ciudadanos.features, ...muertes.features]
+    .map((f) => [f.properties.id, altNames(f.properties)]).filter(([, a]) => a.length));
+  const withAlt = (id, key) => `${key} ${(altById.get(id) || []).join(" ")}`;
   const searchIndex = [
     ...casos.features.map((f) => ({ tipo: "Caso", cls: "caso", label: `${f.properties.orden}. ${f.properties.titulo}`,
-      sub: f.properties.fecha_texto, key: `${f.properties.titulo} ${f.properties.lugar} ${f.properties.id}`, go: () => casosLayer.openById(f.properties.id) })),
+      sub: f.properties.fecha_texto, key: withAlt(f.properties.id, `${f.properties.titulo} ${f.properties.lugar} ${f.properties.id}`), go: () => casosLayer.openById(f.properties.id) })),
     ...ciudadanos.features.map((f) => ({ tipo: "Ciudadano", cls: "cd", label: f.properties.titulo,
-      sub: `${f.properties.fecha_texto} · ${f.properties.lugar}, ${f.properties.estado}`, key: `${f.properties.titulo} ${f.properties.lugar} ${f.properties.id}`, go: () => cdLayer.openById(f.properties.id) })),
+      sub: `${f.properties.fecha_texto} · ${f.properties.lugar}, ${f.properties.estado}`, key: withAlt(f.properties.id, `${f.properties.titulo} ${f.properties.lugar} ${f.properties.id}`), go: () => cdLayer.openById(f.properties.id) })),
     ...ppLayer.places().map((pl) => ({ tipo: "ProPublica", cls: "pp", label: pl.lugar,
       sub: `${pl.n} ${pl.n === 1 ? "ciudadano detenido" : "ciudadanos detenidos"}`, key: pl.lugar, go: () => ppLayer.openPlace(pl.lugar) })),
-    ...muLayer.list().map((r) => ({ tipo: "Muerte", cls: "mu", label: r.titulo, sub: r.sub, key: r.key, go: () => muLayer.openById(r.id) })),
+    ...muLayer.list().map((r) => ({ tipo: "Muerte", cls: "mu", label: r.titulo, sub: r.sub, key: withAlt(r.id, r.key), go: () => muLayer.openById(r.id) })),
     ...states.map((st) => ({ tipo: "Estado", cls: "lugar", label: st.properties.name, sub: "", key: st.properties.name, go: () => selectState(st.id) })),
     ...cities.map((c) => ({ tipo: "Ciudad", cls: "lugar", label: `${c.name}, ${c.stateName}`, sub: `${fmt(c.pop)} hab.`, key: `${c.name} ${c.stateName}`, go: () => selectCity(c.id) })),
-  ].map((r) => ({ ...r, n: norm(r.key) }));
+  ].map((r) => ({ ...r, n: norm(r.key), nl: norm(r.label) }));
+  // Si coincide solo por un nombre alternativo, el resultado lo muestra: "También: Roberto Carlos Montoya Valdez"
+  const altHit = (r, q) => { if (r.nl.includes(q)) return ""; for (const ids of altById) { const a = ids[1].find((n) => norm(n).includes(q)); if (a && r.key.includes(a)) return a; } return ""; };
   const sInput = d3.select("#search"), sList = d3.select("#search-results");
   let sHits = [], sSel = 0;
   function searchRender() {
@@ -322,7 +339,7 @@ function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ci
       .sort((a, b) => (b.n.startsWith(q) - a.n.startsWith(q)) || 0).slice(0, 9);
     sSel = 0;
     sList.property("hidden", !q || q.length < 2).html(sHits.length ? sHits.map((r, i) => `<li role="option" data-i="${i}" class="${i === sSel ? "sel" : ""}">
-      <span class="s-tag s-${r.cls}">${r.tipo}</span><span class="s-t">${esc(r.label)}${r.sub ? `<small>${esc(r.sub)}</small>` : ""}</span></li>`).join("")
+      <span class="s-tag s-${r.cls}">${r.tipo}</span><span class="s-t">${esc(r.label)}${altHit(r, q) ? `<small class="s-alt">También: ${esc(altHit(r, q))}</small>` : ""}${r.sub ? `<small>${esc(r.sub)}</small>` : ""}</span></li>`).join("")
       : '<li class="s-empty">Sin resultados</li>');
     sInput.attr("aria-expanded", String(!sList.property("hidden")));
     sList.selectAll("li[data-i]").on("mousedown", function (e) { e.preventDefault(); choose(+this.dataset.i); });

@@ -110,7 +110,7 @@ function initPropublica({ data, projection, path, states, gPp, zoomTo, getK, get
   // ---------- Pista en la línea del tiempo: ciudadanos por mes (barras) ----------
   const tl = d3.select("#tl-pp");
   function renderTimeline() {
-    tl.style("display", F.on ? null : "none");
+    d3.select(tl.node().closest(".tl-lane")).style("display", F.on ? null : "none");
     const byMonth = d3.rollup(items.filter(passes), (v) => d3.sum(v, citOf), (d) => d.month);
     const data = d3.range(TL_MONTHS).map((m) => ({ m, n: byMonth.get(m) || 0 }));
     const max = d3.max(data, (d) => d.n) || 1;
@@ -119,10 +119,10 @@ function initPropublica({ data, projection, path, states, gPp, zoomTo, getK, get
       .classed("future", (d) => d.m > month)
       .classed("empty", (d) => !d.n)
       .attr("aria-label", (d) => `${monthLabel(d.m)}: ${d.n} ciudadanos (ProPublica)`)
-      .style("left", (d) => `calc(8px + (100% - 16px) * ${d.m / (TL_MONTHS - 1)})`)
+      .style("left", (d) => `${((d.m + 0.5) / TL_MONTHS * 100).toFixed(3)}%`)
       .style("height", (d) => `${d.n ? Math.max(2, (d.n / max) * 100) : 0}%`)
-      .on("mousemove", (e, d) => showTip(e, `<b>${monthLabel(d.m)}</b><br>${d.n} ${d.n === 1 ? "ciudadano detenido" : "ciudadanos detenidos"} (ProPublica)`))
-      .on("mouseleave", hideTip)
+      .call(tlData, (d) => ({ m: d.m, fecha: monthLabel(d.m), titulo: `${d.n} ${d.n === 1 ? "ciudadano detenido" : "ciudadanos detenidos"}`, sub: "Recuento ProPublica (sin nombres)", n: d.n }))
+      .attr("data-n", (d) => d.n)
       .on("click", (e, d) => { e.stopPropagation(); if (setMonth) setMonth(d.m); });
   }
 

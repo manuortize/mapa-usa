@@ -110,35 +110,29 @@ function initCasos({ data, projection, path, states, gCasos, zoomTo, getK, onOpe
     gMarks.selectAll("g.caso-mark").classed("active", (d) => d === active).classed("future", isFuture).call(place);
     gExtras.selectAll("g.caso-mark").classed("active", (d) => d.caso === active).classed("future", (d) => isFuture(d.caso)).call(place);
     gMarks.selectAll("g.caso-mark.active").raise();
-    hitos.style("display", visible ? null : "none")
+    d3.select(hitos.node().closest(".tl-lane")).style("display", visible ? null : "none");
+    hitos
       .selectAll("button").classed("active", (d) => d === active).classed("future", isFuture);
     stackHitos();
   }
 
   // ---------- Hitos en la línea del tiempo ----------
-  // Posición = mes de fecha_inicio + fracción del día, sobre el recorrido del control deslizante (0 … TL_MONTHS-1)
-  const posOf = (iso) => {
-    const [y, m, d] = String(iso).split("-").map(Number);
-    const days = new Date(y, m, 0).getDate();
-    return Math.max(0, Math.min(1, (monthIdx(iso) + (d - 1) / days) / (TL_MONTHS - 1)));
-  };
   hitos.selectAll("button").data(casos, (d) => d.p.id).join("button")
     .attr("class", "tl-hito")
     .attr("aria-label", (d) => `Caso ${d.orden}: ${d.p.titulo}`)
-    .style("left", (d) => `calc(8px + (100% - 16px) * ${posOf(d.p.fecha_inicio)})`)
+    .style("left", (d) => tlLeft(d.p.fecha_inicio))
     .html((d) => `<span class="hito-dot">${d.orden}</span>`)
-    .on("mousemove", (e, d) => showTip(e, `<b>${esc(d.orden)}. ${esc(d.p.titulo)}</b><br>${esc(fechaLarga(d.p.fecha_inicio))}`))
-    .on("mouseleave", hideTip)
+    .call(tlData, (d) => ({ m: monthIdx(d.p.fecha_inicio), fecha: fechaLarga(d.p.fecha_inicio), titulo: d.p.titulo, sub: `Caso emblemático ${d.orden}` }))
     .on("click", (e, d) => { e.stopPropagation(); open(d, { fly: true }); });
 
   // Hitos que coinciden en la línea (4·5 y 7·8·9) se apilan hacia arriba en vez de solaparse
-  const HITO_PX = 17;
+  const HITO_PX = 19;
   function stackHitos() {
     const w = hitos.node().clientWidth;
     if (!w) return;
     const placed = [];
-    for (const d of casos.slice().sort((a, b) => posOf(a.p.fecha_inicio) - posOf(b.p.fecha_inicio))) {
-      const x = 8 + (w - 16) * posOf(d.p.fecha_inicio);
+    for (const d of casos.slice().sort((a, b) => tlPos(a.p.fecha_inicio) - tlPos(b.p.fecha_inicio))) {
+      const x = w * tlPos(d.p.fecha_inicio);
       let lvl = 0;
       while (placed.some((q) => q.lvl === lvl && Math.abs(q.x - x) < HITO_PX)) lvl++;
       placed.push({ x, lvl });

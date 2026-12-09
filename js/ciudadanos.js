@@ -168,13 +168,8 @@ function initCiudadanos({ data, projection, gCd, zoomTo, getK, getMonth, setMont
   }
 
   // ---------- Puntos en la línea del tiempo ----------
-  const posOf = (iso) => {
-    const [y, m, d] = String(iso).split("-").map(Number);
-    const days = new Date(y, m, 0).getDate();
-    return Math.max(0, Math.min(1, (monthIdx(iso) + (d - 1) / days) / (TL_MONTHS - 1)));
-  };
   function renderTimeline() {
-    tlRow.style("display", F.on ? null : "none");
+    d3.select(tlRow.node().closest(".tl-lane")).style("display", F.on ? null : "none");
     tlRow.selectAll("button").data(F.on ? items.filter(passesFilters) : [], (d) => d.id).join("button")
       .attr("type", "button")
       .attr("class", (d) => `tl-cd ${d.verif.cls}`)
@@ -182,9 +177,9 @@ function initCiudadanos({ data, projection, gCd, zoomTo, getK, getMonth, setMont
       .classed("future", (d) => d.month > month)
       .classed("active", (d) => d === active)
       .attr("aria-label", (d) => `${d.p.titulo}, ${d.p.fecha_texto}`)
-      .style("left", (d) => `calc(8px + (100% - 16px) * ${posOf(d.p.fecha_inicio)})`)
-      .on("mousemove", (e, d) => showTip(e, `<b>${esc(d.p.titulo)}</b><br>${esc(fechaLarga(d.p.fecha_inicio))}`))
-      .on("mouseleave", hideTip)
+      .style("left", (d) => tlLeft(d.p.fecha_inicio))
+      .call(tlData, (d) => ({ m: d.month, fecha: d.p.fecha_texto || fechaLarga(d.p.fecha_inicio), titulo: d.p.titulo,
+        sub: `Ciudadano detenido · ${d.p.lugar || ""}${d.deportado ? " · deportado" : ""}` }))
       .on("click", (e, d) => { e.stopPropagation(); open(d, { fly: true }); });
     // La línea del tiempo cambió de alto: la leyenda y el recorrido se colocan encima
     const tl = document.getElementById("timeline");

@@ -15,6 +15,18 @@ const MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "o
 const monthIdx = (iso) => { const [y, m] = String(iso).split("-").map(Number); return (y - TL_YEAR0) * 12 + (m - 1); };
 const monthLabel = (i) => `${MESES[i % 12]} ${TL_YEAR0 + Math.floor(i / 12)}`;
 const fechaLarga = (iso) => { const [y, m, d] = String(iso).split("-").map(Number); return `${d} ${MESES[m - 1]} ${y}`; };
+// Línea del tiempo lineal: cada mes ocupa 1/TL_MONTHS del ancho y el día se reparte dentro de su mes
+const tlPos = (iso) => {
+  const [y, m, d] = String(iso).split("-").map(Number);
+  const frac = d ? (d - 0.5) / new Date(y, m, 0).getDate() : 0.5;
+  return Math.max(0, Math.min(1, (monthIdx(iso) + frac) / TL_MONTHS));
+};
+const tlLeft = (iso) => `${(tlPos(iso) * 100).toFixed(3)}%`;
+// Atributos que lee la franja de la línea del tiempo (js/linea.js): mes, fecha, título y detalle
+const tlData = (sel, f) => sel.each(function (d) {
+  const o = f(d);
+  this.dataset.m = o.m; this.dataset.fecha = o.fecha; this.dataset.titulo = o.titulo; this.dataset.sub = o.sub || "";
+});
 
 const isUnconfirmed = (p) => /sin confirmar|no verificad/i.test(p.estado_verificacion || "");
 const isCoarse = (p) => /centroide/i.test(p.precision_geo || "");
@@ -146,6 +158,27 @@ function initIce({ ice, projection, svg, root, gIce, zoomTo, getK, onMonth = () 
       : `Hasta <b>${monthLabel(F.month)}</b> · ${nEv} de ${events.length} eventos`);
 
     renderList(vis.filter((d) => d.capa === "evento"));
+    renderLane();
+  }
+
+  // Pista "California" en la línea del tiempo: un punto por evento (solo en el modo California con los eventos visibles)
+  const lane = d3.select("#tl-cal");
+  function renderLane() {
+    const on = document.body.dataset.mode === "california" && F.events;
+    d3.select(lane.node().closest(".tl-lane")).style("display", on ? null : "none");
+    const evs = on ? events.filter((d) => F.cats.has(d.cat) && (!F.tipo || d.p.tipo === F.tipo) && (!F.region || d.p.region === F.region)) : [];
+    lane.selectAll("button").data(evs, (d) => d.key).join("button")
+      .attr("type", "button")
+      .attr("class", (d) => `tl-ev cat-${d.cat}`)
+      .classed("unconfirmed", (d) => d.unconfirmed)
+      .classed("future", (d) => d.month > F.month)
+      .classed("active", (d) => d === active)
+      .attr("aria-label", (d) => `${d.p.tipo} · ${d.p.localidad}, ${fechaLarga(d.p.fecha_inicio)}`)
+      .style("left", (d) => tlLeft(d.p.fecha_inicio))
+      .call(tlData, (d) => ({ m: d.month, fecha: fechaLarga(d.p.fecha_inicio)
+        + (d.p.fecha_fin && d.p.fecha_fin !== d.p.fecha_inicio ? ` → ${fechaLarga(d.p.fecha_fin)}` : ""),
+        titulo: `${d.p.tipo} · ${d.p.localidad}`, sub: `California · ${d.p.id}${d.unconfirmed ? " · sin confirmar" : ""}` }))
+      .on("click", (e, d) => { e.stopPropagation(); if (d.month > F.month) setMonth(d.month); flyTo(d); });
   }
 
   function renderList(visEvents) {

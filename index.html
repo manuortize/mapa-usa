@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ICE, 2025–2026: lo que pasó y cómo cambió la opinión pública</title>
-  <link rel="stylesheet" href="css/styles.css?v=7">
+  <link rel="stylesheet" href="css/styles.css?v=9">
 </head>
 <body data-mode="casos">
   <!-- Barra superior: solo el botón del menú y el título -->
@@ -190,22 +190,22 @@
             <button type="button" id="tl-next" aria-label="Siguiente">›</button>
           </div>
         </div>
-        <div class="tl-lanes">
-          <div class="tl-names" aria-hidden="true">
-            <span class="n-casos"><i class="sw sw-caso"></i>Casos</span>
-            <span class="n-mes">Mes</span>
-            <span class="n-cd"><i class="sw sw-cd"></i>Con nombre</span>
-            <span class="n-pp"><i class="sw sw-pp"></i>ProPublica</span>
-            <span class="n-mu"><i class="sw sw-mu"></i>Muertes</span>
-            <span class="n-end"></span>
-          </div>
-          <div class="tl-track">
-            <div id="tl-hitos"></div>
-            <input type="range" id="tl-range" step="1" aria-label="Mes">
-            <div id="tl-cd" aria-label="Ciudadanos detenidos en la línea del tiempo"></div>
-            <div id="tl-pp" aria-label="Recuento de ProPublica por mes"></div>
-            <div id="tl-mu" aria-label="Muertes vinculadas a ICE en la línea del tiempo"></div>
-            <div class="tl-ends"><span id="tl-start"></span><span id="tl-end"></span></div>
+        <div class="tl-main">
+          <!-- Franja: fecha y evento señalado; si no se señala ninguno, lo que pasó en el mes elegido -->
+          <div id="tl-focus" aria-live="polite"></div>
+          <div class="tl-grid" id="tl-grid">
+            <div class="tl-lane tl-axis-lane">
+              <span class="tl-lname">Fecha</span>
+              <div class="tl-lt" id="tl-axis">
+                <input type="range" id="tl-range" step="1" aria-label="Mes elegido en la línea del tiempo">
+              </div>
+            </div>
+            <div class="tl-lane" data-lane="cal"><span class="tl-lname"><i class="sw cat-operativo"></i>California</span><div class="tl-lt" id="tl-cal" aria-label="Eventos de California en la línea del tiempo"></div></div>
+            <div class="tl-lane" data-lane="casos"><span class="tl-lname"><i class="sw sw-caso"></i>Casos</span><div class="tl-lt" id="tl-hitos" aria-label="Casos emblemáticos en la línea del tiempo"></div></div>
+            <div class="tl-lane" data-lane="cd"><span class="tl-lname"><i class="sw sw-cd"></i>Con nombre</span><div class="tl-lt" id="tl-cd" aria-label="Ciudadanos detenidos en la línea del tiempo"></div></div>
+            <div class="tl-lane" data-lane="pp"><span class="tl-lname"><i class="sw sw-pp"></i>ProPublica</span><div class="tl-lt" id="tl-pp" aria-label="Recuento de ProPublica por mes"></div></div>
+            <div class="tl-lane" data-lane="mu"><span class="tl-lname"><i class="sw sw-mu"></i>Muertes</span><div class="tl-lt" id="tl-mu" aria-label="Muertes vinculadas a ICE en la línea del tiempo"></div></div>
+            <div class="tl-cursor" aria-hidden="true"></div>
           </div>
         </div>
       </div>
@@ -265,20 +265,21 @@
 
   <script src="lib/d3.min.js"></script>
   <script src="lib/topojson-client.min.js"></script>
-  <script src="js/ice.js?v=7"></script>
-  <script src="js/layout.js?v=7"></script>
-  <script src="js/fuentes-comun.js?v=7"></script>
-  <script src="js/fuentes.js?v=7"></script>
-  <script src="js/videos.js?v=7"></script>
-  <script src="js/opinion.js?v=7"></script>
-  <script src="js/casos.js?v=7"></script>
-  <script src="js/ciudadanos.js?v=7"></script>
-  <script src="js/propublica.js?v=7"></script>
+  <script src="js/ice.js?v=9"></script>
+  <script src="js/layout.js?v=9"></script>
+  <script src="js/fuentes-comun.js?v=9"></script>
+  <script src="js/fuentes.js?v=9"></script>
+  <script src="js/videos.js?v=9"></script>
+  <script src="js/opinion.js?v=9"></script>
+  <script src="js/casos.js?v=9"></script>
+  <script src="js/ciudadanos.js?v=9"></script>
+  <script src="js/propublica.js?v=9"></script>
   <script src="lib/html2canvas.min.js"></script>
-  <script src="js/muertes.js?v=7"></script>
-  <script src="js/infografia.js?v=7"></script>
-  <script src="js/menu.js?v=7"></script>
-  <script src="js/tour.js?v=7"></script>
-  <script src="js/map.js?v=7"></script>
+  <script src="js/muertes.js?v=9"></script>
+  <script src="js/infografia.js?v=9"></script>
+  <script src="js/menu.js?v=9"></script>
+  <script src="js/linea.js?v=9"></script>
+  <script src="js/tour.js?v=9"></script>
+  <script src="js/map.js?v=9"></script>
 </body>
 </html>
