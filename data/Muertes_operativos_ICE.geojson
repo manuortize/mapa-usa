@@ -1535,17 +1535,21 @@
     "estado": "TX",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "La autopsia dictaminó homicidio por asfixia.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "ICE dijo primero que tuvo una emergencia médica y después que intentó suicidarse. La autopsia del condado de El Paso dictaminó homicidio por asfixia por compresión del cuello y el torso; testigos dicen que los guardias lo estrangularon. Caso remitido al FBI.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026. No se localizó un comunicado de ICE: el DHS confirmó la muerte a la prensa. La versión oficial y la autopsia se contradicen.",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "CNN, 21 ene 2026",
+      "url": "https://www.cnn.com/2026/01/21/us/lunas-campos-ice-detainee-texas-death"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "ABC News (autopsia)",
+      "url": "https://abcnews.com/US/cuban-immigrants-death-ice-facility-ruled-homicide-autopsy/story?id=129465524"
+     },
+     {
+      "nombre": "Mother Jones, dic 2026",
+      "url": "https://www.motherjones.com/politics/2026/12/ice-internal-records-guards-killed-detainee-geraldo-lunas-campos-homicide-camp-east-montana-contractor-evidence-investigation/"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -1574,17 +1578,21 @@
     "estado": "TX",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Insuficiencia cardiaca congestiva.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Hospitalizado desde el 22-23 dic 2025 por insuficiencia cardiaca congestiva; pasó a cuidados intensivos el 31 dic y murió tras tres paros cardiacos. Arrestado en Houston el 17 nov 2025. La familia culpa a la falta de atención médica.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el comunicado de ICE (7 ene 2026). El comunicado y el informe de muerte de ICE difieren en el hospital (HCA Houston Healthcare frente a Conroe Regional) y en la fecha de ingreso.",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, comunicado, 7 ene 2026",
+      "url": "https://www.ice.gov/news/releases/illegal-alien-ice-custody-passes-away-houston-area-hospital-after-being-admitted"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "ICE, informe de muerte",
+      "url": "https://www.ice.gov/doclib/foia/reports/ddrLuisNunezCaceres.pdf"
+     },
+     {
+      "nombre": "My Texas Daily",
+      "url": "https://www.mytexasdaily.com/north-texas/honduran-man-in-ice-custody-dies-from-heart-complications-in-texas/article_e3f34650-3047-5861-8de8-0ca7a9787988.html"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -1613,17 +1621,21 @@
     "estado": "CA",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Hospitalizado por dolor en el pecho; causa no informada.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Arrestado en Nueva Jersey en nov 2025 y trasladado a Calexico. Ingresó en la enfermería el 4 ene por dolor en el pecho, pasó a El Centro y fue llevado en avión a Indio, donde murió por complicaciones cardiacas. Su hija dice que llevaba semanas enfermo sin que se atendieran sus síntomas.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el comunicado de ICE (9 ene 2026).",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, comunicado, 9 ene 2026",
+      "url": "https://www.ice.gov/news/releases/illegal-alien-ice-custody-passes-away-california-hospital"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "KPBS, 16 ene 2026",
+      "url": "https://www.kpbs.org/news/border-immigration/2026/01/16/these-spaces-are-often-stressful-questions-raised-after-another-death-in-imperial-county"
+     },
+     {
+      "nombre": "Capital & Main",
+      "url": "https://capitalandmain.com/honduran-grandfather-who-died-in-ice-custody-told-family-hed-felt-ill-for-weeks"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -1695,17 +1707,21 @@
     "estado": "PA",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Lesión cerebral tras paro cardiaco, atribuida a abstinencia de drogas.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Refugiado llegado en 1981. Arrestado frente a su casa de Upper Darby el 6 ene; al día siguiente lo hallaron inconsciente en su celda del Centro de Detención Federal, donde lo trataban por abstinencia severa de drogas. Murió el 9 ene. La familia dice que su deterioro era visible antes.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el comunicado de ICE.",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, comunicado",
+      "url": "https://www.ice.gov/news/releases/career-criminal-illegal-alien-ice-custody-passes-away-local-hospital"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "The Philadelphia Inquirer, 10 ene 2026",
+      "url": "https://www.inquirer.com/news/ice-death-philly-cambodia-immigration-20260110.html"
+     },
+     {
+      "nombre": "NBC Philadelphia",
+      "url": "https://www.nbcphiladelphia.com/news/local/parady-la-dies-in-ice-custody-philadelphia-detention-center/4333143/"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -1734,17 +1750,25 @@
     "estado": "TX",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Presunto suicidio, según ICE; la familia lo disputa.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Detenido en Minneapolis; ICE lo procesó el 12 ene con orden final de expulsión. Hallado con una ligadura al cuello a las 15:25 del 14 ene. ICE lo presume suicidio; la familia lo disputa y la oficina forense de El Paso dice no tener registro de la muerte.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el comunicado de ICE.",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, comunicado",
+      "url": "https://www.ice.gov/news/releases/ice-reports-death-illegal-alien-custody-el-paso"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "ICE, informe de muerte",
+      "url": "https://www.ice.gov/doclib/foia/reports/ddrVictorManuelDiaz.pdf"
+     },
+     {
+      "nombre": "ABC News",
+      "url": "https://abcnews.com/US/dont-life-family-nicaraguan-man-seeks-answers-after/story?id=129497484"
+     },
+     {
+      "nombre": "KVIA, 17 abr 2026",
+      "url": "https://kvia.com/news/top-stories/2026/04/17/ice-report-details-detainee-death-at-camp-east-montana/"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -1773,17 +1797,21 @@
     "estado": "GA",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Hallado ahorcado en su celda.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Arrestado el 7 ene por conducir sin licencia; llevaba seis días bajo custodia. Hallado colgado e inconsciente hacia las 2:05; declarado muerto a las 3:09. ICE lo da como aparente suicidio, en investigación. El consulado de México pidió explicaciones.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el comunicado de ICE. El comunicado escribe «Sanchaz».",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, comunicado",
+      "url": "https://www.ice.gov/news/releases/ice-detainee-passes-away-georgias-robert-deyton-detention-center"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "Atlanta Journal-Constitution, ene 2026",
+      "url": "https://www.ajc.com/news/2026/01/mexican-national-dies-while-in-ice-custody-in-clayton-county/"
+     },
+     {
+      "nombre": "FOX 5 Atlanta",
+      "url": "https://www.fox5atlanta.com/news/mexican-national-dies-georgia-ice-custody-consulate-demands-answers"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -1859,17 +1887,21 @@
     "estado": "IN",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Hallado inconsciente en su celda.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Arrestado en el vestíbulo de la oficina de ICE en Boston el 30 dic 2025; llevaba unas seis semanas en Indiana. Hallado inconsciente en su celda; declarado muerto a las 7:10. Causa en investigación.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el comunicado de ICE. El titular del comunicado dice «hospital», pero el texto sitúa la muerte en el centro penitenciario.",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, comunicado",
+      "url": "https://www.ice.gov/news/releases/convicted-alien-felon-passes-away-indiana-hospital"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "Indiana Public Media, 18 feb 2026",
+      "url": "https://www.ipm.org/news/2026-02-18/ice-detainee-dies-at-miami-correctional-in-indiana"
+     },
+     {
+      "nombre": "WTHR",
+      "url": "https://www.wthr.com/article/news/local/lorth-sim-cambodia-dies-ice-custody-miami-correctional-facility-indiana/531-4e329b8a-271d-47f4-bd3c-6ba63b012a96"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -1898,17 +1930,21 @@
     "estado": "FL",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Se desplomó durante la noche; causa no informada.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Inmunodeprimido, hospitalizado desde el 26 ene por fiebre; el informe de ICE cita endocarditis y sepsis. Se desplomó a la 1:06 y fue declarado muerto a las 2:01. Causa oficial en investigación.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el comunicado de ICE (20 feb 2026). Los medios sitúan el hospital en Miami, South Miami u Hollywood.",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, comunicado, 20 feb 2026",
+      "url": "https://www.ice.gov/news/releases/criminal-illegal-alien-passes-away-floridas-larkin-community-hospital"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "NBC Miami",
+      "url": "https://www.nbcmiami.com/news/local/guatemalan-man-dies-at-miami-hospital-while-in-ice-custody/3770187/"
+     },
+     {
+      "nombre": "Miami New Times",
+      "url": "https://www.miaminewtimes.com/news/guatemalan-man-27-dies-in-ice-custody-in-miami-40526181/"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -1937,17 +1973,21 @@
     "estado": "CA",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Causa no informada.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Arrestado por la Patrulla Fronteriza en Los Ángeles el 9 ene y detenido en Adelanto. Hospitalizado por dolor en el pecho y falta de aire; murió a las 12:57. Críticos dicen que se le negó atención; ICE lo niega.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el informe de muerte de ICE. Un medio local da el 26 feb.",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, informe de muerte",
+      "url": "https://www.ice.gov/doclib/foia/reports/ddr_GUTIERREZReyes.pdf"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "KESQ, 4 mar 2026",
+      "url": "https://kesq.com/news/california/2026/03/04/ice-insists-man-who-died-in-custody-in-adelanto-wasnt-denied-medical-care/"
+     },
+     {
+      "nombre": "ABC15 (AP)",
+      "url": "https://www.abc15.com/politics/immigration/ice-says-a-48-year-old-mexican-national-has-died-in-agency-custody-in-california"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -1976,17 +2016,21 @@
     "estado": "MS",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Paro cardiaco.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Residente permanente desde 1991, detenido desde abr 2025. Con antecedentes de paro cardiaco, inflamación del corazón y SARM; hospitalizado desde el 20 feb. Murió de un paro cardiaco a las 18:32. Tenía una apelación pendiente.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el comunicado de ICE (6 mar 2026).",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, comunicado, 6 mar 2026",
+      "url": "https://www.ice.gov/news/releases/criminal-illegal-alien-ice-custody-passes-away-natchez-mississippi"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "Reuters (factbox) vía Investing.com",
+      "url": "https://www.investing.com/news/world-news/factboxseventeen-people-have-died-in-us-immigration-custody-this-year-ice-says-4622168"
+     },
+     {
+      "nombre": "Newsweek",
+      "url": "https://www.newsweek.com/three-people-die-ice-detention-over-4-days-11644110"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -1997,8 +2041,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -111.3873,
-     33.0314
+     -111.9261,
+     33.4942
     ]
    },
    "properties": {
@@ -2011,21 +2055,25 @@
     "ciudadano_eeuu": "No",
     "fecha_inicio": "2026-03-02",
     "fecha_texto": "2026-03-02",
-    "lugar": "Florence Correctional Center, Florence",
+    "lugar": "Hospital en Scottsdale (detenido en el Florence Correctional Center)",
     "estado": "AZ",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Infección dental.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Solicitante de asilo detenido en Boston en sep 2025. Llevado al hospital de Florence el 19 feb por falta de aire y luego a cuidados intensivos; murió en un hospital de Scottsdale. La forense de Maricopa dictaminó sepsis por una infección que empezó en un diente. Su familia dice que se quejaba de dolor de muelas sin que lo vieran.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el comunicado de ICE (6 mar 2026). Corregido el lugar: murió en un hospital de Scottsdale, no en el centro de Florence. ICE escribe «Emanuel Cleeford Damas».",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, comunicado, 6 mar 2026",
+      "url": "https://www.ice.gov/news/releases/criminal-illegal-alien-ice-custody-passes-away-scottsdale-arizona"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "NBC News (autopsia)",
+      "url": "https://www.nbcnews.com/news/us-news/tooth-infection-dental-disease-cited-cause-death-haitian-man-ice-custo-rcna345404"
+     },
+     {
+      "nombre": "CBS Boston",
+      "url": "https://www.cbsnews.com/boston/news/emmanuel-damas-ice-death-toothache-boston-arizona/"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -2048,23 +2096,31 @@
     "edad": "41",
     "nacionalidad": "Afgana",
     "ciudadano_eeuu": "No",
-    "fecha_inicio": "2026-03-13",
-    "fecha_texto": "2026-03-13",
+    "fecha_inicio": "2026-03-14",
+    "fecha_texto": "2026-03-14",
     "lugar": "Parkland Hospital, Dallas",
     "estado": "TX",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "El certificado de defunción cita una reacción alérgica a una sustancia no identificada.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Arrestado el 13 mar; esa noche se quejó de falta de aire y dolor en el pecho en una sala de la oficina de ICE en Dallas. En el hospital se le hinchó la lengua; murió a las 9:10 del 14 mar. La forense del condado de Dallas dictaminó muerte accidental. Medios lo describen como exsoldado afgano que trabajó con EE. UU.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el comunicado de ICE (15 mar 2026). Corregida la fecha: murió el 14 mar, no el 13. ICE escribe «Paktiawal».",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, comunicado, 15 mar 2026",
+      "url": "https://www.ice.gov/news/releases/criminal-illegal-alien-afghanistan-previous-arrests-fraud-and-theft-passes-away-texas"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "ICE, informe de muerte",
+      "url": "https://www.ice.gov/doclib/foia/reports/ddr_PAKTIAWALMohammadNazeer.pdf"
+     },
+     {
+      "nombre": "KERA, 18 jun 2026",
+      "url": "https://www.keranews.org/news/2026-06-18/march-death-of-afghan-asylum-seeker-who-was-in-ice-custody-ruled-accidental-by-dallas-county"
+     },
+     {
+      "nombre": "The Dallas Morning News, 15 mar 2026",
+      "url": "https://www.dallasnews.com/news/immigration/2026/03/15/d-fw-afghan-man-dies-while-in-ice-custody-advocacy-group-says/"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -2093,17 +2149,21 @@
     "estado": "FL",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Hallado inconsciente; causa no informada.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "El detenido más joven muerto en este mandato. Hallado con una ligadura de tela en la ducha a las 2:34; declarado muerto a las 2:51. ICE lo presume suicidio. En el ingreso respondió «no» a las preguntas sobre suicidio; una inspección de ICE de dos semanas antes halló fallos en la evaluación de salud mental del centro.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el comunicado de ICE (18 mar 2026). México calificó la muerte de «inaceptable».",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, comunicado, 18 mar 2026",
+      "url": "https://www.ice.gov/news/releases/criminal-illegal-alien-mexico-passes-away-glades-county-detention-facility"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "NPR, 20 mar 2026",
+      "url": "https://www.npr.org/2026/03/20/nx-s1-5754519/mexican-teen-migrant-dies-florida-jail-ice"
+     },
+     {
+      "nombre": "CBS Miami",
+      "url": "https://www.cbsnews.com/miami/news/teen-dies-florida-immigration-detention-center-ice-glades-county-detention-center-moore-haven/"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -2132,17 +2192,21 @@
     "estado": "CA",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Hallado inconsciente en su litera.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Arrestado en Torrance el 23 feb. Con diabetes, hipertensión y colesterol alto. Hallado inconsciente en su litera; declarado muerto en el hospital de Victorville. Otros detenidos dicen que le costaba respirar. Causa no informada.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el comunicado de ICE. El comunicado y el informe de ICE difieren en la hora de la muerte (21:29 frente a 18:29).",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, comunicado",
+      "url": "https://www.ice.gov/news/releases/criminal-illegal-alien-passes-away-ice-custody"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "LAist",
+      "url": "https://laist.com/news/mexican-man-death-adelanto-ice-facility-fifth-incident-since-september"
+     },
+     {
+      "nombre": "Al Jazeera, 30 mar 2026",
+      "url": "https://www.aljazeera.com/news/2026/3/30/ice-announces-death-of-another-mexican-detainee-in-us-immigration-custody"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -2171,17 +2235,21 @@
     "estado": "IN",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Hallado inconsciente.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Llegó a Filadelfia en 1990 con el programa para hijos de estadounidenses en Vietnam. Arrestado en una cita de control en ago 2025. Hallado inconsciente; declarado muerto hacia las 18:10. Causa en investigación. La familia pide una investigación independiente.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el comunicado de ICE (4 abr 2026).",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, comunicado, 4 abr 2026",
+      "url": "https://www.ice.gov/news/releases/criminal-illegal-alien-vietnam-passes-away-miami-correctional-center"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "Indiana Capital Chronicle",
+      "url": "https://indianacapitalchronicle.com/2026/04/15/ice-detainees-deaths-raise-questions-about-news-coverage-of-asian-communities/"
+     },
+     {
+      "nombre": "KYW Newsradio",
+      "url": "https://www.audacy.com/kywnewsradio/news/local/tuan-van-bu-dies-ice-custody-family-requests-investigation"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -2210,17 +2278,21 @@
     "estado": "LA",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Hallado inconsciente.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Arrestado en Chattanooga el 8 ene. Hallado inconsciente; declarado muerto a las 8:51 en el Winn Parish Medical Center. Causa no informada.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el comunicado de ICE (13 abr 2026).",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, comunicado, 13 abr 2026",
+      "url": "https://www.ice.gov/news/releases/ice-criminal-illegal-alien-detainee-passes-away-louisiana"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "ABC News",
+      "url": "https://abcnews.com/US/mexican-migrant-47th-person-die-ice-custody-current/story?id=132000185"
+     },
+     {
+      "nombre": "NewsChannel 9",
+      "url": "https://newschannel9.com/news/local/chattanooga-man-dies-in-ice-custody-at-louisiana-detention-center-alejandro-cabrera-clemente-death-ice-custody-louisiana-detainee-winn-correctional-center-incident-chattanooga-immigration-arrest"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -2249,17 +2321,21 @@
     "estado": "FL",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Presunto suicidio, en investigación.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Hallado en su celda en lo que parecía un intento de suicidio; declarado muerto a las 7:31. ICE lo presume suicidio; causa oficial en investigación. ICE tardó cuatro días en anunciarlo.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el comunicado de ICE (16 abr 2026).",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, comunicado, 16 abr 2026",
+      "url": "https://www.ice.gov/news/releases/ice-criminal-illegal-alien-detainee-cuba-passes-away-miami"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "WLRN, 17 abr 2026",
+      "url": "https://www.wlrn.org/immigration/2026-04-17/ice-reports-death-of-27-year-old-cuban-migrant-at-federal-detention-center-in-miami"
+     },
+     {
+      "nombre": "CBS Miami",
+      "url": "https://www.cbsnews.com/miami/news/cuban-man-dies-ice-custody-miami-apparent-suicide-detainee-deaths-rise/"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -2374,17 +2450,21 @@
     "estado": "LA",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Pendiente de autopsia.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Detenido en Nueva Orleans en feb 2026, sin antecedentes penales según la prensa. Hallado sin pulso por la noche; declarado muerto a las 23:22. Pendiente de autopsia. Segunda muerte en Winn en menos de dos meses; una inspección del DHS ya había señalado uso excesivo de la fuerza allí.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el informe de muerte de ICE.",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, informe de muerte",
+      "url": "https://www.ice.gov/doclib/foia/reports/ddrMamukaArtmeladze.pdf"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "NBC News (AP)",
+      "url": "https://www.nbcnews.com/news/us-news/louisiana-ice-facility-second-detainee-death-less-2-months-rcna349107"
+     },
+     {
+      "nombre": "Verite News, 9 jun 2026",
+      "url": "https://veritenews.org/2026/06/09/ice-detainee-death-louisiana/"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -2413,13 +2493,17 @@
     "estado": "TX",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Causas naturales.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Llevaba pocos días con ICE tras salir de la cárcel del condado el 16 jun. Hallado inconsciente hacia las 21:13; murió una hora después. La forense de Webb County dice que fue por causas naturales; autopsia en curso.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026. ICE lo comunicó al Congreso, sin comunicado público. Un medio dice que la forense dictaminó homicidio: lo contradicen las demás fuentes.",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "The Texas Tribune, 24 jun 2026",
+      "url": "https://www.texastribune.org/2026/06/24/ice-detention-webb-county-laredo/"
+     },
+     {
+      "nombre": "Texas Public Radio, 24 jun 2026",
+      "url": "https://www.tpr.org/border-immigration/2026-06-24/mexican-man-dies-in-ice-custody-in-laredo-at-least-the-20th-fatality-this-year"
      },
      {
       "nombre": "ICE, Detainee Death Reporting",
@@ -2452,17 +2536,21 @@
     "estado": "TX",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Pendiente de autopsia.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Con demencia, hipertensión y úlceras. Pidió entrar por el puente de Laredo el 28 ago 2025 y estaba hospitalizado en Harlingen desde el 4 nov 2025. Pendiente de autopsia. Primer alemán muerto bajo custodia de ICE este año.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el comunicado de ICE (2 jul 2026). Murió en el Valley Baptist Medical Center.",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, comunicado, 2 jul 2026",
+      "url": "https://www.ice.gov/news/releases/alien-ice-custody-passes-away-texas-after-long-term-hospitalization"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "Conexión Migrante",
+      "url": "https://conexionmigrante.com/2026-/07-/02/se-reporta-un-migrante-aleman-muerto-bajo-custodia-de-ice/"
+     },
+     {
+      "nombre": "Particle",
+      "url": "https://particle.news/story/85-year-old-german-dies-in-ice-custody-in-texas"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -2585,17 +2673,21 @@
     "estado": "GA",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Sospecha de paro cardiaco.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Arrestado el 9 jul en Dallas (Georgia). Hallado inconsciente a las 7:46 en el autobús de Ocilla a Folkston; declarado muerto a las 8:31 en el hospital de Irwin County. ICE sospecha paro cardiaco. La familia dice que no le daban su medicación; el GBI investiga.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el comunicado de ICE (15 jul 2026).",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, comunicado, 15 jul 2026",
+      "url": "https://www.ice.gov/news/releases/venezuelan-detainee-dies-ice-custody-during-transfer-georgia"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "11Alive",
+      "url": "https://www.11alive.com/article/news/politics/immigration-news/venezuelan-man-dies-in-ice-custody-during-transfer-between-detention-facilities-in-georgia/85-285ffc13-5205-49e3-a3c3-30b439529b0a"
+     },
+     {
+      "nombre": "NBC New York",
+      "url": "https://www.nbcnewyork.com/news/national-international/immigrant-dies-ice-custody-four-days-after-arrest-georgia/6526230/"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -2659,17 +2751,21 @@
     "estado": "GA",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Leucemia.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Vecino de Durham (Carolina del Norte), detenido en Stewart (Lumpkin). La familia dice que estuvo días enfermo sin atención. Llevado al hospital el 13 jul; ICE lo liberó el 16 jul, en coma, y murió de leucemia en un hospital de Augusta.",
+    "verificacion": "Parcial (las fuentes difieren en algún dato)",
+    "nota": "Cotejado el 9 dic 2026. ICE no lo cuenta como muerte bajo custodia porque lo liberó antes de morir, y en junio había dejado de investigar las muertes ocurridas en los 30 días posteriores a la liberación. Fecha: la mayoría da el 24 jul; Newsweek, el 22.",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/family-seeks-answers-young-ice-detainees-untimely-death-rcna595968"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "Mother Jones, ago 2026",
+      "url": "https://www.motherjones.com/politics/2026/08/the-deaths-ice-doesnt-count/"
+     },
+     {
+      "nombre": "Newsweek",
+      "url": "https://www.newsweek.com/ice-detainee-diagnosed-with-leukemia-dies-after-transfer-from-detention-12271146"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -2698,17 +2794,21 @@
     "estado": "NJ",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Pendiente de autopsia.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Arrestado en Plainfield el 18 jun. Tuvo una emergencia médica en Delaney Hall; murió en el University Hospital. Causa pendiente. Su madre dice que no le daban la medicación para la hipertensión y la diabetes. Segunda muerte en Delaney Hall.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el comunicado de ICE (3 ago 2026).",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, comunicado, 3 ago 2026",
+      "url": "https://www.ice.gov/news/releases/detainee-passes-following-medical-emergency-new-jersey"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "CNN, 4 ago 2026",
+      "url": "https://www.cnn.com/2026/08/04/us/new-jersey-ice-detention-death-delaney-hall-hnk"
+     },
+     {
+      "nombre": "CBS New York",
+      "url": "https://www.cbsnews.com/newyork/news/delaney-hall-detainee-death-medication-allegations/"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
