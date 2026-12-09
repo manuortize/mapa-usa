@@ -1418,3 +1418,14 @@ body.io-wide #menu { width: min(900px, 64vw); }
 .tl-grid.tl-narrow .tl-mo:not(.q):not(.cur) { visibility: hidden; }
 .io-blk-more { background: #3b3f47; border-left: 0; text-align: center; font-weight: 700; display: flex; align-items: center; justify-content: center; }
 .io-nav button { flex-shrink: 0; white-space: nowrap; }
+
+/* Infografía de muertes: fichas de los casos de disparos (nombre, fecha y lugar, qué pasó, enlaces) */
+.mi-cases-h { margin: 14px 0 8px; font-size: 14px; }
+.mi-cases { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; }
+.mi-case { background: #fff; border: 1px solid #e6e6e3; border-top: 3px solid var(--mc); border-radius: 7px; padding: 9px 12px 10px; }
+.mi-case-h { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.mi-case-n { font-size: 15.5px; line-height: 1.25; }
+.mi-case-e { font-size: 12px; color: #6b6b66; }
+.mi-case-m { margin-top: 2px; font-size: 12px; color: #55554f; line-height: 1.35; }
+.mi-case-q { margin: 6px 0 0; font-size: 13px; line-height: 1.45; }
+.mi-case-s { margin-top: 6px; font-size: 12px; line-height: 1.5; }

@@ -198,6 +198,17 @@
     "agencia": "ICE (HSI)",
     "precision_geo": "Ciudad (centroide)",
     "resumen": "Un agente de HSI le dispara durante un control de tráfico. DHS dijo que atropelló a un agente; los videos de cámaras corporales publicados después no muestran con claridad un choque. La muerte se conoció casi un año después, por documentos obtenidos en una demanda de American Oversight.",
+    "que_paso": "El 15 de marzo de 2025, en un control de tráfico en South Padre Island (Texas), un agente de HSI mata a tiros al ciudadano estadounidense Ruben Ray Martinez, de 23 años; ICE ocultó su participación casi un año y los videos no muestran el atropello que alega el DHS.",
+    "fuentes_destacadas": [
+     {
+      "nombre": "The Washington Post, 7 mar 2026",
+      "url": "https://www.washingtonpost.com/immigration/2026/03/07/ruben-martinez-dhs-killing-texas-video/"
+     },
+     {
+      "nombre": "The Texas Tribune, 6 mar 2026 (videos)",
+      "url": "https://www.texastribune.org/2026/03/06/south-padre-immigration-officer-shooting/"
+     }
+    ],
     "verificacion": "Verificado (2 o más fuentes)",
     "nota": "",
     "fuentes": [
@@ -216,6 +227,14 @@
      {
       "nombre": "CBS News, ICE shooting tracker (act. 7 dic 2026)",
       "url": "https://www.cbsnews.com/projects/2026/ice-shooting-tracker/"
+     },
+     {
+      "nombre": "The Washington Post, 7 mar 2026",
+      "url": "https://www.washingtonpost.com/immigration/2026/03/07/ruben-martinez-dhs-killing-texas-video/"
+     },
+     {
+      "nombre": "The Texas Tribune, 6 mar 2026 (videos)",
+      "url": "https://www.texastribune.org/2026/03/06/south-padre-immigration-officer-shooting/"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -752,6 +771,17 @@
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
     "resumen": "Un agente de ICE le dispara mientras intentaba detener su vehículo. DHS dice que arrastró a un agente con el auto.",
+    "que_paso": "El 12 de septiembre de 2025, en Franklin Park, a las afueras de Chicago, un agente de ICE mata de un disparo en el cuello a Silverio Villegas González, padre mexicano de 38 años, al intentar detener su auto; el agente dijo después que sus heridas eran «nada grave».",
+    "fuentes_destacadas": [
+     {
+      "nombre": "The Washington Post, 28 sep 2025 (videos)",
+      "url": "https://www.washingtonpost.com/immigration/2025/09/28/ice-officers-chicago-shooting-dhs-video/"
+     },
+     {
+      "nombre": "NBC News (cámaras corporales)",
+      "url": "https://www.nbcnews.com/news/us-news/ice-fatal-shooting-chicago-bodycam-footage-villegas-gonzalez-rcna233484"
+     }
+    ],
     "verificacion": "Verificado (2 o más fuentes)",
     "nota": "La edad (38) y la nacionalidad vienen de Reuters; CBS Chicago no las da.",
     "fuentes": [
@@ -766,6 +796,14 @@
      {
       "nombre": "Al Jazeera/AP, 13 jul 2026",
       "url": "https://www.aljazeera.com/news/2026/7/13/nine-deaths-tied-to-trumps-immigration-enforcement-operations-in-us"
+     },
+     {
+      "nombre": "The Washington Post, 28 sep 2025 (videos)",
+      "url": "https://www.washingtonpost.com/immigration/2025/09/28/ice-officers-chicago-shooting-dhs-video/"
+     },
+     {
+      "nombre": "NBC News (cámaras corporales)",
+      "url": "https://www.nbcnews.com/news/us-news/ice-fatal-shooting-chicago-bodycam-footage-villegas-gonzalez-rcna233484"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -1295,7 +1333,7 @@
     "id": "DA-03",
     "orden": 33,
     "categoria": "Disparos de agentes de inmigración",
-    "titulo": "Hombre mexicano sin identificar",
+    "titulo": "Isaías Sánchez Barbosa",
     "edad": "31",
     "nacionalidad": "Mexicana",
     "ciudadano_eeuu": "No",
@@ -1305,13 +1343,32 @@
     "estado": "TX",
     "agencia": "CBP",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Un agente de CBP le dispara tras un forcejeo durante un intento de detención. No se ha publicado su nombre ni hay video.",
-    "verificacion": "Verificado (1 fuente oficial o de investigación)",
-    "nota": "Solo encontrado en el factbox de Reuters.",
+    "resumen": "Un agente de la Patrulla Fronteriza le dispara tres veces tras un forcejeo de unos dos minutos, cuando un grupo que había cruzado el río huía hacia México. No hay video. En junio de 2026 un gran jurado no acusó al agente; DPS y la oficina de asuntos internos de CBP siguen investigando y no han publicado grabaciones ni registros.",
+    "que_paso": "El 11 de diciembre de 2025, cerca de Rio Grande City (condado de Starr, Texas), un agente de la Patrulla Fronteriza mata de tres disparos a Isaías Sánchez Barbosa, mexicano de 31 años, tras un forcejeo; un gran jurado no lo acusó.",
+    "fuentes_destacadas": [
+     {
+      "nombre": "The Texas Tribune, 6 ago 2026",
+      "url": "https://www.texastribune.org/2026/08/06/texas-immigration-border-patrol-killed-migrant-starr-county-isaias-sanchez-barbosa/"
+     },
+     {
+      "nombre": "KRGV (informe de CBP)",
+      "url": "https://www.krgv.com/news/border-patrol-agent-fatally-shot-mexican-man-3-times-in-starr-county-report-says/"
+     }
+    ],
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Identificado el 9 dic 2026 con The Texas Tribune (6 ago 2026), que nombra al agente a partir de registros judiciales; CBP no lo ha confirmado. Antes figuraba como «hombre mexicano sin identificar».",
     "fuentes": [
      {
       "nombre": "Reuters factbox, 17 jul 2026 (copia Internazionale)",
       "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/07/17/factbox-the-people-killed-by-u-s-immigration-agents-during-trump-s-second-term"
+     },
+     {
+      "nombre": "The Texas Tribune, 6 ago 2026",
+      "url": "https://www.texastribune.org/2026/08/06/texas-immigration-border-patrol-killed-migrant-starr-county-isaias-sanchez-barbosa/"
+     },
+     {
+      "nombre": "KRGV (informe de CBP)",
+      "url": "https://www.krgv.com/news/border-patrol-agent-fatally-shot-mexican-man-3-times-in-starr-county-report-says/"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -1497,6 +1554,17 @@
     "agencia": "ICE (agente fuera de servicio)",
     "precision_geo": "Barrio (aproximada)",
     "resumen": "Un agente de ICE fuera de servicio le dispara frente a su edificio en Nochevieja. DHS dice que Porter le apuntó con un rifle; la familia dice que disparaba al aire para celebrar. LAPD investiga.",
+    "que_paso": "En la Nochevieja de 2025, frente a su edificio en Northridge (Los Ángeles), un agente de ICE fuera de servicio mata a Keith Porter, de 43 años, que según su familia disparaba al aire para celebrar.",
+    "fuentes_destacadas": [
+     {
+      "nombre": "NBC Los Angeles",
+      "url": "https://www.nbclosangeles.com/investigations/lapd-pressed-to-fully-investigate-shooting-by-off-duty-ice-agent/3831164/"
+     },
+     {
+      "nombre": "ABC7 Los Ángeles",
+      "url": "https://abc7.com/post/keith-porter-death-advocates-want-legal-action-man-shot-killed-off-duty-ice-agent-northridge/18359155/"
+     }
+    ],
     "verificacion": "Parcial (las fuentes difieren en algún dato)",
     "nota": "No fue un operativo: el agente estaba fuera de servicio. Reuters no lo incluye en su conteo; no consta si CBS lo incluye.",
     "fuentes": [
@@ -1507,6 +1575,10 @@
      {
       "nombre": "CBS Los Ángeles (vigilia Northridge)",
       "url": "https://www.cbsnews.com/losangeles/news/northridge-dhs-agent-deadly-shooting-new-years-eve-community-vigil"
+     },
+     {
+      "nombre": "NBC Los Angeles",
+      "url": "https://www.nbclosangeles.com/investigations/lapd-pressed-to-fully-investigate-shooting-by-off-duty-ice-agent/3831164/"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -1665,6 +1737,17 @@
     "agencia": "ICE",
     "precision_geo": "Calle (aproximada)",
     "resumen": "Un agente de ICE le dispara cuando empezaba a avanzar con su auto estacionado. Los videos de testigos la muestran hablando con calma con el agente.",
+    "que_paso": "El 7 de enero de 2026, en una calle del sur de Minneapolis, el agente de ICE Jonathan Ross mata a tiros dentro de su auto a Renée Good, ciudadana estadounidense de 37 años y madre de tres hijos.",
+    "fuentes_destacadas": [
+     {
+      "nombre": "CNN, 8 ene 2026",
+      "url": "https://www.cnn.com/2026/01/08/us/renee-nicole-good-minneapolis-ice-shooting-hnk"
+     },
+     {
+      "nombre": "NPR, 10 ene 2026 (video del agente)",
+      "url": "https://www.npr.org/2026/01/10/g-s1-105387/new-video-minnesota-shooting-officer-perspective"
+     }
+    ],
     "verificacion": "Verificado (2 o más fuentes)",
     "nota": "",
     "fuentes": [
@@ -1679,6 +1762,14 @@
      {
       "nombre": "Al Jazeera/AP, 13 jul 2026",
       "url": "https://www.aljazeera.com/news/2026/7/13/nine-deaths-tied-to-trumps-immigration-enforcement-operations-in-us"
+     },
+     {
+      "nombre": "CNN, 8 ene 2026",
+      "url": "https://www.cnn.com/2026/01/08/us/renee-nicole-good-minneapolis-ice-shooting-hnk"
+     },
+     {
+      "nombre": "NPR, 10 ene 2026 (video del agente)",
+      "url": "https://www.npr.org/2026/01/10/g-s1-105387/new-video-minnesota-shooting-officer-perspective"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -1841,6 +1932,17 @@
     "agencia": "CBP (Border Patrol)",
     "precision_geo": "Calle (aproximada)",
     "resumen": "Enfermero de cuidados intensivos del VA. Dos agentes le disparan a corta distancia tras inmovilizarlo; había intentado ayudar a una mujer rociada con gas pimienta.",
+    "que_paso": "El 24 de enero de 2026, en el corredor «Eat Street» de Minneapolis, dos agentes de la Patrulla Fronteriza matan a tiros a Alex Pretti, enfermero de 37 años, después de inmovilizarlo y quitarle el arma.",
+    "fuentes_destacadas": [
+     {
+      "nombre": "The Washington Post (análisis de videos)",
+      "url": "https://www.washingtonpost.com/immigration/interactive/2026/alex-pretti-minneapolis-border-patrol-tactics/"
+     },
+     {
+      "nombre": "NPR, 25 ene 2026",
+      "url": "https://www.npr.org/2026/01/25/nx-s1-5687875/minneapolis-shooting-minnesota-ice-alex-pretti-dhs-investigation"
+     }
+    ],
     "verificacion": "Verificado (2 o más fuentes)",
     "nota": "",
     "fuentes": [
@@ -1859,6 +1961,14 @@
      {
       "nombre": "Human Rights Watch, 27 ene 2026",
       "url": "https://www.hrw.org/es/news/2026/01/27/ee-uu-segunda-muerte-injustificada-a-manos-de-agentes-federales-en-mineapolis"
+     },
+     {
+      "nombre": "The Washington Post (análisis de videos)",
+      "url": "https://www.washingtonpost.com/immigration/interactive/2026/alex-pretti-minneapolis-border-patrol-tactics/"
+     },
+     {
+      "nombre": "NPR, 25 ene 2026",
+      "url": "https://www.npr.org/2026/01/25/nx-s1-5687875/minneapolis-shooting-minnesota-ice-alex-pretti-dhs-investigation"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -2408,6 +2518,17 @@
     "agencia": "ICE (HSI), Memphis Safe Task Force",
     "precision_geo": "Ciudad (centroide)",
     "resumen": "Un agente de HSI le dispara tras una llamada al 911 de su madre por una crisis de salud mental. La autopsia revisada por HRW registra una herida de bala en el cuello y la manera de muerte como homicidio.",
+    "que_paso": "El 20 de mayo de 2026, en su casa de Memphis (Tennessee), un agente de HSI del grupo Memphis Safe Task Force mata de un disparo en el cuello a Jonah Neal, de 25 años, tras una llamada al 911 de su madre por una crisis de salud mental.",
+    "fuentes_destacadas": [
+     {
+      "nombre": "NPR, 13 jul 2026",
+      "url": "https://www.npr.org/2026/07/13/nx-s1-5888618/memphis-safe-task-force-shooting-jonah-neal"
+     },
+     {
+      "nombre": "NPR, 23 ago 2026 (cámara corporal)",
+      "url": "https://www.npr.org/2026/08/23/nx-s1-5936573/memphis-task-force-shooting-video-jonah-neal"
+     }
+    ],
     "verificacion": "Verificado (2 o más fuentes)",
     "nota": "CBS lo cuenta como ciudadano estadounidense; HRW no indica su nacionalidad.",
     "fuentes": [
@@ -2422,6 +2543,14 @@
      {
       "nombre": "NPR vía KPBS, 13 jul 2026",
       "url": "https://www.kpbs.org/news/national/2026/07/13/he-was-having-a-mental-health-crisis-memphis-task-force-agents-came-and-shot-him"
+     },
+     {
+      "nombre": "NPR, 13 jul 2026",
+      "url": "https://www.npr.org/2026/07/13/nx-s1-5888618/memphis-safe-task-force-shooting-jonah-neal"
+     },
+     {
+      "nombre": "NPR, 23 ago 2026 (cámara corporal)",
+      "url": "https://www.npr.org/2026/08/23/nx-s1-5936573/memphis-task-force-shooting-video-jonah-neal"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -2580,6 +2709,17 @@
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
     "resumen": "Constructor de casas, padre de tres hijos, llevaba 35 años en EE. UU. y según su familia no tenía antecedentes y estaba cerca de obtener estatus legal. Un agente de ICE le dispara en un barrio de mayoría hispana de Houston tras detener la camioneta en la que llevaba a su cuadrilla al trabajo; su hermano fue uno de los detenidos. ICE dice que intentó atropellar a un agente; los tres pasajeros lo niegan. DHS admitió después que no era la persona buscada. Los agentes no llevaban cámaras corporales. Investigan la Oficina del Inspector General del DHS y la fiscalía del condado de Harris. México anunció que pedirá cargos penales en tribunales de EE. UU.",
+    "que_paso": "El 7 de julio de 2026, en Houston (Texas), un agente de ICE mata a Lorenzo Salgado Araujo, mexicano de 52 años, al detener la camioneta en la que llevaba a su cuadrilla; el DHS admitió que no era la persona buscada.",
+    "fuentes_destacadas": [
+     {
+      "nombre": "CNN, 13 jul 2026",
+      "url": "https://www.cnn.com/2026/07/13/us/salgado-araujo-ice-shooting-investigation"
+     },
+     {
+      "nombre": "NPR, 10 jul 2026",
+      "url": "https://www.npr.org/2026/07/10/nx-s1-5886481/houston-neighbors-started-seeing-more-ice-agents-around-then-came-a-fatal-shooting"
+     }
+    ],
     "verificacion": "Parcial (las fuentes difieren en algún dato)",
     "nota": "Edad y nacionalidad: AP y HRW dicen 52 años y mexicano; la copia del factbox de Reuters dice 53 y colombiano. AP (PBS) no da la hora ni la calle, no dice cuántos disparos hubo y menciona solo un video de un testigo, grabado después de los disparos. La policía de Houston no participó, según el alcalde John Whitmire. Según AP, es al menos la octava muerte de la campaña migratoria.",
     "fuentes": [
@@ -2598,6 +2738,14 @@
      {
       "nombre": "CBS News, ICE shooting tracker (act. 7 dic 2026)",
       "url": "https://www.cbsnews.com/projects/2026/ice-shooting-tracker/"
+     },
+     {
+      "nombre": "CNN, 13 jul 2026",
+      "url": "https://www.cnn.com/2026/07/13/us/salgado-araujo-ice-shooting-investigation"
+     },
+     {
+      "nombre": "NPR, 10 jul 2026",
+      "url": "https://www.npr.org/2026/07/10/nx-s1-5886481/houston-neighbors-started-seeing-more-ice-agents-around-then-came-a-fatal-shooting"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -2627,6 +2775,17 @@
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
     "resumen": "Agentes de ICE le disparan durante un intento de detener su vehículo. DHS dice que intentó huir y usó el auto como arma; DHS también dijo que no era la persona buscada. Los agentes no llevaban cámaras corporales.",
+    "que_paso": "El 13 de julio de 2026, en Biddeford (Maine), un agente de ICE mata a tiros dentro de su auto a Johan Sebastián Durán Guerrero, colombiano de 25 años que, según el DHS, no era la persona buscada.",
+    "fuentes_destacadas": [
+     {
+      "nombre": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/biddeford-maine-ice-investigation-fatal-shooting-rcna587279"
+     },
+     {
+      "nombre": "Maine Public, 13 jul 2026",
+      "url": "https://www.mainepublic.org/2026-07-13/man-shot-to-death-by-ice-agent-in-southern-maine"
+     }
+    ],
     "verificacion": "Parcial (las fuentes difieren en algún dato)",
     "nota": "Edad: AP dice 26, HRW y Texas Tribune 25, Reuters 23.",
     "fuentes": [
@@ -2645,6 +2804,14 @@
      {
       "nombre": "CBS News, ICE shooting tracker (act. 7 dic 2026)",
       "url": "https://www.cbsnews.com/projects/2026/ice-shooting-tracker/"
+     },
+     {
+      "nombre": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/biddeford-maine-ice-investigation-fatal-shooting-rcna587279"
+     },
+     {
+      "nombre": "Maine Public, 13 jul 2026",
+      "url": "https://www.mainepublic.org/2026-07-13/man-shot-to-death-by-ice-agent-in-southern-maine"
      }
     ],
     "capa": "Muertes vinculadas a ICE"

@@ -388,6 +388,24 @@ function initMuertes({ data, totales, projection, path, states, gMu, zoomTo, get
     tip.style("left", `${Math.min(e.clientX + 12, innerWidth - r.width - 6)}px`).style("top", `${Math.max(6, e.clientY - r.height - 10)}px`);
   };
 
+  // Fichas de los casos con nombre de una categoría (por ahora, disparos): nombre, fecha y lugar, qué pasó y
+  // enlaces a la cobertura de medios de primer nivel (`fuentes_destacadas`; si falta, las dos primeras `fuentes`)
+  function casosHtml(cat) {
+    if (cat.key !== "da") return "";
+    const cs = items.filter((d) => d.cat === cat).sort((a, b) => d3.ascending(a.p.fecha_inicio, b.p.fecha_inicio));
+    if (!cs.length) return "";
+    return `<h4 class="mi-cases-h">Los ${cs.length} casos con nombre en el mapa</h4>
+      <ol class="mi-cases">${cs.map((d) => {
+        const src = (d.p.fuentes_destacadas || []).length ? d.p.fuentes_destacadas : (d.p.fuentes || []).slice(0, 2);
+        return `<li class="mi-case">
+          <div class="mi-case-h"><b class="mi-case-n">${esc(d.p.titulo)}</b>${d.p.edad ? `<span class="mi-case-e">${esc(d.p.edad)} años</span>` : ""}</div>
+          <div class="mi-case-m">${esc(fechaTxt(d))} · ${esc(d.p.lugar)}, ${esc(d.p.estado)} · ${esc(d.p.agencia)}${d.cit ? " · ciudadano/a de EE. UU." : ""}</div>
+          <p class="mi-case-q">${esc(d.p.que_paso || d.p.resumen || "")}</p>
+          ${src.length ? `<div class="mi-case-s">Leer: ${src.map((s) => link(s.url, s.nombre)).join(" · ")}</div>` : ""}
+        </li>`;
+      }).join("")}</ol>`;
+  }
+
   function buildInfo() {
     const fmtVal = (c) => (c.valor != null ? String(c.valor) : c.valor_texto || "—");
     const blocks = (totales.categorias || []).map((b) => {
@@ -401,6 +419,7 @@ function initMuertes({ data, totales, projection, path, states, gMu, zoomTo, get
           <span class="mi-per">${esc(c.periodo)}</span>
           <span class="mi-src">${link(c.url, c.fuente)}</span></div>`).join("")}</div>
         ${b.discrepancias ? `<p class="mi-disc"><b>Discrepancias.</b> ${esc(b.discrepancias)}</p>` : ""}
+        ${casosHtml(cat)}
       </section>`;
     }).join("");
     const vc = MU_VERIF.map((v) => `${esc(v.value)}: <b>${items.filter((d) => d.verif === v).length}</b>`).join(" · ");
