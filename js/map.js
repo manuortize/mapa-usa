@@ -21,6 +21,7 @@ const gCities = root.append("g");
 const gIce = root.append("g").attr("class", "ice");
 const gLabels = root.append("g").attr("class", "labels");
 const gCasos = root.append("g").attr("class", "casos"); // encima de las etiquetas para que no tapen los números
+const gCd = root.append("g").attr("class", "cd"); // capa "Ciudadanos detenidos" (js/ciudadanos.js), encima de todo
 const tooltip = d3.select("#tooltip");
 const info = d3.select("#info");
 
@@ -31,6 +32,7 @@ const selCity = d3.select("#sel-city");
 const current = { state: null, county: null, city: null };
 let iceLayer = null; // capa ICE (js/ice.js)
 let casosLayer = null; // capa "Casos emblemáticos" (js/casos.js)
+let cdLayer = null; // capa "Ciudadanos detenidos" (js/ciudadanos.js)
 let layout = null; // modos y panel único (js/layout.js)
 let k = 1; // zoom actual
 let onZoomEnd = null; // se define en init()
@@ -43,6 +45,7 @@ const zoom = d3.zoom()
     gCities.selectAll("circle").attr("r", (d) => d.r / k);
     if (iceLayer) iceLayer.onZoom();
     if (casosLayer) casosLayer.onZoom();
+    if (cdLayer) cdLayer.onZoom();
     styleLabels();
   })
   .on("end", (e) => onZoomEnd && onZoomEnd(e.transform));
@@ -57,7 +60,9 @@ Promise.all([
   d3.json("data/Fuentes_opinion_publica_ICE.json"),
   d3.json("data/Fuentes_videos_ICE.json"),
   d3.json("data/Opinion_inmigracion_Trump.json"),
-]).then(([us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion]) => init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion))
+  d3.json("data/Ciudadanos_detenidos_ICE.geojson"),
+]).then(([us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ciudadanos]) =>
+  init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ciudadanos))
   .catch((err) => {
     d3.select("#caso-panel").html(`<p style="color:#b91c1c">Error cargando datos. ¿Abriste el mapa con el servidor local (<code>./servir.sh</code>)?<br>${err}</p>`);
   });
@@ -109,7 +114,7 @@ function renderRelief(relief, projection, x0, y0, x1, y1, scale, strength = 1) {
   return c.toDataURL();
 }
 
-function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion) {
+function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ciudadanos) {
   const states = topojson.feature(us, us.objects.states).features
     .sort((a, b) => d3.ascending(a.properties.name, b.properties.name));
   const counties = topojson.feature(us, us.objects.counties).features;
@@ -187,7 +192,7 @@ function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion) {
   // El contador cambia según el modo: eventos en "California", casos en los otros dos
   iceLayer = initIce({
     ice, projection, svg, root, gIce, zoomTo, getK: () => k,
-    onMonth: (m) => casosLayer && casosLayer.setMonth(m),
+    onMonth: (m) => { if (casosLayer) casosLayer.setMonth(m); if (cdLayer) cdLayer.setMonth(m); },
     label: (m, nEv, total) => `Hasta <b>${monthLabel(m)}</b><span>`
       + (document.body.dataset.mode !== "california" && casosLayer ? `${casosLayer.count()} de ${casosLayer.total} casos` : `${nEv} de ${total} eventos`) + "</span>",
   });
@@ -212,6 +217,13 @@ function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion) {
     onOpen: () => iceLayer && iceLayer.close(),
     fuentes: fuentesPanel,
     videos: videosPanel,
+  });
+
+  // ---------- Capa "Ciudadanos detenidos" (nacional, se enciende y apaga en la leyenda) ----------
+  cdLayer = initCiudadanos({
+    data: ciudadanos, projection, gCd, zoomTo, getK: () => k,
+    getMonth: () => iceLayer.getMonth(), setMonth: (m) => iceLayer.setMonth(m),
+    onOpen: () => iceLayer && iceLayer.close(),
   });
 
   // ---------- Modos, recorrido y botones ‹ › de la línea del tiempo ----------
@@ -382,6 +394,7 @@ function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion) {
     Object.assign(current, { state: null, county: null, city: null });
     if (iceLayer) iceLayer.close();
     if (casosLayer) casosLayer.close();
+    if (cdLayer) cdLayer.close();
     selState.property("value", "");
     updateStateStyles(); drawCounties(null); drawCities(); fillCountySelect(); fillCitySelect();
     svg.transition().duration(750).call(zoom.transform, d3.zoomIdentity);

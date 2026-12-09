@@ -1,0 +1,1961 @@
+{
+ "type": "FeatureCollection",
+ "name": "Ciudadanos_detenidos_ICE",
+ "metadata": {
+  "titulo": "Ciudadanos estadounidenses detenidos por ICE y otras agencias del DHS (enero 2025 – 8 diciembre 2026)",
+  "fecha": "2026-12-09",
+  "nota": "Casos con nombre verificados en prensa, ProPublica, ACLU o el informe del Senado. No es un conteo completo: ProPublica documenta 519 casos hasta el 21 oct 2026. Coordenadas aproximadas. Uso interno DAL.",
+  "valores_verificacion": [
+   "Verificado (2 o más fuentes)",
+   "Verificado (1 fuente oficial o de investigación)",
+   "Parcial (las fuentes difieren en algún dato)",
+   "No verificado (ciudadanía disputada)"
+  ]
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.7937,
+     41.8506
+    ]
+   },
+   "properties": {
+    "id": "CD-01",
+    "titulo": "Julio Noriega",
+    "edad": "54",
+    "fecha_inicio": "2025-01-31",
+    "fecha_fin": "2025-02-01",
+    "fecha_texto": "31 de enero de 2025",
+    "lugar": "Berwyn (detención) · centro de ICE en Broadview",
+    "estado": "IL",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Arrestado tras salir a comprar pizza, esposado y llevado al centro de procesamiento de ICE en Broadview. No le preguntaron por su ciudadanía.",
+    "duracion": "La mayor parte de una noche",
+    "resultado": "Liberado tras revisar su identificación; sin cargos.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Nacido en Chicago",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "Una sola fuente de prensa encontrada (Chicago Sun-Times).",
+    "orden": 1,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "Chicago Sun-Times (La Voz), 14 mar 2025",
+      "url": "https://chicago.suntimes.com/la-voz/2025/03/14/abogados-de-chicago-acusan-a-agentes-federales-de-infringir-derechos-de-inmigrantes-y-toman-acciones-legales"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.4753,
+     38.7509
+    ]
+   },
+   "properties": {
+    "id": "CD-02",
+    "titulo": "Jensy Machado",
+    "edad": "",
+    "fecha_inicio": "2025-03-05",
+    "fecha_fin": "2025-03-05",
+    "fecha_texto": "5 de marzo de 2025",
+    "lugar": "Manassas",
+    "estado": "VA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Detenido y esposado durante una parada de tráfico mientras los agentes buscaban a otra persona.",
+    "duracion": "Breve",
+    "resultado": "Liberado tras mostrar su Real ID; sin cargos.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Naturalizado",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "orden": 2,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "NBC News",
+      "url": "https://www.nbcnews.com/news/latino/us-citizen-hispanic-detained-ice-questions-vote-trump-rcna195406"
+     },
+     {
+      "nombre": "NBC Washington (carta del senador Mark Warner)",
+      "url": "https://nbcwashington.com/news/president-trump-politics/sen-warner-seeks-answers-about-ice-detaining-us-citizen/3873086/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -110.9747,
+     32.2226
+    ]
+   },
+   "properties": {
+    "id": "CD-03",
+    "titulo": "José Hermosillo",
+    "edad": "19",
+    "fecha_inicio": "2025-04-08",
+    "fecha_fin": "2025-04-17",
+    "fecha_texto": "8–17 de abril de 2025",
+    "lugar": "Tucson · Florence Correctional Center",
+    "estado": "AZ",
+    "agencia": "CBP / Patrulla Fronteriza",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Arrestado por agentes que no creyeron que fuera ciudadano; recluido en el Florence Correctional Center, una cárcel privada.",
+    "duracion": "10 días",
+    "resultado": "Liberado el 17 abr 2025 tras presentarse su acta de nacimiento.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Nacido en EE. UU. (residente de Nuevo México)",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "DHS sostuvo que admitió haber entrado ilegalmente; la familia lo niega.",
+    "orden": 3,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "NBC News",
+      "url": "https://www.nbcnews.com/politics/immigration/new-mexico-teen-visiting-arizona-detained-immigration-agents-family-sa-rcna202102"
+     },
+     {
+      "nombre": "Axios, 9 jul 2025",
+      "url": "https://www.axios.com/2025/07/09/ice-us-citizens-detention-racial-profiling"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2807,
+     30.4383
+    ]
+   },
+   "properties": {
+    "id": "CD-04",
+    "titulo": "Juan Carlos López-Gómez",
+    "edad": "",
+    "fecha_inicio": "2025-04-16",
+    "fecha_fin": "2025-04-17",
+    "fecha_texto": "16–17 de abril de 2025",
+    "lugar": "Condado de Leon (Tallahassee)",
+    "estado": "FL",
+    "agencia": "Patrulla de Carreteras de Florida + orden de retención de ICE",
+    "precision_geo": "Condado (centroide de Tallahassee)",
+    "resumen": "Arrestado bajo la ley estatal SB 4-C como 'extranjero no autorizado'. Una jueza vio que su acta de nacimiento de Georgia era auténtica, pero dijo no tener autoridad para liberarlo por la orden de retención de ICE.",
+    "duracion": "Aprox. 1 día",
+    "resultado": "Liberado el 17 abr 2025.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Nacido en Georgia",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Arresto estatal; la retención fue a petición de ICE.",
+    "orden": 4,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "AP vía PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/a-u-s-citizen-was-held-for-pickup-by-ice-despite-proof-he-was-born-in-the-country"
+     },
+     {
+      "nombre": "NBC News",
+      "url": "https://www.nbcnews.com/news/rcna201800"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.0715,
+     29.9511
+    ]
+   },
+   "properties": {
+    "id": "CD-05",
+    "titulo": "V.M.L. (niña de 2 años)",
+    "edad": "2",
+    "fecha_inicio": "2025-04-22",
+    "fecha_fin": "2025-04-25",
+    "fecha_texto": "22–25 de abril de 2025",
+    "lugar": "Nueva Orleans (cita de control de ICE)",
+    "estado": "LA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Detenida con su madre y su hermana en una cita de control de ICE y deportada a Honduras. El juez federal Terry Doughty escribió que fue deportada 'sin un proceso significativo'.",
+    "duracion": "3 días hasta la deportación",
+    "resultado": "Deportada con su madre. DHS dijo que la madre eligió llevarse a la niña.",
+    "deportado": "Sí",
+    "destino": "Honduras",
+    "ciudadania": "Nacida en Baton Rouge",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "orden": 5,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "NPR, 26 abr 2025",
+      "url": "https://www.npr.org/2025/04/26/nx-s1-5378077/honduras-deported-girl-citizen"
+     },
+     {
+      "nombre": "Axios, 28 abr 2025",
+      "url": "https://www.axios.com/2025/04/28/us-citizen-children-deported-ice-honduras"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.09,
+     29.96
+    ]
+   },
+   "properties": {
+    "id": "CD-06",
+    "titulo": "Hermanos de 4 y 7 años",
+    "edad": "4 y 7",
+    "fecha_inicio": "2025-04-24",
+    "fecha_fin": "2025-04-25",
+    "fecha_texto": "24–25 de abril de 2025",
+    "lugar": "Área de Nueva Orleans (cita de control de ICE)",
+    "estado": "LA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (aproximada; desplazada para no tapar CD-05)",
+    "resumen": "Detenidos con su madre en una cita de control de ICE y deportados con ella al día siguiente.",
+    "duracion": "1 día hasta la deportación",
+    "resultado": "Deportados con su madre; demanda en curso.",
+    "deportado": "Sí",
+    "destino": "Honduras (según reportes; Axios no lo precisa)",
+    "ciudadania": "Nacidos en EE. UU.",
+    "verificacion": "Parcial (las fuentes difieren en algún dato)",
+    "nota": "Axios confirma la deportación de los tres niños (2, 4 y 7 años), pero no el destino de esta familia ni el lugar exacto de la cita. Otros reportes indican Honduras y que el niño de 4 años tiene cáncer; no lo verifiqué en fuente primaria.",
+    "orden": 6,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "Axios, 28 abr 2025",
+      "url": "https://www.axios.com/2025/04/28/us-citizen-children-deported-ice-honduras"
+     },
+     {
+      "nombre": "ProPublica, 6 oct 2026 (act. 29 oct)",
+      "url": "https://projects.propublica.org/american-citizens-detained-dhs-civil-rights/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.0534,
+     26.7153
+    ]
+   },
+   "properties": {
+    "id": "CD-07",
+    "titulo": "Kenny Laynez-Ambrosio",
+    "edad": "18",
+    "fecha_inicio": "2025-05-01",
+    "fecha_fin": "2025-05-01",
+    "fecha_texto": "Mayo de 2025",
+    "lugar": "Condado de Palm Beach",
+    "estado": "FL",
+    "agencia": "Patrulla de Carreteras de Florida + Patrulla Fronteriza",
+    "precision_geo": "Condado (centroide de West Palm Beach)",
+    "resumen": "Detenido en una parada de tráfico; grabó su propio arresto, en el que un agente le dice que 'no tiene derechos'.",
+    "duracion": "Horas",
+    "resultado": "La fiscalía estatal no presentó cargos.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Nacido en EE. UU.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Día exacto no confirmado; se usa 1 may 2025 para la línea de tiempo.",
+    "orden": 7,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "CBS News",
+      "url": "https://www.cbsnews.com/news/kenny-laynez-arrest-you-have-no-rights-interview"
+     },
+     {
+      "nombre": "WLRN, 30 jul 2025",
+      "url": "https://www.wlrn.org/immigration/2025-07-30/immigration-arrest-video-undocumented-palm-beach-county"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -74.146,
+     40.729
+    ]
+   },
+   "properties": {
+    "id": "CD-08",
+    "titulo": "Ras Baraka, alcalde de Newark",
+    "edad": "",
+    "fecha_inicio": "2025-05-09",
+    "fecha_fin": "2025-05-09",
+    "fecha_texto": "9 de mayo de 2025",
+    "lugar": "Delaney Hall, Newark",
+    "estado": "NJ",
+    "agencia": "Agentes federales (DHS)",
+    "precision_geo": "Sitio (aproximada)",
+    "resumen": "Arrestado frente al centro de detención Delaney Hall y acusado de allanamiento.",
+    "duracion": "Horas",
+    "resultado": "La fiscalía federal retiró el cargo.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Nacido en EE. UU.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "orden": 8,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "CBS News",
+      "url": "https://www.cbsnews.com/news/ras-baraka-charge-dropped-alina-habba"
+     },
+     {
+      "nombre": "ProPublica, 16 oct 2025",
+      "url": "https://www.propublica.org/article/immigration-dhs-american-citizens-arrested-detained-against-will"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.6836,
+     30.4066
+    ]
+   },
+   "properties": {
+    "id": "CD-09",
+    "titulo": "Leonardo García Venegas",
+    "edad": "25",
+    "fecha_inicio": "2025-05-21",
+    "fecha_fin": "2025-06-12",
+    "fecha_texto": "21 de mayo y 12 de junio de 2025",
+    "lugar": "Foley, condado de Baldwin",
+    "estado": "AL",
+    "agencia": "ICE / HSI",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Tacleado mientras grababa una redada en una obra; detenido de nuevo semanas después. Los agentes dijeron que su Real ID era falsa.",
+    "duracion": "Más de una hora",
+    "resultado": "Sin cargos; demanda federal con el Institute for Justice.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Nacido en Florida",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "orden": 9,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "ProPublica, 16 oct 2025",
+      "url": "https://www.propublica.org/article/immigration-dhs-american-citizens-arrested-detained-against-will"
+     },
+     {
+      "nombre": "Informe del Senado (PSI, minoría), 9 dic 2025",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.12.8_ICE-Report-revised-FINAL.pdf"
+     },
+     {
+      "nombre": "Axios, 9 jul 2025",
+      "url": "https://www.axios.com/2025/07/09/ice-us-citizens-detention-racial-profiling"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.2462,
+     40.7812
+    ]
+   },
+   "properties": {
+    "id": "CD-10",
+    "titulo": "Elzon Lemus",
+    "edad": "",
+    "fecha_inicio": "2025-06-03",
+    "fecha_fin": "2025-06-03",
+    "fecha_texto": "3 de junio de 2025",
+    "lugar": "Long Island",
+    "estado": "NY",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide de Brentwood)",
+    "resumen": "Sacado de su auto, esposado y registrado; los agentes dijeron que 'se parecía' a alguien que buscaban.",
+    "duracion": "Breve",
+    "resultado": "Liberado.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Nacido en EE. UU.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "El Senado lo ubica en Brentwood; otras referencias, en Westbury.",
+    "orden": 10,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "Informe del Senado (PSI, minoría), 9 dic 2025",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.12.8_ICE-Report-revised-FINAL.pdf"
+     },
+     {
+      "nombre": "Axios, 9 jul 2025",
+      "url": "https://www.axios.com/2025/07/09/ice-us-citizens-detention-racial-profiling"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.3526,
+     33.9164
+    ]
+   },
+   "properties": {
+    "id": "CD-11",
+    "titulo": "Cary López Alvarado",
+    "edad": "",
+    "fecha_inicio": "2025-06-08",
+    "fecha_fin": "2025-06-08",
+    "fecha_texto": "8 de junio de 2025",
+    "lugar": "Hawthorne",
+    "estado": "CA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Detenida embarazada de nueve meses; empujada contra un vehículo y sin acceso al baño. Fue al hospital después.",
+    "duracion": "Horas",
+    "resultado": "Liberada.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadana",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "orden": 11,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "Informe del Senado (PSI, minoría), 9 dic 2025",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.12.8_ICE-Report-revised-FINAL.pdf"
+     },
+     {
+      "nombre": "NBC News",
+      "url": "https://www.nbcnews.com/news/latino/pregnant-us-citizen-went-hospital-immigration-agents-detained-rcna212033"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.1137,
+     34.0165
+    ]
+   },
+   "properties": {
+    "id": "CD-12",
+    "titulo": "Javier Ramírez",
+    "edad": "",
+    "fecha_inicio": "2025-06-12",
+    "fecha_fin": "2025-06-16",
+    "fecha_texto": "12 de junio de 2025",
+    "lugar": "Montebello (patio de grúas)",
+    "estado": "CA",
+    "agencia": "Agentes federales",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Tacleado durante una redada en su lugar de trabajo tras avisar a sus compañeros. Diabético severo, con atención médica insuficiente durante la detención.",
+    "duracion": "Más de 96 horas",
+    "resultado": "Demanda contra los agentes.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Nacido en San Bernardino",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "orden": 12,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "Informe del Senado (PSI, minoría), 9 dic 2025",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.12.8_ICE-Report-revised-FINAL.pdf"
+     },
+     {
+      "nombre": "ABC7 Los Ángeles",
+      "url": "https://abc7.com/post/man-arrested-ice-agents-montebello-towing-yard-is-us-citizen-family-says/16743898/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.105,
+     34.0095
+    ]
+   },
+   "properties": {
+    "id": "CD-13",
+    "titulo": "Jason Brian Gavidia",
+    "edad": "",
+    "fecha_inicio": "2025-06-12",
+    "fecha_fin": "2025-06-12",
+    "fecha_texto": "12 de junio de 2025",
+    "lugar": "Montebello (taller de carrocería)",
+    "estado": "CA",
+    "agencia": "Agentes federales",
+    "precision_geo": "Ciudad (desplazada para no tapar CD-12)",
+    "resumen": "Inmovilizado contra un muro y le preguntaron dónde nació; un video lo graba diciendo 'I'm an American, bro!'. Su identificación no le fue devuelta.",
+    "duracion": "Breve",
+    "resultado": "Liberado.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Nacido en el este de Los Ángeles",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "orden": 13,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "Informe del Senado (PSI, minoría), 9 dic 2025",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.12.8_ICE-Report-revised-FINAL.pdf"
+     },
+     {
+      "nombre": "Axios, 9 jul 2025",
+      "url": "https://www.axios.com/2025/07/09/ice-us-citizens-detention-racial-profiling"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.444,
+     34.0583
+    ]
+   },
+   "properties": {
+    "id": "CD-14",
+    "titulo": "Alex Padilla, senador de California",
+    "edad": "",
+    "fecha_inicio": "2025-06-12",
+    "fecha_fin": "2025-06-12",
+    "fecha_texto": "12 de junio de 2025",
+    "lugar": "Edificio Federal de Westwood, Los Ángeles",
+    "estado": "CA",
+    "agencia": "Agentes federales (seguridad del evento de DHS)",
+    "precision_geo": "Edificio (aproximada)",
+    "resumen": "Sacado a la fuerza y esposado brevemente cuando intentaba hacer una pregunta en una rueda de prensa de la secretaria Kristi Noem.",
+    "duracion": "Minutos",
+    "resultado": "Sin cargos; DHS dijo que los agentes 'actuaron apropiadamente'.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Nacido en EE. UU.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "orden": 14,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "NPR, 12 jun 2025",
+      "url": "https://www.npr.org/2025/06/12/nx-s1-5431739/sen-padilla-was-removed-from-dhs-presser-and-briefly-handcuffed"
+     },
+     {
+      "nombre": "ProPublica, 16 oct 2025",
+      "url": "https://www.propublica.org/article/immigration-dhs-american-citizens-arrested-detained-against-will"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -74.004,
+     40.715
+    ]
+   },
+   "properties": {
+    "id": "CD-15",
+    "titulo": "Brad Lander, contralor de Nueva York",
+    "edad": "",
+    "fecha_inicio": "2025-06-17",
+    "fecha_fin": "2025-06-17",
+    "fecha_texto": "17 de junio de 2025",
+    "lugar": "Corte de inmigración, 26 Federal Plaza, Manhattan",
+    "estado": "NY",
+    "agencia": "ICE",
+    "precision_geo": "Edificio (aproximada)",
+    "resumen": "Esposado y detenido en la corte de inmigración mientras acompañaba a un inmigrante tras su audiencia.",
+    "duracion": "Horas",
+    "resultado": "Liberado sin cargos.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Nacido en EE. UU.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "orden": 15,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "AP vía PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/brad-lander-nyc-comptroller-and-democratic-mayoral-candidate-is-arrested-at-immigration-court"
+     },
+     {
+      "nombre": "CBS New York",
+      "url": "https://www.cbsnews.com/newyork/news/brad-lander-nyc-comptroller-ice-arrest-back-to-immigration-court"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.0967,
+     33.9831
+    ]
+   },
+   "properties": {
+    "id": "CD-16",
+    "titulo": "Adrián Andrew Martínez",
+    "edad": "20",
+    "fecha_inicio": "2025-06-19",
+    "fecha_fin": "2025-06-22",
+    "fecha_texto": "19 de junio de 2025",
+    "lugar": "Walmart de Pico Rivera Towne Center",
+    "estado": "CA",
+    "agencia": "Agentes federales (Patrulla Fronteriza)",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Empleado de Walmart. En su descanso pidió a los agentes que dejaran en paz a un trabajador; lo tiraron al suelo y lo subieron a una camioneta.",
+    "duracion": "Tres noches",
+    "resultado": "Acusado de conspiración para obstruir a un agente federal; no se presentaron cargos de agresión.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadano",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "El informe del Senado da el 17 jun; NBC Los Ángeles, el 19 jun. Se usa la fecha de NBC.",
+    "orden": 16,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "NBC Los Ángeles, 25 jun 2025",
+      "url": "https://www.nbclosangeles.com/news/local/immigration-pico-rivera-citizen-walmart/3732611/"
+     },
+     {
+      "nombre": "CBS Los Ángeles",
+      "url": "https://www.cbsnews.com/losangeles/news/la-county-family-immigration-son-detained-us-citizen"
+     },
+     {
+      "nombre": "Informe del Senado (PSI, minoría), 9 dic 2025",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.12.8_ICE-Report-revised-FINAL.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.329,
+     34.098
+    ]
+   },
+   "properties": {
+    "id": "CD-17",
+    "titulo": "Job García",
+    "edad": "",
+    "fecha_inicio": "2025-06-19",
+    "fecha_fin": "2025-06-20",
+    "fecha_texto": "19 de junio de 2025",
+    "lugar": "Home Depot de Hollywood, Los Ángeles",
+    "estado": "CA",
+    "agencia": "Agentes federales (Patrulla Fronteriza)",
+    "precision_geo": "Sitio (aproximada)",
+    "resumen": "Fotógrafo; tacleado mientras grababa una redada en un Home Depot.",
+    "duracion": "Aprox. 24–25 horas",
+    "resultado": "Nunca acusado. DHS sostiene que agredió a un agente.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadano",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "orden": 17,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "Informe del Senado (PSI, minoría), 9 dic 2025",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.12.8_ICE-Report-revised-FINAL.pdf"
+     },
+     {
+      "nombre": "Axios, 9 jul 2025",
+      "url": "https://www.axios.com/2025/07/09/ice-us-citizens-detention-racial-profiling"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2468,
+     34.0407
+    ]
+   },
+   "properties": {
+    "id": "CD-18",
+    "titulo": "Andrea Vélez",
+    "edad": "",
+    "fecha_inicio": "2025-06-24",
+    "fecha_fin": "2025-06-26",
+    "fecha_texto": "24 de junio de 2025",
+    "lugar": "Centro de Los Ángeles",
+    "estado": "CA",
+    "agencia": "ICE",
+    "precision_geo": "Barrio (aproximada)",
+    "resumen": "Llevada a un vehículo sin identificación cuando la dejaban en su trabajo durante una redada contra vendedores ambulantes.",
+    "duracion": "Más de 48 horas",
+    "resultado": "Acusada de agredir a un agente; cargos retirados.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadana",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "orden": 18,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "ProPublica, 16 oct 2025",
+      "url": "https://www.propublica.org/article/immigration-dhs-american-citizens-arrested-detained-against-will"
+     },
+     {
+      "nombre": "Informe del Senado (PSI, minoría), 9 dic 2025",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.12.8_ICE-Report-revised-FINAL.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.46,
+     34.185
+    ]
+   },
+   "properties": {
+    "id": "CD-19",
+    "titulo": "Daniel Montenegro",
+    "edad": "",
+    "fecha_inicio": "2025-07-01",
+    "fecha_fin": "2025-07-01",
+    "fecha_texto": "Verano de 2025",
+    "lugar": "Home Depot de Van Nuys, Los Ángeles",
+    "estado": "CA",
+    "agencia": "Agentes federales",
+    "precision_geo": "Barrio (desplazada para no tapar CD-26)",
+    "resumen": "Defensor de jornaleros; tacleado mientras grababa una redada. Gregory Bovino publicó su nombre y foto acusándolo de usar ponchallantas.",
+    "duracion": "No informado",
+    "resultado": "Nunca acusado, según ProPublica.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadano",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "Día exacto no confirmado; se usa 1 jul 2025 para la línea de tiempo.",
+    "orden": 19,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "ProPublica, 16 oct 2025",
+      "url": "https://www.propublica.org/article/immigration-dhs-american-citizens-arrested-detained-against-will"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2923,
+     33.7361
+    ]
+   },
+   "properties": {
+    "id": "CD-20",
+    "titulo": "Julián Cárdenas",
+    "edad": "",
+    "fecha_inicio": "2025-07-06",
+    "fecha_fin": "2025-07-09",
+    "fecha_texto": "6 de julio de 2025",
+    "lugar": "San Pedro, Los Ángeles",
+    "estado": "CA",
+    "agencia": "Agentes federales",
+    "precision_geo": "Barrio (centroide)",
+    "resumen": "Detenido tras grabar a agentes; le golpearon la cabeza contra el suelo y sufrió una conmoción cerebral.",
+    "duracion": "3 días",
+    "resultado": "Cargos desestimados.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadano",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "Solo encontré este caso en el informe del Senado.",
+    "orden": 20,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "Informe del Senado (PSI, minoría), 9 dic 2025",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.12.8_ICE-Report-revised-FINAL.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.0376,
+     34.2164
+    ]
+   },
+   "properties": {
+    "id": "CD-21",
+    "titulo": "George Retes",
+    "edad": "",
+    "fecha_inicio": "2025-07-10",
+    "fecha_fin": "2025-07-13",
+    "fecha_texto": "10 de julio de 2025",
+    "lugar": "Camarillo (granja de cannabis)",
+    "estado": "CA",
+    "agencia": "ICE / agentes federales",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Veterano del Ejército; sacado de su auto durante una redada en una granja de cannabis, rociado con gas pimienta y retenido sin llamada telefónica.",
+    "duracion": "3 días",
+    "resultado": "Liberado sin cargos; demanda contra el gobierno federal.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadano",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "orden": 21,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "ProPublica, 16 oct 2025",
+      "url": "https://www.propublica.org/article/immigration-dhs-american-citizens-arrested-detained-against-will"
+     },
+     {
+      "nombre": "CBS Los Ángeles",
+      "url": "https://www.cbsnews.com/amp/losangeles/news/immigration-agents-release-army-veteran-detained-during-camarillo-farm-raid"
+     },
+     {
+      "nombre": "Informe del Senado (PSI, minoría), 9 dic 2025",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.12.8_ICE-Report-revised-FINAL.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.3368,
+     29.9902
+    ]
+   },
+   "properties": {
+    "id": "CD-22",
+    "titulo": "Wilmer Chavarría, superintendente escolar de Winooski (Vermont)",
+    "edad": "",
+    "fecha_inicio": "2025-07-21",
+    "fecha_fin": "2025-07-21",
+    "fecha_texto": "Julio de 2025",
+    "lugar": "Aeropuerto Intercontinental George Bush, Houston",
+    "estado": "TX",
+    "agencia": "CBP",
+    "precision_geo": "Aeropuerto",
+    "resumen": "Retenido e interrogado al volver de Nicaragua; le revisaron el teléfono y la computadora y le revocaron el Global Entry.",
+    "duracion": "4–5 horas",
+    "resultado": "Liberado.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Naturalizado en 2018",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Caso en puerto de entrada; ProPublica excluye estos casos de su conteo. Vermont Public dice 'lunes por la noche' (21 jul, por la fecha del artículo).",
+    "orden": 22,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "Vermont Public, 23 jul 2025",
+      "url": "https://www.vermontpublic.org/local-news/2025-07-23/superintendent-detained-border-agents-devices-searched"
+     },
+     {
+      "nombre": "Informe del Senado (PSI, minoría), 9 dic 2025",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.12.8_ICE-Report-revised-FINAL.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.4492,
+     34.3078
+    ]
+   },
+   "properties": {
+    "id": "CD-23",
+    "titulo": "Alberto Nila",
+    "edad": "",
+    "fecha_inicio": "2025-08-01",
+    "fecha_fin": "2025-08-01",
+    "fecha_texto": "1 de agosto de 2025",
+    "lugar": "Sylmar, Los Ángeles",
+    "estado": "CA",
+    "agencia": "Agentes federales",
+    "precision_geo": "Barrio (centroide)",
+    "resumen": "Sacado de su camioneta tras grabar a agentes, que ignoraron su pasaporte.",
+    "duracion": "Breve",
+    "resultado": "Liberado.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadano",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "Solo encontré este caso en el informe del Senado.",
+    "orden": 23,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "Informe del Senado (PSI, minoría), 9 dic 2025",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.12.8_ICE-Report-revised-FINAL.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.7815,
+     34.2694
+    ]
+   },
+   "properties": {
+    "id": "CD-24",
+    "titulo": "Rodrigo Almendárez",
+    "edad": "",
+    "fecha_inicio": "2025-08-01",
+    "fecha_fin": "2025-08-01",
+    "fecha_texto": "2025",
+    "lugar": "Simi Valley",
+    "estado": "CA",
+    "agencia": "Agentes federales",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Detenido afuera de su trabajo en una empresa de materiales de construcción; la camioneta de los agentes, en marcha, chocó contra un árbol.",
+    "duracion": "No informado",
+    "resultado": "No informado.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Nacido en Canoga Park",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "La ACLU no da la fecha; otras referencias indican agosto de 2025. Se usa 1 ago 2025 para la línea de tiempo.",
+    "orden": 24,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "ACLU, 16 jul 2026",
+      "url": "https://www.aclu.org/news/immigrants-rights/we-documented-1200-actions-by-ice-heres-what-we-found"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.189,
+     33.753
+    ]
+   },
+   "properties": {
+    "id": "CD-25",
+    "titulo": "Ceasar Saltos",
+    "edad": "",
+    "fecha_inicio": "2025-08-04",
+    "fecha_fin": "2025-08-05",
+    "fecha_texto": "4 de agosto de 2025",
+    "lugar": "Puerto de Long Beach (crucero)",
+    "estado": "CA",
+    "agencia": "CBP",
+    "precision_geo": "Puerto (aproximada)",
+    "resumen": "Arrestado durante un viaje en crucero pese a tener identificación válida.",
+    "duracion": "Casi 18 horas",
+    "resultado": "Liberado.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadano",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "Solo encontré este caso en el informe del Senado.",
+    "orden": 25,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "Informe del Senado (PSI, minoría), 9 dic 2025",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.12.8_ICE-Report-revised-FINAL.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.432,
+     34.2414
+    ]
+   },
+   "properties": {
+    "id": "CD-26",
+    "titulo": "Baldemar Gutiérrez (15 años)",
+    "edad": "15",
+    "fecha_inicio": "2025-08-11",
+    "fecha_fin": "2025-08-11",
+    "fecha_texto": "11 de agosto de 2025",
+    "lugar": "Afuera de Arleta High School, Los Ángeles",
+    "estado": "CA",
+    "agencia": "Patrulla Fronteriza",
+    "precision_geo": "Barrio (centroide)",
+    "resumen": "Adolescente con necesidades especiales, detenido por error frente a la escuela mientras su madre, Andreína Mejía, inscribía a su hermana. DHS dijo que buscaban a un salvadoreño con condenas penales.",
+    "duracion": "Breve",
+    "resultado": "Liberado al reconocer el error; la familia presentó una reclamación legal.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadano, según su madre",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "La madre no fue detenida (NBC); el resumen del Senado la menciona junto al hijo.",
+    "orden": 26,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "NBC News",
+      "url": "https://www.nbcnews.com/politics/immigration/-doesnt-feel-safe-family-speaks-teen-disability-mistakenly-detained-fe-rcna224927"
+     },
+     {
+      "nombre": "CBS Los Ángeles",
+      "url": "https://www.cbsnews.com/losangeles/news/teenager-detained-mother-speaks-immigration-agents-arleta-high-school/"
+     },
+     {
+      "nombre": "Informe del Senado (PSI, minoría), 9 dic 2025",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.12.8_ICE-Report-revised-FINAL.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.4514,
+     34.1899
+    ]
+   },
+   "properties": {
+    "id": "CD-27",
+    "titulo": "Rafie Ollah Shouhed",
+    "edad": "79",
+    "fecha_inicio": "2025-09-09",
+    "fecha_fin": "2025-09-09",
+    "fecha_texto": "9 de septiembre de 2025",
+    "lugar": "Lavado de autos en Van Nuys, Los Ángeles",
+    "estado": "CA",
+    "agencia": "Agentes federales",
+    "precision_geo": "Barrio (centroide)",
+    "resumen": "Dueño del negocio; derribado durante una redada, con costillas rotas, lesiones en el codo y una lesión cerebral traumática.",
+    "duracion": "Casi 12 horas, sin atención médica",
+    "resultado": "Reclamación de 50 millones de dólares contra DHS.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadano",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "orden": 27,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "ABC News",
+      "url": "https://abcnews.com/US/79-year-us-citizen-claims-ice-agents-body/story?id=125978834"
+     },
+     {
+      "nombre": "ProPublica, 16 oct 2025",
+      "url": "https://www.propublica.org/article/immigration-dhs-american-citizens-arrested-detained-against-will"
+     },
+     {
+      "nombre": "Informe del Senado (PSI, minoría), 9 dic 2025",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.12.8_ICE-Report-revised-FINAL.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.7598,
+     42.5251
+    ]
+   },
+   "properties": {
+    "id": "CD-28",
+    "titulo": "Niña autista de Leominster",
+    "edad": "5 o 6",
+    "fecha_inicio": "2025-09-16",
+    "fecha_fin": "2025-09-16",
+    "fecha_texto": "16 de septiembre de 2025",
+    "lugar": "Leominster",
+    "estado": "MA",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Su padre la dejó en el auto frente a la casa; los agentes abrieron el auto y la llevaron a la calle para que sus padres salieran. La policía local la llevó después a la estación.",
+    "duracion": "No informado",
+    "resultado": "Un familiar la recogió en la estación de policía.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadana, según el informe del Senado",
+    "verificacion": "Parcial (las fuentes difieren en algún dato)",
+    "nota": "El Senado dice 6 años y la identifica como ciudadana ('M'); GBH dice 5 años y no menciona su ciudadanía.",
+    "orden": 28,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "Informe del Senado (PSI, minoría), 9 dic 2025",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.12.8_ICE-Report-revised-FINAL.pdf"
+     },
+     {
+      "nombre": "GBH News, 31 oct 2025",
+      "url": "https://www.wgbh.org/news/local/2025-10-31/leominster-father-whose-daughter-was-subject-of-viral-ice-encounter-released"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -116.9116,
+     43.676
+    ]
+   },
+   "properties": {
+    "id": "CD-29",
+    "titulo": "Anabel Romero y sus hijos",
+    "edad": "",
+    "fecha_inicio": "2025-10-01",
+    "fecha_fin": "2025-10-01",
+    "fecha_texto": "Otoño de 2025",
+    "lugar": "Hipódromo de Wilder",
+    "estado": "ID",
+    "agencia": "Agentes federales",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Confrontada con sus hijos en una carrera de caballos; esposada con bridas y retenida a punta de pistola. Más de una docena de niños ciudadanos fueron detenidos en esa redada.",
+    "duracion": "Horas",
+    "resultado": "Liberada.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadana",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "ProPublica: testigos estiman unos 200 ciudadanos detenidos en esa redada; solo 30 identificados. Fecha exacta no confirmada; se usa 1 oct 2025.",
+    "orden": 29,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "Informe del Senado (PSI, minoría), 9 dic 2025",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.12.8_ICE-Report-revised-FINAL.pdf"
+     },
+     {
+      "nombre": "ProPublica, 6 oct 2026 (act. 29 oct)",
+      "url": "https://projects.propublica.org/american-citizens-detained-dhs-civil-rights/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.6393,
+     45.4462
+    ]
+   },
+   "properties": {
+    "id": "CD-30",
+    "titulo": "Francisco (Frank) Miranda",
+    "edad": "",
+    "fecha_inicio": "2025-10-02",
+    "fecha_fin": "2025-10-02",
+    "fecha_texto": "2 de octubre de 2025",
+    "lugar": "Milwaukie (residencia) · edificio de ICE en Portland",
+    "estado": "OR",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide de Milwaukie)",
+    "resumen": "Detenido pese a afirmar y demostrar su ciudadanía mientras grababa; retenido en el edificio de ICE en Portland.",
+    "duracion": "Aprox. 6 horas",
+    "resultado": "Liberado; anunció una demanda.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadano",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "orden": 30,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "OPB, 9 oct 2025",
+      "url": "https://www.opb.org/article/2025/10/09/milwaukie-man-ice-arrest/"
+     },
+     {
+      "nombre": "AP vía ABC7",
+      "url": "https://abc7.com/post/us-citizen-detained-held-ice-building-portland-hours-before-release-lawyer-says/17985215/"
+     },
+     {
+      "nombre": "Informe del Senado (PSI, minoría), 9 dic 2025",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.12.8_ICE-Report-revised-FINAL.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.699,
+     41.819
+    ]
+   },
+   "properties": {
+    "id": "CD-31",
+    "titulo": "Marimar Martínez",
+    "edad": "",
+    "fecha_inicio": "2025-10-04",
+    "fecha_fin": "2025-11-20",
+    "fecha_texto": "4 de octubre de 2025",
+    "lugar": "Brighton Park, Chicago",
+    "estado": "IL",
+    "agencia": "CBP / Patrulla Fronteriza",
+    "precision_geo": "Barrio (centroide)",
+    "resumen": "Recibió cinco disparos de un agente y fue acusada de embestir un vehículo federal.",
+    "duracion": "No informado",
+    "resultado": "Cargos desestimados en noviembre de 2025.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadana",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "orden": 31,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/chicago-woman-shot-border-patrol-marimar-martinez-charges-dismissed-rcna244979"
+     },
+     {
+      "nombre": "Informe del Senado (PSI, minoría), 9 dic 2025",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.12.8_ICE-Report-revised-FINAL.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.82,
+     41.864
+    ]
+   },
+   "properties": {
+    "id": "CD-32",
+    "titulo": "Darren Eichler y tres trabajadores del cementerio Concordia",
+    "edad": "",
+    "fecha_inicio": "2025-10-07",
+    "fecha_fin": "2025-10-07",
+    "fecha_texto": "7 de octubre de 2025",
+    "lugar": "Cementerio Concordia, Forest Park",
+    "estado": "IL",
+    "agencia": "ICE (Operación Midway Blitz)",
+    "precision_geo": "Sitio (aproximada)",
+    "resumen": "Los agentes rompieron una reja, dispararon balas de pimienta y detuvieron a cuatro empleados, todos ciudadanos según el alcalde. DHS dice que interferían en un arresto.",
+    "duracion": "Varias horas",
+    "resultado": "Liberados sin cargos; dos presentaron reclamaciones en julio de 2026.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadanos, según el alcalde de Forest Park",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "orden": 32,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "ProPublica, 6 oct 2026 (act. 29 oct)",
+      "url": "https://projects.propublica.org/american-citizens-detained-dhs-civil-rights/"
+     },
+     {
+      "nombre": "CBS Chicago",
+      "url": "https://www.cbsnews.com/chicago/news/forest-park-ice-agents-excessive-force-concordia-cemetery"
+     },
+     {
+      "nombre": "Chicago Sun-Times, 29 jul 2026",
+      "url": "https://chicago.suntimes.com/immigration/2026/07/29/forest-park-concordia-cemetery-workers-ice-lawsuit-aclu"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.689,
+     41.9759
+    ]
+   },
+   "properties": {
+    "id": "CD-33",
+    "titulo": "Debbie Brockman",
+    "edad": "",
+    "fecha_inicio": "2025-10-10",
+    "fecha_fin": "2025-10-10",
+    "fecha_texto": "10 de octubre de 2025",
+    "lugar": "Lincoln Square, Chicago",
+    "estado": "IL",
+    "agencia": "Patrulla Fronteriza",
+    "precision_geo": "Barrio (centroide)",
+    "resumen": "Empleada de WGN-TV; detenida y llevada en una camioneta sin identificación. DHS dijo que lanzó objetos a un vehículo; ella lo niega.",
+    "duracion": "Horas",
+    "resultado": "Liberada sin cargos; demanda contra el gobierno federal.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadana",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "orden": 33,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "ABC7 Chicago",
+      "url": "https://abc7chicago.com/post/ice-chicago-news-debbie-brockman-wgn-employee-detained-federal-agents-lincoln-square-says-she-did-nothing-wrong/18007191/"
+     },
+     {
+      "nombre": "ABC7 Chicago (demanda)",
+      "url": "https://abc7chicago.com/post/former-wgn-employee-debbie-brockman-detained-agents-lincoln-square-chicago-sues-federal-government/19223388/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.6298,
+     41.8781
+    ]
+   },
+   "properties": {
+    "id": "CD-34",
+    "titulo": "Dayanne Figueroa",
+    "edad": "",
+    "fecha_inicio": "2025-10-10",
+    "fecha_fin": "2025-10-10",
+    "fecha_texto": "10 de octubre de 2025",
+    "lugar": "Chicago",
+    "estado": "IL",
+    "agencia": "Agentes federales",
+    "precision_geo": "Ciudad (centroide; lugar exacto no publicado)",
+    "resumen": "Una camioneta sin identificación chocó su auto después de que dejó a su hijo en la escuela; los agentes la sacaron arrastrada del vehículo. Testificó en Washington en diciembre de 2025.",
+    "duracion": "Horas",
+    "resultado": "Según el Senado, nunca acusada; demanda federal en 2026.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadana",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "orden": 34,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "ABC7 Chicago",
+      "url": "https://abc7chicago.com/post/chicago-woman-dayanne-figueroa-testifies-washington-dc-being-dragged-car-federal-agents-viral-video/18269717/"
+     },
+     {
+      "nombre": "Informe del Senado (PSI, minoría), 9 dic 2025",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.12.8_ICE-Report-revised-FINAL.pdf"
+     },
+     {
+      "nombre": "Chicago Sun-Times, 25 nov 2026",
+      "url": "https://chicago.suntimes.com/immigration/2026/11/25/midway-blitz-ice-dhs-federal-lawsuits-figueroa-acosta-gutierrez-detention-broadview"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.3464,
+     41.5934
+    ]
+   },
+   "properties": {
+    "id": "CD-35",
+    "titulo": "Arnoldo Carrillo Jr.",
+    "edad": "26",
+    "fecha_inicio": "2025-10-23",
+    "fecha_fin": "2025-10-23",
+    "fecha_texto": "23 de octubre de 2025",
+    "lugar": "Gary",
+    "estado": "IN",
+    "agencia": "ICE y Servicio de Alguaciles (U.S. Marshals)",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Los agentes irrumpieron en la casa familiar a las 6 a. m.; dice que lo golpearon en el ojo y lo esposaron. Sus padres no tienen estatus legal.",
+    "duracion": "Horas",
+    "resultado": "Llevado a la policía de Gary y liberado.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Nacido en Indiana",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "orden": 35,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "Chicago Sun-Times (La Voz), 30 oct 2025",
+      "url": "https://chicago.suntimes.com/la-voz/2025/10/30/hermanos-conmocionados-tras-redada-de-agentes-federales-en-su-casa-de-gary-en-la-que-arrestaron-a-su-familia"
+     },
+     {
+      "nombre": "Informe del Senado (PSI, minoría), 9 dic 2025",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.12.8_ICE-Report-revised-FINAL.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.8431,
+     35.2271
+    ]
+   },
+   "properties": {
+    "id": "CD-36",
+    "titulo": "Willy Wender Aceituno",
+    "edad": "",
+    "fecha_inicio": "2025-11-15",
+    "fecha_fin": "2025-11-15",
+    "fecha_texto": "15 de noviembre de 2025",
+    "lugar": "Charlotte",
+    "estado": "NC",
+    "agencia": "Patrulla Fronteriza",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Primer día de la operación en Charlotte: un agente rompió la ventana de su camioneta, lo sacaron y un agente se arrodilló sobre su espalda. DHS dice que 'se negó a obedecer'.",
+    "duracion": "Minutos",
+    "resultado": "Liberado; demanda con la ACLU de Carolina del Norte.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Naturalizado",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "orden": 36,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "ProPublica, 6 oct 2026 (act. 29 oct)",
+      "url": "https://projects.propublica.org/american-citizens-detained-dhs-civil-rights/"
+     },
+     {
+      "nombre": "WSOC-TV",
+      "url": "https://www.wsoctv.com/news/local/aclu-backed-lawsuit-claims-border-patrol-agents-shattered-car-window-detained-us-citizen/EHD66X6FVJCGJNEPEJVUGVUWD4/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.26,
+     44.97
+    ]
+   },
+   "properties": {
+    "id": "CD-37",
+    "titulo": "Mubashir Khalif Hussen",
+    "edad": "20",
+    "fecha_inicio": "2025-12-10",
+    "fecha_fin": "2025-12-10",
+    "fecha_texto": "Diciembre de 2025",
+    "lugar": "Minneapolis · liberado en el edificio federal Whipple",
+    "estado": "MN",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (aproximada)",
+    "resumen": "Tacleado, esposado y arrastrado a la nieve pese a decir que era ciudadano; lo liberaron afuera del edificio Whipple y le dijeron que caminara 7 millas de regreso.",
+    "duracion": "Horas",
+    "resultado": "Sin cargos; demandante en una demanda colectiva por perfilamiento racial.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadano (somalí-estadounidense)",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Fecha: MPR publicó el 10 dic 2025; el arresto pudo ser ese día o el anterior.",
+    "orden": 37,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "MPR News, 10 dic 2025",
+      "url": "https://www.mprnews.org/story/2025/12/10/ice-agents-tackle-arrest-american-citizen-in-minneapolis"
+     },
+     {
+      "nombre": "NPR, 1 feb 2026",
+      "url": "https://www.npr.org/2026/02/01/nx-s1-5689031/minnesota-citizens-detained-ice"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.6122,
+     39.2904
+    ]
+   },
+   "properties": {
+    "id": "CD-38",
+    "titulo": "Dulce Consuelo Díaz Morales",
+    "edad": "",
+    "fecha_inicio": "2025-12-14",
+    "fecha_fin": "2026-01-07",
+    "fecha_texto": "Diciembre de 2025 – 7 de enero de 2026",
+    "lugar": "Baltimore",
+    "estado": "MD",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Detenida cuando volvía a casa y trasladada a Luisiana y luego a Texas. Su abogada dice que nació en Laurel (Maryland); DHS sostuvo entonces que no presentó un acta válida.",
+    "duracion": "25 días",
+    "resultado": "Liberada en enero de 2026; recibió pasaporte estadounidense en junio de 2026.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Pasaporte estadounidense emitido en 2026",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Día exacto del arresto no confirmado por CBS; se calcula a partir de los 25 días.",
+    "orden": 38,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "CBS News Baltimore",
+      "url": "https://www.cbsnews.com/amp/baltimore/news/diaz-morales-maryland-ice-custody-texas"
+     },
+     {
+      "nombre": "The Daily Record, 2 jun 2026",
+      "url": "https://thedailyrecord.com/2026/06/02/maryland-woman-held-by-ice-gets-passport/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.7431,
+     30.2672
+    ]
+   },
+   "properties": {
+    "id": "CD-39",
+    "titulo": "Génesis Ester Gutiérrez Castellanos",
+    "edad": "5",
+    "fecha_inicio": "2026-01-05",
+    "fecha_fin": "2026-01-11",
+    "fecha_texto": "5–11 de enero de 2026",
+    "lugar": "Austin",
+    "estado": "TX",
+    "agencia": "Policía de Austin notificó a ICE; ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "La policía respondió a un llamado y halló una orden administrativa de ICE contra su madre; ICE se llevó a ambas.",
+    "duracion": "6 días hasta la deportación",
+    "resultado": "Deportada con su madre, según la organización Grassroots Leadership. ICE no respondió.",
+    "deportado": "Sí",
+    "destino": "Honduras",
+    "ciudadania": "Ciudadana",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "La deportación la informa Grassroots Leadership; ICE no la confirmó públicamente.",
+    "orden": 39,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "Democracy Now!, 28 ene 2026",
+      "url": "https://www.democracynow.org/2026/1/28/headlines/5_year_old_girl_deported_to_honduras_despite_being_us_citizen"
+     },
+     {
+      "nombre": "MySA/KUT vía Yahoo News",
+      "url": "https://www.yahoo.com/news/articles/ice-deports-5-old-us-164222221.html"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.265,
+     44.9405
+    ]
+   },
+   "properties": {
+    "id": "CD-40",
+    "titulo": "Aliya Rahman",
+    "edad": "",
+    "fecha_inicio": "2026-01-13",
+    "fecha_fin": "2026-01-13",
+    "fecha_texto": "13 de enero de 2026",
+    "lugar": "34th St y Park Ave, Minneapolis",
+    "estado": "MN",
+    "agencia": "ICE",
+    "precision_geo": "Cruce de calles (aproximada)",
+    "resumen": "Le rompieron la ventana y la sacaron del auto cuando iba a una cita médica. Persona autista con lesión cerebral; perdió el conocimiento en una celda del edificio Whipple y despertó en el hospital.",
+    "duracion": "No informado",
+    "resultado": "Nunca acusada; demanda federal en noviembre de 2026.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadana (bangladesí-estadounidense)",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "DHS dice que ignoró órdenes de mover el auto.",
+    "orden": 40,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "MPR News, 10 nov 2026",
+      "url": "https://www.mprnews.org/story/2026/11/10/aliya-rahman-sues-feds-after-being-dragged-from-car-by-ice"
+     },
+     {
+      "nombre": "NPR, 1 feb 2026",
+      "url": "https://www.npr.org/2026/02/01/nx-s1-5689031/minnesota-citizens-detained-ice"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.09,
+     44.9537
+    ]
+   },
+   "properties": {
+    "id": "CD-41",
+    "titulo": "Nasra Ahmed",
+    "edad": "23",
+    "fecha_inicio": "2026-01-14",
+    "fecha_fin": "2026-01-16",
+    "fecha_texto": "14 de enero de 2026",
+    "lugar": "St. Paul",
+    "estado": "MN",
+    "agencia": "Agentes federales de inmigración",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Arrestada y detenida; dice que sufrió una conmoción cerebral.",
+    "duracion": "2 días",
+    "resultado": "Liberada.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadana (somalí-estadounidense)",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "orden": 41,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "Star Tribune",
+      "url": "https://www.startribune.com/somali-american-us-citizen-arrested-by-immigration-agents-detained-for-two-days/601568086"
+     },
+     {
+      "nombre": "Sahan Journal",
+      "url": "https://sahanjournal.com/immigration/ice-citizen-detained-st-paul-woman/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -92.9649,
+     44.963
+    ]
+   },
+   "properties": {
+    "id": "CD-42",
+    "titulo": "Jeyli Salguero",
+    "edad": "20",
+    "fecha_inicio": "2026-01-14",
+    "fecha_fin": "2026-01-14",
+    "fecha_texto": "14 de enero de 2026",
+    "lugar": "Oakdale",
+    "estado": "MN",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Agentes entraron sin orden judicial a la casa de su familia buscando a su hermano. Su hermana, indocumentada, fue deportada a El Salvador.",
+    "duracion": "Aprox. 30 minutos",
+    "resultado": "Liberada; demandante en la demanda contra la política de entrada a domicilios de DHS.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadana",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "Su nombre solo aparece en ProPublica; la demanda (ACLU de Minnesota, abr 2026) está documentada por el Minnesota Reformer.",
+    "orden": 42,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "ProPublica, 6 oct 2026 (act. 29 oct)",
+      "url": "https://projects.propublica.org/american-citizens-detained-dhs-civil-rights/"
+     },
+     {
+      "nombre": "Minnesota Reformer, 2 abr 2026",
+      "url": "https://minnesotareformer.com/2026/04/02/ice-broke-into-their-homes-without-a-proper-warrant-now-theyre-suing/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.1,
+     44.96
+    ]
+   },
+   "properties": {
+    "id": "CD-43",
+    "titulo": "ChongLy 'Scott' Thao",
+    "edad": "",
+    "fecha_inicio": "2026-01-18",
+    "fecha_fin": "2026-01-18",
+    "fecha_texto": "18 de enero de 2026",
+    "lugar": "St. Paul",
+    "estado": "MN",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (desplazada para no tapar CD-41)",
+    "resumen": "Sacado de su casa en ropa interior y una manta, sin orden judicial; lo llevaron lejos, lo fotografiaron y lo devolvieron. DHS dice que buscaba a dos delincuentes sexuales y que él se negó a ser identificado.",
+    "duracion": "1–2 horas",
+    "resultado": "Liberado al confirmarse que era ciudadano sin antecedentes.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Naturalizado (hmong, ciudadano 'desde hace décadas')",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "AP dice 'domingo'; el 18 ene 2026 fue domingo.",
+    "orden": 43,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "AP vía PBS NewsHour, 20 ene 2026",
+      "url": "https://www.pbs.org/newshour/nation/a-u-s-citizen-says-ice-forced-open-the-door-to-his-minnesota-home-and-removed-him-in-his-underwear-after-a-warrantless-search"
+     },
+     {
+      "nombre": "NPR, 1 feb 2026",
+      "url": "https://www.npr.org/2026/02/01/nx-s1-5689031/minnesota-citizens-detained-ice"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.872,
+     30.2752
+    ]
+   },
+   "properties": {
+    "id": "CD-44",
+    "titulo": "Brian José Morales García",
+    "edad": "25",
+    "fecha_inicio": "2026-04-03",
+    "fecha_fin": "2026-08-30",
+    "fecha_texto": "3–7 de abril de 2026",
+    "lugar": "Fredericksburg",
+    "estado": "TX",
+    "agencia": "DPS de Texas → Patrulla Fronteriza / ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Parada de tráfico por vidrios polarizados; la policía llamó a ICE. Pasó por la cárcel del condado de Gillespie y luego a custodia de la Patrulla Fronteriza. En abril DHS negó que fuera ciudadano.",
+    "duracion": "5 días",
+    "resultado": "Deportado a México el 7 abr 2026; regresó el 30 ago 2026. El 20 nov 2026 la fiscalía federal reconoció en un tribunal que es 'ciudadano dual de EE. UU. y México' y pidió desestimar su demanda.",
+    "deportado": "Sí",
+    "destino": "México",
+    "ciudadania": "Nacido en Denver; doble nacionalidad reconocida por el gobierno en nov 2026",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "",
+    "orden": 44,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "The Texas Tribune, 23 abr 2026",
+      "url": "https://www.texastribune.org/2026/04/23/texas-united-states-citizen-deported-ice-detention-brian-morales/"
+     },
+     {
+      "nombre": "The Texas Tribune, 30 ago 2026",
+      "url": "https://www.texastribune.org/2026/08/30/texas-us-citizen-deported-central-texas-returns-america/"
+     },
+     {
+      "nombre": "The Texas Tribune, 20 nov 2026",
+      "url": "https://www.texastribune.org/2026/11/20/texas-man-deportation-federal-lawsuit-dismissal-sought/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.189,
+     33.87
+    ]
+   },
+   "properties": {
+    "id": "CD-45",
+    "titulo": "Ricardo González",
+    "edad": "",
+    "fecha_inicio": "2026-10-17",
+    "fecha_fin": "2026-10-17",
+    "fecha_texto": "17 de octubre de 2026",
+    "lugar": "Norte de Long Beach",
+    "estado": "CA",
+    "agencia": "ICE",
+    "precision_geo": "Barrio (aproximada)",
+    "resumen": "Cuatro agentes lo inmovilizaron en el suelo tras un encuentro con una camioneta sin identificación cuando iba en bicicleta eléctrica; fue hospitalizado. La familia dice que le rompieron el brazo; DHS dice que rompió el espejo de un vehículo.",
+    "duracion": "No informado",
+    "resultado": "No informado.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadano, según su familia, el representante Robert García y ProPublica",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "NBC dice 'sábado'; el 17 oct 2026 fue sábado (fecha también en la URL de ProPublica).",
+    "orden": 45,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "NBC Los Ángeles, 21 oct 2026",
+      "url": "https://www.nbclosangeles.com/news/local/long-beach-ice-arrest-protest/3958717/"
+     },
+     {
+      "nombre": "ProPublica, 6 oct 2026 (act. 29 oct)",
+      "url": "https://projects.propublica.org/american-citizens-detained-dhs-civil-rights/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.3088,
+     47.4502
+    ]
+   },
+   "properties": {
+    "id": "CD-46",
+    "titulo": "Henrique Rodrigues Vasconcelos Costa",
+    "edad": "55",
+    "fecha_inicio": "2026-11-10",
+    "fecha_fin": "2026-12-04",
+    "fecha_texto": "10 de noviembre – 4 de diciembre de 2026",
+    "lugar": "Aeropuerto Seattle-Tacoma",
+    "estado": "WA",
+    "agencia": "ICE",
+    "precision_geo": "Aeropuerto",
+    "resumen": "Arrestado en la pasarela al llegar de Maui en un vuelo de Delta; detenido en Washington y Luisiana. Firmó la salida voluntaria el primer día y llegó a Brasil el 4 dic 2026.",
+    "duracion": "24 días",
+    "resultado": "Salida voluntaria a Brasil.",
+    "deportado": "Sí (salida voluntaria)",
+    "destino": "Brasil",
+    "ciudadania": "DISPUTADA: él dice ser naturalizado pero no ha mostrado certificado; ICE dice que fue admitido el 2 mar 2020, no salió cuando debía y no tiene estatus legal",
+    "verificacion": "No verificado (ciudadanía disputada)",
+    "nota": "Solo lo cubre FOX 13 Seattle, que advierte que no verificó sus afirmaciones. El primer reporte (fuente: su pareja) no menciona ciudadanía. No aparece en AP, NYT, WaPo, El País ni ProPublica.",
+    "orden": 46,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "FOX 13 Seattle",
+      "url": "https://www.fox13seattle.com/news/man-arrested-sea-airport-deported-us-citizen"
+     },
+     {
+      "nombre": "FOX 13 Seattle (primer reporte)",
+      "url": "https://www.fox13seattle.com/news/ice-arrest-delta-flight-seattle"
+     }
+    ]
+   }
+  }
+ ]
+}

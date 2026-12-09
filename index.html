@@ -45,6 +45,7 @@
         <button type="button" id="btn-tour" class="btn primary">Recorrido paso a paso</button>
       </div>
       <details id="legend" class="map-legend" open><summary>Leyenda</summary><div id="legend-body"></div></details>
+      <details id="legend-cd-box" class="map-legend cd-legend" open><summary>Capa · Ciudadanos detenidos</summary><div id="legend-cd"></div></details>
 
       <div id="tooltip" hidden></div>
       <div id="ice-popup" hidden></div>
@@ -57,6 +58,7 @@
         <div class="tl-track">
           <div id="tl-hitos"></div>
           <input type="range" id="tl-range" step="1" aria-label="Mes">
+          <div id="tl-cd" aria-label="Ciudadanos detenidos en la línea del tiempo"></div>
           <div class="tl-ends"><span id="tl-start"></span><span id="tl-end"></span></div>
         </div>
         <div id="tl-label"></div>
@@ -72,6 +74,7 @@
       <nav class="side-tabs" role="tablist" aria-label="Contenido">
         <button type="button" role="tab" id="tab-caso" data-pane="caso">Caso</button>
         <button type="button" role="tab" id="tab-crono" data-pane="crono">Cronología</button>
+        <button type="button" role="tab" id="tab-ciudadanos" data-pane="ciudadanos">Ciudadanos</button>
         <button type="button" role="tab" id="tab-fuentes" data-pane="fuentes">Fuentes</button>
         <button type="button" role="tab" id="tab-videos" data-pane="videos">Videos</button>
         <button type="button" role="tab" id="tab-opinion" data-pane="opinion">Opinión</button>
@@ -97,6 +100,7 @@
           </div>
           <ul id="ice-list"></ul>
         </div>
+        <div id="cd-panel" class="pane" data-pane="ciudadanos" role="tabpanel" aria-labelledby="tab-ciudadanos" hidden></div>
         <div id="fuentes-panel" class="pane" data-pane="fuentes" role="tabpanel" aria-labelledby="tab-fuentes" hidden></div>
         <div id="videos-panel" class="pane" data-pane="videos" role="tabpanel" aria-labelledby="tab-videos" hidden></div>
         <div id="opinion-panel" class="pane" data-pane="opinion" role="tabpanel" aria-labelledby="tab-opinion" hidden></div>
@@ -112,11 +116,12 @@
       <li><b>Tres modos.</b> <i>California</i> muestra los eventos de ICE y los grupos de resistencia en el estado. <i>Casos nacionales</i>, los 10 casos que más pesaron en la opinión pública. <i>Opinión pública</i>, las encuestas. Lo que no pertenece al modo se ve atenuado.</li>
       <li><b>Recorrido paso a paso.</b> Cuenta la historia en orden, en 10 pasos. Avanza solo cuando pulsas “Siguiente” o la flecha →, y puedes salir en cualquier paso.</li>
       <li><b>Línea del tiempo.</b> Arrastra el control o usa ‹ › para ir de fecha en fecha. Los casos posteriores a la fecha elegida se atenúan.</li>
+      <li><b>Ciudadanos detenidos.</b> Capa aparte que se enciende y apaga en la leyenda: ciudadanos estadounidenses detenidos por ICE y el DHS. El borde indica cuánto está verificado cada caso, el aro exterior marca a los deportados y los casos cercanos se agrupan con un número.</li>
       <li><b>Ubicaciones aproximadas.</b> Ningún punto marca una dirección exacta. Los de “ubicación general” llevan un halo punteado, y cada ficha indica su precisión.</li>
       <li><b>Tipo de afirmación.</b> Las fuentes se marcan como <i>Evidencia</i>, <i>Opinión experta</i> o <i>Dato oficial no verificado</i>.</li>
       <li><b>Encuestas.</b> Una línea une solo datos de una misma encuestadora. Que un caso y un cambio de opinión coincidan en el tiempo no prueba que uno cause el otro.</li>
     </ul>
-    <p class="credits">Datos: US Census Bureau vía <code>us-atlas</code>; ciudades (top 1000) de plotly/datasets; relieve de Natural Earth. Capa ICE: <code>California_ICE_mapa.geojson</code>. Casos: <code>Casos_emblematicos_ICE.geojson</code>. Fuentes: <code>Fuentes_opinion_publica_ICE.json</code>, <code>Fuentes_videos_ICE.json</code> y <code>Opinion_inmigracion_Trump.json</code>.</p>
+    <p class="credits">Datos: US Census Bureau vía <code>us-atlas</code>; ciudades (top 1000) de plotly/datasets; relieve de Natural Earth. Capa ICE: <code>California_ICE_mapa.geojson</code>. Casos: <code>Casos_emblematicos_ICE.geojson</code>. Ciudadanos detenidos: <code>Ciudadanos_detenidos_ICE.geojson</code>. Fuentes: <code>Fuentes_opinion_publica_ICE.json</code>, <code>Fuentes_videos_ICE.json</code> y <code>Opinion_inmigracion_Trump.json</code>.</p>
   </div>
 
   <script src="lib/d3.min.js"></script>
@@ -128,6 +133,7 @@
   <script src="js/videos.js"></script>
   <script src="js/opinion.js"></script>
   <script src="js/casos.js"></script>
+  <script src="js/ciudadanos.js"></script>
   <script src="js/tour.js"></script>
   <script src="js/map.js"></script>
 </body>
