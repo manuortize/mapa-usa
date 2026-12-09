@@ -4,7 +4,7 @@
 
 function initFuentes({ data, onCaso, casoTitle = () => "", onOpen = () => {} }) {
   const panel = d3.select("#fuentes-panel");
-  const btn = d3.select("#btn-fuentes");
+  const btn = d3.select("#tab-fuentes");
   const fuentes = (data.fuentes || []).filter((f) => f && (f.titulo || f.url));
   const byId = new Map(fuentes.map((f) => [f.id, f]));
   // Orden de los grupos: el de `categorias`, y al final cualquier categoría que no esté en la lista
@@ -88,20 +88,10 @@ function initFuentes({ data, onCaso, casoTitle = () => "", onOpen = () => {} }) 
     });
   }
 
-  const isOpen = () => !panel.property("hidden");
-  function open() {
-    onOpen(); // cierra el panel de videos (mismo lado del mapa)
-    panel.attr("hidden", null).classed("front", true); // delante del panel del caso (en móvil se solapan)
-    btn.attr("aria-expanded", "true").classed("on", true);
-  }
-  function close() {
-    panel.attr("hidden", true);
-    btn.attr("aria-expanded", "false").classed("on", false);
-  }
+  // Pestaña "Fuentes" del panel único (js/layout.js)
+  const { open, close, isOpen } = FK.togglePanel(panel, btn, onOpen);
 
   build();
-  btn.attr("aria-controls", "fuentes-panel").attr("aria-expanded", "false")
-    .on("click", () => (isOpen() ? close() : open()));
 
   return { byId, itemHtml, open, close, isOpen };
 }

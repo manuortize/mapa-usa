@@ -1,5 +1,6 @@
 // Capa "Casos emblemáticos": 10 casos nacionales (data/Casos_emblematicos_ICE.geojson).
-// Estrellas numeradas, panel lateral, hitos en la línea del tiempo, botón "Vista nacional" y recorrido.
+// Marcadores numerados, pestaña "Caso" del panel único, hitos en la línea del tiempo y botón "Vista nacional".
+// El recorrido paso a paso está en js/tour.js. Los casos posteriores al mes de la línea del tiempo se atenúan.
 // Usa esc(), link(), monthIdx(), fechaLarga() y TL_MONTHS de js/ice.js. map.js la inicia con initCasos().
 
 function initCasos({ data, projection, path, states, gCasos, zoomTo, getK, onOpen, fuentes: fuentesApi = null, videos: videosApi = null }) {
@@ -32,7 +33,9 @@ function initCasos({ data, projection, path, states, gCasos, zoomTo, getK, onOpe
     return xy && { caso: c, l, key: `${c.p.id}-${i}`, x: xy[0], y: xy[1] };
   }).filter(Boolean));
 
-  let visible = true, active = null, tour = null; // tour = índice en `casos` durante el recorrido
+  let visible = true, active = null, month = TL_MONTHS - 1; // month = mes elegido en la línea del tiempo
+  const caseMonth = (d) => monthIdx(d.p.fecha_inicio);
+  const isFuture = (d) => caseMonth(d) > month;
 
   // ---------- Dibujo ----------
   const gInset = gCasos.append("g").attr("class", "caso-inset");
@@ -104,11 +107,12 @@ function initCasos({ data, projection, path, states, gCasos, zoomTo, getK, onOpe
     gInset.selectAll("text").attr("x", inset.x + 6 / k)
       .attr("y", (t) => inset.y + (t.dy === 11 ? 11 / k : inset.h - 5 / k)).attr("font-size", (t) => t.size / k);
     declutter(kPx);
-    gMarks.selectAll("g.caso-mark").classed("active", (d) => d === active).call(place);
-    gExtras.selectAll("g.caso-mark").classed("active", (d) => d.caso === active).call(place);
+    gMarks.selectAll("g.caso-mark").classed("active", (d) => d === active).classed("future", isFuture).call(place);
+    gExtras.selectAll("g.caso-mark").classed("active", (d) => d.caso === active).classed("future", (d) => isFuture(d.caso)).call(place);
     gMarks.selectAll("g.caso-mark.active").raise();
     hitos.style("display", visible ? null : "none")
-      .selectAll("button").classed("active", (d) => d === active);
+      .selectAll("button").classed("active", (d) => d === active).classed("future", isFuture);
+    stackHitos();
   }
 
   // ---------- Hitos en la línea del tiempo ----------
@@ -122,24 +126,41 @@ function initCasos({ data, projection, path, states, gCasos, zoomTo, getK, onOpe
     .attr("class", "tl-hito")
     .attr("aria-label", (d) => `Caso ${d.orden}: ${d.p.titulo}`)
     .style("left", (d) => `calc(8px + (100% - 16px) * ${posOf(d.p.fecha_inicio)})`)
-    .html('<span class="hito-dot"></span>')
+    .html((d) => `<span class="hito-dot">${d.orden}</span>`)
     .on("mousemove", (e, d) => showTip(e, `<b>${esc(d.orden)}. ${esc(d.p.titulo)}</b><br>${esc(fechaLarga(d.p.fecha_inicio))}`))
     .on("mouseleave", hideTip)
     .on("click", (e, d) => { e.stopPropagation(); open(d, { fly: true }); });
 
-  // ---------- Panel lateral ----------
-  function open(d, { fly = false, flyTo: target = null } = {}) {
+  // Hitos que coinciden en la línea (4·5 y 7·8·9) se apilan hacia arriba en vez de solaparse
+  const HITO_PX = 17;
+  function stackHitos() {
+    const w = hitos.node().clientWidth;
+    if (!w) return;
+    const placed = [];
+    for (const d of casos.slice().sort((a, b) => posOf(a.p.fecha_inicio) - posOf(b.p.fecha_inicio))) {
+      const x = 8 + (w - 16) * posOf(d.p.fecha_inicio);
+      let lvl = 0;
+      while (placed.some((q) => q.lvl === lvl && Math.abs(q.x - x) < HITO_PX)) lvl++;
+      placed.push({ x, lvl });
+      d.lvl = lvl;
+    }
+    hitos.selectAll("button").style("--lvl", (d) => d.lvl);
+    const tl = d3.select("#timeline").style("--lvls", d3.max(casos, (d) => d.lvl) + 1).node();
+    // Altura de la línea del tiempo: la leyenda y la tarjeta del recorrido se colocan encima
+    document.body.style.setProperty("--tl-h", `${tl.offsetHeight}px`);
+  }
+
+  // ---------- Pestaña "Caso" del panel único ----------
+  function open(d, { fly = false, flyTo: target = null, tab = true } = {}) {
     if (!visible) setVisible(true);
     active = d;
-    if (tour !== null) tour = casos.indexOf(d);
     if (onOpen) onOpen();
-    panel.html(panelHtml(d)).attr("hidden", null);
-    d3.selectAll("#fuentes-panel, #videos-panel").classed("front", false); // el caso pasa delante del panel de fuentes
+    panel.html(panelHtml(d));
+    if (tab) Side.show("caso");
     panel.node().scrollTop = 0;
     panel.select(".pp-close").on("click", close);
-    panel.select(".tour-prev").on("click", () => step(-1));
-    panel.select(".tour-next").on("click", () => step(1));
-    panel.select(".tour-exit").on("click", () => { tour = null; open(d); });
+    panel.selectAll(".caso-prev, .caso-next").on("click", function () { open(byKey(this.dataset.id), { fly: true }); });
+    panel.select(".caso-all").on("click", close);
     panel.select(".fu-all:not(.vi-all)").on("click", (e) => { e.preventDefault(); if (fuentesApi) fuentesApi.open(); });
     panel.select(".vi-all").on("click", (e) => { e.preventDefault(); if (videosApi) videosApi.open(); });
     render();
@@ -147,10 +168,19 @@ function initCasos({ data, projection, path, states, gCasos, zoomTo, getK, onOpe
     else if (fly) flyTo(d);
   }
 
+  // Sin caso elegido, la pestaña muestra el índice de los 10 casos
   function close() {
-    active = null; tour = null;
-    panel.attr("hidden", true).html("");
+    active = null;
+    showIndex();
     render();
+  }
+  function showIndex() {
+    panel.html(`<div class="pp-tag caso-tag">Casos emblemáticos</div>
+      <h3>Diez casos que marcaron la opinión pública</h3>
+      <p class="caso-intro">Elige un caso en el mapa, en la línea del tiempo o en esta lista. También puedes seguir el <b>recorrido paso a paso</b>.</p>
+      <ol class="caso-index">${casos.map((c) => `<li><button type="button" data-id="${esc(c.p.id)}" class="${isFuture(c) ? "future" : ""}">
+        <span class="n">${esc(c.orden)}</span><span class="t">${esc(c.p.titulo)}<small>${esc(c.p.fecha_texto)} · ${esc(c.p.lugar.split(/[,(·]/)[0].trim())}</small></span></button></li>`).join("")}</ol>`);
+    panel.selectAll(".caso-index button").on("click", function () { open(casos.find((c) => c.p.id === this.dataset.id), { fly: true }); });
   }
 
   function flyTo(d) {
@@ -160,15 +190,15 @@ function initCasos({ data, projection, path, states, gCasos, zoomTo, getK, onOpe
   }
 
   function panelHtml(d) {
-    const p = d.p, n = casos.length;
+    const p = d.p;
     const extra = (p.lugares_adicionales || []);
-    const tourBar = tour === null ? "" : `<div class="tour-bar">
-        <button class="tour-prev" ${tour === 0 ? "disabled" : ""}>‹ Anterior</button>
-        <span>Recorrido ${tour + 1} / ${n}</span>
-        <button class="tour-next" ${tour === n - 1 ? "disabled" : ""}>Siguiente ›</button>
-        <button class="tour-exit" aria-label="Salir del recorrido">Salir</button>
+    const i = casos.indexOf(d);
+    const nav = `<div class="caso-nav">
+        ${i > 0 ? `<button type="button" class="caso-prev" data-id="${esc(casos[i - 1].p.id)}">‹ Caso ${esc(casos[i - 1].orden)}</button>` : "<span></span>"}
+        <button type="button" class="caso-all">Todos los casos</button>
+        ${i < casos.length - 1 ? `<button type="button" class="caso-next" data-id="${esc(casos[i + 1].p.id)}">Caso ${esc(casos[i + 1].orden)} ›</button>` : "<span></span>"}
       </div>`;
-    return `${tourBar}<button class="pp-close" aria-label="Cerrar">×</button>
+    return `<button class="pp-close" aria-label="Cerrar caso">×</button>
       <div class="pp-tag caso-tag">Caso emblemático ${esc(d.orden)}</div>
       <h3>${esc(p.titulo)}</h3>
       <div class="caso-meta">
@@ -187,7 +217,8 @@ function initCasos({ data, projection, path, states, gCasos, zoomTo, getK, onOpe
       ${videosApi ? videosApi.casoHtml(p.id) : ""}
       ${p.foto ? `<div class="caso-foto">Foto: ${esc(p.foto)}</div>` : ""}
       <div class="caso-precision">Ubicación aproximada: ${esc(p.precision_geo)}${d.inInset ? " · fuera de la proyección de EE. UU., se muestra en el recuadro" : ""}
-        ${extra.map((l) => `<br>Lugar adicional: ${esc(l.lugar)} (${esc(l.precision_geo)})`).join("")}</div>`;
+        ${extra.map((l) => `<br>Lugar adicional: ${esc(l.lugar)} (${esc(l.precision_geo)})`).join("")}</div>
+      ${nav}`;
   }
 
   // "Fuentes del caso": primero las propias (campo fuentes) y luego las del JSON general (fuentes_ids),
@@ -217,7 +248,7 @@ function initCasos({ data, projection, path, states, gCasos, zoomTo, getK, onOpe
       </div>`;
   }
 
-  // ---------- Vista nacional y recorrido ----------
+  // ---------- Vista nacional ----------
   function nationalBounds() {
     const b = path.bounds({ type: "FeatureCollection", features: states });
     if (visible) {
@@ -227,31 +258,38 @@ function initCasos({ data, projection, path, states, gCasos, zoomTo, getK, onOpe
     return b;
   }
 
-  function step(dir) {
-    const i = Math.max(0, Math.min(casos.length - 1, (tour ?? -1) + dir));
-    tour = i;
-    open(casos[i], { fly: true });
-  }
-
   function setVisible(v) {
     visible = v;
-    d3.select("#casos-show").property("checked", v);
-    d3.select("#btn-tour").property("disabled", !v);
     if (!v) close(); else render();
   }
 
-  d3.select("#n-casos").text(casos.length);
-  d3.select("#casos-show").on("change", function () { setVisible(this.checked); });
-  d3.select("#btn-national").on("click", () => zoomTo(nationalBounds(), 1));
-  d3.select("#btn-tour").on("click", () => { tour = -1; step(1); });
+  // Encuadre de varios casos (para el recorrido); el recuadro de El Salvador y los casos "nacionales" amplían a todo el país
+  function boundsOf(ids) {
+    const sel = casos.filter((c) => ids.includes(c.p.id) || ids.includes(c.orden));
+    if (!sel.length || sel.some((c) => c.nacional)) return nationalBounds();
+    const pts = sel.flatMap((c) => (c.inInset ? [[inset.x, inset.y], [inset.x + inset.w, inset.y + inset.h]] : [[c.x, c.y]]));
+    const [x0, x1] = d3.extent(pts, (q) => q[0]), [y0, y1] = d3.extent(pts, (q) => q[1]);
+    const padX = Math.max(60, (x1 - x0) * 0.15), padY = Math.max(40, (y1 - y0) * 0.15);
+    return [[x0 - padX, y0 - padY], [x1 + padX, y1 + padY]];
+  }
 
+  d3.select("#btn-national").on("click", () => zoomTo(nationalBounds(), 1));
+
+  showIndex();
   render();
   window.addEventListener("resize", render);
 
+  const byKey = (id) => casos.find((c) => c.p.id === id || c.orden === id);
   return {
     onZoom() { render(); },
     close() { if (active) close(); },
-    openById(id) { const d = casos.find((c) => c.p.id === id); if (d) open(d, { fly: true }); return !!d; },
-    titleOf(id) { const d = casos.find((c) => c.p.id === id); return d ? `${d.orden}. ${d.p.titulo}` : ""; },
+    openById(id, opts = { fly: true }) { const d = byKey(id); if (d) open(d, opts); return !!d; },
+    titleOf(id) { const d = byKey(id); return d ? `${d.orden}. ${d.p.titulo}` : ""; },
+    setMonth(m) { month = m; render(); if (!active) showIndex(); },
+    months: () => [...new Set(casos.map(caseMonth))].sort((a, b) => a - b),
+    count: () => casos.filter((c) => !isFuture(c)).length,
+    total: casos.length,
+    boundsOf, nationalBounds,
+    get active() { return active && active.p.id; },
   };
 }

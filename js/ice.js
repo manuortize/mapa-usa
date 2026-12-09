@@ -25,7 +25,8 @@ const link = (url, text) => /^https?:\/\//i.test(url || "")
   ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(text || url)}</a>` : esc(text);
 const row = (label, v, cls = "") => v ? `<div class="pp-row ${cls}"><span>${label}</span>${esc(v)}</div>` : "";
 
-function initIce({ ice, projection, svg, root, gIce, zoomTo, getK }) {
+// onMonth(m): avisa al mover la línea del tiempo; label(m, nEv, total): texto del contador (por modo)
+function initIce({ ice, projection, svg, root, gIce, zoomTo, getK, onMonth = () => {}, label = null }) {
   const popup = d3.select("#ice-popup");
   const list = d3.select("#ice-list");
 
@@ -51,7 +52,7 @@ function initIce({ ice, projection, svg, root, gIce, zoomTo, getK }) {
 
   // ---------- Filtros ----------
   const F = { events: true, groups: true, region: "", cats: new Set(Object.keys(ICE_CATS)), tipo: "", month: TL_MONTHS - 1 };
-  let active = null, playing = null;
+  let active = null;
 
   const eventPasses = (d) => F.events && F.cats.has(d.cat) && (!F.tipo || d.p.tipo === F.tipo)
     && (!F.region || d.p.region === F.region) && d.month <= F.month;
@@ -92,29 +93,18 @@ function initIce({ ice, projection, svg, root, gIce, zoomTo, getK }) {
     d3.select("#ice-region").property("value", "");
     d3.select("#ice-tipo").property("value", "");
     d3.selectAll("#ice-cats input").property("checked", true);
-    stop();
+    render(); onMonth(F.month);
   }
 
-  // ---------- Línea del tiempo ----------
+  // ---------- Línea del tiempo (manual: se arrastra o se avanza con ‹ ›; no se reproduce sola) ----------
   const range = d3.select("#tl-range").attr("min", 0).attr("max", TL_MONTHS - 1).property("value", F.month);
   d3.select("#tl-start").text(monthLabel(0));
   d3.select("#tl-end").text(monthLabel(TL_MONTHS - 1));
-  range.on("input", function () { F.month = +this.value; stop(); });
-  const playBtn = d3.select("#tl-play").on("click", () => (playing ? stop() : play()));
+  range.on("input", function () { setMonth(+this.value); });
 
-  function play() {
-    if (F.month >= TL_MONTHS - 1) F.month = 0;
-    playBtn.text("❚❚ Pausa").attr("aria-label", "Pausar");
-    playing = setInterval(() => {
-      if (F.month >= TL_MONTHS - 1) return stop();
-      F.month++; render();
-    }, 900);
-    render();
-  }
-  function stop() {
-    if (playing) clearInterval(playing);
-    playing = null;
-    playBtn.text("▶ Reproducir").attr("aria-label", "Reproducir");
+  function setMonth(m) {
+    F.month = Math.max(0, Math.min(TL_MONTHS - 1, m));
+    onMonth(F.month); // primero los casos: el contador de la línea del tiempo los cuenta
     render();
   }
 
@@ -124,7 +114,7 @@ function initIce({ ice, projection, svg, root, gIce, zoomTo, getK }) {
 
   function render() {
     const vis = items.filter(passes);
-    const showNew = playing || F.month < TL_MONTHS - 1;
+    const showNew = F.month < TL_MONTHS - 1;
     for (const d of items) d.isNew = showNew && d.capa === "evento" && d.month === F.month;
     if (active && !passes(active)) closePopup();
 
@@ -151,13 +141,15 @@ function initIce({ ice, projection, svg, root, gIce, zoomTo, getK }) {
     // Línea del tiempo y contador
     const nEv = vis.filter((d) => d.capa === "evento").length;
     range.property("value", F.month);
-    d3.select("#tl-label").html(`Hasta <b>${monthLabel(F.month)}</b> · ${nEv} de ${events.length} eventos`);
+    range.attr("aria-valuetext", monthLabel(F.month));
+    d3.select("#tl-label").html(label ? label(F.month, nEv, events.length)
+      : `Hasta <b>${monthLabel(F.month)}</b> · ${nEv} de ${events.length} eventos`);
 
     renderList(vis.filter((d) => d.capa === "evento"));
   }
 
   function renderList(visEvents) {
-    d3.select("#chrono-count").text(`${visEvents.length} evento${visEvents.length === 1 ? "" : "s"}`);
+    d3.select("#chrono-count").text(`· ${visEvents.length} evento${visEvents.length === 1 ? "" : "s"}`);
     list.selectAll("li").data(visEvents, (d) => d.key).join((enter) => {
       const li = enter.append("li");
       li.append("div").attr("class", "li-date");
@@ -184,6 +176,7 @@ function initIce({ ice, projection, svg, root, gIce, zoomTo, getK }) {
   // ---------- Selección, vuelo y popup ----------
   function select(d) {
     active = d;
+    if (onSelect) onSelect(d);
     render();
     openPopup(d);
     // Desplaza solo la lista (no la página) hasta el elemento activo
@@ -273,10 +266,13 @@ function initIce({ ice, projection, svg, root, gIce, zoomTo, getK }) {
       ${p.fuente || p.url ? `<div class="pp-row"><span>Fuente</span>${link(p.url, p.fuente)}</div>` : ""}`;
   }
 
+  let onSelect = null;
   render();
 
   return {
     onZoom() { place(gIce.selectAll("g.ice-item")); positionPopup(); },
     close() { if (active) { closePopup(); render(); } },
+    setMonth, getMonth: () => F.month, refresh: render,
+    onSelect(f) { onSelect = f; },
   };
 }

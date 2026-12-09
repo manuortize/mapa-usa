@@ -31,6 +31,7 @@ const selCity = d3.select("#sel-city");
 const current = { state: null, county: null, city: null };
 let iceLayer = null; // capa ICE (js/ice.js)
 let casosLayer = null; // capa "Casos emblemáticos" (js/casos.js)
+let layout = null; // modos y panel único (js/layout.js)
 let k = 1; // zoom actual
 let onZoomEnd = null; // se define en init()
 
@@ -55,9 +56,10 @@ Promise.all([
   d3.json("data/Casos_emblematicos_ICE.geojson"),
   d3.json("data/Fuentes_opinion_publica_ICE.json"),
   d3.json("data/Fuentes_videos_ICE.json"),
-]).then(([us, citiesRaw, reliefImg, ice, casos, fuentes, videos]) => init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos))
+  d3.json("data/Opinion_inmigracion_Trump.json"),
+]).then(([us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion]) => init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion))
   .catch((err) => {
-    info.html(`<p style="color:#b91c1c">Error cargando datos. ¿Abriste el mapa con el servidor local (<code>./servir.sh</code>)?<br>${err}</p>`);
+    d3.select("#caso-panel").html(`<p style="color:#b91c1c">Error cargando datos. ¿Abriste el mapa con el servidor local (<code>./servir.sh</code>)?<br>${err}</p>`);
   });
 
 // Tamaño constante en pantalla para las etiquetas
@@ -107,7 +109,7 @@ function renderRelief(relief, projection, x0, y0, x1, y1, scale, strength = 1) {
   return c.toDataURL();
 }
 
-function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos) {
+function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion) {
   const states = topojson.feature(us, us.objects.states).features
     .sort((a, b) => d3.ascending(a.properties.name, b.properties.name));
   const counties = topojson.feature(us, us.objects.counties).features;
@@ -180,30 +182,57 @@ function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos) {
 
   svg.on("click", () => reset());
 
-  // ---------- Capa ICE (California) ----------
-  iceLayer = initIce({ ice, projection, svg, root, gIce, zoomTo, getK: () => k });
+  // ---------- Capa ICE (California) y línea del tiempo ----------
+  // La línea del tiempo filtra los eventos de California y atenúa los casos posteriores a la fecha elegida.
+  // El contador cambia según el modo: eventos en "California", casos en los otros dos
+  iceLayer = initIce({
+    ice, projection, svg, root, gIce, zoomTo, getK: () => k,
+    onMonth: (m) => casosLayer && casosLayer.setMonth(m),
+    label: (m, nEv, total) => `Hasta <b>${monthLabel(m)}</b><span>`
+      + (document.body.dataset.mode !== "california" && casosLayer ? `${casosLayer.count()} de ${casosLayer.total} casos` : `${nEv} de ${total} eventos`) + "</span>",
+  });
 
-  // ---------- Capa "Casos emblemáticos" (nacional) ----------
-  // Panel "Fuentes" (js/fuentes.js): los chips CE-xx abren el caso y centran el mapa en él
+  // ---------- Pestañas del panel único: Fuentes, Videos y Opinión ----------
+  // Los chips CE-xx abren el caso en la pestaña "Caso" y centran el mapa en él
   const fuentesPanel = initFuentes({
     data: fuentes,
     onCaso: (id) => casosLayer && casosLayer.openById(id),
     casoTitle: (id) => (casosLayer ? casosLayer.titleOf(id) : ""),
-    onOpen: () => videosPanel.close(),
   });
-  // Panel "Videos y opinión" (js/videos.js): comparte lado con "Fuentes"; abrir uno cierra el otro
   const videosPanel = initVideos({
     data: videos,
     onCaso: (id) => casosLayer && casosLayer.openById(id),
     casoTitle: (id) => (casosLayer ? casosLayer.titleOf(id) : ""),
-    onOpen: () => fuentesPanel.close(),
   });
+  initOpinion({ data: opinion });
+
+  // ---------- Capa "Casos emblemáticos" (nacional) ----------
   casosLayer = initCasos({
     data: casos, projection, path, states, gCasos, zoomTo, getK: () => k,
     onOpen: () => iceLayer && iceLayer.close(),
     fuentes: fuentesPanel,
     videos: videosPanel,
   });
+
+  // ---------- Modos, recorrido y botones ‹ › de la línea del tiempo ----------
+  layout = initLayout({
+    zoomTo,
+    nationalBounds: casosLayer.nationalBounds,
+    californiaBounds: () => path.bounds(stateById.get("06")),
+    onModeChange: () => iceLayer.refresh(),
+  });
+  initTour({ layout, casosLayer, iceLayer, zoomTo });
+
+  // En "California" avanza de mes en mes; en los otros modos salta a la fecha del caso anterior o siguiente
+  function stepTime(dir) {
+    const m = iceLayer.getMonth();
+    if (layout.mode === "california") return iceLayer.setMonth(m + dir);
+    const stops = [...new Set([0, ...casosLayer.months(), TL_MONTHS - 1])].sort((a, b) => a - b);
+    const next = dir > 0 ? stops.find((s) => s > m) : stops.reverse().find((s) => s < m);
+    if (next !== undefined) iceLayer.setMonth(next);
+  }
+  d3.select("#tl-prev").on("click", () => stepTime(-1));
+  d3.select("#tl-next").on("click", () => stepTime(1));
 
   function drawCounties(stateId) {
     const data = stateId ? countiesByState.get(stateId) || [] : [];

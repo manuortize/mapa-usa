@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boceto · nueva distribución del mapa</title>
+<style>
+  :root {
+    --ink: #1f2328; --muted: #6b6b66; --line: #e3e3df; --bg: #f3f3f1; --sea: #e6e9ed;
+    --caso: #b45309; --caso-dark: #7c3a06; --caso-tint: #fdf4e7; --caso-line: #f0d9bf;
+    --op: #c8102e; --res: #1f5f8b; --gr: #0f7b6c; --ctx: #7a7a75;
+    --ap: #2b6a99; --des: #a3366b; --link: #1f5f8b; --note: #e85d75;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.5 "Helvetica Neue", Helvetica, system-ui, sans-serif; }
+  .page { max-width: 1240px; margin: 0 auto; padding: 36px 24px 80px; }
+  .page > h1 { font-size: 26px; font-weight: 600; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .page > p.lead { color: var(--muted); margin: 0 0 30px; max-width: 760px; }
+  section { margin-bottom: 56px; }
+  section > h2 { font-size: 19px; font-weight: 600; margin: 0 0 4px; }
+  section > p.sub { color: var(--muted); margin: 0 0 14px; max-width: 820px; }
+  .row { display: flex; gap: 24px; align-items: flex-start; }
+  .notes { flex: 1; min-width: 240px; }
+  .notes ol { margin: 0; padding: 0; list-style: none; counter-reset: n; }
+  .notes li { counter-increment: n; position: relative; padding: 0 0 12px 34px; font-size: 13.5px; }
+  .notes li::before { content: counter(n); position: absolute; left: 0; top: -1px; width: 22px; height: 22px; border-radius: 50%; background: var(--note); color: #fff; font-weight: 700; font-size: 12px; display: grid; place-items: center; }
+  .notes li b { display: block; }
+  .pin { position: absolute; z-index: 20; width: 22px; height: 22px; border-radius: 50%; background: var(--note); color: #fff; font: 700 12px/22px "Helvetica Neue", sans-serif; text-align: center; box-shadow: 0 0 0 3px rgba(232, 93, 117, 0.25); }
+
+  /* ---------- Marco de navegador ---------- */
+  .browser { flex-shrink: 0; width: 900px; background: #fff; border-radius: 10px; box-shadow: 0 10px 40px rgba(0,0,0,.12); overflow: hidden; border: 1px solid #d9d9d5; }
+  .chrome { height: 28px; background: #ececea; display: flex; align-items: center; gap: 6px; padding: 0 10px; }
+  .chrome i { width: 10px; height: 10px; border-radius: 50%; background: #d0d0cc; }
+  .chrome span { margin-left: 14px; font-size: 11px; color: #8a8a85; background: #fff; padding: 1px 10px; border-radius: 4px; }
+  .app { position: relative; height: 570px; display: grid; grid-template-rows: 48px 1fr 66px; }
+
+  /* Barra superior */
+  .top { display: flex; align-items: center; gap: 16px; padding: 0 14px; border-bottom: 1px solid var(--line); background: #fff; }
+  .brand { line-height: 1.2; min-width: 0; }
+  .brand b { display: block; font-size: 13.5px; font-weight: 700; white-space: nowrap; }
+  .brand small { font-size: 10.5px; color: var(--muted); }
+  .modes { margin: 0 auto; display: flex; background: #f1f1ef; border-radius: 8px; padding: 3px; }
+  .modes span { font-size: 12.5px; padding: 5px 12px; border-radius: 6px; color: #55554f; white-space: nowrap; }
+  .modes span.on { background: #fff; color: var(--ink); font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+  .modes span .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; vertical-align: 0; }
+  .tools { display: flex; gap: 8px; font-size: 12px; color: #55554f; white-space: nowrap; }
+  .tools span { padding: 4px 9px; border: 1px solid var(--line); border-radius: 6px; }
+
+  /* Cuerpo */
+  .body { display: flex; min-height: 0; }
+  .map { flex: 1; position: relative; background: var(--sea); overflow: hidden; }
+  .map img { position: absolute; left: 0; top: 0; width: 100%; }
+  .float { position: absolute; display: flex; gap: 6px; }
+  .btn { font-size: 12px; padding: 5px 10px; border-radius: 6px; background: #fff; border: 1px solid #d9d9d5; box-shadow: 0 1px 4px rgba(0,0,0,.08); white-space: nowrap; }
+  .btn.primary { background: var(--caso); color: #fff; border-color: var(--caso); }
+  .legend { position: absolute; left: 12px; bottom: 12px; background: rgba(255,255,255,.95); border-radius: 6px; padding: 8px 10px; font-size: 11.5px; box-shadow: 0 1px 6px rgba(0,0,0,.1); line-height: 1.7; }
+  .legend b { font-size: 10px; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); display: block; }
+  .sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+  .dim { opacity: .45; }
+  .ring { position: absolute; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%; border: 2px solid var(--caso); box-shadow: 0 0 0 6px rgba(180,83,9,.18); }
+
+  /* Panel único con pestañas */
+  .side { width: 320px; flex-shrink: 0; border-left: 1px solid var(--line); background: #fff; display: flex; flex-direction: column; min-height: 0; }
+  .tabs { display: flex; border-bottom: 1px solid var(--line); padding: 0 8px; }
+  .tabs span { font-size: 12px; padding: 9px 8px 8px; color: #6b6b66; border-bottom: 2px solid transparent; white-space: nowrap; }
+  .tabs span.on { color: var(--ink); font-weight: 600; border-bottom-color: var(--caso); }
+  .tabs .n { font-size: 10px; color: #9a9a94; margin-left: 2px; }
+  .side-body { padding: 12px 14px; overflow: hidden; font-size: 12.5px; }
+  .tag { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: #fff; background: var(--caso); padding: 2px 7px; border-radius: 3px; }
+  .side h3 { font-size: 16px; margin: 6px 0 4px; line-height: 1.25; }
+  .meta { color: var(--muted); font-size: 11.5px; }
+  .impact { margin-top: 10px; padding: 8px 10px; background: var(--caso-tint); border-left: 3px solid var(--caso); border-radius: 3px; }
+  .impact b { font-size: 10.5px; letter-spacing: .05em; text-transform: uppercase; color: var(--caso-dark); }
+  .impact p { margin: 3px 0 0; }
+  .spark { margin-top: 10px; border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; }
+  .spark b { font-size: 11.5px; }
+  .acc { margin-top: 8px; border-top: 1px solid var(--line); padding-top: 7px; display: flex; justify-content: space-between; font-weight: 600; font-size: 12px; }
+  .acc em { font-style: normal; font-weight: 400; color: var(--muted); }
+  .nav { display: flex; justify-content: space-between; margin-top: 12px; font-size: 12px; color: var(--caso-dark); font-weight: 600; }
+
+  /* Línea del tiempo */
+  .tl { display: flex; align-items: center; gap: 12px; padding: 0 14px; border-top: 1px solid var(--line); background: #fff; }
+  .play { width: 30px; height: 30px; border-radius: 50%; background: var(--ink); color: #fff; display: grid; place-items: center; font-size: 11px; flex-shrink: 0; }
+  .tl svg { flex: 1; height: 58px; }
+  .tl-label { font-size: 12px; white-space: nowrap; }
+  .tl-label b { display: block; }
+
+  /* ---------- Teléfono ---------- */
+  .phone { flex-shrink: 0; width: 320px; height: 650px; border-radius: 36px; background: #111; padding: 10px; box-shadow: 0 10px 40px rgba(0,0,0,.18); }
+  .screen { position: relative; width: 100%; height: 100%; border-radius: 28px; overflow: hidden; background: var(--sea); }
+  .screen .mtop { position: absolute; top: 0; left: 0; right: 0; background: #fff; padding: 26px 12px 8px; border-bottom: 1px solid var(--line); z-index: 3; }
+  .screen .mtop b { font-size: 13px; display: block; }
+  .mmodes { display: flex; gap: 6px; margin-top: 7px; }
+  .mmodes span { font-size: 11px; padding: 4px 9px; border-radius: 12px; background: #f1f1ef; white-space: nowrap; }
+  .mmodes span.on { background: var(--ink); color: #fff; }
+  .screen img { position: absolute; width: 760px; left: -300px; top: 128px; }
+  .mfloat { position: absolute; right: 10px; top: 106px; display: flex; flex-direction: column; gap: 6px; z-index: 3; }
+  .mfloat span { width: 34px; height: 34px; border-radius: 50%; background: #fff; box-shadow: 0 1px 5px rgba(0,0,0,.18); display: grid; place-items: center; font-size: 14px; }
+  .sheet { position: absolute; left: 0; right: 0; bottom: 0; background: #fff; border-radius: 18px 18px 0 0; box-shadow: 0 -4px 20px rgba(0,0,0,.15); padding: 8px 14px 14px; z-index: 4; }
+  .handle { width: 38px; height: 4px; border-radius: 2px; background: #d0d0cc; margin: 0 auto 8px; }
+  .sheet h4 { margin: 4px 0 2px; font-size: 15px; line-height: 1.25; }
+  .mtl { position: absolute; left: 10px; right: 10px; bottom: 182px; background: #fff; border-radius: 10px; padding: 4px 8px; box-shadow: 0 1px 6px rgba(0,0,0,.12); z-index: 3; }
+
+  /* Recorrido paso a paso */
+  .step { position: absolute; background: #fff; border-radius: 8px; box-shadow: 0 4px 18px rgba(0,0,0,.16); padding: 10px 12px; font-size: 12px; border-top: 3px solid var(--caso); }
+  .step .k { font-size: 10px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--caso-dark); display: flex; justify-content: space-between; }
+  .step .k span { color: var(--muted); font-weight: 400; letter-spacing: 0; text-transform: none; }
+  .step h5 { margin: 3px 0 2px; font-size: 13.5px; line-height: 1.25; }
+  .step p { margin: 0 0 6px; line-height: 1.4; }
+  .dots { display: flex; gap: 4px; margin: 6px 0 8px; }
+  .dots i { flex: 1; height: 3px; border-radius: 2px; background: #e3e3df; }
+  .dots i.done { background: var(--caso); }
+  .dots i.now { background: var(--caso-dark); }
+  .stepnav { display: flex; gap: 6px; align-items: center; }
+  .stepnav .btn { padding: 4px 9px; }
+  .stepnav .grow { flex: 1; color: var(--muted); font-size: 10.5px; }
+  .mini { display: inline-block; width: 18px; height: 18px; border-radius: 50%; background: var(--caso); color: #fff; font-size: 10px; font-weight: 700; text-align: center; line-height: 18px; margin-right: 2px; }
+  .stepbtns { display: flex; gap: 4px; flex-shrink: 0; }
+  .stepbtns span { width: 28px; height: 28px; border-radius: 6px; border: 1px solid #d0d0cc; display: grid; place-items: center; font-size: 15px; color: var(--ink); }
+  .guion { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+  .g { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 10px 11px; font-size: 12px; line-height: 1.4; }
+  .g .n { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+  .g .n b { font-size: 18px; color: var(--caso-dark); }
+  .g .mode { font-size: 10px; padding: 1px 6px; border-radius: 8px; color: #fff; }
+  .g .d { color: var(--muted); font-size: 11px; }
+  .g h5 { margin: 2px 0 3px; font-size: 12.5px; }
+  .m-cas { background: var(--caso); } .m-cal { background: var(--op); } .m-op { background: var(--ap); }
+
+  /* Paleta */
+  .pal { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .pal .card { background: #fff; border-radius: 10px; padding: 16px 18px; border: 1px solid var(--line); }
+  .pal h3 { margin: 0 0 10px; font-size: 14px; }
+  .chip { display: flex; align-items: center; gap: 10px; font-size: 13px; margin: 7px 0; }
+  .chip i { width: 22px; height: 22px; border-radius: 5px; flex-shrink: 0; }
+  .chip small { color: var(--muted); }
+  .warn { color: #a3366b; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>Boceto: nueva distribución del mapa</h1>
+  <p class="lead">Solo es una propuesta visual; el mapa real no ha cambiado. El fondo es una captura del mapa actual, con las ciudades ya en gris. Los números rosas <span class="pin" style="position:static;display:inline-block;vertical-align:-5px">1</span> remiten a la explicación de cada vista.</p>
+
+  <!-- ================= VISTA 1 ================= -->
+  <section>
+    <h2>1 · Escritorio, modo “Casos nacionales”</h2>
+    <p class="sub">El mapa pasa de unos 765 px a unos 580 px de ancho dentro de este marco de 900; en una pantalla de 1440 px serían cerca de 1100 px. Todo el contenido de texto va en un solo panel a la derecha.</p>
+    <div class="row">
+      <div class="browser">
+        <div class="chrome"><i></i><i></i><i></i><span>localhost:8000</span></div>
+        <div class="app">
+          <div class="top">
+            <div class="brand"><b>ICE, 2025–2026</b><small>Lo que pasó y cómo cambió la opinión pública</small></div>
+            <div class="modes">
+              <span><i class="dot" style="background:var(--op)"></i>California</span>
+              <span class="on"><i class="dot" style="background:var(--caso)"></i>Casos nacionales</span>
+              <span><i class="dot" style="background:var(--ap)"></i>Opinión pública</span>
+            </div>
+            <div class="tools"><span>Explorar ▾</span><span>ⓘ Cómo leer</span></div>
+          </div>
+          <div class="body">
+            <div class="map">
+              <img src="mapa-nacional.png" alt="Mapa nacional con los 10 casos emblemáticos">
+              <div class="ring" style="left:57.4%;top:20.5%"></div>
+              <div class="float" style="left:12px;top:12px"><span class="btn">⤢ Vista nacional</span><span class="btn primary">Recorrido: paso 7 de 10</span></div>
+              <div class="step" style="right:12px;bottom:12px;width:300px">
+                <div class="k">Recorrido · paso 7 de 10 <span>Salir ✕</span></div>
+                <h5>Enero de 2026: tres casos en Minneapolis</h5>
+                <p>En 17 días: Renée Good (7 ene), Liam Conejo Ramos (20 ene) y Alex Pretti (24 ene). Toca un número para abrir el caso.</p>
+                <div><span class="mini">7</span><span class="mini">8</span><span class="mini">9</span></div>
+                <div class="dots"><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="now"></i><i></i><i></i><i></i></div>
+                <div class="stepnav"><span class="btn">‹ Anterior</span><span class="grow">o flechas ← → del teclado</span><span class="btn primary">Siguiente ›</span></div>
+              </div>
+              <div class="legend">
+                <b>En este modo</b>
+                <span class="sw" style="background:var(--caso)"></span>Caso emblemático (10)<br>
+                <span class="sw" style="background:var(--caso);width:7px;height:7px;margin:0 8px 0 2px"></span>Lugar adicional<br>
+                <span class="dim"><span class="sw" style="background:var(--op)"></span>Eventos de California (atenuados)</span>
+              </div>
+            </div>
+            <div class="side">
+              <div class="tabs"><span class="on">Caso 9</span><span>Fuentes<span class="n">29</span></span><span>Videos<span class="n">22</span></span><span>Opinión<span class="n">11</span></span></div>
+              <div class="side-body">
+                <span class="tag">Caso emblemático 9</span>
+                <h3>Homicidio de Alex Pretti</h3>
+                <div class="meta">24 ene 2026 · Minneapolis · CBP</div>
+                <div class="impact"><b>Impacto en la opinión pública</b>
+                  <p>“ICE ha ido demasiado lejos”: 54 % (jun 2025) → 65 % (27–30 ene 2026), NPR/PBS/Marist.</p></div>
+                <div class="spark"><b>Aprobación de Trump alrededor del caso</b>
+                  <svg id="spark" viewBox="0 0 290 70" width="100%"></svg>
+                </div>
+                <div class="acc">Fuentes del caso <em>8 ▸</em></div>
+                <div class="acc">Videos y opinión pública <em>4 ▸</em></div>
+                <div class="nav"><span>‹ Caso 8</span><span>Caso 10 ›</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="tl">
+            <div class="stepbtns"><span>‹</span><span>›</span></div>
+            <svg id="tl1" viewBox="0 0 640 58" preserveAspectRatio="none"></svg>
+            <div class="tl-label"><b>Hasta ene 2026</b>9 de 10 casos</div>
+          </div>
+          <span class="pin" style="left:440px;top:38px">1</span>
+          <span class="pin" style="left:566px;top:210px">2</span>
+          <span class="pin" style="left:578px;top:318px">3</span>
+          <span class="pin" style="left:226px;top:426px">4</span>
+          <span class="pin" style="left:84px;top:520px">5</span>
+          <span class="pin" style="left:866px;top:254px">6</span>
+          <span class="pin" style="left:252px;top:13px">7</span>
+        </div>
+      </div>
+      <div class="notes"><ol>
+        <li><b>Tres modos arriba</b>California, Casos nacionales y Opinión pública. Cada modo elige qué capas se ven, el encuadre y la leyenda. Las capas que no tocan se atenúan, pero no desaparecen.</li>
+        <li><b>Un solo panel a la derecha</b>Con pestañas Caso · Fuentes · Videos · Opinión y un contador en cada una. Sustituye a los cuatro paneles flotantes y a la columna de cronología. Ya no se tapa el mapa por los dos lados.</li>
+        <li><b>Recorrido paso a paso</b>No avanza solo. Una tarjeta indica el paso (7 de 10), cuenta qué pasó y lleva los números de los casos para abrirlos. Se avanza con “Siguiente” o con las flechas del teclado. Cada paso encuadra el mapa, mueve la línea del tiempo y, si hace falta, cambia de modo. “Salir” vuelve al mapa libre.</li>
+        <li><b>Leyenda del modo</b>Una sola leyenda, siempre en el mismo sitio, con lo que se ve en ese modo.</li>
+        <li><b>Línea del tiempo manual</b>Sin reproducción automática. Se arrastra el cursor o se usan ‹ › para saltar al caso anterior o siguiente. Los casos que coinciden (4·5 y 7·8·9) se apilan, y en el mapa solo aparecen los que ya ocurrieron.</li>
+        <li><b>Contexto dentro del caso</b>Un minigráfico de aprobación con la fecha del caso marcada. Las secciones largas se pliegan con su contador.</li>
+        <li><b>Barra superior con mensaje</b>Un título que dice de qué trata el mapa. Los selectores de estado, condado y ciudad pasan a “Explorar”, y “Cómo leer” abre una guía corta.</li>
+      </ol></div>
+    </div>
+  </section>
+
+  <!-- ================= VISTA 2 ================= -->
+  <section>
+    <h2>2 · Escritorio, modo “Opinión pública”</h2>
+    <p class="sub">En este modo el gráfico es el protagonista y el mapa pasa a segundo plano. Aquí se ve el paso 8 del recorrido.</p>
+    <div class="row">
+      <div class="browser">
+        <div class="chrome"><i></i><i></i><i></i><span>localhost:8000</span></div>
+        <div class="app">
+          <div class="top">
+            <div class="brand"><b>ICE, 2025–2026</b><small>Lo que pasó y cómo cambió la opinión pública</small></div>
+            <div class="modes">
+              <span><i class="dot" style="background:var(--op)"></i>California</span>
+              <span><i class="dot" style="background:var(--caso)"></i>Casos nacionales</span>
+              <span class="on"><i class="dot" style="background:var(--ap)"></i>Opinión pública</span>
+            </div>
+            <div class="tools"><span>Explorar ▾</span><span>ⓘ Cómo leer</span></div>
+          </div>
+          <div class="body">
+            <div class="map" style="flex:0 0 300px">
+              <img src="mapa-nacional.png" alt="" style="width:680px;left:-250px;top:30px;opacity:.9">
+              <div class="step" style="left:10px;right:10px;bottom:10px">
+                <div class="k">Recorrido · paso 8 de 10 <span>Salir ✕</span></div>
+                <h5>La opinión después de Minneapolis</h5>
+                <p>“ICE ha ido demasiado lejos”: 54 % (jun 2025) → 65 % (ene 2026), NPR/PBS/Marist.</p>
+                <div class="dots"><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="now"></i><i></i><i></i></div>
+                <div class="stepnav"><span class="btn">‹ Anterior</span><span class="grow"></span><span class="btn primary">Siguiente ›</span></div>
+              </div>
+            </div>
+            <div class="side" style="width:auto;flex:1">
+              <div class="tabs"><span class="on">Resumen y gráficos</span><span>Hallazgos<span class="n">4</span></span><span>Fuentes<span class="n">11</span></span></div>
+              <div class="side-body" style="padding:12px 18px">
+                <div style="display:flex;gap:14px;align-items:center">
+                  <div style="font-size:40px;font-weight:700;color:var(--caso-dark);line-height:1">79 %</div>
+                  <div><b>Récord de estadounidenses que ve la inmigración como algo bueno</b><div class="meta">Gallup, junio de 2025 · 73 % en junio de 2026</div></div>
+                </div>
+                <div style="margin-top:12px;font-weight:600">Aprobación de Trump y casos emblemáticos</div>
+                <svg id="big" viewBox="0 0 560 290" width="100%"></svg>
+                <div class="meta" style="font-size:11px">Línea: Gallup 2025 (una sola encuestadora). Puntos huecos: otras encuestadoras en 2026, sin unir, porque no forman una serie. Que un caso y un cambio coincidan en el tiempo no prueba que uno cause el otro.</div>
+              </div>
+            </div>
+          </div>
+          <div class="tl">
+            <div class="stepbtns"><span>‹</span><span>›</span></div>
+            <svg id="tl2" viewBox="0 0 640 58" preserveAspectRatio="none"></svg>
+            <div class="tl-label"><b>Hasta ene 2026</b>paso 8 de 10</div>
+          </div>
+          <span class="pin" style="left:870px;top:150px">1</span>
+          <span class="pin" style="left:420px;top:190px">2</span>
+          <span class="pin" style="left:20px;top:60px">3</span>
+          <span class="pin" style="left:84px;top:520px">4</span>
+          <span class="pin" style="left:270px;top:330px">5</span>
+        </div>
+      </div>
+      <div class="notes"><ol>
+        <li><b>Gráfico grande</b>Pasa de 325 px dentro de un panel flotante a ocupar más de la mitad de la pantalla.</li>
+        <li><b>Casos marcados en el gráfico</b>Cada caso es una línea vertical ámbar con su número. Al pasar el cursor, el mapa resalta ese caso.</li>
+        <li><b>El mapa como contexto</b>Más pequeño, muestra dónde ocurrió cada caso a medida que avanza el tiempo.</li>
+        <li><b>Un solo cursor de tiempo</b>Al dar un paso o arrastrar el cursor, se mueven a la vez la línea vertical del gráfico, los casos del mapa y el contador. Nada se mueve solo.</li>
+        <li><b>El recorrido cruza los modos</b>Este paso cambió solo al modo “Opinión pública”, porque cuenta un dato de encuesta. El paso siguiente vuelve a “Casos nacionales”.</li>
+      </ol></div>
+    </div>
+  </section>
+
+  <!-- ================= VISTA 3 ================= -->
+  <section>
+    <h2>3 · Móvil</h2>
+    <p class="sub">El mapa a pantalla completa y la información en una hoja que sube desde abajo. Hoy, en un móvil, el mapa se queda sin ancho.</p>
+    <div class="row">
+      <div class="phone"><div class="screen">
+        <div class="mtop"><b>ICE, 2025–2026</b>
+          <div class="mmodes"><span>California</span><span class="on">Casos</span><span>Opinión</span></div></div>
+        <img src="mapa-nacional.png" alt="">
+        <div class="mfloat"><span>⤢</span><span style="font-size:11px;font-weight:700">1→2</span><span>☰</span></div>
+        <div class="mtl"><svg id="tl3" viewBox="0 0 280 34" width="100%"></svg></div>
+        <div class="sheet"><div class="handle"></div>
+          <span class="tag">Recorrido · paso 7</span>
+          <h4>Enero de 2026: tres casos en Minneapolis</h4>
+          <div class="meta"><span class="mini">7</span><span class="mini">8</span><span class="mini">9</span> Good, Liam y Pretti</div>
+          <div class="dots" style="margin:10px 0 8px"><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="now"></i><i></i><i></i><i></i></div>
+          <div class="stepnav"><span class="btn">‹</span><span class="grow" style="text-align:center">Paso 7 de 10 · desliza ↑ para más</span><span class="btn primary">Siguiente ›</span></div>
+        </div>
+      </div></div>
+      <div class="notes"><ol>
+        <li><b>Modos como pastillas</b>Los mismos tres modos, arriba y siempre visibles.</li>
+        <li><b>Botones redondos</b>Vista nacional, recorrido paso a paso (1→2) y menú (filtros y “Explorar”) a un lado del mapa.</li>
+        <li><b>Hoja inferior</b>En el recorrido muestra el paso y el botón “Siguiente”, al alcance del pulgar. Al deslizar hacia arriba se abre entera, con las pestañas Fuentes, Videos y Opinión. Fuera del recorrido muestra el caso elegido.</li>
+        <li><b>Línea del tiempo compacta</b>Encima de la hoja, solo con los puntos de los casos.</li>
+      </ol></div>
+    </div>
+  </section>
+
+  <!-- ================= GUION ================= -->
+  <section>
+    <h2>4 · Recorrido paso a paso: guion propuesto</h2>
+    <p class="sub">Diez pasos en orden cronológico que alternan casos y datos de opinión. Cada paso fija el modo, el encuadre del mapa y la fecha de la línea del tiempo. Solo avanza cuando haces clic en “Siguiente” o pulsas →. Puedes salir en cualquier paso y seguir explorando desde ahí. Los textos son provisionales.</p>
+    <div class="guion">
+      <div class="g"><div class="n"><b>1</b><span class="mode m-cas">Casos</span></div><div class="d">Inicio</div><h5>Diez casos que marcaron la opinión</h5>Vista nacional con los 10 casos y una frase sobre qué cuenta el mapa.</div>
+      <div class="g"><div class="n"><b>2</b><span class="mode m-cas">Casos</span></div><div class="d">Ene–mar 2025</div><h5>Muertes bajo custodia, CECOT y Öztürk</h5>Casos 6, 1 y 2. El recuadro de El Salvador se resalta.</div>
+      <div class="g"><div class="n"><b>3</b><span class="mode m-cal">California</span></div><div class="d">Jun 2025</div><h5>Redadas y despliegue militar en Los Ángeles</h5>Caso 3. El mapa entra en California y se ven los eventos de ICE en la zona.</div>
+      <div class="g"><div class="n"><b>4</b><span class="mode m-op">Opinión</span></div><div class="d">Jun 2025</div><h5>Récord: 79 % ve la inmigración como algo bueno</h5>Gráfico A de Gallup, con la marca “Récord”.</div>
+      <div class="g"><div class="n"><b>5</b><span class="mode m-cas">Casos</span></div><div class="d">Sep 2025</div><h5>Hyundai en Georgia y Midway Blitz en Chicago</h5>Casos 4 y 5.</div>
+      <div class="g"><div class="n"><b>6</b><span class="mode m-op">Opinión</span></div><div class="d">2025</div><h5>La aprobación de Trump baja de 47 % a 36 %</h5>Gráfico B de Gallup, con los casos de 2025 marcados en el tiempo.</div>
+      <div class="g"><div class="n"><b>7</b><span class="mode m-cas">Casos</span></div><div class="d">Ene 2026</div><h5>Tres casos en Minneapolis</h5>Casos 7, 8 y 9: Good, Liam y Pretti, en 17 días.</div>
+      <div class="g"><div class="n"><b>8</b><span class="mode m-op">Opinión</span></div><div class="d">Ene 2026</div><h5>La opinión después de Minneapolis</h5>“Demasiado lejos”: 54 % → 65 % (Marist). El 82 % vio el video de Good (Quinnipiac).</div>
+      <div class="g"><div class="n"><b>9</b><span class="mode m-cas">Casos</span></div><div class="d">Jul 2026</div><h5>Houston y Biddeford</h5>Caso 10, con su lugar adicional.</div>
+      <div class="g"><div class="n"><b>10</b><span class="mode m-op">Opinión</span></div><div class="d">Hoy</div><h5>Cómo leer los datos y las fuentes</h5>Qué es evidencia y qué es opinión experta, más los enlaces a Fuentes y Videos.</div>
+    </div>
+  </section>
+
+  <!-- ================= PALETA ================= -->
+  <section>
+    <h2>5 · Colores: menos tonos y cada uno con un solo significado</h2>
+    <div class="pal">
+      <div class="card"><h3>Ahora</h3>
+        <div class="chip"><i style="background:#e8d44d"></i>Ciudades <small class="warn">· compite con el ámbar de los casos</small></div>
+        <div class="chip"><i style="background:#c8102e"></i>Operativo federal (y el control deslizante)</div>
+        <div class="chip"><i style="background:#1f5f8b"></i>Resistencia y enlaces <small class="warn">· se confunde con “Aprueba”</small></div>
+        <div class="chip"><i style="background:#2b6a99"></i>Aprueba</div>
+        <div class="chip"><i style="background:#1d4f91"></i>Evidencia <small class="warn">· un tercer azul</small></div>
+        <div class="chip"><i style="background:#0f7b6c"></i>Grupos de resistencia</div>
+        <div class="chip"><i style="background:#b45309"></i>Casos emblemáticos y todos los botones</div>
+        <div class="chip"><i style="background:#a3366b"></i>Desaprueba</div>
+      </div>
+      <div class="card"><h3>Propuesta</h3>
+        <div class="chip"><i style="background:#b9b9b3"></i>Ciudades y mapa base en grises <small>· el fondo no compite</small></div>
+        <div class="chip"><i style="background:#c8102e"></i>Operativo federal <small>· solo eso; el deslizante pasa a gris oscuro</small></div>
+        <div class="chip"><i style="background:#0f7b6c"></i>Resistencia: eventos y grupos en verde <small>· una sola familia</small></div>
+        <div class="chip"><i style="background:#b45309"></i>Casos emblemáticos <small>· solo marcadores y su panel; los botones en neutro</small></div>
+        <div class="chip"><i style="background:#2b6a99"></i>Aprueba <small>· el único azul de datos</small></div>
+        <div class="chip"><i style="background:#a3366b"></i>Desaprueba</div>
+        <div class="chip"><i style="background:#3d3d3a"></i>Enlaces y texto <small>· enlaces en gris oscuro subrayado, no en azul</small></div>
+        <div class="chip"><i style="background:linear-gradient(90deg,#e7f0fb 33%,#f2eafb 33% 66%,#fdf0d9 66%)"></i>Tipo de afirmación: solo fondos suaves, sin repetir los colores de datos</div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script src="../lib/d3.min.js"></script>
+<script>
+// Datos reales: fechas de los casos (Casos_emblematicos_ICE.geojson) y aprobación de Trump
+// (Gallup 2025 y otras encuestadoras 2026, de Opinion_inmigracion_Trump.json)
+const casos = [[1,"2025-03-15"],[2,"2025-03-25"],[3,"2025-06-06"],[4,"2025-09-04"],[5,"2025-09-08"],[6,"2025-01-01"],[7,"2026-01-07"],[8,"2026-01-20"],[9,"2026-01-24"],[10,"2026-07-07"]]
+  .map(([n, d]) => ({ n, d: new Date(d + "T12:00") }));
+const gallup = [["2025-01-21","2025-01-27",47,48],["2025-02-03","2025-02-16",45,51],["2025-03-03","2025-03-16",43,53],["2025-04-01","2025-04-14",44,53],["2025-05-01","2025-05-18",43,53],["2025-06-03","2025-06-19",40,57],["2025-07-07","2025-07-21",37,59],["2025-08-01","2025-08-20",40,56],["2025-09-02","2025-09-15",40,56],["2025-10-01","2025-10-16",41,54],["2025-11-03","2025-11-25",36,60],["2025-12-01","2025-12-15",36,59]]
+  .map(([a, b, ap, des]) => ({ d: new Date((+new Date(a) + +new Date(b)) / 2), ap, des }));
+const otras = [["2026-01-28",39,56],["2026-02-01",39,null],["2026-06-09",36,59],["2026-11-21",35,63]].map(([d, ap, des]) => ({ d: new Date(d + "T12:00"), ap, des }));
+const T0 = new Date(2025, 0, 1), T1 = new Date(2026, 11, 31), NOW = new Date(2026, 0, 31);
+const C = { caso: "#b45309", ap: "#2b6a99", des: "#a3366b", grid: "#ececea", muted: "#8a8a85" };
+
+// Línea del tiempo: casos apilados cuando coinciden
+function timeline(id, W, H, { labels = true, r = 7 } = {}) {
+  const svg = d3.select(id), x = d3.scaleTime([T0, T1], [14, W - 14]), base = H - 12;
+  svg.append("line").attr("x1", 14).attr("x2", W - 14).attr("y1", base).attr("y2", base).attr("stroke", "#d0d0cc").attr("stroke-width", 4).attr("stroke-linecap", "round");
+  svg.append("line").attr("x1", 14).attr("x2", x(NOW)).attr("y1", base).attr("y2", base).attr("stroke", "#3d3d3a").attr("stroke-width", 4).attr("stroke-linecap", "round");
+  const sorted = casos.slice().sort((a, b) => a.d - b.d), placed = [];
+  for (const c of sorted) {
+    let lvl = 0; while (placed.some((p) => p.lvl === lvl && Math.abs(x(p.d) - x(c.d)) < r * 2 + 2)) lvl++;
+    placed.push({ ...c, lvl });
+  }
+  const g = svg.selectAll("g.c").data(placed).join("g").attr("transform", (c) => `translate(${x(c.d)},${base - r - 4 - c.lvl * (r * 2 + 2)})`)
+    .attr("opacity", (c) => (c.d <= NOW ? 1 : 0.35));
+  g.append("circle").attr("r", r).attr("fill", C.caso).attr("stroke", "#fff").attr("stroke-width", 1.5);
+  if (labels) g.append("text").attr("text-anchor", "middle").attr("dy", "0.35em").attr("fill", "#fff").attr("font-size", r * 1.2).attr("font-weight", 700).text((c) => c.n);
+  svg.append("circle").attr("cx", x(NOW)).attr("cy", base).attr("r", 6).attr("fill", "#fff").attr("stroke", "#3d3d3a").attr("stroke-width", 2);
+  if (labels) [["ene 2025", T0, "start"], ["ene 2026", new Date(2026, 0, 1), "middle"], ["dic 2026", T1, "end"]].forEach(([t, d, a]) =>
+    svg.append("text").attr("x", x(d)).attr("y", H - 1).attr("text-anchor", a).attr("font-size", 8).attr("fill", C.muted).text(t));
+}
+timeline("#tl1", 640, 58, { r: 5.5 }); timeline("#tl2", 640, 58, { r: 5.5 }); timeline("#tl3", 280, 34, { labels: false, r: 4 });
+
+// Gráfico grande y minigráfico: líneas Gallup + puntos huecos de otras encuestadoras + casos en vertical
+function chart(id, W, H, { big = true, focus = null } = {}) {
+  const m = big ? { t: 50, r: 34, b: 22, l: 34 } : { t: 8, r: 26, b: 12, l: 6 };
+  const svg = d3.select(id), x = d3.scaleTime([T0, T1], [m.l, W - m.r]), y = d3.scaleLinear(big ? [20, 70] : [25, 70], [H - m.b, m.t]);
+  if (big) {
+    [20, 30, 40, 50, 60, 70].forEach((v) => { svg.append("line").attr("x1", m.l).attr("x2", W - m.r).attr("y1", y(v)).attr("y2", y(v)).attr("stroke", C.grid);
+      svg.append("text").attr("x", m.l - 5).attr("y", y(v) + 3).attr("text-anchor", "end").attr("font-size", 9).attr("fill", C.muted).text(v + " %"); });
+    [["ene 2025", T0], ["jul 2025", new Date(2025, 6, 1)], ["ene 2026", new Date(2026, 0, 1)], ["jul 2026", new Date(2026, 6, 1)], ["dic 2026", T1]].forEach(([t, d]) =>
+      svg.append("text").attr("x", x(d)).attr("y", H - 6).attr("text-anchor", "middle").attr("font-size", 9).attr("fill", C.muted).text(t));
+  }
+  const cs = focus ? casos.filter((c) => c.n === focus) : casos;
+  cs.forEach((c) => {
+    svg.append("line").attr("x1", x(c.d)).attr("x2", x(c.d)).attr("y1", m.t - (big ? 4 : 0)).attr("y2", H - m.b).attr("stroke", C.caso).attr("stroke-opacity", 0.55).attr("stroke-dasharray", "3 2");
+    if (big) { svg.append("circle").attr("cx", x(c.d)).attr("cy", m.t - 12 - (c.n === 8 ? 12 : c.n === 9 ? 24 : c.n === 5 ? 12 : 0) + 0).attr("r", 6).attr("fill", C.caso);
+      svg.append("text").attr("x", x(c.d)).attr("y", m.t - 12 - (c.n === 8 ? 12 : c.n === 9 ? 24 : c.n === 5 ? 12 : 0) + 3).attr("text-anchor", "middle").attr("font-size", 7.5).attr("font-weight", 700).attr("fill", "#fff").text(c.n); }
+  });
+  for (const [k, col] of [["ap", C.ap], ["des", C.des]]) {
+    svg.append("path").attr("d", d3.line((p) => x(p.d), (p) => y(p[k]))(gallup)).attr("fill", "none").attr("stroke", col).attr("stroke-width", big ? 2.2 : 1.6);
+    svg.selectAll(null).data(otras.filter((p) => p[k] != null)).join("circle").attr("cx", (p) => x(p.d)).attr("cy", (p) => y(p[k])).attr("r", big ? 4 : 2.6)
+      .attr("fill", "#fff").attr("stroke", col).attr("stroke-width", 1.6);
+    if (big) { const l = gallup[gallup.length - 1];
+      svg.append("text").attr("x", x(l.d) + 6).attr("y", y(l[k]) + 4).attr("font-size", 10).attr("font-weight", 700).attr("fill", col).text(`${l[k]} %`); }
+  }
+  if (big) {
+    svg.append("line").attr("x1", x(NOW)).attr("x2", x(NOW)).attr("y1", m.t).attr("y2", H - m.b).attr("stroke", "#3d3d3a").attr("stroke-width", 1.5);
+    svg.append("text").attr("x", x(NOW) + 4).attr("y", H - m.b - 4).attr("font-size", 9).attr("fill", "#3d3d3a").text("ene 2026");
+    [["Aprueba", C.ap, 0], ["Desaprueba", C.des, 70]].forEach(([t, col, dx]) => {
+      svg.append("line").attr("x1", W - m.r - 150 + dx).attr("x2", W - m.r - 138 + dx).attr("y1", H - m.b - 60).attr("y2", H - m.b - 60).attr("stroke", col).attr("stroke-width", 2.2);
+      svg.append("text").attr("x", W - m.r - 134 + dx).attr("y", H - m.b - 57).attr("font-size", 10).attr("fill", col).text(t); });
+  } else {
+    svg.append("text").attr("x", x(casos[8].d) + 4).attr("y", 12).attr("font-size", 9).attr("fill", C.caso).attr("font-weight", 700).text("caso 9");
+  }
+}
+chart("#big", 560, 290);
+chart("#spark", 290, 70, { big: false, focus: 9 });
+</script>
+</body>
+</html>

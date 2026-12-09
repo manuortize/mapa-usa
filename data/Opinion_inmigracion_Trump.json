@@ -1,0 +1,458 @@
+{
+ "titulo": "Opinión pública: inmigración y Trump",
+ "fecha": "2026-12-08",
+ "nota": "Uso interno DAL. Mismos campos que Fuentes_opinion_publica_ICE.json, más tipo_afirmacion. Cada serie usa una sola encuestadora: no unir en una línea datos de encuestadoras distintas. Revisar los enlaces antes de publicar.",
+ "categorias": [
+  "Percepción de la inmigración",
+  "Aprobación de Trump",
+  "Aprobación de Trump en inmigración"
+ ],
+ "destacado": {
+  "titulo": "Una cifra récord de estadounidenses ve la inmigración de forma positiva",
+  "texto": "79 % de los estadounidenses considera que la inmigración es algo bueno para el país, una proporción récord según The Washington Post y Gallup (encuesta del 2 al 26 de junio de 2025). En junio de 2026, la cifra de Gallup fue 73 %.",
+  "fuentes_ids": [
+   "O-01",
+   "O-02",
+   "O-03"
+  ],
+  "enlace_principal": "https://www.washingtonpost.com/politics/2025/07/11/immigration-poll-gallup-trump-deportations/",
+  "enlace_alternativo": "https://www.spokesman.com/stories/2025/jul/11/poll-finds-record-high-share-of-americans-view-imm"
+ },
+ "hallazgos_clave": [
+  {
+   "id": "H-1",
+   "titulo": "Récord de opinión favorable a la inmigración (2025)",
+   "texto": "Según The Washington Post, una proporción récord de estadounidenses ve la inmigración de forma positiva: 79 % la considera algo bueno para el país (Gallup, 2-26 jun 2025). Quienes quieren reducirla bajan de 55 % (2024) a 30 %.",
+   "fuentes_ids": [
+    "O-01",
+    "O-02"
+   ],
+   "tipo_afirmacion": "Evidencia",
+   "advertencia": null
+  },
+  {
+   "id": "H-2",
+   "titulo": "Gallup 2026: 73 %",
+   "texto": "En junio de 2026, 73 % dijo que la inmigración es algo bueno y 21 % algo malo. Entre los republicanos, la cifra pasó de 64 % a 50 %; entre los independientes, de 80 % a 73 %; entre los demócratas se mantuvo en 91 %.",
+   "fuentes_ids": [
+    "O-03"
+   ],
+   "tipo_afirmacion": "Evidencia",
+   "advertencia": null
+  },
+  {
+   "id": "H-3",
+   "titulo": "Aprobación general de Trump",
+   "texto": "Gallup: de 47 % (enero de 2025) a 36 % (diciembre de 2025); Gallup dejó de medir la aprobación presidencial en 2026. Marist: 39 % (enero de 2026) y 36 % (junio de 2026), la más baja de su segundo mandato. Economist/YouGov: 35 % entre votantes registrados (20-23 nov 2026), la más baja de sus dos mandatos.",
+   "fuentes_ids": [
+    "O-04",
+    "O-05",
+    "O-06",
+    "O-07",
+    "O-08"
+   ],
+   "tipo_afirmacion": "Evidencia",
+   "advertencia": "Las cifras vienen de encuestadoras distintas, con métodos y poblaciones distintas; no son una serie continua."
+  },
+  {
+   "id": "H-4",
+   "titulo": "Aprobación de Trump en inmigración",
+   "texto": "Gallup (jun 2025): 35 % aprueba y 62 % desaprueba. Reuters/Ipsos: 50 % aprobaba en febrero de 2025 y 39 % en enero de 2026. NBC News/SurveyMonkey: la desaprobación fuerte pasó de 34 % (abril) y 38 % (verano de 2025) a 49 % (27 ene-6 feb 2026).",
+   "fuentes_ids": [
+    "O-02",
+    "O-09",
+    "O-10",
+    "O-11"
+   ],
+   "tipo_afirmacion": "Evidencia",
+   "advertencia": null
+  }
+ ],
+ "series": {
+  "gallup_inmigracion_algo_bueno": {
+   "titulo": "¿La inmigración es algo bueno o algo malo para el país? (Gallup)",
+   "fuente_id": [
+    "O-02",
+    "O-03"
+   ],
+   "referencia": {
+    "etiqueta": "Promedio de 25 años",
+    "valor": 67
+   },
+   "puntos": [
+    {
+     "anio": 2024,
+     "algo_bueno": 64,
+     "algo_malo": null,
+     "nota": "Solo se dispone de 'algo bueno' en las fuentes leídas"
+    },
+    {
+     "anio": 2025,
+     "algo_bueno": 79,
+     "algo_malo": 17,
+     "nota": "Récord de la serie"
+    },
+    {
+     "anio": 2026,
+     "algo_bueno": 73,
+     "algo_malo": 21,
+     "nota": null
+    }
+   ]
+  },
+  "gallup_aprobacion_trump_2025": {
+   "titulo": "Aprobación de Trump, 2025 (Gallup)",
+   "fuente_id": [
+    "O-04"
+   ],
+   "nota": "Gallup dejó de publicar este indicador en 2026 (O-05).",
+   "puntos": [
+    {
+     "inicio": "2025-01-21",
+     "fin": "2025-01-27",
+     "aprueba": 47,
+     "desaprueba": 48
+    },
+    {
+     "inicio": "2025-02-03",
+     "fin": "2025-02-16",
+     "aprueba": 45,
+     "desaprueba": 51
+    },
+    {
+     "inicio": "2025-03-03",
+     "fin": "2025-03-16",
+     "aprueba": 43,
+     "desaprueba": 53
+    },
+    {
+     "inicio": "2025-04-01",
+     "fin": "2025-04-14",
+     "aprueba": 44,
+     "desaprueba": 53
+    },
+    {
+     "inicio": "2025-05-01",
+     "fin": "2025-05-18",
+     "aprueba": 43,
+     "desaprueba": 53
+    },
+    {
+     "inicio": "2025-06-03",
+     "fin": "2025-06-19",
+     "aprueba": 40,
+     "desaprueba": 57
+    },
+    {
+     "inicio": "2025-07-07",
+     "fin": "2025-07-21",
+     "aprueba": 37,
+     "desaprueba": 59
+    },
+    {
+     "inicio": "2025-08-01",
+     "fin": "2025-08-20",
+     "aprueba": 40,
+     "desaprueba": 56
+    },
+    {
+     "inicio": "2025-09-02",
+     "fin": "2025-09-15",
+     "aprueba": 40,
+     "desaprueba": 56
+    },
+    {
+     "inicio": "2025-10-01",
+     "fin": "2025-10-16",
+     "aprueba": 41,
+     "desaprueba": 54
+    },
+    {
+     "inicio": "2025-11-03",
+     "fin": "2025-11-25",
+     "aprueba": 36,
+     "desaprueba": 60
+    },
+    {
+     "inicio": "2025-12-01",
+     "fin": "2025-12-15",
+     "aprueba": 36,
+     "desaprueba": 59
+    }
+   ]
+  },
+  "aprobacion_trump_2026_otras": {
+   "titulo": "Aprobación de Trump en 2026 (otras encuestadoras; no forman una serie)",
+   "puntos": [
+    {
+     "encuestadora": "NPR/PBS News/Marist",
+     "campo": "27-30 ene 2026",
+     "poblacion": "Adultos",
+     "aprueba": 39,
+     "desaprueba": 56,
+     "fuente_id": "O-06"
+    },
+    {
+     "encuestadora": "NBC News/SurveyMonkey",
+     "campo": "27 ene-6 feb 2026",
+     "poblacion": "Adultos",
+     "aprueba": 39,
+     "desaprueba": null,
+     "fuente_id": "O-09"
+    },
+    {
+     "encuestadora": "NPR/PBS News/Marist",
+     "campo": "8-11 jun 2026",
+     "poblacion": "Adultos",
+     "aprueba": 36,
+     "desaprueba": 59,
+     "fuente_id": "O-07"
+    },
+    {
+     "encuestadora": "Economist/YouGov",
+     "campo": "20-23 nov 2026",
+     "poblacion": "Votantes registrados",
+     "aprueba": 35,
+     "desaprueba": 63,
+     "fuente_id": "O-08"
+    }
+   ]
+  },
+  "aprobacion_trump_inmigracion": {
+   "titulo": "Aprobación de Trump en inmigración (por encuestadora)",
+   "puntos": [
+    {
+     "encuestadora": "Reuters/Ipsos",
+     "campo": "feb 2025",
+     "aprueba": 50,
+     "desaprueba": 41,
+     "fuente_id": "O-10"
+    },
+    {
+     "encuestadora": "Gallup",
+     "campo": "2-26 jun 2025",
+     "aprueba": 35,
+     "desaprueba": 62,
+     "fuente_id": "O-02"
+    },
+    {
+     "encuestadora": "Reuters/Ipsos",
+     "campo": "ene 2026",
+     "aprueba": 39,
+     "desaprueba": 53,
+     "fuente_id": "O-10"
+    }
+   ]
+  },
+  "nbc_desaprobacion_fuerte_inmigracion": {
+   "titulo": "Desaprueba con fuerza el manejo de la inmigración por parte de Trump (NBC News/SurveyMonkey)",
+   "fuente_id": [
+    "O-09"
+   ],
+   "puntos": [
+    {
+     "periodo": "abr 2025",
+     "valor": 34
+    },
+    {
+     "periodo": "verano 2025",
+     "valor": 38
+    },
+    {
+     "periodo": "27 ene-6 feb 2026",
+     "valor": 49
+    }
+   ],
+   "nota": "El año de abril se infiere del contexto del artículo."
+  }
+ },
+ "fuentes": [
+  {
+   "id": "O-01",
+   "categoria": "Percepción de la inmigración",
+   "tipo": "Reportaje",
+   "tipo_afirmacion": "Evidencia",
+   "titulo": "Poll finds record high share of Americans view immigration positively",
+   "medio": "The Washington Post",
+   "autor": "Patrick Svitek",
+   "fecha": "2025-07-11",
+   "resumen": "Una proporción récord de estadounidenses ve la inmigración de forma positiva: 79 % la considera algo bueno para el país (Gallup). 62 % desaprueba y 35 % aprueba el manejo de la inmigración por parte de Trump.",
+   "url": "https://www.washingtonpost.com/politics/2025/07/11/immigration-poll-gallup-trump-deportations/",
+   "verificado": true,
+   "nota_verificacion": "Muro de pago; leído en la reproducción del Spokesman-Review. El Post da un margen de error de ±7 puntos; según Gallup, ±4 es el margen nacional y ±7 corresponde a la submuestra hispana.",
+   "casos_relacionados": [],
+   "muro_de_pago": true,
+   "url_alternativa": "https://www.spokesman.com/stories/2025/jul/11/poll-finds-record-high-share-of-americans-view-imm"
+  },
+  {
+   "id": "O-02",
+   "categoria": "Percepción de la inmigración",
+   "tipo": "Encuesta",
+   "tipo_afirmacion": "Evidencia",
+   "titulo": "Surge in U.S. Concern About Immigration Has Abated",
+   "medio": "Gallup",
+   "autor": "Lydia Saad",
+   "fecha": "2025-07-11",
+   "resumen": "2-26 jun 2025, n=1.402 adultos, ±4 pts: 79 % algo bueno (récord), 17 % algo malo (mínimo récord). Quieren reducir la inmigración: 30 % (55 % en 2024). Manejo de Trump en inmigración: 35 % aprueba, 62 % desaprueba.",
+   "url": "https://news.gallup.com/poll/692522/surge-concern-immigration-abated.aspx",
+   "verificado": true,
+   "nota_verificacion": "Página leída.",
+   "casos_relacionados": [],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "O-03",
+   "categoria": "Percepción de la inmigración",
+   "tipo": "Encuesta",
+   "tipo_afirmacion": "Evidencia",
+   "titulo": "Americans' Support for Immigration Down, Still Strong",
+   "medio": "Gallup",
+   "autor": "Megan Brenan",
+   "fecha": "2026-07-09",
+   "resumen": "1-15 jun 2026, n=1.001 adultos por teléfono, ±4 pts: 73 % algo bueno, 21 % algo malo (79 % y 17 % en 2025). Republicanos 50 % (64 %), independientes 73 % (80 %), demócratas 91 % (91 %). Promedio de 25 años: 67 %.",
+   "url": "https://news.gallup.com/poll/712289/americans-support-immigration-down-strong.aspx",
+   "verificado": true,
+   "nota_verificacion": "Página leída. Gallup describe el 79 % de 2025 como 'récord'.",
+   "casos_relacionados": [],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "O-04",
+   "categoria": "Aprobación de Trump",
+   "tipo": "Serie de encuestas",
+   "tipo_afirmacion": "Evidencia",
+   "titulo": "Presidential Approval Ratings: Donald Trump",
+   "medio": "Gallup",
+   "autor": "Gallup",
+   "fecha": "2025-12-15",
+   "resumen": "Aprobación de Trump en 2025: de 47 % (21-27 ene) a 36 % (1-15 dic).",
+   "url": "https://news.gallup.com/poll/203198/presidential-approval.aspx",
+   "verificado": true,
+   "nota_verificacion": "Página leída; último dato publicado: 1-15 dic 2025.",
+   "casos_relacionados": [],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "O-05",
+   "categoria": "Aprobación de Trump",
+   "tipo": "Reportaje",
+   "tipo_afirmacion": "Evidencia",
+   "titulo": "Gallup's presidential approval ratings poll is ending after eight decades",
+   "medio": "Axios",
+   "autor": "Axios",
+   "fecha": "2026-02-11",
+   "resumen": "Gallup dejó de publicar índices de aprobación presidencial en 2026; su último dato de Trump fue 36 % (diciembre de 2025).",
+   "url": "https://www.axios.com/2026/02/11/gallup-ends-presidential-approval-rating",
+   "verificado": true,
+   "nota_verificacion": "Página leída; fecha tomada de la URL.",
+   "casos_relacionados": [],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "O-06",
+   "categoria": "Aprobación de Trump",
+   "tipo": "Encuesta",
+   "tipo_afirmacion": "Evidencia",
+   "titulo": "The Actions of ICE, February 2026",
+   "medio": "NPR / PBS News / Marist",
+   "autor": "Marist Poll",
+   "fecha": "2026-02-05",
+   "resumen": "27-30 ene 2026, n=1.462 adultos, ±2,9 pts: Trump 39 % aprueba, 56 % desaprueba; 51 % desaprueba con fuerza. 65 % dice que el ICE ha ido demasiado lejos (54 % en junio de 2025).",
+   "url": "https://maristpoll.marist.edu/polls/the-actions-of-ice-february-2026/",
+   "verificado": true,
+   "nota_verificacion": "Página leída; fecha de publicación según NPR (5 feb 2026).",
+   "casos_relacionados": [],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "O-07",
+   "categoria": "Aprobación de Trump",
+   "tipo": "Encuesta",
+   "tipo_afirmacion": "Evidencia",
+   "titulo": "It's Trump's Economy and Americans Are Not Impressed, June 2026",
+   "medio": "NPR / PBS News / Marist",
+   "autor": "Marist Poll",
+   "fecha": "2026-06-18",
+   "resumen": "8-11 jun 2026, n=1.340 adultos, ±3,0 pts: Trump 36 % aprueba, 59 % desaprueba. Marist: aprobación más baja del segundo mandato y brecha de 23 puntos, la mayor en cualquier encuesta Marist de sus dos mandatos.",
+   "url": "https://maristpoll.marist.edu/polls/its-trumps-economy-and-americans-are-not-impressed-june-2026/",
+   "verificado": true,
+   "nota_verificacion": "Página leída; fecha de publicación según NPR (18 jun 2026).",
+   "casos_relacionados": [],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "O-08",
+   "categoria": "Aprobación de Trump",
+   "tipo": "Encuesta",
+   "tipo_afirmacion": "Evidencia",
+   "titulo": "Donald Trump net approval hits new low (Economist/YouGov, 20-23 nov 2026)",
+   "medio": "The Economist / YouGov",
+   "autor": "YouGov",
+   "fecha": "2026-11-24",
+   "resumen": "20-23 nov 2026, votantes registrados: 35 % aprueba, 63 % desaprueba (neta −28), la más baja de sus dos mandatos según YouGov.",
+   "url": "https://yougov.com/en-us/articles/56043-donald-trump-net-approval-hits-new-low-one-quarter-of-his-2024-voters-dont-approve-november-20-23-2026-economist-yougov-poll",
+   "verificado": true,
+   "nota_verificacion": "Página leída; no indica tamaño de muestra. Fecha de publicación aproximada.",
+   "casos_relacionados": [],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "O-09",
+   "categoria": "Aprobación de Trump en inmigración",
+   "tipo": "Encuesta",
+   "tipo_afirmacion": "Evidencia",
+   "titulo": "Poll: Trump's ratings on immigration tumble as Americans lose confidence in his top issue",
+   "medio": "NBC News",
+   "autor": "NBC News",
+   "fecha": "2026-02",
+   "resumen": "NBC News Decision Desk/SurveyMonkey, 27 ene-6 feb 2026, n=21.995 adultos, ±2,4 pts: 49 % desaprueba con fuerza el manejo de la inmigración por parte de Trump (38 % el verano anterior, 34 % en abril). Aprobación general: 39 %.",
+   "url": "https://www.nbcnews.com/politics/trump-administration/poll-trumps-ratings-immigration-tumble-americans-lose-confidence-top-i-rcna258159",
+   "verificado": true,
+   "nota_verificacion": "El sitio de NBC no se pudo abrir; leído en la reproducción de Yahoo News. El artículo no indica el año del 34 % de abril (por contexto, 2025).",
+   "casos_relacionados": [],
+   "muro_de_pago": false,
+   "url_alternativa": "https://www.yahoo.com/news/articles/poll-trumps-ratings-immigration-tumble-110040690.html"
+  },
+  {
+   "id": "O-10",
+   "categoria": "Aprobación de Trump en inmigración",
+   "tipo": "Encuesta",
+   "tipo_afirmacion": "Evidencia",
+   "titulo": "Trump's immigration approval drops to record low, Reuters/Ipsos poll finds",
+   "medio": "Reuters",
+   "autor": "Jason Lange",
+   "fecha": "2026-01-26",
+   "resumen": "n=1.139 adultos: 39 % aprueba y 53 % desaprueba el manejo de la inmigración por parte de Trump, el nivel más bajo desde su regreso. En febrero de 2025: 50 % aprueba, 41 % desaprueba.",
+   "url": "https://www.aol.com/articles/trumps-immigration-approval-drops-record-210330579.html",
+   "verificado": true,
+   "nota_verificacion": "Leído en la reproducción de AOL; no se localizó la URL original de Reuters.",
+   "casos_relacionados": [],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "O-11",
+   "categoria": "Aprobación de Trump en inmigración",
+   "tipo": "Análisis",
+   "tipo_afirmacion": "Evidencia",
+   "titulo": "Where Americans stand on immigration",
+   "medio": "Ipsos",
+   "autor": "Clifford Young",
+   "fecha": "2026-01-30",
+   "resumen": "Una ligera mayoría considera que la política migratoria va en la dirección equivocada, el punto más pesimista del segundo mandato; la ventaja republicana en el tema se ha reducido a menos de la mitad desde 2024.",
+   "url": "https://www.ipsos.com/en-us/where-americans-stand-immigration",
+   "verificado": true,
+   "nota_verificacion": "Página leída; las cifras exactas están en gráficos no legibles como texto.",
+   "casos_relacionados": [],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  }
+ ]
+}

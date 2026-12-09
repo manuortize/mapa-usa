@@ -3,98 +3,132 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mapa interactivo de EE. UU.</title>
+  <title>ICE, 2025–2026: lo que pasó y cómo cambió la opinión pública</title>
   <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
-  <aside id="panel">
-    <h1>Mapa de EE. UU.</h1>
-
-    <label for="sel-state">Estado</label>
-    <select id="sel-state"><option value="">— Todos los estados —</option></select>
-
-    <label for="sel-county">Condado</label>
-    <select id="sel-county" disabled><option value="">— Elige un estado —</option></select>
-
-    <label for="sel-city">Ciudad</label>
-    <select id="sel-city" disabled><option value="">— Elige un estado —</option></select>
-
-    <button id="btn-reset">Ver todo EE. UU.</button>
-
-    <div class="ice-controls">
-      <h2>California · ICE</h2>
-      <label class="chk"><input type="checkbox" id="ice-show-events" checked><i class="sw sw-ev"></i><span>Eventos (<span id="n-ev"></span>)</span></label>
-      <label class="chk"><input type="checkbox" id="ice-show-groups" checked><i class="sw sw-gr"></i><span>Grupos de resistencia (<span id="n-gr"></span>)</span></label>
-
-      <label for="ice-region">Región</label>
-      <select id="ice-region"><option value="">— Todas las regiones —</option></select>
-
-      <label>Categoría</label>
-      <div id="ice-cats"></div>
-
-      <label for="ice-tipo">Tipo</label>
-      <select id="ice-tipo"><option value="">— Todos los tipos —</option></select>
+<body data-mode="casos">
+  <!-- Barra superior: título, modos y herramientas -->
+  <header id="topbar">
+    <div class="brand">
+      <h1>ICE, 2025–2026</h1>
+      <p>Lo que pasó y cómo cambió la opinión pública</p>
     </div>
-
-    <div class="casos-controls">
-      <h2>Casos emblemáticos</h2>
-      <label class="chk"><input type="checkbox" id="casos-show" checked><i class="sw sw-caso"></i><span>Casos emblemáticos (<span id="n-casos"></span>)</span></label>
-      <div class="btn-row">
-        <button id="btn-national" type="button">Vista nacional</button>
-        <button id="btn-tour" type="button">Recorrido</button>
-        <button id="btn-fuentes" type="button">Fuentes</button>
-        <button id="btn-videos" type="button">Videos y opinión</button>
+    <nav class="modes" role="tablist" aria-label="Modo del mapa">
+      <button type="button" role="tab" data-mode="california"><i class="dot dot-cal"></i>California</button>
+      <button type="button" role="tab" data-mode="casos"><i class="dot dot-caso"></i><span class="long">Casos nacionales</span><span class="short">Casos</span></button>
+      <button type="button" role="tab" data-mode="opinion"><i class="dot dot-op"></i><span class="long">Opinión pública</span><span class="short">Opinión</span></button>
+    </nav>
+    <div class="tools">
+      <div class="menu">
+        <button type="button" id="btn-explore" class="tool" aria-expanded="false" aria-controls="explore"><span class="long">Explorar ▾</span><span class="short" aria-hidden="true">☰</span></button>
+        <div id="explore" class="dropdown" hidden>
+          <label for="sel-state">Estado</label>
+          <select id="sel-state"><option value="">— Todos los estados —</option></select>
+          <label for="sel-county">Condado</label>
+          <select id="sel-county" disabled><option value="">— Elige un estado —</option></select>
+          <label for="sel-city">Ciudad</label>
+          <select id="sel-city" disabled><option value="">— Elige un estado —</option></select>
+          <button type="button" id="btn-reset">Ver todo EE. UU.</button>
+          <div id="info"></div>
+        </div>
       </div>
+      <button type="button" id="btn-help" class="tool" aria-expanded="false" aria-controls="help"><span aria-hidden="true">ⓘ</span><span class="long"> Cómo leer</span></button>
     </div>
+  </header>
 
-    <div id="info"></div>
+  <div id="app">
+    <main id="map-wrap">
+      <svg id="map" aria-label="Mapa de Estados Unidos"></svg>
 
-    <p class="credits">
-      Datos: US Census Bureau vía <code>us-atlas</code>, ciudades (top 1000) de plotly/datasets. Capa ICE: <code>California_ICE_mapa.geojson</code>. Casos: <code>Casos_emblematicos_ICE.geojson</code>. Fuentes: <code>Fuentes_opinion_publica_ICE.json</code> y <code>Fuentes_videos_ICE.json</code>. Relieve: Natural Earth.
-    </p>
-  </aside>
-
-  <main id="map-wrap">
-    <svg id="map"></svg>
-    <div id="tooltip" hidden></div>
-    <div id="ice-popup" hidden></div>
-    <div id="fuentes-panel" hidden></div>
-    <div id="videos-panel" hidden></div>
-    <div id="caso-panel" hidden></div>
-
-    <div id="timeline">
-      <button id="tl-play" aria-label="Reproducir">▶ Reproducir</button>
-      <div class="tl-track">
-        <div id="tl-hitos"></div>
-        <input type="range" id="tl-range" step="1" aria-label="Mes">
-        <div class="tl-ends"><span id="tl-start"></span><span id="tl-end"></span></div>
+      <div class="map-tools">
+        <button type="button" id="btn-national" class="btn">⤢ Vista nacional</button>
+        <button type="button" id="btn-tour" class="btn primary">Recorrido paso a paso</button>
       </div>
-      <div id="tl-label"></div>
-    </div>
-  </main>
+      <details id="legend" class="map-legend" open><summary>Leyenda</summary><div id="legend-body"></div></details>
 
-  <aside id="chrono">
-    <div class="chrono-head">
-      <h2>Cronología <span id="chrono-count"></span></h2>
-      <div class="legend">
-        <span><i class="sw cat-operativo"></i>Operativo federal</span>
-        <span><i class="sw cat-resistencia"></i>Resistencia / respuesta</span>
-        <span><i class="sw cat-contexto"></i>Contexto</span>
-        <span><i class="sw sw-gr"></i>Grupo</span>
-        <span><i class="sw sw-unc"></i>Sin confirmar</span>
-        <span><i class="sw sw-halo"></i>Ubicación general (centroide)</span>
-        <span><i class="sw sw-caso"></i>Casos emblemáticos (impacto en la opinión pública)</span>
+      <div id="tooltip" hidden></div>
+      <div id="ice-popup" hidden></div>
+
+      <div id="timeline">
+        <div class="tl-steps">
+          <button type="button" id="tl-prev" aria-label="Anterior">‹</button>
+          <button type="button" id="tl-next" aria-label="Siguiente">›</button>
+        </div>
+        <div class="tl-track">
+          <div id="tl-hitos"></div>
+          <input type="range" id="tl-range" step="1" aria-label="Mes">
+          <div class="tl-ends"><span id="tl-start"></span><span id="tl-end"></span></div>
+        </div>
+        <div id="tl-label"></div>
       </div>
-    </div>
-    <ul id="ice-list"></ul>
-  </aside>
+    </main>
+
+    <!-- Tarjeta del recorrido paso a paso (js/tour.js) -->
+    <section id="tour-card" hidden aria-live="polite" aria-label="Recorrido"></section>
+
+    <!-- Panel único con pestañas (js/layout.js) -->
+    <aside id="side" aria-label="Información">
+      <button type="button" id="sheet-handle" aria-label="Ampliar el panel" aria-expanded="false"><i></i></button>
+      <nav class="side-tabs" role="tablist" aria-label="Contenido">
+        <button type="button" role="tab" id="tab-caso" data-pane="caso">Caso</button>
+        <button type="button" role="tab" id="tab-crono" data-pane="crono">Cronología</button>
+        <button type="button" role="tab" id="tab-fuentes" data-pane="fuentes">Fuentes</button>
+        <button type="button" role="tab" id="tab-videos" data-pane="videos">Videos</button>
+        <button type="button" role="tab" id="tab-opinion" data-pane="opinion">Opinión</button>
+      </nav>
+      <div id="side-body">
+        <div id="caso-panel" class="pane" data-pane="caso" role="tabpanel" aria-labelledby="tab-caso"></div>
+        <div id="crono-panel" class="pane" data-pane="crono" role="tabpanel" aria-labelledby="tab-crono" hidden>
+          <div class="crono-head">
+            <h2>Cronología · California <span id="chrono-count"></span></h2>
+            <div class="crono-show">
+              <label class="chk"><input type="checkbox" id="ice-show-events" checked><i class="sw sw-ev"></i><span>Eventos (<span id="n-ev"></span>)</span></label>
+              <label class="chk"><input type="checkbox" id="ice-show-groups" checked><i class="sw sw-gr"></i><span>Grupos de resistencia (<span id="n-gr"></span>)</span></label>
+            </div>
+            <details class="ice-filters">
+              <summary>Filtros</summary>
+              <label for="ice-region">Región</label>
+              <select id="ice-region"><option value="">— Todas las regiones —</option></select>
+              <label>Categoría</label>
+              <div id="ice-cats"></div>
+              <label for="ice-tipo">Tipo</label>
+              <select id="ice-tipo"><option value="">— Todos los tipos —</option></select>
+            </details>
+          </div>
+          <ul id="ice-list"></ul>
+        </div>
+        <div id="fuentes-panel" class="pane" data-pane="fuentes" role="tabpanel" aria-labelledby="tab-fuentes" hidden></div>
+        <div id="videos-panel" class="pane" data-pane="videos" role="tabpanel" aria-labelledby="tab-videos" hidden></div>
+        <div id="opinion-panel" class="pane" data-pane="opinion" role="tabpanel" aria-labelledby="tab-opinion" hidden></div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Guía "Cómo leer" -->
+  <div id="help" class="dialog" role="dialog" aria-modal="false" aria-labelledby="help-title" hidden>
+    <button type="button" class="pp-close" aria-label="Cerrar">×</button>
+    <h2 id="help-title">Cómo leer este mapa</h2>
+    <ul>
+      <li><b>Tres modos.</b> <i>California</i> muestra los eventos de ICE y los grupos de resistencia en el estado. <i>Casos nacionales</i>, los 10 casos que más pesaron en la opinión pública. <i>Opinión pública</i>, las encuestas. Lo que no pertenece al modo se ve atenuado.</li>
+      <li><b>Recorrido paso a paso.</b> Cuenta la historia en orden, en 10 pasos. Avanza solo cuando pulsas “Siguiente” o la flecha →, y puedes salir en cualquier paso.</li>
+      <li><b>Línea del tiempo.</b> Arrastra el control o usa ‹ › para ir de fecha en fecha. Los casos posteriores a la fecha elegida se atenúan.</li>
+      <li><b>Ubicaciones aproximadas.</b> Ningún punto marca una dirección exacta. Los de “ubicación general” llevan un halo punteado, y cada ficha indica su precisión.</li>
+      <li><b>Tipo de afirmación.</b> Las fuentes se marcan como <i>Evidencia</i>, <i>Opinión experta</i> o <i>Dato oficial no verificado</i>.</li>
+      <li><b>Encuestas.</b> Una línea une solo datos de una misma encuestadora. Que un caso y un cambio de opinión coincidan en el tiempo no prueba que uno cause el otro.</li>
+    </ul>
+    <p class="credits">Datos: US Census Bureau vía <code>us-atlas</code>; ciudades (top 1000) de plotly/datasets; relieve de Natural Earth. Capa ICE: <code>California_ICE_mapa.geojson</code>. Casos: <code>Casos_emblematicos_ICE.geojson</code>. Fuentes: <code>Fuentes_opinion_publica_ICE.json</code>, <code>Fuentes_videos_ICE.json</code> y <code>Opinion_inmigracion_Trump.json</code>.</p>
+  </div>
 
   <script src="lib/d3.min.js"></script>
   <script src="lib/topojson-client.min.js"></script>
   <script src="js/ice.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/fuentes-comun.js"></script>
   <script src="js/fuentes.js"></script>
   <script src="js/videos.js"></script>
+  <script src="js/opinion.js"></script>
   <script src="js/casos.js"></script>
+  <script src="js/tour.js"></script>
   <script src="js/map.js"></script>
 </body>
 </html>
