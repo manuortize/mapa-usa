@@ -2737,17 +2737,21 @@
     "estado": "MP",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Causa desconocida.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Arrestado el 21 ago por la policía de las Islas Marianas del Norte; pasó a ICE el 22 ago y murió al día siguiente en urgencias, tras ser hallado inconsciente. Causa en investigación. ICE no ha dicho si le hicieron la revisión médica de ingreso.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el comunicado de ICE (1 sep 2026, nueve días después de la muerte). ICE escribe «Lianyong Wei». China pidió explicaciones.",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, comunicado, 1 sep 2026",
+      "url": "https://www.ice.gov/news/releases/criminal-illegal-alien-china-passes-away-saipan-ice-facility"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "NPR, 2 sep 2026",
+      "url": "https://www.npr.org/2026/09/02/nx-s1-5953128/ice-detention-death-lianyong-wei"
+     },
+     {
+      "nombre": "RNZ",
+      "url": "https://www.rnz.co.nz/news/pacific/1254825/china-seeks-answers-after-citizen-dies-in-ice-custody-on-saipan"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -2776,17 +2780,21 @@
     "estado": "LA",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Causa no informada.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Hallado inconsciente; un médico del Winn Parish Medical Center certificó la muerte. Causa en investigación. Su familia dice que tenía diabetes tipo 1 y se quejaba de que no le daban insulina ni comida con regularidad; ICE dice que recibió atención adecuada.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el comunicado de ICE. Primer costarricense muerto bajo custodia de ICE en este mandato.",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, comunicado, sep 2026",
+      "url": "https://www.ice.gov/news/releases/criminal-illegal-alien-ice-custody-passes-away-winnfield-correctional-center"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "NBC News, sep 2026",
+      "url": "https://www.nbcnews.com/news/us-news/costa-rican-man-complained-lack-care-diabetes-death-ice-custody-family-rcna599374"
+     },
+     {
+      "nombre": "ABC News, sep 2026",
+      "url": "https://abcnews.com/US/costa-rican-immigrant-died-ice-custody-agency/story?id=136648665"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -2815,17 +2823,21 @@
     "estado": "LA",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Paro cardiaco por choque séptico.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Vecino de Laurel (Maryland) desde hacía unos 17 años; arrestado en Baltimore el 27 jun y detenido en Richwood. Hallado en apuros médicos el 28 sep; murió en el hospital a la mañana siguiente. Causa preliminar desconocida según ICE, pendiente de autopsia.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el comunicado de ICE. Corregido: la causa «paro cardiaco por choque séptico» venía de Wikipedia y no la confirma ninguna otra fuente; ICE dice que es desconocida. Un blog afirma que el forense dictaminó homicidio: sin confirmar.",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, comunicado, 1 oct 2026",
+      "url": "https://www.ice.gov/news/releases/illegal-alien-peru-passes-away-ice-custody-louisiana"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "CBS Baltimore, oct 2026",
+      "url": "https://www.cbsnews.com/baltimore/news/maryland-man-dies-ice-custody-louisiana/"
+     },
+     {
+      "nombre": "The Baltimore Banner, oct 2026",
+      "url": "https://www.thebanner.com/community/local-news/laurel-father-louisiana-ice-3INCG2HCMVCLPLUZW3RB62RQ54/"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -2854,17 +2866,21 @@
     "estado": "TX",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "Causa no informada; su hija dice que le negaron medicamentos.",
-    "verificacion": "Pendiente (solo lista secundaria; falta cotejar comunicado de ICE)",
-    "nota": "Datos tomados de una lista de Wikipedia que remite a comunicados de ICE. Cotejar con el comunicado antes de publicar.",
+    "resumen": "Residente permanente legal de Dallas, detenido por CBP en el puente Juárez-Lincoln el 26 jun. Hallado inconsciente en su cama; declarado muerto a las 10:10. Causa pendiente de autopsia. Su hija dice que le negaban la medicación para la diabetes, la hipertensión y el corazón; ICE dice que recibió atención médica.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 9 dic 2026 con el comunicado de ICE (20 oct 2026). ICE dice que obtuvo la residencia de forma fraudulenta por no declarar un arresto de 2004; el DHS no aportó prueba de condena.",
     "fuentes": [
      {
-      "nombre": "Wikipedia, List of deaths in ICE detention (compila comunicados de ICE)",
-      "url": "https://en.wikipedia.org/wiki/List_of_deaths_in_ICE_detention"
+      "nombre": "ICE, comunicado, 20 oct 2026",
+      "url": "https://www.ice.gov/news/releases/criminal-alien-mexico-passes-away-ice-custody-texas"
      },
      {
-      "nombre": "ICE, Detainee Death Reporting",
-      "url": "https://www.ice.gov/detain/detainee-death-reporting"
+      "nombre": "Scripps News",
+      "url": "https://www.scrippsnews.com/investigations/ice-inc/ice-detainee-found-dead-in-private-lockup-was-a-legal-permanent-resident"
+     },
+     {
+      "nombre": "KVUE, oct 2026",
+      "url": "https://www.kvue.com/article/news/politics/immigration-news/ice-identifies-dallas-man-died-laredo-detention-facility-disputes-familys-claims-about-medical-care/287-e3ba086b-246b-4e86-850b-6ed6bc343f28"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
