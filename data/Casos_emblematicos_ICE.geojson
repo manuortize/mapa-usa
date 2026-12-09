@@ -204,11 +204,11 @@
     "fecha_inicio": "2025-09-08",
     "fecha_fin": "2025-11-11",
     "fecha_texto": "Septiembre–noviembre de 2025",
-    "lugar": "Chicago y suburbios (Broadview, Franklin Park, Brighton Park, Little Village)",
+    "lugar": "Chicago y suburbios (Broadview, Franklin Park, Brighton Park, Little Village, North Center)",
     "estado": "IL",
     "agencia": "ICE / Border Patrol",
     "precision_geo": "Municipio (aproximada); punto en Broadview, sede del centro de procesamiento",
-    "resumen": "El 12 sep un agente de ICE mata a Silverio Villegas González en Franklin Park; el 4 oct Border Patrol dispara cinco veces a Marimar Martínez. Uso repetido de gas lacrimógeno en Broadview, Logan Square y Little Village.",
+    "resumen": "El 12 sep un agente de ICE mata a Silverio Villegas González en Franklin Park; el 4 oct Border Patrol dispara cinco veces a Marimar Martínez. Uso repetido de gas lacrimógeno en Broadview, Logan Square y Little Village. El 5 nov, agentes federales armados sacan de la guardería Rayito de Sol (North Center) a la maestra colombiana Diana Santillana Galeano mientras los padres dejaban a los niños; el DHS dice que había huido de una parada de tráfico y que la guardería no era el objetivo. Queda en libertad el 12 nov tras un fallo del juez federal Jeremy C. Daniel.",
     "impacto": "Solo medición regional. Chicago Council on Global Affairs (13–23 abr 2026, n=1,900), ciudad de Chicago: 70% dice que ICE ha ido demasiado lejos, 72% simpatiza más con manifestantes e inmigrantes que con los agentes y 21% lleva un silbato para alertar de ICE.",
     "encuestadoras": "Chicago Council on Global Affairs / Global Strategy Group",
     "fuentes": [
@@ -219,12 +219,27 @@
      {
       "nombre": "Chicago Council, 13 jul 2026",
       "url": "https://globalaffairs.org/research/public-opinion-survey/majorities-chicagoland-side-immigrants-and-protesters-over-ice"
+     },
+     {
+      "nombre": "Chicago Sun-Times / La Voz, 13 nov 2025",
+      "url": "https://chicago.suntimes.com/la-voz/2025/11/13/ms-diana-es-liberada-tras-fallo-judicial-que-considera-su-arresto-migratorio-en-una-guarderia-como-ilegal"
+     },
+     {
+      "nombre": "AP vía PBS NewsHour, 13 nov 2025",
+      "url": "https://www.pbs.org/newshour/nation/day-care-worker-detained-by-immigration-agents-in-chicago-released"
      }
     ],
     "foto": "",
-    "sin_verificar": "La encuesta se hizo cinco meses después; no hay medición nacional atribuida a este caso.",
+    "sin_verificar": "La encuesta se hizo cinco meses después; no hay medición nacional atribuida a este caso. Rayito de Sol: las fuentes hablan de \"agentes federales\" sin precisar si eran de ICE o de Border Patrol; la versión del DHS (persecución tras una parada de tráfico) no está verificada de forma independiente y no hay encuesta atribuida a este hecho.",
     "capa": "Casos emblemáticos",
-    "lugares_adicionales": [],
+    "lugares_adicionales": [
+     {
+      "lugar": "Guardería Rayito de Sol, 2550 W. Addison St., North Center (Chicago): detención de Diana Santillana Galeano, 5 nov 2025",
+      "lat": 41.9466,
+      "lon": -87.6915,
+      "precision_geo": "Dirección (aproximada)"
+     }
+    ],
     "fuentes_ids": [
      "F-05",
      "F-20"
