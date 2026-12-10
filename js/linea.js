@@ -42,7 +42,7 @@ function initLinea({ getMonth, setMonth, onUserInput = () => {} }) {
   let hover = null; // botón señalado (ratón o teclado) o { month } al pasar por el eje
   const laneOf = (b) => b.closest(".tl-lane");
   const laneOn = (l) => l.style.display !== "none";
-  const SW = { cal: "sw cat-operativo", casos: "sw sw-caso", cd: "sw sw-cd", pp: "sw sw-pp", mu: "sw sw-mu", dh: "sw sw-dh" };
+  const SW = { cal: "sw cat-operativo", casos: "sw sw-caso", cd: "sw sw-cd", pp: "sw sw-pp", mu: "sw sw-mu", dh: "sw sw-dh", pa: "sw sw-pa" };
 
   function itemHtml(b) {
     const lane = laneOf(b).dataset.lane;

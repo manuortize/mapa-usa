@@ -1,0 +1,1532 @@
+{
+ "titulo": "Papers",
+ "subtitulo": "Investigación académica sobre ICE y el control migratorio en EE. UU., con énfasis en Stanford y revistas de máximo prestigio",
+ "fecha": "2026-12-10",
+ "nota": "Uso interno DAL. Cada entrada se verificó en la página de la revista, el registro DOI, Europe PMC, el NBER o la página institucional. Los hallazgos están parafraseados en español del resumen o, cuando lo indica 'fuente_hallazgo', de la nota de prensa o del medio enlazado; no se añade interpretación. Los títulos en español son traducciones de trabajo. 'hallazgo' es null cuando solo se verificaron los metadatos.",
+ "grupos": [
+  "Revistas de máximo prestigio",
+  "Medicina y salud pública",
+  "Educación, criminología y mercado laboral",
+  "Revistas jurídicas"
+ ],
+ "resumen_cifras": {
+  "total": 29,
+  "revisados_por_pares": 20,
+  "con_autores_de_stanford": 8,
+  "por_grupo": {
+   "Revistas de máximo prestigio": 14,
+   "Medicina y salud pública": 6,
+   "Educación, criminología y mercado laboral": 5,
+   "Revistas jurídicas": 4
+  },
+  "por_revista": {
+   "PNAS": 7,
+   "Harvard Law Review": 2,
+   "New England Journal of Medicine": 2,
+   "JAMA Network Open": 2,
+   "The Journal of Law and Economics": 1,
+   "The Journal of Politics": 1,
+   "American Educational Research Journal": 1,
+   "American Political Science Review": 1,
+   "PLoS ONE": 1,
+   "Stanford Law Review": 1,
+   "Criminology & Public Policy": 1,
+   "American Journal of Sociology": 1,
+   "Review of Economics and Statistics": 1,
+   "Law & Society Review": 1,
+   "NBER Working Paper 35129": 1,
+   "JAMA": 1,
+   "American Economic Review": 1,
+   "Pediatrics": 1,
+   "Yale Law Journal (Forum)": 1,
+   "NBER Working Paper 36026": 1
+  },
+  "por_anio": {
+   "2014": 1,
+   "2015": 1,
+   "2019": 2,
+   "2020": 1,
+   "2021": 2,
+   "2023": 2,
+   "2024": 3,
+   "2025": 2,
+   "2026": 15
+  },
+  "por_tema": {
+   "Salud": 7,
+   "Cooperación local-federal (Secure Communities, 287(g))": 4,
+   "Seguridad y denuncia de delitos": 3,
+   "Confianza y participación": 2,
+   "Detención": 2,
+   "Mercado laboral": 2,
+   "Educación": 1,
+   "Miedo y percepción": 1,
+   "Disuasión y detención": 1,
+   "Historia del control migratorio": 1,
+   "Programas sociales": 1,
+   "Muertes en detención": 1,
+   "Derecho y poder ejecutivo": 1,
+   "Arrestos de ICE": 1,
+   "Tribunales de inmigración": 1
+  }
+ },
+ "no_encontrado": [
+  "Stanford Immigration Policy Lab (immigrationlab.org): su portada y la primera página del archivo de publicaciones no listan trabajos sobre ICE; PA-01 aparece en la página de Sociología de Stanford.",
+  "Science, Nature, QJE, ASR y The Lancet: no se encontraron artículos de investigación sobre ICE en esta búsqueda.",
+  "Health Affairs: hay un policy brief (oct 2025) sobre costos de salud de políticas migratorias; la página no cargó y no se incluyó."
+ ],
+ "papers": [
+  {
+   "id": "PA-14",
+   "grupo": "Revistas de máximo prestigio",
+   "disciplina": "Derecho y economía",
+   "tipo": "Artículo de investigación",
+   "revisado_por_pares": true,
+   "fecha": "2014-11-01",
+   "titulo": "Does Immigration Enforcement Reduce Crime? Evidence from Secure Communities",
+   "titulo_es": "¿Reduce el delito el control migratorio? Evidencia de Secure Communities",
+   "autores": [
+    {
+     "nombre": "Thomas J. Miles",
+     "afiliacion": "No verificada"
+    },
+    {
+     "nombre": "Adam B. Cox",
+     "afiliacion": "No verificada"
+    }
+   ],
+   "revista": "The Journal of Law and Economics",
+   "cita": "J. Law & Econ. 57(4): 937-973",
+   "doi": "10.1086/680935",
+   "url": "https://doi.org/10.1086/680935",
+   "tema": "Seguridad y denuncia de delitos",
+   "mandato": "Antes de Trump",
+   "periodo_datos": "Secure Communities",
+   "hallazgo": null,
+   "fuente_hallazgo": null,
+   "nota_verificacion": "Solo metadatos verificados (Crossref). Resumen y afiliaciones no revisados: no mostrar hallazgo.",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "acceso_abierto": null,
+   "doi_url": "https://doi.org/10.1086/680935",
+   "stanford": false,
+   "fecha_precision": "mes",
+   "anio": 2014,
+   "universidades": [
+    "No verificada"
+   ]
+  },
+  {
+   "id": "PA-11",
+   "grupo": "Revistas de máximo prestigio",
+   "disciplina": "Ciencia política",
+   "tipo": "Artículo de investigación",
+   "revisado_por_pares": true,
+   "fecha": "2015-07-07",
+   "titulo": "Immigration Enforcement and the Redistribution of Political Trust",
+   "titulo_es": "El control migratorio y la redistribución de la confianza política",
+   "autores": [
+    {
+     "nombre": "Rene R. Rocha",
+     "afiliacion": "University of Iowa"
+    },
+    {
+     "nombre": "Benjamin R. Knoll",
+     "afiliacion": "Centre College"
+    },
+    {
+     "nombre": "Robert D. Wrinkle",
+     "afiliacion": "University of Texas–Pan American"
+    }
+   ],
+   "revista": "The Journal of Politics",
+   "cita": "JOP 77(4): 901-913",
+   "doi": "10.1086/681810",
+   "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/681810",
+   "tema": "Confianza y participación",
+   "mandato": "Antes de Trump",
+   "periodo_datos": "Antes de 2015",
+   "hallazgo": "La aplicación de la ley migratoria desplaza la confianza en el gobierno, que baja entre inmigrantes con menos recursos y sube entre anglos, lo que perpetúa desigualdades políticas existentes.",
+   "fuente_hallazgo": "Resumen",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "acceso_abierto": null,
+   "nota_verificacion": "Metadatos verificados en el registro DOI (Crossref) o en la página de la revista; hallazgo tomado del resumen.",
+   "doi_url": "https://doi.org/10.1086/681810",
+   "stanford": false,
+   "fecha_precision": "día",
+   "anio": 2015,
+   "universidades": [
+    "Centre College",
+    "University of Iowa",
+    "University of Texas–Pan American"
+   ]
+  },
+  {
+   "id": "PA-21",
+   "grupo": "Educación, criminología y mercado laboral",
+   "disciplina": "Educación",
+   "tipo": "Artículo de investigación",
+   "revisado_por_pares": true,
+   "fecha": "2019-07-01",
+   "titulo": "Vanished Classmates: The Effects of Local Immigration Enforcement on School Enrollment",
+   "titulo_es": "Compañeros desaparecidos: los efectos del control migratorio local en la matrícula escolar",
+   "autores": [
+    {
+     "nombre": "Thomas S. Dee",
+     "afiliacion": "Stanford University; NBER"
+    },
+    {
+     "nombre": "Mark Murphy",
+     "afiliacion": "Stanford University"
+    }
+   ],
+   "revista": "American Educational Research Journal",
+   "cita": "AERJ 57(2): 694-727 (2020)",
+   "doi": "10.3102/0002831219860816",
+   "url": "https://doi.org/10.3102/0002831219860816",
+   "url_alternativa": "https://www.nber.org/papers/w25080",
+   "url_pdf": "https://Tom-Dee.github.io/files/AERJ 2020.pdf",
+   "tema": "Educación",
+   "mandato": "Antes de Trump",
+   "periodo_datos": "Acuerdos 287(g) hasta 2012",
+   "hallazgo": "Los acuerdos locales con ICE (287(g)) redujeron casi 10% el número de estudiantes hispanos en dos años, sin efecto en estudiantes no hispanos; los acuerdos anteriores a 2012 desplazaron a más de 300.000 estudiantes hispanos.",
+   "fuente_hallazgo": "Resumen (NBER w25080)",
+   "nota_verificacion": "Metadatos en Crossref (en línea jul 2019, impreso abr 2020). Resumen de la versión NBER.",
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "acceso_abierto": null,
+   "doi_url": "https://doi.org/10.3102/0002831219860816",
+   "stanford": true,
+   "fecha_precision": "mes",
+   "anio": 2019,
+   "universidades": [
+    "Stanford University",
+    "Stanford University; NBER"
+   ]
+  },
+  {
+   "id": "PA-10",
+   "grupo": "Revistas de máximo prestigio",
+   "disciplina": "Ciencia política",
+   "tipo": "Artículo de investigación",
+   "revisado_por_pares": true,
+   "fecha": "2019-11-01",
+   "titulo": "How Partisan Is Local Law Enforcement? Evidence from Sheriff Cooperation with Immigration Authorities",
+   "titulo_es": "¿Qué tan partidista es la policía local? Evidencia de la cooperación de los alguaciles con las autoridades migratorias",
+   "autores": [
+    {
+     "nombre": "Daniel M. Thompson",
+     "afiliacion": "Stanford University"
+    }
+   ],
+   "revista": "American Political Science Review",
+   "cita": "APSR 114(1): 222-236 (2020)",
+   "doi": "10.1017/S0003055419000613",
+   "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/abs/how-partisan-is-local-law-enforcement-evidence-from-sheriff-cooperation-with-immigration-authorities/A1E4CE5955A7C7468586E0464B74782F",
+   "tema": "Cooperación local-federal (Secure Communities, 287(g))",
+   "mandato": "Obama",
+   "periodo_datos": "Solicitudes de retención de ICE",
+   "hallazgo": "En el cumplimiento de solicitudes de retención de ICE, los alguaciles (sheriffs) demócratas y republicanos cooperan casi en la misma proporción.",
+   "fuente_hallazgo": "Resumen",
+   "nota_verificacion": "Publicado en línea en noviembre de 2019; número impreso de febrero de 2020.",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "acceso_abierto": null,
+   "doi_url": "https://doi.org/10.1017/S0003055419000613",
+   "stanford": true,
+   "fecha_precision": "mes",
+   "anio": 2019,
+   "universidades": [
+    "Stanford University"
+   ]
+  },
+  {
+   "id": "PA-06",
+   "grupo": "Revistas de máximo prestigio",
+   "disciplina": "Sociología",
+   "tipo": "Artículo de investigación",
+   "revisado_por_pares": true,
+   "fecha": "2020-04-06",
+   "titulo": "Latinos' deportation fears by citizenship and legal status, 2007 to 2018",
+   "titulo_es": "El miedo de los latinos a la deportación según ciudadanía y estatus legal, 2007-2018",
+   "autores": [
+    {
+     "nombre": "Asad L. Asad",
+     "afiliacion": "Sociología, Stanford University"
+    }
+   ],
+   "revista": "PNAS",
+   "cita": "PNAS 117(16): 8836-8844",
+   "doi": "10.1073/pnas.1915460117",
+   "url": "https://www.pnas.org/doi/10.1073/pnas.1915460117",
+   "acceso_abierto": true,
+   "tema": "Miedo y percepción",
+   "mandato": "Bush, Obama y Trump 1",
+   "periodo_datos": "2007-2018",
+   "hallazgo": "Con seis años de la National Survey of Latinos, el miedo a la deportación es alto y estable entre latinos no ciudadanos desde 2007, mientras que entre latinos ciudadanos aumentó sustancialmente desde la elección presidencial de 2016. El autor lo atribuye a una mayor conciencia nacional sobre la política de deportación, no a cambios observables en las tasas de deportación.",
+   "fuente_hallazgo": "Resumen",
+   "nota_verificacion": "Resumen leído en pnas.org (acceso libre).",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "doi_url": "https://doi.org/10.1073/pnas.1915460117",
+   "stanford": true,
+   "fecha_precision": "día",
+   "anio": 2020,
+   "universidades": [
+    "Sociología, Stanford University"
+   ]
+  },
+  {
+   "id": "PA-18",
+   "grupo": "Medicina y salud pública",
+   "disciplina": "Salud pública / Políticas públicas",
+   "tipo": "Artículo de investigación",
+   "revisado_por_pares": true,
+   "fecha": "2021-02-03",
+   "titulo": "Heightened immigration enforcement impacts US citizens' birth outcomes: Evidence from early ICE interventions in North Carolina",
+   "titulo_es": "La intensificación del control migratorio afecta los resultados al nacer de ciudadanos estadounidenses: evidencia de las primeras intervenciones de ICE en Carolina del Norte",
+   "autores": [
+    {
+     "nombre": "Romina Tome",
+     "afiliacion": "Duke University"
+    },
+    {
+     "nombre": "Marcos A. Rangel",
+     "afiliacion": "Duke University"
+    },
+    {
+     "nombre": "Christina M. Gibson-Davis",
+     "afiliacion": "Duke University"
+    },
+    {
+     "nombre": "Laura Bellows",
+     "afiliacion": "Duke University"
+    }
+   ],
+   "revista": "PLoS ONE",
+   "cita": "PLoS ONE 16(2): e0245020",
+   "doi": "10.1371/journal.pone.0245020",
+   "url": "https://doi.org/10.1371/journal.pone.0245020",
+   "acceso_abierto": true,
+   "tema": "Salud",
+   "mandato": "Antes de Trump",
+   "periodo_datos": "Primeros acuerdos 287(g) en Carolina del Norte",
+   "lugar": "Carolina del Norte",
+   "lat": 35.7796,
+   "lon": -78.6382,
+   "hallazgo": "La introducción del programa 287(g) se asocia a una reducción estimada de 58,54 gramos en el peso al nacer.",
+   "fuente_hallazgo": "Resumen",
+   "nota_verificacion": "Registro en DOAJ; afiliaciones según páginas de Duke (Sanford School y Center for Child and Family Policy). Fecha de publicación según nota de prensa de Duke (3 feb 2021).",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "fuente_hallazgo_url": null,
+   "casos_relacionados": [],
+   "doi_url": "https://doi.org/10.1371/journal.pone.0245020",
+   "stanford": false,
+   "fecha_precision": "día",
+   "anio": 2021,
+   "universidades": [
+    "Duke University"
+   ]
+  },
+  {
+   "id": "PA-07",
+   "grupo": "Revistas de máximo prestigio",
+   "disciplina": "Derecho / Sociología",
+   "tipo": "Artículo de investigación",
+   "revisado_por_pares": true,
+   "fecha": "2021-05-17",
+   "titulo": "The unintended consequences of US immigration enforcement policies",
+   "titulo_es": "Las consecuencias no deseadas de las políticas de control migratorio de EE. UU.",
+   "autores": [
+    {
+     "nombre": "Emily Ryo",
+     "afiliacion": "Gould School of Law, University of Southern California (hoy en Duke)"
+    }
+   ],
+   "revista": "PNAS",
+   "cita": "PNAS 118(21): e2103000118",
+   "doi": "10.1073/pnas.2103000118",
+   "url": "https://www.pnas.org/doi/10.1073/pnas.2103000118",
+   "tema": "Disuasión y detención",
+   "mandato": "Trump 1",
+   "periodo_datos": "Encuestas en El Salvador, Guatemala, Honduras y México",
+   "hallazgo": "No encuentra evidencia de que las políticas punitivas de EE. UU. cambien la intención de migrar. La detención migratoria puede fomentar la percepción de que el sistema migratorio estadounidense carece de equidad procesal y de resultados.",
+   "fuente_hallazgo": "Resumen",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "acceso_abierto": null,
+   "nota_verificacion": "Metadatos verificados en el registro DOI (Crossref) o en la página de la revista; hallazgo tomado del resumen.",
+   "doi_url": "https://doi.org/10.1073/pnas.2103000118",
+   "stanford": false,
+   "fecha_precision": "día",
+   "anio": 2021,
+   "universidades": [
+    "Gould School of Law, University of Southern California (hoy en Duke)"
+   ]
+  },
+  {
+   "id": "PA-29",
+   "grupo": "Revistas jurídicas",
+   "disciplina": "Derecho",
+   "tipo": "Artículo jurídico",
+   "revisado_por_pares": false,
+   "fecha": "2023-02-01",
+   "titulo": "How Immigration Detention Became Exceptional",
+   "titulo_es": "Cómo la detención migratoria se volvió excepcional",
+   "autores": [
+    {
+     "nombre": "Paulina D. Arnold",
+     "afiliacion": "Tulane University Law School"
+    }
+   ],
+   "revista": "Stanford Law Review",
+   "cita": "75 Stan. L. Rev. 261 (2023)",
+   "doi": null,
+   "url": "https://www.stanfordlawreview.org/print/article/how-immigration-detention-became-exceptional/",
+   "acceso_abierto": true,
+   "tema": "Detención",
+   "mandato": "Varios",
+   "periodo_datos": null,
+   "hallazgo": "El trato excepcional de la detención migratoria es una doctrina moderna, no algo impuesto por la historia.",
+   "fuente_hallazgo": "Texto del artículo",
+   "nota_verificacion": "Página leída en stanfordlawreview.org. Volumen 75, n.º 2; mes aproximado.",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "doi_url": null,
+   "stanford": false,
+   "fecha_precision": "mes",
+   "anio": 2023,
+   "universidades": [
+    "Tulane University Law School"
+   ]
+  },
+  {
+   "id": "PA-23",
+   "grupo": "Educación, criminología y mercado laboral",
+   "disciplina": "Criminología",
+   "tipo": "Artículo de investigación",
+   "revisado_por_pares": true,
+   "fecha": "2023-03-14",
+   "titulo": "Federal–local partnerships on immigration law enforcement: Are the policies effective in reducing violent victimization?",
+   "titulo_es": "Alianzas federales-locales de control migratorio: ¿reducen la victimización violenta?",
+   "autores": [
+    {
+     "nombre": "Eric P. Baumer",
+     "afiliacion": "Penn State University"
+    },
+    {
+     "nombre": "Min Xie",
+     "afiliacion": "University of Maryland"
+    }
+   ],
+   "revista": "Criminology & Public Policy",
+   "cita": "CPP 22(3) (2023)",
+   "doi": "10.1111/1745-9133.12619",
+   "url": "https://doi.org/10.1111/1745-9133.12619",
+   "url_alternativa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11309025/",
+   "acceso_abierto": true,
+   "tema": "Seguridad y denuncia de delitos",
+   "mandato": "Antes de Trump",
+   "periodo_datos": "NCVS 2005-2014",
+   "hallazgo": "Con la National Crime Victimization Survey, la activación de Secure Communities y de los acuerdos 287(g) aumentó significativamente el riesgo de victimización violenta entre latinos, sin efecto visible en blancos no latinos ni en afroamericanos.",
+   "fuente_hallazgo": "Resumen",
+   "url_pdf": null,
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "nota_verificacion": "Metadatos verificados en el registro DOI (Crossref) o en la página de la revista; hallazgo tomado del resumen.",
+   "doi_url": "https://doi.org/10.1111/1745-9133.12619",
+   "stanford": false,
+   "fecha_precision": "día",
+   "anio": 2023,
+   "universidades": [
+    "Penn State University",
+    "University of Maryland"
+   ]
+  },
+  {
+   "id": "PA-05",
+   "grupo": "Revistas de máximo prestigio",
+   "disciplina": "Sociología / Salud mental",
+   "tipo": "Artículo de investigación",
+   "revisado_por_pares": true,
+   "fecha": "2024-02-20",
+   "titulo": "Deportation threat predicts Latino US citizens and noncitizens' psychological distress, 2011 to 2018",
+   "titulo_es": "La amenaza de deportación predice el malestar psicológico de latinos ciudadanos y no ciudadanos, 2011-2018",
+   "autores": [
+    {
+     "nombre": "Amy L. Johnson",
+     "afiliacion": "Sociología, Lehigh University"
+    },
+    {
+     "nombre": "Christopher Levesque",
+     "afiliacion": "Sociología, Kenyon College"
+    },
+    {
+     "nombre": "Neil A. Lewis Jr.",
+     "afiliacion": "Comunicación, Cornell University"
+    },
+    {
+     "nombre": "Asad L. Asad",
+     "afiliacion": "Sociología, Stanford University"
+    }
+   ],
+   "revista": "PNAS",
+   "cita": "PNAS 121(9): e2306554121",
+   "doi": "10.1073/pnas.2306554121",
+   "url": "https://www.pnas.org/doi/10.1073/pnas.2306554121",
+   "tema": "Salud",
+   "mandato": "Obama y Trump 1",
+   "periodo_datos": "2011-2018",
+   "hallazgo": "Tanto los eventos nacionales de alto perfil como los cambios graduales en la amenaza de deportación tienen alguna influencia, pero los cambios graduales se asocian de forma más consistente con el malestar psicológico de latinos ciudadanos y no ciudadanos.",
+   "fuente_hallazgo": "Resumen",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "acceso_abierto": null,
+   "nota_verificacion": "Metadatos verificados en el registro DOI (Crossref) o en la página de la revista; hallazgo tomado del resumen.",
+   "doi_url": "https://doi.org/10.1073/pnas.2306554121",
+   "stanford": true,
+   "fecha_precision": "día",
+   "anio": 2024,
+   "universidades": [
+    "Comunicación, Cornell University",
+    "Sociología, Kenyon College",
+    "Sociología, Lehigh University",
+    "Sociología, Stanford University"
+   ]
+  },
+  {
+   "id": "PA-12",
+   "grupo": "Revistas de máximo prestigio",
+   "disciplina": "Sociología",
+   "tipo": "Artículo de investigación",
+   "revisado_por_pares": true,
+   "fecha": "2024-03-01",
+   "titulo": "The Control Boom: US Interior Immigration Enforcement, 1971–2010",
+   "titulo_es": "El auge del control: la aplicación de la ley migratoria en el interior de EE. UU., 1971-2010",
+   "autores": [
+    {
+     "nombre": "Margot Moinester",
+     "afiliacion": "Washington University in St. Louis"
+    }
+   ],
+   "revista": "American Journal of Sociology",
+   "cita": "AJS 129(5): 1447-1492 (2024)",
+   "doi": "10.1086/729619",
+   "url": "https://www.journals.uchicago.edu/doi/10.1086/729619",
+   "tema": "Historia del control migratorio",
+   "mandato": "Antes de Trump",
+   "periodo_datos": "1971-2010",
+   "hallazgo": "Reconstruye la expansión de la aplicación de la ley migratoria en el interior del país entre 1971 y 2010; los no ciudadanos latinoamericanos fueron afectados de forma desproporcionada.",
+   "fuente_hallazgo": "Resumen",
+   "nota_verificacion": "Número de marzo de 2024 (vol. 129, n.º 5); fecha exacta del día no verificada.",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "acceso_abierto": null,
+   "doi_url": "https://doi.org/10.1086/729619",
+   "stanford": false,
+   "fecha_precision": "mes",
+   "anio": 2024,
+   "universidades": [
+    "Washington University in St. Louis"
+   ]
+  },
+  {
+   "id": "PA-13",
+   "grupo": "Revistas de máximo prestigio",
+   "disciplina": "Economía",
+   "tipo": "Artículo de investigación",
+   "revisado_por_pares": true,
+   "fecha": "2024-11-01",
+   "titulo": "Fear and the Safety Net: Evidence from Secure Communities",
+   "titulo_es": "El miedo y la red de protección social: evidencia de Secure Communities",
+   "autores": [
+    {
+     "nombre": "Marcella Alsan",
+     "afiliacion": "Harvard Kennedy School"
+    },
+    {
+     "nombre": "Crystal S. Yang",
+     "afiliacion": "Harvard Law School"
+    }
+   ],
+   "revista": "Review of Economics and Statistics",
+   "cita": "REStat 106(6): 1427-1441 (2024)",
+   "doi": "10.1162/rest_a_01250",
+   "url": "https://doi.org/10.1162/rest_a_01250",
+   "url_alternativa": "https://www.nber.org/papers/w24731",
+   "tema": "Programas sociales",
+   "mandato": "Antes de Trump",
+   "periodo_datos": "Secure Communities (2008-2014)",
+   "hallazgo": "Los hogares hispanos encabezados por ciudadanos redujeron significativamente su participación en dos grandes programas federales de asistencia social.",
+   "fuente_hallazgo": "Resumen",
+   "nota_verificacion": "Cita en RePEc/EconPapers; página de Harvard Kennedy School. Número 6 de 2024; mes no verificado. Afiliaciones según páginas de Harvard (HKS y HLS).",
+   "url_pdf": null,
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "acceso_abierto": null,
+   "doi_url": "https://doi.org/10.1162/rest_a_01250",
+   "stanford": false,
+   "fecha_precision": "año",
+   "anio": 2024,
+   "universidades": [
+    "Harvard Kennedy School",
+    "Harvard Law School"
+   ]
+  },
+  {
+   "id": "PA-22",
+   "grupo": "Educación, criminología y mercado laboral",
+   "disciplina": "Sociología / Derecho",
+   "tipo": "Artículo de investigación",
+   "revisado_por_pares": true,
+   "fecha": "2025-01-01",
+   "titulo": "Spatial and temporal contexts of formal social control and system involvement: US Latinos under immigration policing",
+   "titulo_es": "Contextos espaciales y temporales del control social formal y la participación institucional: los latinos de EE. UU. bajo vigilancia migratoria",
+   "autores": [
+    {
+     "nombre": "Asad L. Asad",
+     "afiliacion": "Sociología, Stanford University"
+    },
+    {
+     "nombre": "Livia Baer-Bositis",
+     "afiliacion": "Stanford University (doctorado)"
+    }
+   ],
+   "revista": "Law & Society Review",
+   "cita": "Law & Society Review (2025)",
+   "doi": "10.1017/lsr.2024.57",
+   "url": "https://doi.org/10.1017/lsr.2024.57",
+   "tema": "Confianza y participación",
+   "mandato": "Varios",
+   "periodo_datos": null,
+   "hallazgo": "La aplicación intensiva de la ley migratoria reduce la probabilidad de que latinos, ciudadanos y no ciudadanos, participen en instituciones que llevan registros formales; entre quienes participan, el tiempo de participación no cambia.",
+   "fuente_hallazgo": "Departamento de Sociología de Stanford",
+   "fuente_hallazgo_url": "https://sociology.stanford.edu/intensified-immigration-enforcement-discourages-latino-us-citizens-and-noncitizens-engaging-key",
+   "nota_verificacion": "Año y DOI según Stanford Sociology y el perfil de Asad; fecha exacta no verificada (se usa 1 ene 2025).",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "acceso_abierto": null,
+   "doi_url": "https://doi.org/10.1017/lsr.2024.57",
+   "stanford": true,
+   "fecha_precision": "año",
+   "anio": 2025,
+   "universidades": [
+    "Sociología, Stanford University",
+    "Stanford University (doctorado)"
+   ]
+  },
+  {
+   "id": "PA-27",
+   "grupo": "Revistas jurídicas",
+   "disciplina": "Derecho",
+   "tipo": "Artículo jurídico",
+   "revisado_por_pares": false,
+   "fecha": "2025-02-01",
+   "titulo": "The Law and Lawlessness of U.S. Immigration Detention",
+   "titulo_es": "La ley y la ilegalidad de la detención migratoria en EE. UU.",
+   "autores": [
+    {
+     "nombre": "Alina Das",
+     "afiliacion": "NYU School of Law"
+    }
+   ],
+   "revista": "Harvard Law Review",
+   "cita": "138 Harv. L. Rev. 1186 (2025)",
+   "doi": null,
+   "url": "https://harvardlawreview.org/print/vol-138/the-law-and-lawlessness-of-u-s-immigration-detention/",
+   "url_pdf": "https://harvardlawreview.org/wp-content/uploads/2025/02/138-Harv.-L.-Rev.-1186.pdf",
+   "acceso_abierto": true,
+   "tema": "Detención",
+   "mandato": "Varios",
+   "periodo_datos": null,
+   "hallazgo": "Los tribunales federales han confundido el interés del Congreso en la exclusión y deportación con su interés en las condiciones de detención, que históricamente ha buscado que sean humanas y civiles.",
+   "fuente_hallazgo": "Texto del artículo",
+   "nota_verificacion": "PDF leído en harvardlawreview.org. Mes según la ruta del PDF (febrero 2025).",
+   "url_alternativa": null,
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "doi_url": null,
+   "stanford": false,
+   "fecha_precision": "mes",
+   "anio": 2025,
+   "universidades": [
+    "NYU School of Law"
+   ]
+  },
+  {
+   "id": "PA-19",
+   "grupo": "Medicina y salud pública",
+   "disciplina": "Medicina",
+   "tipo": "Perspectiva (ensayo)",
+   "revisado_por_pares": false,
+   "fecha": "2026-03-12",
+   "titulo": "Health Consequences of Immigration Enforcement in U.S. Communities",
+   "titulo_es": "Consecuencias para la salud del control migratorio en las comunidades de EE. UU.",
+   "autores": [
+    {
+     "nombre": "Melissa Arguello Belli",
+     "afiliacion": "Portland, Oregón"
+    }
+   ],
+   "revista": "New England Journal of Medicine",
+   "cita": "NEJM 394(11): 1044-1046",
+   "doi": "10.1056/NEJMp2516715",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMp2516715",
+   "tema": "Salud",
+   "mandato": "Trump 2",
+   "periodo_datos": null,
+   "hallazgo": null,
+   "fuente_hallazgo": null,
+   "nota_verificacion": "Solo metadatos verificados (Crossref). Texto no leído: no mostrar hallazgo.",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "acceso_abierto": null,
+   "doi_url": "https://doi.org/10.1056/NEJMp2516715",
+   "stanford": false,
+   "fecha_precision": "día",
+   "anio": 2026,
+   "universidades": [
+    "Portland, Oregón"
+   ]
+  },
+  {
+   "id": "PA-24",
+   "grupo": "Educación, criminología y mercado laboral",
+   "disciplina": "Economía",
+   "tipo": "Working paper (NBER)",
+   "revisado_por_pares": false,
+   "fecha": "2026-04-01",
+   "titulo": "Labor Market Impacts of ICE Activity in Trump 2.0",
+   "titulo_es": "Efectos de la actividad de ICE en el mercado laboral durante Trump 2.0",
+   "autores": [
+    {
+     "nombre": "Elizabeth Cox",
+     "afiliacion": "University of Colorado Boulder"
+    },
+    {
+     "nombre": "Chloe N. East",
+     "afiliacion": "University of Colorado Boulder; NBER"
+    }
+   ],
+   "revista": "NBER Working Paper 35129",
+   "cita": "NBER w35129",
+   "doi": "10.3386/w35129",
+   "url": "https://www.nber.org/papers/w35129",
+   "url_pdf": "https://www.nber.org/system/files/working_papers/w35129/w35129.pdf",
+   "acceso_abierto": true,
+   "tema": "Mercado laboral",
+   "mandato": "Trump 2",
+   "periodo_datos": "oct 2023-nov 2025",
+   "hallazgo": "Los inmigrantes probablemente indocumentados que permanecen en EE. UU. trabajaron menos en los sectores afectados (caída de alrededor de 4% en el empleo); no encuentran efectos positivos para trabajadores nacidos en EE. UU. y sí efectos negativos para hombres nacidos en EE. UU. con menor educación en esos sectores.",
+   "fuente_hallazgo": "Resumen",
+   "nota_verificacion": "PDF leído en nber.org. Sin revisión por pares. Periodo de datos según CU Boulder.",
+   "url_alternativa": null,
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "doi_url": "https://doi.org/10.3386/w35129",
+   "stanford": false,
+   "fecha_precision": "mes",
+   "anio": 2026,
+   "universidades": [
+    "University of Colorado Boulder",
+    "University of Colorado Boulder; NBER"
+   ]
+  },
+  {
+   "id": "PA-01",
+   "grupo": "Revistas de máximo prestigio",
+   "disciplina": "Sociología / Ciencia política",
+   "tipo": "Artículo de investigación",
+   "revisado_por_pares": true,
+   "fecha": "2026-04-06",
+   "titulo": "Reconsideration of Secure Communities rollout reveals preemptive local-federal cooperation in immigration enforcement",
+   "titulo_es": "Reconsiderar la implantación de Secure Communities revela una cooperación local-federal anticipada en el control migratorio",
+   "autores": [
+    {
+     "nombre": "Cesar D. Vargas Nunez",
+     "afiliacion": "Immigration Policy Lab, Stanford University; Claremont McKenna College"
+    },
+    {
+     "nombre": "Sakshina Bhatt",
+     "afiliacion": "Immigration Policy Lab, Stanford University"
+    },
+    {
+     "nombre": "Basil F. Seif",
+     "afiliacion": "Immigration Policy Lab, Stanford University"
+    },
+    {
+     "nombre": "Fernando S. Mendoza",
+     "afiliacion": "Immigration Policy Lab y Facultad de Medicina, Stanford University"
+    },
+    {
+     "nombre": "David D. Laitin",
+     "afiliacion": "Immigration Policy Lab y Ciencia Política, Stanford University"
+    },
+    {
+     "nombre": "Asad L. Asad",
+     "afiliacion": "Immigration Policy Lab y Sociología, Stanford University"
+    }
+   ],
+   "revista": "PNAS",
+   "cita": "PNAS 123(15): e2510928123",
+   "doi": "10.1073/pnas.2510928123",
+   "url": "https://www.pnas.org/doi/10.1073/pnas.2510928123",
+   "tema": "Cooperación local-federal (Secure Communities, 287(g))",
+   "mandato": "Antes de Trump",
+   "periodo_datos": "2008-2013",
+   "hallazgo": "La fecha en que cada estado firmó su Memorando de Acuerdo (MOA) con ICE predice de forma consistente aumentos en las solicitudes de retención (detainers), los traslados a custodia de ICE y las deportaciones en cada condado, incluso antes de la activación formal del programa. El efecto es mayor en condados con vínculos previos de cooperación local-federal (acuerdos 287(g)).",
+   "fuente_hallazgo": "Resumen",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "acceso_abierto": null,
+   "nota_verificacion": "Metadatos verificados en el registro DOI (Crossref) o en la página de la revista; hallazgo tomado del resumen.",
+   "doi_url": "https://doi.org/10.1073/pnas.2510928123",
+   "stanford": true,
+   "fecha_precision": "día",
+   "anio": 2026,
+   "universidades": [
+    "Immigration Policy Lab y Ciencia Política, Stanford University",
+    "Immigration Policy Lab y Facultad de Medicina, Stanford University",
+    "Immigration Policy Lab y Sociología, Stanford University",
+    "Immigration Policy Lab, Stanford University",
+    "Immigration Policy Lab, Stanford University; Claremont McKenna College"
+   ]
+  },
+  {
+   "id": "PA-20",
+   "grupo": "Medicina y salud pública",
+   "disciplina": "Pediatría",
+   "tipo": "Perspectiva (ensayo)",
+   "revisado_por_pares": false,
+   "fecha": "2026-04-09",
+   "titulo": "Effects of Pervasive Immigration Enforcement on Children's Health",
+   "titulo_es": "Efectos del control migratorio generalizado en la salud infantil",
+   "autores": [
+    {
+     "nombre": "Nikhil A. Patel",
+     "afiliacion": "Thrive Center, Georgetown University"
+    },
+    {
+     "nombre": "Amy Hunter",
+     "afiliacion": "Thrive Center, Georgetown University"
+    },
+    {
+     "nombre": "Royce B. Murray",
+     "afiliacion": "RBM Insight"
+    }
+   ],
+   "revista": "New England Journal of Medicine",
+   "cita": "NEJM 394(14): 1360-1363",
+   "doi": "10.1056/NEJMp2601176",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMp2601176",
+   "tema": "Salud",
+   "mandato": "Trump 2",
+   "periodo_datos": null,
+   "hallazgo": null,
+   "fuente_hallazgo": null,
+   "nota_verificacion": "Solo metadatos verificados (Crossref). Texto no leído: no mostrar hallazgo.",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "acceso_abierto": null,
+   "doi_url": "https://doi.org/10.1056/NEJMp2601176",
+   "stanford": false,
+   "fecha_precision": "día",
+   "anio": 2026,
+   "universidades": [
+    "RBM Insight",
+    "Thrive Center, Georgetown University"
+   ]
+  },
+  {
+   "id": "PA-08",
+   "grupo": "Revistas de máximo prestigio",
+   "disciplina": "Medicina / Salud pública",
+   "tipo": "Artículo de investigación",
+   "revisado_por_pares": true,
+   "fecha": "2026-04-16",
+   "titulo": "Mortality in US Immigration and Customs Enforcement Detention",
+   "titulo_es": "Mortalidad en la detención de ICE",
+   "autores": [
+    {
+     "nombre": "Sanjay Basu",
+     "afiliacion": "Medicina, UC San Francisco"
+    },
+    {
+     "nombre": "Benjamin Q. Huynh",
+     "afiliacion": "Johns Hopkins Bloomberg School of Public Health"
+    },
+    {
+     "nombre": "Mathew V. Kiang",
+     "afiliacion": "Epidemiología, Stanford University School of Medicine"
+    },
+    {
+     "nombre": "Elizabeth T. Chin",
+     "afiliacion": "Johns Hopkins Bloomberg School of Public Health"
+    },
+    {
+     "nombre": "Jason R. Andrews",
+     "afiliacion": "Enfermedades infecciosas, Stanford University School of Medicine"
+    }
+   ],
+   "revista": "JAMA",
+   "cita": "JAMA 335(18): 1632",
+   "doi": "10.1001/jama.2026.3719",
+   "url": "https://doi.org/10.1001/jama.2026.3719",
+   "tema": "Muertes en detención",
+   "mandato": "AF 2004 a Trump 2",
+   "periodo_datos": "AF 2004-19 ene 2026",
+   "casos_relacionados": [
+    "CE-06"
+   ],
+   "hallazgo": "La tasa de mortalidad en detención de ICE pasó de 127,7 por 100.000 personas-año (año fiscal 2004) a 13,0 (AF 2023), y subió a 47,5 (AF 2025) y 88,9 (AF 2026 parcial, hasta el 19 de enero de 2026).",
+   "fuente_hallazgo": "ABC News, 17 abr 2026",
+   "fuente_hallazgo_url": "https://www.goodmorningamerica.com/news/story/death-rates-ice-detention-facilities-raise-concerns-health-132121020",
+   "nota_verificacion": "Metadatos y autores en Crossref. jamanetwork.com bloquea el acceso automatizado; las cifras vienen de la cobertura de ABC News.",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "acceso_abierto": null,
+   "doi_url": "https://doi.org/10.1001/jama.2026.3719",
+   "stanford": true,
+   "fecha_precision": "día",
+   "anio": 2026,
+   "universidades": [
+    "Enfermedades infecciosas, Stanford University School of Medicine",
+    "Epidemiología, Stanford University School of Medicine",
+    "Johns Hopkins Bloomberg School of Public Health",
+    "Medicina, UC San Francisco"
+   ]
+  },
+  {
+   "id": "PA-26",
+   "grupo": "Revistas jurídicas",
+   "disciplina": "Derecho",
+   "tipo": "Artículo jurídico",
+   "revisado_por_pares": false,
+   "fecha": "2026-05-01",
+   "titulo": "Keys to the Kingdom: Immigration Control and the Accretion of Executive Power",
+   "titulo_es": "Las llaves del reino: el control migratorio y la acumulación de poder ejecutivo",
+   "autores": [
+    {
+     "nombre": "Jennifer M. Chacón",
+     "afiliacion": "Stanford Law School"
+    }
+   ],
+   "revista": "Harvard Law Review",
+   "cita": "139 Harv. L. Rev. 1560 (2026)",
+   "doi": null,
+   "url": "https://harvardlawreview.org/wp-content/uploads/2026/05/139-Harv.-L.-Rev.-1560.pdf",
+   "acceso_abierto": true,
+   "tema": "Derecho y poder ejecutivo",
+   "mandato": "Trump 2",
+   "periodo_datos": null,
+   "hallazgo": "Analiza las políticas de control migratorio del segundo gobierno de Trump (vigilancia en el interior, detención, adjudicación migratoria y vías de admisión legal) y sus implicaciones para la democracia; sostiene que las diferencias con estrategias anteriores superan con creces a las continuidades.",
+   "fuente_hallazgo": "Texto del artículo",
+   "nota_verificacion": "PDF leído en harvardlawreview.org. Las revistas jurídicas estudiantiles no usan revisión por pares externa. Mes según la ruta del PDF (mayo 2026).",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "doi_url": null,
+   "stanford": true,
+   "fecha_precision": "mes",
+   "anio": 2026,
+   "universidades": [
+    "Stanford Law School"
+   ]
+  },
+  {
+   "id": "PA-02",
+   "grupo": "Revistas de máximo prestigio",
+   "disciplina": "Derecho / Sociología",
+   "tipo": "Comentario",
+   "revisado_por_pares": false,
+   "fecha": "2026-05-11",
+   "titulo": "Hard and soft power in immigration enforcement",
+   "titulo_es": "Poder duro y poder blando en el control migratorio",
+   "autores": [
+    {
+     "nombre": "Emily Ryo",
+     "afiliacion": "Facultad de Derecho y Sociología, Duke University"
+    }
+   ],
+   "revista": "PNAS",
+   "cita": "PNAS 123(20): e2609140123",
+   "doi": "10.1073/pnas.2609140123",
+   "url": "https://www.pnas.org/doi/10.1073/pnas.2609140123",
+   "acceso_abierto": true,
+   "tema": "Cooperación local-federal (Secure Communities, 287(g))",
+   "mandato": "Antes de Trump",
+   "periodo_datos": "2008-2013",
+   "hallazgo": "Comentario sobre PA-01. Propone un marco de «poder duro» (sanciones, castigo, litigio) y «poder blando» (anuncios, acuerdos no vinculantes, protestas, presión pública) del Estado y de actores no estatales para interpretar ese estudio.",
+   "fuente_hallazgo": "Texto del comentario",
+   "nota_verificacion": "Texto leído en pnas.org (acceso libre). Es un comentario, no un artículo de investigación.",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "doi_url": "https://doi.org/10.1073/pnas.2609140123",
+   "stanford": false,
+   "fecha_precision": "día",
+   "anio": 2026,
+   "universidades": [
+    "Facultad de Derecho y Sociología, Duke University"
+   ]
+  },
+  {
+   "id": "PA-04",
+   "grupo": "Revistas de máximo prestigio",
+   "disciplina": "Economía",
+   "tipo": "Artículo de investigación",
+   "revisado_por_pares": true,
+   "fecha": "2026-05-18",
+   "titulo": "How rising ICE activity influences the childcare workforce",
+   "titulo_es": "Cómo el aumento de la actividad de ICE afecta a la fuerza laboral del cuidado infantil",
+   "autores": [
+    {
+     "nombre": "Erkmen G. Aslim",
+     "afiliacion": "Economía, University of Vermont"
+    },
+    {
+     "nombre": "Janet Currie",
+     "afiliacion": "Economía, Yale University; NBER"
+    },
+    {
+     "nombre": "Chris M. Herbst",
+     "afiliacion": "School of Public Affairs, Arizona State University"
+    },
+    {
+     "nombre": "Erdal Tekin",
+     "afiliacion": "School of Public Affairs, American University; NBER"
+    }
+   ],
+   "revista": "PNAS",
+   "cita": "PNAS 123(21): e2602686123",
+   "doi": "10.1073/pnas.2602686123",
+   "url": "https://www.pnas.org/doi/10.1073/pnas.2602686123",
+   "tema": "Mercado laboral",
+   "mandato": "Biden y Trump 2",
+   "periodo_datos": "sept 2023-sept 2025",
+   "hallazgo": "Con la Current Population Survey vinculada a arrestos de ICE por estado, el aumento de la actividad de ICE redujo el empleo de mujeres nacidas en el extranjero, sobre todo en guarderías reguladas y visibles; el empleo en cuidado infantil en hogares privados aumentó. Los efectos crecieron desde comienzos de 2025.",
+   "fuente_hallazgo": "Resumen",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "acceso_abierto": null,
+   "nota_verificacion": "Metadatos verificados en el registro DOI (Crossref) o en la página de la revista; hallazgo tomado del resumen.",
+   "doi_url": "https://doi.org/10.1073/pnas.2602686123",
+   "stanford": false,
+   "fecha_precision": "día",
+   "anio": 2026,
+   "universidades": [
+    "Economía, University of Vermont",
+    "Economía, Yale University; NBER",
+    "School of Public Affairs, American University; NBER",
+    "School of Public Affairs, Arizona State University"
+   ]
+  },
+  {
+   "id": "PA-03",
+   "grupo": "Revistas de máximo prestigio",
+   "disciplina": "Economía / Políticas públicas",
+   "tipo": "Artículo de investigación",
+   "revisado_por_pares": true,
+   "fecha": "2026-07-27",
+   "titulo": "ICE arrests, 2015–2026: Variation in targeting, method, and geography",
+   "titulo_es": "Arrestos de ICE, 2015-2026: variación en los objetivos, el método y la geografía",
+   "autores": [
+    {
+     "nombre": "Chloe N. East",
+     "afiliacion": "Economía, University of Colorado Boulder"
+    },
+    {
+     "nombre": "Caitlin Patler",
+     "afiliacion": "Goldman School of Public Policy, UC Berkeley"
+    },
+    {
+     "nombre": "Elizabeth Cox",
+     "afiliacion": "Economía, University of Colorado Boulder"
+    }
+   ],
+   "revista": "PNAS",
+   "cita": "PNAS 123(31): e2618096123",
+   "doi": "10.1073/pnas.2618096123",
+   "url": "https://www.pnas.org/doi/10.1073/pnas.2618096123",
+   "url_alternativa": "https://www.nber.org/papers/w34794",
+   "tema": "Arrestos de ICE",
+   "mandato": "Trump 1 y Trump 2",
+   "periodo_datos": "oct 2015-mar 2026",
+   "hallazgo": "Con datos administrativos de los 1,6 millones de arrestos de ICE entre octubre de 2015 y marzo de 2026, los arrestos aumentaron al inicio de ambos mandatos de Trump y la proporción de arrestados con condenas penales cayó de forma significativa. El cambio de tácticas de ICE explica parte de ese patrón, pero la proporción también cayó dentro de una misma táctica. Hay amplia variación geográfica en los métodos.",
+   "fuente_hallazgo": "Resumen",
+   "nota_verificacion": "Metadatos en Crossref; versión previa NBER w34794 (feb 2026) abierta en nber.org.",
+   "url_pdf": null,
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "acceso_abierto": null,
+   "doi_url": "https://doi.org/10.1073/pnas.2618096123",
+   "stanford": false,
+   "fecha_precision": "día",
+   "anio": 2026,
+   "universidades": [
+    "Economía, University of Colorado Boulder",
+    "Goldman School of Public Policy, UC Berkeley"
+   ]
+  },
+  {
+   "id": "PA-09",
+   "grupo": "Revistas de máximo prestigio",
+   "disciplina": "Economía",
+   "tipo": "Artículo de investigación",
+   "revisado_por_pares": true,
+   "fecha": "2026-08-01",
+   "titulo": "Community Engagement and Public Safety: Evidence from Crime Enforcement Targeting Immigrants",
+   "titulo_es": "Participación comunitaria y seguridad pública: evidencia de la persecución penal dirigida a inmigrantes",
+   "autores": [
+    {
+     "nombre": "Felipe Gonçalves",
+     "afiliacion": "No indicada en la página de la AEA"
+    },
+    {
+     "nombre": "Elisa Jácome",
+     "afiliacion": "No indicada en la página de la AEA"
+    },
+    {
+     "nombre": "Emily Weisburst",
+     "afiliacion": "UCLA"
+    }
+   ],
+   "revista": "American Economic Review",
+   "cita": "AER 116(8): 3076-3109",
+   "doi": "10.1257/aer.20250305",
+   "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20250305",
+   "tema": "Seguridad y denuncia de delitos",
+   "mandato": "Antes de Trump",
+   "periodo_datos": "Secure Communities (2008-2014)",
+   "hallazgo": "Con Secure Communities como caso, la política redujo la denuncia de delitos por parte de víctimas hispanas y aumentaron los delitos contra hispanos; el total de delitos denunciados no cambió, lo que oculta ambos efectos. Estiman que una caída del 10% en las denuncias corresponde a un aumento del 7,9% en los delitos.",
+   "fuente_hallazgo": "Resumen",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "acceso_abierto": null,
+   "nota_verificacion": "Metadatos verificados en el registro DOI (Crossref) o en la página de la revista; hallazgo tomado del resumen.",
+   "doi_url": "https://doi.org/10.1257/aer.20250305",
+   "stanford": false,
+   "fecha_precision": "mes",
+   "anio": 2026,
+   "universidades": [
+    "No indicada en la página de la AEA",
+    "UCLA"
+   ]
+  },
+  {
+   "id": "PA-17",
+   "grupo": "Medicina y salud pública",
+   "disciplina": "Pediatría",
+   "tipo": "Artículo de investigación",
+   "revisado_por_pares": true,
+   "fecha": "2026-08-06",
+   "titulo": "Pediatric Outpatient Care After Operation Metro Surge in Minneapolis",
+   "titulo_es": "Atención pediátrica ambulatoria tras la Operación Metro Surge en Minneapolis",
+   "autores": [
+    {
+     "nombre": "Asitha D. L. Jayawardena",
+     "afiliacion": "Children's Minnesota"
+    },
+    {
+     "nombre": "Bryan Fate",
+     "afiliacion": "Children's Minnesota"
+    },
+    {
+     "nombre": "Abdul Abdi",
+     "afiliacion": "Children's Minnesota"
+    },
+    {
+     "nombre": "Katherine A. Brunsberg",
+     "afiliacion": "Children's Minnesota"
+    },
+    {
+     "nombre": "Amanda J. Nickel",
+     "afiliacion": "Research Institute, Children's Minnesota"
+    }
+   ],
+   "revista": "Pediatrics",
+   "cita": "Pediatrics 158(3): e2026076315",
+   "doi": "10.1542/peds.2026-076315",
+   "url": "https://doi.org/10.1542/peds.2026-076315",
+   "tema": "Salud",
+   "mandato": "Trump 2",
+   "periodo_datos": "oct 2023-mar 2026",
+   "lugar": "Minneapolis-St. Paul, Minnesota",
+   "lat": 44.96,
+   "lon": -93.23,
+   "hallazgo": "La tasa de citas perdidas fue 28,6% durante el operativo, frente a 23,9% y 25,2% en los dos inviernos anteriores; entre familias hispanohablantes, 34,1% frente a 18,9%.",
+   "fuente_hallazgo": "Healio, 4 sept 2026",
+   "fuente_hallazgo_url": "https://www.healio.com/news/pediatrics/20260904/missed-pediatric-appointments-spiked-during-ice-activity-in-minnesota",
+   "nota_verificacion": "Metadatos en Crossref. Cifras según Healio.",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "casos_relacionados": [],
+   "acceso_abierto": null,
+   "doi_url": "https://doi.org/10.1542/peds.2026-076315",
+   "stanford": false,
+   "fecha_precision": "día",
+   "anio": 2026,
+   "universidades": [
+    "Children's Minnesota",
+    "Research Institute, Children's Minnesota"
+   ]
+  },
+  {
+   "id": "PA-15",
+   "grupo": "Medicina y salud pública",
+   "disciplina": "Medicina",
+   "tipo": "Artículo de investigación",
+   "revisado_por_pares": true,
+   "fecha": "2026-10-05",
+   "titulo": "Emergency Department Visits After Heightened Immigration Enforcement in Los Angeles County",
+   "titulo_es": "Visitas a urgencias tras la intensificación del control migratorio en el condado de Los Ángeles",
+   "autores": [
+    {
+     "nombre": "Sarah Axeen",
+     "afiliacion": "Keck School of Medicine y Schaeffer Center, USC"
+    },
+    {
+     "nombre": "Cameron Kaplan",
+     "afiliacion": "Schaeffer Center, USC"
+    },
+    {
+     "nombre": "Annie Ro",
+     "afiliacion": "Wen School of Public Health, UC Irvine"
+    },
+    {
+     "nombre": "Anna Gorman",
+     "afiliacion": "Departamento de Servicios de Salud del Condado de Los Ángeles"
+    },
+    {
+     "nombre": "Daniel Cordova",
+     "afiliacion": "Keck School of Medicine, USC"
+    },
+    {
+     "nombre": "Manuel Pastor",
+     "afiliacion": "Equity Research Institute, USC"
+    },
+    {
+     "nombre": "Todd Schneberk",
+     "afiliacion": "Keck School of Medicine, USC"
+    }
+   ],
+   "revista": "JAMA Network Open",
+   "cita": "JAMA Netw Open 9(10): e2636734",
+   "doi": "10.1001/jamanetworkopen.2026.36734",
+   "url": "https://doi.org/10.1001/jamanetworkopen.2026.36734",
+   "tema": "Salud",
+   "mandato": "Trump 2",
+   "periodo_datos": "jun-oct 2025",
+   "lugar": "Los Ángeles, California",
+   "lat": 34.0522,
+   "lon": -118.2437,
+   "casos_relacionados": [
+    "CE-03"
+   ],
+   "acceso_abierto": true,
+   "hallazgo": "En tres hospitales públicos del condado de Los Ángeles, las visitas a urgencias de pacientes nacidos en el extranjero cayeron más de 20% frente a las de nacidos en EE. UU. en las cuatro semanas posteriores a la expansión de operativos en junio de 2025; la brecha se redujo a 10% en octubre de 2025. Los pacientes extranjeros que acudieron tuvieron mayor probabilidad de ser hospitalizados.",
+   "fuente_hallazgo": "Nota de prensa (EurekAlert)",
+   "fuente_hallazgo_url": "https://www.eurekalert.org/news-releases/1146371",
+   "nota_verificacion": "Metadatos en Crossref; jamanetwork.com bloquea el acceso automatizado. Hallazgo según la nota de prensa.",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "doi_url": "https://doi.org/10.1001/jamanetworkopen.2026.36734",
+   "stanford": false,
+   "fecha_precision": "día",
+   "anio": 2026,
+   "universidades": [
+    "Departamento de Servicios de Salud del Condado de Los Ángeles",
+    "Equity Research Institute, USC",
+    "Keck School of Medicine y Schaeffer Center, USC",
+    "Keck School of Medicine, USC",
+    "Schaeffer Center, USC",
+    "Wen School of Public Health, UC Irvine"
+   ]
+  },
+  {
+   "id": "PA-16",
+   "grupo": "Medicina y salud pública",
+   "disciplina": "Medicina",
+   "tipo": "Artículo de investigación",
+   "revisado_por_pares": true,
+   "fecha": "2026-11-02",
+   "titulo": "Health Care Utilization by Patients With Spanish-Language Preference in Minnesota During Operation Metro Surge",
+   "titulo_es": "Uso de servicios de salud por pacientes hispanohablantes en Minnesota durante la Operación Metro Surge",
+   "autores": [
+    {
+     "nombre": "M. Masotti",
+     "afiliacion": "Hennepin Healthcare Research Institute"
+    },
+    {
+     "nombre": "P. Bodurtha",
+     "afiliacion": "Hennepin Healthcare Research Institute"
+    },
+    {
+     "nombre": "P. E. Drawz",
+     "afiliacion": "University of Minnesota"
+    },
+    {
+     "nombre": "R. Rossom",
+     "afiliacion": "HealthPartners Institute"
+    },
+    {
+     "nombre": "K. R. Bergmann",
+     "afiliacion": "Children's Minnesota"
+    },
+    {
+     "nombre": "S. L. Martins",
+     "afiliacion": "Allina Health"
+    },
+    {
+     "nombre": "S. T. Patnoe",
+     "afiliacion": "HealthPartners Institute"
+    },
+    {
+     "nombre": "S. P. Dehmer",
+     "afiliacion": "HealthPartners Institute"
+    },
+    {
+     "nombre": "G. Vazquez-Benitez",
+     "afiliacion": "HealthPartners Institute"
+    },
+    {
+     "nombre": "R. Khazanchi",
+     "afiliacion": "Harvard Medical School / Harvard Pilgrim Health Care Institute; Boston Medical Center"
+    },
+    {
+     "nombre": "C. L. Cai",
+     "afiliacion": "Brigham and Women's Hospital"
+    },
+    {
+     "nombre": "L. Zellmer",
+     "afiliacion": "Hennepin Healthcare Research Institute"
+    },
+    {
+     "nombre": "T. N. A. Winkelman",
+     "afiliacion": "Hennepin Healthcare Research Institute"
+    }
+   ],
+   "revista": "JAMA Network Open",
+   "cita": "JAMA Netw Open 9(11): e2644855",
+   "doi": "10.1001/jamanetworkopen.2026.44855",
+   "url": "https://doi.org/10.1001/jamanetworkopen.2026.44855",
+   "tema": "Salud",
+   "mandato": "Trump 2",
+   "periodo_datos": "dic 2025-feb 2026",
+   "lugar": "Minneapolis-St. Paul, Minnesota",
+   "lat": 44.9778,
+   "lon": -93.265,
+   "acceso_abierto": true,
+   "hallazgo": "Unas 33.000 visitas menos de lo esperado (urgencias, hospitalización y consulta) de pacientes hispanohablantes entre diciembre y comienzos de febrero; en urgencias, 29% menos de lo esperado en diciembre de 2025 y 56% menos en enero de 2026.",
+   "fuente_hallazgo": "Axios Twin Cities, 30 nov 2026",
+   "fuente_hallazgo_url": "https://axios.com/local/twin-cities/2026/11/30/ice-enforcement-health-care-minnesota-metro-surge",
+   "nota_verificacion": "Metadatos y afiliaciones en Europe PMC (PMC13779092). Cifras según Axios.",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "casos_relacionados": [],
+   "doi_url": "https://doi.org/10.1001/jamanetworkopen.2026.44855",
+   "stanford": false,
+   "fecha_precision": "día",
+   "anio": 2026,
+   "universidades": [
+    "Allina Health",
+    "Brigham and Women's Hospital",
+    "Children's Minnesota",
+    "Harvard Medical School / Harvard Pilgrim Health Care Institute; Boston Medical Center",
+    "HealthPartners Institute",
+    "Hennepin Healthcare Research Institute",
+    "University of Minnesota"
+   ]
+  },
+  {
+   "id": "PA-28",
+   "grupo": "Revistas jurídicas",
+   "disciplina": "Derecho",
+   "tipo": "Ensayo jurídico",
+   "revisado_por_pares": false,
+   "fecha": "2026-11-02",
+   "titulo": "Deportation Judges: Executive Capture of the Immigration Court",
+   "titulo_es": "Jueces de deportación: la captura ejecutiva del tribunal de inmigración",
+   "autores": [
+    {
+     "nombre": "Geoffrey Heeren",
+     "afiliacion": "University of Idaho College of Law"
+    }
+   ],
+   "revista": "Yale Law Journal (Forum)",
+   "cita": "136 Yale L.J. Forum (2026)",
+   "doi": null,
+   "url": "https://yalelawjournal.org/essay/deportation-judges-executive-capture-of-the-immigration-court",
+   "acceso_abierto": true,
+   "tema": "Tribunales de inmigración",
+   "mandato": "Trump 2",
+   "periodo_datos": null,
+   "hallazgo": "Los cambios en los tribunales de inmigración los han transformado de tribunales probatorios en colaboradores de la aplicación de la ley; el autor concluye que reflejan un deslizamiento hacia el autoritarismo.",
+   "fuente_hallazgo": "Texto del ensayo",
+   "nota_verificacion": "Página leída en yalelawjournal.org.",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "doi_url": null,
+   "stanford": false,
+   "fecha_precision": "día",
+   "anio": 2026,
+   "universidades": [
+    "University of Idaho College of Law"
+   ]
+  },
+  {
+   "id": "PA-25",
+   "grupo": "Educación, criminología y mercado laboral",
+   "disciplina": "Derecho y economía",
+   "tipo": "Working paper (NBER)",
+   "revisado_por_pares": false,
+   "fecha": "2026-11-16",
+   "titulo": "Crime on ICE: Local Police Behavior and Immigration Enforcement in the United States",
+   "titulo_es": "Delito y ICE: la conducta de la policía local y el control migratorio en EE. UU.",
+   "autores": [
+    {
+     "nombre": "John J. Donohue",
+     "afiliacion": "No verificada"
+    },
+    {
+     "nombre": "Tai Markman",
+     "afiliacion": "No verificada"
+    },
+    {
+     "nombre": "Eric A. Baldwin",
+     "afiliacion": "No verificada"
+    }
+   ],
+   "revista": "NBER Working Paper 36026",
+   "cita": "NBER w36026",
+   "doi": "10.3386/w36026",
+   "url": "https://www.nber.org/papers/w36026",
+   "acceso_abierto": true,
+   "tema": "Cooperación local-federal (Secure Communities, 287(g))",
+   "mandato": "Varios",
+   "periodo_datos": null,
+   "hallazgo": "La autoridad de aplicación migratoria otorgada a policías locales aumenta en torno a 7% los arrestos por delitos menores y discrecionales.",
+   "fuente_hallazgo": "Resumen",
+   "nota_verificacion": "Página de nber.org; no muestra afiliaciones. Sin revisión por pares.",
+   "url_pdf": null,
+   "url_alternativa": null,
+   "fuente_hallazgo_url": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "doi_url": "https://doi.org/10.3386/w36026",
+   "stanford": false,
+   "fecha_precision": "día",
+   "anio": 2026,
+   "universidades": [
+    "No verificada"
+   ]
+  }
+ ]
+}

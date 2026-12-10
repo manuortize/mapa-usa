@@ -214,6 +214,7 @@ function initCasos({ data, projection, path, states, gCasos, zoomTo, getK, onOpe
       ${fuentesHtml(p)}
       ${videosApi ? videosApi.casoHtml(p.id) : ""}
       ${typeof OrgDH !== "undefined" ? OrgDH.sectionHtml("caso", p.id) : ""}
+      ${typeof PapersICE !== "undefined" ? PapersICE.sectionHtml(p.id) : ""}
       ${p.foto ? `<div class="caso-foto">Foto: ${esc(p.foto)}</div>` : ""}
       <div class="caso-precision">Ubicación aproximada: ${esc(p.precision_geo)}${d.inInset ? " · fuera de la proyección de EE. UU., se muestra en el recuadro" : ""}
         ${extra.map((l) => `<br>Lugar adicional: ${esc(l.lugar)} (${esc(l.precision_geo)})`).join("")}</div>
