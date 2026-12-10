@@ -2,7 +2,7 @@
  "titulo": "Papers",
  "subtitulo": "Investigación académica sobre ICE y el control migratorio en EE. UU., con énfasis en Stanford y revistas de máximo prestigio",
  "fecha": "2026-12-10",
- "nota": "Uso interno DAL. Cada entrada se verificó en la página de la revista, el registro DOI, Europe PMC, el NBER o la página institucional. Los hallazgos están parafraseados en español del resumen o, cuando lo indica 'fuente_hallazgo', de la nota de prensa o del medio enlazado; no se añade interpretación. Los títulos en español son traducciones de trabajo. 'hallazgo' es null cuando solo se verificaron los metadatos.",
+ "nota": "Cada entrada se verificó en la página de la revista, el registro DOI, Europe PMC, el NBER o la página institucional. Los hallazgos están parafraseados en español del resumen o, cuando se indica, de la nota de prensa o del medio enlazado; no se añade interpretación. Los títulos en español son traducciones propias.",
  "grupos": [
   "Revistas de máximo prestigio",
   "Medicina y salud pública",

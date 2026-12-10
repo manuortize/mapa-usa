@@ -2,7 +2,7 @@
  "titulo": "Org Human Rights",
  "subtitulo": "Qué han publicado y dicho sobre ICE las principales organizaciones de derechos humanos (2025-2026)",
  "fecha": "2026-12-09",
- "nota": "Uso interno DAL. Cada cifra se tomó de la página original enlazada y se cita como la da la organización, con la frase original en cita_original. Los títulos en español son traducciones de trabajo; los enlaces llevan a los textos originales, muchos en inglés. 'verificado' = la página se abrió y se leyó (ver nota_verificacion). Revisar los enlaces antes de publicar.",
+ "nota": "Cada cifra se tomó de la página original enlazada y se cita como la da la organización, con la frase original. Los títulos en español son traducciones propias; los enlaces llevan a los textos originales, muchos en inglés. Verificado = la página se abrió y se leyó.",
  "orden_organizaciones": [
   "HRW",
   "AI",
@@ -883,7 +883,7 @@
    "url_informe": null,
    "url_es": null,
    "verificado": true,
-   "nota_verificacion": "Se leyó la nota de Noticias ONU (26 jun 2026). El comunicado original del ACNUDH (url_alternativa) no se pudo abrir desde aquí; revisarlo antes de publicar.",
+   "nota_verificacion": "Se leyó la nota de Noticias ONU (26 jun 2026). El comunicado original del ACNUDH (enlace alternativo) no se pudo abrir.",
    "tipo_afirmacion": "Evidencia",
    "lugar": null,
    "lat": null,

@@ -1,5 +1,5 @@
 {
- "nota": "Eventos verificados a mano por DAL en el sitio o las redes del organizador, o en medios. El script de actualización diaria NUNCA sobrescribe este archivo. Para agregar un evento, copie un bloque, cambie el id (M-xx) y llene los campos. Coordenadas asignadas a mano: verificar en Google Maps antes de publicar.",
+ "nota": "Eventos verificados a mano por DAL en el sitio o las redes del organizador, o en medios. El script de actualización diaria nunca sobrescribe este archivo. Para agregar un evento, copie un bloque, cambie el id (M-xx) y llene los campos. Coordenadas asignadas a mano.",
  "eventos": [
   {
    "id": "M-01",

@@ -1,0 +1,7 @@
+# GitHub Pages: archivos del repositorio que no se publican en la web
+exclude:
+  - CLAUDE.md
+  - README.md
+  - boceto/
+  - servir.sh
+  - .gitignore

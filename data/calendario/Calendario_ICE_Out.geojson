@@ -19,7 +19,7 @@
    "Chicago",
    "Chicago (área metropolitana)"
   ],
-  "nota": "Uso interno DAL. Los eventos de Mobilize los publica cada organizador y se actualizan a diario de forma automática; no han sido verificados de forma independiente. Los eventos manuales se verificaron en la fuente indicada en la fecha de consulta. Las actividades pueden cancelarse o cambiar: consulte siempre el anuncio original.",
+  "nota": "Los eventos de Mobilize los publica cada organizador y se actualizan a diario de forma automática; no han sido verificados de forma independiente. Los eventos manuales se verificaron en la fuente indicada en la fecha de consulta. Las actividades pueden cancelarse o cambiar: consulte siempre el anuncio original.",
   "valores_verificacion": [
    "Anunciado por el organizador (redes o sitio oficial)",
    "Anunciado por el organizador y reportado por un medio",

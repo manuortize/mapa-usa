@@ -1,7 +1,7 @@
 {
  "titulo": "Opinión pública: inmigración y Trump",
  "fecha": "2026-12-09",
- "nota": "Uso interno DAL. Mismos campos que Fuentes_opinion_publica_ICE.json, más tipo_afirmacion. Cada serie usa una sola encuestadora: no unir en una línea datos de encuestadoras distintas. Revisar los enlaces antes de publicar.",
+ "nota": "Cada serie usa una sola encuestadora; no se unen en una línea datos de encuestadoras distintas.",
  "categorias": [
   "Percepción de la inmigración",
   "Aprobación de Trump",

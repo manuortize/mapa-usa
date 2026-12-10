@@ -1,7 +1,7 @@
 {
  "titulo": "Fuentes: videos, ICE y opinión pública",
  "fecha": "2026-12-08",
- "nota": "Uso interno DAL. Mismos campos que california/Fuentes_opinion_publica_ICE.json. 'verificado' = la página se abrió y se leyó (ver nota_verificacion). 'tipo_afirmacion' distingue evidencia, opinión experta y dato oficial no verificado. Revisar los enlaces antes de publicar.",
+ "nota": "Verificado = la página se abrió y se leyó. Cada fuente indica si es evidencia, opinión experta o dato oficial no verificado.",
  "categorias": [
   "Videos de testigos",
   "Videos oficiales del DHS/ICE",
