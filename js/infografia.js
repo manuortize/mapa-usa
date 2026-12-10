@@ -19,6 +19,7 @@ const Infografia = (() => {
   const head = (d) => `<header class="mi-head">
       <div class="mi-kicker">${esc(d.kicker)}</div>
       <h2>${esc(d.title)}</h2>
+      ${d.sub ? `<p class="mi-sub">${esc(d.sub)}</p>` : ""}
       ${d.fecha ? `<div class="mi-date">Datos al ${esc(fechaLarga(d.fecha))}</div>` : ""}
       ${d.periodo ? `<div class="mi-date">${esc(d.periodo)}</div>` : ""}
       ${d.nota ? `<p class="mi-nota">${esc(d.nota)}</p>` : ""}

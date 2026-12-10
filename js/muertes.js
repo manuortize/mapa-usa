@@ -348,6 +348,7 @@ function initMuertes({ data, totales, projection, path, states, gMu, zoomTo, get
         <h4>Fuentes</h4>
         ${fuentes.length ? `<ul class="cd-fuentes">${fuentes.map((f) => `<li>${link(f.url, f.nombre || f.url)}</li>`).join("")}</ul>` : '<p class="fu-empty">Sin fuentes registradas.</p>'}
       </div>
+      ${typeof OrgDH !== "undefined" ? OrgDH.sectionHtml("muerte", p.id) : ""}
       <div class="caso-precision">Ubicación aproximada: ${esc(p.precision_geo)}${d.inInset ? ` · fuera de la proyección del mapa (recuadro de ${esc(d.box.nombre)})` : ""}</div>
       <div class="caso-nav cd-nav">
         ${i > 0 ? `<button type="button" class="mu-prev" data-id="${esc(items[i - 1].id)}">‹ ${esc(items[i - 1].id)}</button>` : "<span></span>"}

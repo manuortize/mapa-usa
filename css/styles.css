@@ -1429,3 +1429,126 @@ body.io-wide #menu { width: min(900px, 64vw); }
 .mi-case-m { margin-top: 2px; font-size: 12px; color: #55554f; line-height: 1.35; }
 .mi-case-q { margin: 6px 0 0; font-size: 13px; line-height: 1.45; }
 .mi-case-s { margin-top: 6px; font-size: 12px; line-height: 1.5; }
+
+/* ---------- Capa y sección "Org Human Rights" (js/orgdh.js) ---------- */
+/* Un color por organización (DH_COLORS en orgdh.js); la capa usa el azul marino de HRW como color propio */
+:root { --c-dh: #1e3a8a; }
+.sw-dh { background: var(--c-dh); border-radius: 2px !important; }
+.ic-dh { background: var(--c-dh); }
+.mx-switch[data-key="dh"]:checked { background: var(--c-dh); }
+.dh-tag { --c: var(--c-dh); }
+.dh-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--oc, var(--c-dh)); margin-right: 5px; flex-shrink: 0; vertical-align: 0; }
+/* Ícono de documento (mapa, leyenda y listas) */
+.dh-ico, .dh-node { --oc: var(--c-dh); }
+.dh-page { fill: var(--oc); stroke: #fff; stroke-width: 1.3; stroke-linejoin: round; }
+.dh-fold { fill: none; stroke: #fff; stroke-width: 1.1; stroke-linejoin: round; }
+.dh-lines { fill: none; stroke: #fff; stroke-width: 1.1; stroke-linecap: round; opacity: 0.9; }
+.dh-node { cursor: pointer; }
+.dh-node .dh-page { filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, 0.35)); }
+.dh-node.active .dh-page { stroke: #111; stroke-width: 1.6; }
+.dh-cluster { fill: #fff; stroke: var(--c-dh); stroke-width: 2.4; }
+.dh-node.is-cluster .cd-count { fill: var(--c-dh); }
+.legend-dh .lg-row, .dh-syms .lg-row { display: flex; align-items: center; gap: 6px; font-size: 12px; }
+.dh-syms { display: grid; gap: 3px; margin: 4px 0 8px; }
+.dh-orgchk { border: none; margin: 0 0 6px; padding: 0; display: grid; gap: 3px; }
+.dh-orgchk legend, .dh-filt legend { font-size: 11px; font-weight: 700; color: var(--muted); padding: 0; margin-bottom: 3px; text-transform: uppercase; letter-spacing: 0.04em; }
+.dh-orgchk .chk, .dh-filt .chk { display: flex; align-items: center; gap: 4px; font-size: 12.5px; }
+.dh-orgchk small { color: var(--muted); }
+.dh-nat { margin-top: 8px; border-top: 1px solid var(--line); padding-top: 6px; }
+.dh-nat > summary { cursor: pointer; font-size: 12.5px; font-weight: 700; }
+.dh-nat-g h5 { display: flex; align-items: center; margin: 8px 0 3px; font-size: 12px; color: var(--oc); }
+.dh-nat-g h5 span { margin-left: 5px; color: var(--muted); font-weight: 400; }
+.dh-nat-g ul { list-style: none; margin: 0; padding: 0 0 0 14px; border-left: 2px solid var(--oc); }
+.dh-nat-g li { margin: 0 0 4px; font-size: 12px; line-height: 1.3; }
+.dh-nat-g li small { display: block; color: var(--muted); font-size: 10.5px; }
+.dh-open { font: inherit; text-align: left; background: none; border: none; padding: 0; color: var(--ink); cursor: pointer; }
+.dh-nat-g .dh-open:hover, .dh-nat-g .dh-open:focus-visible { text-decoration: underline; }
+/* Línea del tiempo (debajo del mapa) */
+.tl-dh { position: absolute; top: 3px; width: 8px; height: 10px; margin-left: -4px; padding: 0; border: 1px solid #fff; border-radius: 1px 3px 1px 1px; background: var(--oc); cursor: pointer; }
+.tl-dh.future { opacity: 0.3; }
+.tl-dh:hover, .tl-dh.active { z-index: 2; outline: 2px solid #fff; outline-offset: 1px; }
+/* Panel */
+.dh-btns { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin: 8px 0; }
+.dh-btn { display: inline-block; font-size: 12px; font-weight: 600; padding: 4px 9px; border-radius: 5px; border: 1px solid #d4d4d0; background: #fff; color: var(--ink); text-decoration: none; }
+.dh-btn:hover { border-color: var(--ink); }
+.dh-btn-main { background: var(--ink); border-color: var(--ink); color: #fff; }
+.dh-btn-main:hover { background: #000; }
+.dh-en { font-size: 10.5px; color: var(--muted); border: 1px dashed #c9c9c4; border-radius: 4px; padding: 1px 5px; margin-left: -1px; }
+.dh-ti { margin-bottom: 2px; }
+.dh-ti-o { margin: 0 0 4px; font-size: 12.5px; color: #55554f; line-height: 1.35; }
+.dh-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 0; font-size: 12px; color: #55554f; margin: 2px 0 6px; }
+.dh-sep { margin: 0 6px; color: #b0b0aa; }
+.dh-h4 { margin: 14px 0 6px; font-size: 13px; }
+.dh-cifras { margin: 0; padding-left: 18px; font-size: 13px; line-height: 1.45; }
+.dh-cifras li { margin-bottom: 6px; }
+.dh-quote-btn { font: inherit; font-size: 11px; background: none; border: none; padding: 0; color: #55554f; text-decoration: underline; cursor: pointer; }
+.dh-quote { margin: 4px 0 2px; padding: 4px 8px; border-left: 3px solid #d4d4d0; font-size: 12px; color: #3f3f46; background: #fafaf8; }
+.dh-tbc { color: #4a3410; background: var(--af-dov-bg); border: 1px solid #f0cf96; }
+.dh-onmap { font: inherit; font-size: 11.5px; margin-left: 6px; padding: 1px 7px; border: 1px solid #d4d4d0; border-radius: 4px; background: #fff; cursor: pointer; }
+.dh-back { font: inherit; font-size: 12px; background: none; border: none; padding: 0; margin: 0 0 8px; color: #55554f; cursor: pointer; }
+.dh-back:hover { color: var(--ink); text-decoration: underline; }
+.dh-groupby { display: flex; align-items: center; gap: 4px; font-size: 12px; color: var(--muted); margin: 10px 0 6px; }
+.dh-groupby button { font: inherit; font-size: 12px; padding: 3px 9px; border: 1px solid #d4d4d0; border-radius: 12px; background: #fff; color: #3f3f46; cursor: pointer; }
+.dh-groupby button.on { background: var(--ink); border-color: var(--ink); color: #fff; }
+.dh-filt { margin: 6px 0; font-size: 12.5px; }
+.dh-filt > summary { cursor: pointer; font-weight: 600; }
+.dh-filt fieldset { border: none; margin: 6px 0; padding: 0; display: grid; gap: 3px; }
+.dh-group > summary { display: flex; align-items: center; }
+.dh-group > summary .dh-dot { background: var(--oc); }
+.dh-list { list-style: none; margin: 4px 0 8px; padding: 0; }
+.dh-li { display: flex; flex-direction: column; gap: 2px; width: 100%; padding: 7px 8px; border-left: 3px solid var(--oc); border-radius: 0 5px 5px 0; margin-bottom: 4px; background: #fafaf8; }
+.dh-li:hover, .dh-li:focus-visible { background: #f1f1ef; }
+.dh-li-t { font-size: 13px; font-weight: 600; line-height: 1.3; }
+.dh-li-m { display: flex; align-items: center; font-size: 11.5px; color: #55554f; }
+.dh-li-c { font-size: 11.5px; color: #3f3f46; line-height: 1.35; }
+.dh-index .t small { display: block; }
+/* Sección en los paneles de casos y muertes */
+.dh-rel { list-style: none; margin: 0; padding: 0; }
+.dh-rel li { display: flex; align-items: baseline; gap: 2px; margin-bottom: 6px; font-size: 12.5px; line-height: 1.4; }
+.dh-rel small { color: var(--muted); }
+.dh-ficha { font: inherit; font-size: 11px; padding: 0 6px; border: 1px solid #d4d4d0; border-radius: 4px; background: #fff; cursor: pointer; }
+/* Infografía */
+.mi-sub { margin: 4px 0 0; font-size: 15px; color: #3f3f46; line-height: 1.35; max-width: 860px; }
+.dh-obtns { display: flex; gap: 8px; margin: 4px 0 14px; overflow-x: auto; padding-bottom: 4px; }
+.dh-obtn { flex: 1 0 150px; display: flex; flex-direction: column; align-items: flex-start; gap: 3px; padding: 12px 14px; text-align: left; border: 2px solid var(--oc); border-radius: 9px; background: #fff; color: var(--oc); cursor: pointer; }
+.dh-obtn b { font-size: 15px; line-height: 1.2; }
+.dh-obtn span { font-size: 12px; color: #55554f; }
+.dh-obtn:hover { background: #fafaf8; }
+.dh-obtn.on { background: var(--oc); color: #fff; }
+.dh-obtn.on span { color: rgba(255, 255, 255, 0.88); }
+.dh-ofi { border-left: 5px solid var(--oc); padding: 2px 0 8px 16px; margin-bottom: 8px; }
+.dh-ofi-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.dh-ofi-h h3 { margin: 0; font-size: 21px; color: var(--oc); }
+.dh-ofi-h span { font-size: 13px; color: #55554f; }
+.dh-desc { margin: 4px 0 10px; font-size: 12.5px; color: #55554f; }
+.dh-postura { background: #fafaf8; border: 1px solid #ececea; border-radius: 7px; padding: 9px 12px; }
+.dh-postura b { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--oc); }
+.dh-postura p { margin: 3px 0 0; font-size: 14px; line-height: 1.45; }
+.dh-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; margin: 12px 0 4px; }
+.dh-card { display: flex; flex-direction: column; gap: 3px; padding: 10px 12px; border: 1px solid #ececea; border-top: 3px solid var(--oc); border-radius: 6px; background: #fff; }
+.dh-card b { font-size: 26px; line-height: 1.05; color: var(--oc); }
+.dh-card span { font-size: 12.5px; line-height: 1.35; }
+.dh-src { align-self: flex-start; margin-top: auto; font: inherit; font-size: 11px; padding: 0; background: none; border: none; color: #55554f; text-decoration: underline; cursor: pointer; }
+.dh-dest { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; }
+.dh-dcard { padding: 10px 12px; border: 1px solid #ececea; border-left: 4px solid var(--oc); border-radius: 6px; background: #fff; }
+.dh-dt { font: inherit; font-size: 14px; font-weight: 700; line-height: 1.3; text-align: left; background: none; border: none; padding: 0; color: var(--ink); cursor: pointer; }
+.dh-dt:hover { text-decoration: underline; }
+.dh-dm { margin-top: 3px; font-size: 11.5px; color: #55554f; }
+.dh-dcard p { margin: 6px 0 0; font-size: 12.5px; line-height: 1.4; }
+.dh-dcard .dh-btns { margin-bottom: 0; }
+.dh-all { margin-top: 12px; font: inherit; font-size: 13px; font-weight: 600; padding: 6px 12px; border: 1px solid var(--oc); border-radius: 6px; background: #fff; color: var(--oc); cursor: pointer; }
+.dh-all:hover { background: var(--oc); color: #fff; }
+.dh-tl-pt { cursor: pointer; stroke: #fff; stroke-width: 1.5; transition: opacity 0.2s; }
+.dh-tl-pt:hover, .dh-tl-pt:focus { stroke: #111; stroke-width: 2; outline: none; }
+.dh-tl-pt.dim, .dh-tl-row.dim { opacity: 0.22; }
+.dh-tl-lab { font-size: 12px; font-weight: 700; }
+.dh-disc { margin: 14px 0 4px; border: 1px solid #ececea; border-radius: 7px; padding: 8px 12px; background: #fafaf8; font-size: 12px; }
+.dh-disc > summary { cursor: pointer; font-weight: 700; font-size: 13px; }
+.dh-disc p { margin: 6px 0 4px; color: #55554f; }
+.dh-disc ul { margin: 0; padding-left: 18px; line-height: 1.45; }
+.mi-print .dh-obtns { overflow: visible; flex-wrap: wrap; }
+@media (max-width: 760px) {
+  .dh-obtns { flex-wrap: nowrap; }
+  .dh-obtn { flex: 0 0 150px; }
+  .dh-cards, .dh-dest { grid-template-columns: 1fr; }
+}

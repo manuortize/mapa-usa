@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ICE, 2025–2026: lo que pasó y cómo cambió la opinión pública</title>
-  <link rel="stylesheet" href="css/styles.css?v=11">
+  <link rel="stylesheet" href="css/styles.css?v=12">
 </head>
 <body data-mode="casos">
   <!-- Barra superior: solo el botón del menú y el título -->
@@ -55,6 +55,10 @@
             <button type="button" class="mx-open" data-view="muertes" data-key="mu"><i class="sw sw-mu" aria-hidden="true"></i><span class="mx-name">Muertes vinculadas a ICE</span><span class="mx-n" data-count="mu"></span></button>
             <input type="checkbox" class="switch mx-switch" data-key="mu" role="switch" aria-label="Mostrar «Muertes vinculadas a ICE» en el mapa">
           </li>
+          <li class="mx-item mx-layer" data-key="dh">
+            <button type="button" class="mx-open" data-view="orgdh" data-key="dh"><i class="sw sw-dh" aria-hidden="true"></i><span class="mx-name">Org Human Rights</span><span class="mx-n" data-count="dh"></span></button>
+            <input type="checkbox" class="switch mx-switch" data-key="dh" role="switch" aria-label="Mostrar «Org Human Rights» en el mapa">
+          </li>
           <li class="mx-item mx-layer" data-key="io">
             <button type="button" class="mx-open" data-view="calendario" data-key="io"><i class="sw sw-io" aria-hidden="true"></i><span class="mx-name">Calendario ICE Out</span><span class="mx-n" data-count="io"></span></button>
             <input type="checkbox" class="switch mx-switch" data-key="io" role="switch" aria-label="Mostrar «Calendario ICE Out» en el mapa">
@@ -82,6 +86,7 @@
           <li class="mx-item"><button type="button" class="mx-open mx-ig" data-ig="ciudadanos"><span class="mx-name">Ciudadanos detenidos</span><span class="mx-go" aria-hidden="true">↗</span></button></li>
           <li class="mx-item"><button type="button" class="mx-open mx-ig" data-ig="propublica"><span class="mx-name">Recuento ProPublica</span><span class="mx-go" aria-hidden="true">↗</span></button></li>
           <li class="mx-item"><button type="button" class="mx-open mx-ig" data-ig="muertes"><span class="mx-name">Muertes vinculadas a ICE</span><span class="mx-go" aria-hidden="true">↗</span></button></li>
+          <li class="mx-item"><button type="button" class="mx-open mx-ig" data-ig="orgdh"><span class="mx-name">Org Human Rights</span><span class="mx-go" aria-hidden="true">↗</span></button></li>
           <li class="mx-item"><button type="button" class="mx-open mx-ig" data-ig="fuentes"><span class="mx-name">Fuentes</span><span class="mx-go" aria-hidden="true">↗</span></button></li>
           <li class="mx-item"><button type="button" class="mx-open mx-ig" data-ig="videos"><span class="mx-name">Videos y opinión</span><span class="mx-go" aria-hidden="true">↗</span></button></li>
           <li class="mx-item"><button type="button" class="mx-open mx-ig" data-ig="opinion"><span class="mx-name">Opinión pública: inmigración y Trump</span><span class="mx-go" aria-hidden="true">↗</span></button></li>
@@ -126,12 +131,13 @@
       <li><b>Línea del tiempo.</b> Abajo, como un reproductor: ▶ avanza mes a mes, ‹ › salta de fecha en fecha y también se puede arrastrar. Cada capa tiene su pista. Los casos posteriores a la fecha elegida se atenúan.</li>
       <li><b>Ciudadanos detenidos.</b> <i>Con nombre</i>: 46 casos con ficha; el borde indica cuánto está verificado, el aro exterior marca a los deportados y los casos cercanos se agrupan con un número. <i>Recuento ProPublica</i>: los 519 ciudadanos (302 incidentes) que documenta ProPublica, casi todos sin nombre; el tamaño del círculo indica cuántos hubo en cada localidad.</li>
       <li><b>Muertes vinculadas a ICE.</b> Interruptor en «Capas del mapa». Tres categorías con forma y color propios (disparos de agentes, otras muertes durante operativos y muertes bajo custodia), borde según la verificación y aro para ciudadanos de EE. UU. Son casos con nombre, no un conteo completo: la <i>Infografía</i> muestra la cifra de cada fuente sin sumarlas.</li>
+      <li><b>Org Human Rights.</b> Qué han publicado sobre ICE cinco organizaciones de derechos humanos (Human Rights Watch, Amnistía Internacional, la ONU, la CIDH y Physicians for Human Rights). Se abre en su <i>Infografía</i>; en el mapa, un ícono de documento por publicación con lugar, del color de su organización. Cada cifra se cita como la da su organización y nunca se suman cifras de organizaciones distintas.</li>
       <li><b>Buscador.</b> Encuentra personas, casos, localidades del recuento de ProPublica, estados y ciudades.</li>
       <li><b>Ubicaciones aproximadas.</b> Ningún punto marca una dirección exacta. Los de “ubicación general” llevan un halo punteado, y cada ficha indica su precisión.</li>
       <li><b>Tipo de afirmación.</b> Las fuentes se marcan como <i>Evidencia</i>, <i>Opinión experta</i> o <i>Dato oficial no verificado</i>.</li>
       <li><b>Encuestas.</b> Una línea une solo datos de una misma encuestadora. Que un caso y un cambio de opinión coincidan en el tiempo no prueba que uno cause el otro.</li>
     </ul>
-    <p class="credits">Datos: <a href="https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html" target="_blank" rel="noopener noreferrer">US Census Bureau</a> vía <a href="https://github.com/topojson/us-atlas" target="_blank" rel="noopener noreferrer"><code>us-atlas</code></a>; ciudades (top 1000) de <a href="https://github.com/plotly/datasets/blob/master/us-cities-top-1k.csv" target="_blank" rel="noopener noreferrer">plotly/datasets</a>; relieve de <a href="https://www.naturalearthdata.com/downloads/50m-raster-data/50m-shaded-relief/" target="_blank" rel="noopener noreferrer">Natural Earth</a>. Capa ICE: <code>California_ICE_mapa.geojson</code>. Casos: <code>Casos_emblematicos_ICE.geojson</code>. Ciudadanos detenidos: <code>Ciudadanos_detenidos_ICE.geojson</code> y recuento de <a href="https://projects.propublica.org/american-citizens-detained-dhs-civil-rights/" target="_blank" rel="noopener noreferrer">ProPublica</a> (<code>Ciudadanos_ProPublica_519.json</code>, coordenadas del <a href="https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html" target="_blank" rel="noopener noreferrer">Census Gazetteer 2024</a>). Muertes: <code>Muertes_operativos_ICE.geojson</code> y <code>Muertes_totales_por_fuente.json</code>; exportación PNG con <a href="https://html2canvas.hertzen.com/" target="_blank" rel="noopener noreferrer">html2canvas</a>. Fuentes: <code>Fuentes_opinion_publica_ICE.json</code>, <code>Fuentes_videos_ICE.json</code> y <code>Opinion_inmigracion_Trump.json</code>.</p>
+    <p class="credits">Datos: <a href="https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html" target="_blank" rel="noopener noreferrer">US Census Bureau</a> vía <a href="https://github.com/topojson/us-atlas" target="_blank" rel="noopener noreferrer"><code>us-atlas</code></a>; ciudades (top 1000) de <a href="https://github.com/plotly/datasets/blob/master/us-cities-top-1k.csv" target="_blank" rel="noopener noreferrer">plotly/datasets</a>; relieve de <a href="https://www.naturalearthdata.com/downloads/50m-raster-data/50m-shaded-relief/" target="_blank" rel="noopener noreferrer">Natural Earth</a>. Capa ICE: <code>California_ICE_mapa.geojson</code>. Casos: <code>Casos_emblematicos_ICE.geojson</code>. Ciudadanos detenidos: <code>Ciudadanos_detenidos_ICE.geojson</code> y recuento de <a href="https://projects.propublica.org/american-citizens-detained-dhs-civil-rights/" target="_blank" rel="noopener noreferrer">ProPublica</a> (<code>Ciudadanos_ProPublica_519.json</code>, coordenadas del <a href="https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html" target="_blank" rel="noopener noreferrer">Census Gazetteer 2024</a>). Muertes: <code>Muertes_operativos_ICE.geojson</code> y <code>Muertes_totales_por_fuente.json</code>; exportación PNG con <a href="https://html2canvas.hertzen.com/" target="_blank" rel="noopener noreferrer">html2canvas</a>. Org Human Rights: <code>Org_Human_Rights_ICE.json</code> (enlaces a <a href="https://www.hrw.org/united-states/immigration" target="_blank" rel="noopener noreferrer">HRW</a>, <a href="https://www.amnesty.org/" target="_blank" rel="noopener noreferrer">Amnistía Internacional</a>, <a href="https://www.ohchr.org/" target="_blank" rel="noopener noreferrer">ONU</a>, <a href="https://www.oas.org/es/cidh/" target="_blank" rel="noopener noreferrer">CIDH</a> y <a href="https://phr.org/" target="_blank" rel="noopener noreferrer">PHR</a>). Fuentes: <code>Fuentes_opinion_publica_ICE.json</code>, <code>Fuentes_videos_ICE.json</code> y <code>Opinion_inmigracion_Trump.json</code>.</p>
           </div>
       </section>
       </nav>
@@ -168,6 +174,7 @@
         <div id="cd-panel" class="pane" data-pane="ciudadanos" role="region" aria-label="Ciudadanos detenidos" hidden></div>
         <div id="pp-panel" class="pane" data-pane="propublica" role="region" aria-label="Recuento ProPublica" hidden></div>
         <div id="mu-panel" class="pane" data-pane="muertes" role="region" aria-label="Muertes vinculadas a ICE" hidden></div>
+        <div id="dh-panel" class="pane" data-pane="orgdh" role="region" aria-label="Org Human Rights" hidden></div>
         <div id="fuentes-panel" class="pane" data-pane="fuentes" role="region" aria-label="Fuentes" hidden></div>
         <div id="videos-panel" class="pane" data-pane="videos" role="region" aria-label="Videos y opinión" hidden></div>
         <div id="opinion-panel" class="pane" data-pane="opinion" role="region" aria-label="Opinión pública" hidden></div>
@@ -210,6 +217,7 @@
             <div class="tl-lane" data-lane="cd"><span class="tl-lname"><i class="sw sw-cd"></i>Con nombre</span><div class="tl-lt" id="tl-cd" aria-label="Ciudadanos detenidos en la línea del tiempo"></div></div>
             <div class="tl-lane" data-lane="pp"><span class="tl-lname"><i class="sw sw-pp"></i>ProPublica</span><div class="tl-lt" id="tl-pp" aria-label="Recuento de ProPublica por mes"></div></div>
             <div class="tl-lane" data-lane="mu"><span class="tl-lname"><i class="sw sw-mu"></i>Muertes</span><div class="tl-lt" id="tl-mu" aria-label="Muertes vinculadas a ICE en la línea del tiempo"></div></div>
+            <div class="tl-lane" data-lane="dh"><span class="tl-lname"><i class="sw sw-dh"></i>Org DD. HH.</span><div class="tl-lt" id="tl-dh" aria-label="Publicaciones de organizaciones de derechos humanos en la línea del tiempo"></div></div>
             <div class="tl-cursor" aria-hidden="true"></div>
           </div>
         </div>
@@ -230,6 +238,7 @@
           <section class="layer" id="layer-cd"><div id="legend-cd"></div></section>
           <section class="layer" id="layer-pp"><div id="legend-pp"></div></section>
           <section class="layer" id="layer-mu"><div id="legend-mu"></div></section>
+          <section class="layer" id="layer-dh"><div id="legend-dh"></div></section>
           <section class="layer" id="layer-io"><input type="checkbox" id="io-on" hidden><div id="io-legend"></div></section>
           <section class="layer" id="layer-cal">
             <label class="layer-h"><input type="checkbox" id="cal-on" class="switch"><b class="ic ic-cal" id="cal-n">57</b><span>California<small>Eventos de ICE y grupos de resistencia</small></span></label>
@@ -277,16 +286,17 @@
   <script src="js/fuentes.js?v=10"></script>
   <script src="js/videos.js?v=10"></script>
   <script src="js/opinion.js?v=10"></script>
-  <script src="js/casos.js?v=10"></script>
+  <script src="js/casos.js?v=11"></script>
   <script src="js/ciudadanos.js?v=10"></script>
   <script src="js/propublica.js?v=10"></script>
   <script src="lib/html2canvas.min.js"></script>
-  <script src="js/muertes.js?v=11"></script>
-  <script src="js/infografia.js?v=10"></script>
+  <script src="js/muertes.js?v=12"></script>
+  <script src="js/infografia.js?v=11"></script>
   <script src="js/calendario.js?v=10"></script>
-  <script src="js/menu.js?v=10"></script>
-  <script src="js/linea.js?v=10"></script>
+  <script src="js/orgdh.js?v=2"></script>
+  <script src="js/menu.js?v=11"></script>
+  <script src="js/linea.js?v=11"></script>
   <script src="js/tour.js?v=10"></script>
-  <script src="js/map.js?v=10"></script>
+  <script src="js/map.js?v=11"></script>
 </body>
 </html>

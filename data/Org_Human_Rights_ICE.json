@@ -1,0 +1,1167 @@
+{
+ "titulo": "Org Human Rights",
+ "subtitulo": "Qué han publicado y dicho sobre ICE las principales organizaciones de derechos humanos (2025-2026)",
+ "fecha": "2026-12-09",
+ "nota": "Uso interno DAL. Cada cifra se tomó de la página original enlazada y se cita como la da la organización, con la frase original en cita_original. Los títulos en español son traducciones de trabajo; los enlaces llevan a los textos originales, muchos en inglés. 'verificado' = la página se abrió y se leyó (ver nota_verificacion). Revisar los enlaces antes de publicar.",
+ "orden_organizaciones": [
+  "HRW",
+  "AI",
+  "ONU",
+  "CIDH",
+  "PHR"
+ ],
+ "organizaciones": [
+  {
+   "id": "HRW",
+   "nombre": "Human Rights Watch",
+   "tipo": "Organización no gubernamental internacional",
+   "sede": "Nueva York",
+   "descripcion": "ONG internacional fundada en 1978 que investiga y documenta violaciones de derechos humanos en unos 100 países.",
+   "url": "https://www.hrw.org/united-states/immigration",
+   "postura": "Ha documentado arrestos masivos, condiciones abusivas de detención, muertes bajo custodia y deportaciones a terceros países. Califica de desaparición forzada los envíos de venezolanos al CECOT y de uso ilegal de fuerza letal la muerte de Renée Good.",
+   "destacados": [
+    "HRW-06",
+    "HRW-07",
+    "HRW-03",
+    "HRW-08",
+    "HRW-11"
+   ],
+   "cifras_destacadas": [
+    {
+     "valor": "155",
+     "etiqueta": "hombres en una celda para 66 en Krome (Florida)",
+     "fuente_id": "HRW-01"
+    },
+    {
+     "valor": "87 → 540",
+     "etiqueta": "arrestos semanales de ICE en Los Ángeles, antes de Trump y del 28 may al 28 jul de 2025",
+     "fuente_id": "HRW-02"
+    },
+    {
+     "valor": "252",
+     "etiqueta": "venezolanos enviados al CECOT (El Salvador)",
+     "fuente_id": "HRW-03"
+    },
+    {
+     "valor": "524",
+     "etiqueta": "ciudadanos estadounidenses detenidos en la Operación Metro Surge (dato del National Lawyers Guild citado por HRW)",
+     "fuente_id": "HRW-06"
+    },
+    {
+     "valor": "52",
+     "etiqueta": "muertes bajo custodia de ICE en los primeros 500 días del segundo mandato de Trump",
+     "fuente_id": "HRW-07"
+    },
+    {
+     "valor": "140 %",
+     "etiqueta": "aumento de la tasa de muertes bajo custodia de ICE",
+     "fuente_id": "HRW-07"
+    },
+    {
+     "valor": "64",
+     "etiqueta": "entrevistados en Fort Bliss que hablaron de golpizas",
+     "fuente_id": "HRW-08"
+    },
+    {
+     "valor": "536",
+     "etiqueta": "personas enviadas a países africanos que no son el suyo",
+     "fuente_id": "HRW-11"
+    }
+   ],
+   "n_publicaciones": 11
+  },
+  {
+   "id": "AI",
+   "nombre": "Amnistía Internacional",
+   "tipo": "Organización no gubernamental internacional",
+   "sede": "Londres",
+   "descripcion": "Movimiento internacional de derechos humanos fundado en 1961; Premio Nobel de la Paz en 1977.",
+   "url": "https://www.amnesty.org/",
+   "postura": "Pide abolir ICE tras documentar violaciones en operativos de cuatro ciudades. Concluye que algunas condiciones de detención en Florida equivalen a tortura y desaparición forzada.",
+   "destacados": [
+    "AI-02",
+    "AI-01"
+   ],
+   "cifras_destacadas": [
+    {
+     "valor": "154",
+     "etiqueta": "personas entrevistadas en Chicago, Minneapolis-St. Paul, Nueva Orleans y Washington D. C.",
+     "fuente_id": "AI-02"
+    },
+    {
+     "valor": "+50 %",
+     "etiqueta": "aumento de la detención migratoria en Florida desde enero de 2025",
+     "fuente_id": "AI-01"
+    },
+    {
+     "valor": "2×2 pies",
+     "etiqueta": "tamaño de la “caja” de castigo en Alligator Alcatraz",
+     "fuente_id": "AI-01"
+    }
+   ],
+   "n_publicaciones": 2
+  },
+  {
+   "id": "ONU",
+   "nombre": "Naciones Unidas",
+   "tipo": "Organismo intergubernamental (ACNUDH, relatores especiales y comités de tratados)",
+   "sede": "Ginebra",
+   "descripcion": "Incluye al Alto Comisionado para los Derechos Humanos (Volker Türk), a los relatores especiales y grupos de trabajo del Consejo de Derechos Humanos, que son expertos independientes, y al Comité para la Eliminación de la Discriminación Racial.",
+   "url": "https://www.ohchr.org/",
+   "postura": "El Alto Comisionado denunció la deshumanización de migrantes y pidió investigar todas las muertes bajo custodia de ICE. Relatores especiales advirtieron que los tiroteos de Minneapolis pueden constituir ejecuciones extrajudiciales y pidieron detener los acuerdos de traslado a terceros países.",
+   "destacados": [
+    "ONU-02",
+    "ONU-04",
+    "ONU-05",
+    "ONU-01",
+    "ONU-03"
+   ],
+   "cifras_destacadas": [
+    {
+     "valor": "33",
+     "etiqueta": "muertes bajo custodia de ICE en 2025, frente a 11 en 2024",
+     "fuente_id": "ONU-04"
+    },
+    {
+     "valor": "23.000",
+     "etiqueta": "personas, como mínimo, enviadas a 29 terceros países y territorios",
+     "fuente_id": "ONU-05"
+    },
+    {
+     "valor": "35",
+     "etiqueta": "países y territorios con acuerdos de externalización con EE. UU.",
+     "fuente_id": "ONU-05"
+    }
+   ],
+   "n_publicaciones": 5
+  },
+  {
+   "id": "CIDH",
+   "nombre": "Comisión Interamericana de Derechos Humanos",
+   "tipo": "Órgano autónomo de la Organización de los Estados Americanos (OEA)",
+   "sede": "Washington D. C.",
+   "descripcion": "Órgano principal y autónomo de la OEA, integrado por siete miembros independientes elegidos por la Asamblea General.",
+   "url": "https://www.oas.org/es/cidh/",
+   "postura": "Expresó preocupación por las detenciones y deportaciones masivas coordinadas por ICE, el clima de miedo en comunidades migrantes y las expulsiones sin decisión individual ni respeto del debido proceso.",
+   "destacados": [
+    "CIDH-01",
+    "CIDH-02"
+   ],
+   "cifras_destacadas": [
+    {
+     "valor": "~300",
+     "etiqueta": "personas deportadas a un tercer país y retenidas en un hotel (febrero de 2025)",
+     "fuente_id": "CIDH-02"
+    },
+    {
+     "valor": "+200",
+     "etiqueta": "venezolanos enviados a una cárcel de máxima seguridad bajo la Ley de Enemigos Extranjeros",
+     "fuente_id": "CIDH-02"
+    }
+   ],
+   "n_publicaciones": 2
+  },
+  {
+   "id": "PHR",
+   "nombre": "Physicians for Human Rights",
+   "tipo": "Organización no gubernamental (médicos y científicos)",
+   "sede": "Nueva York",
+   "descripcion": "ONG fundada en 1986 que usa la medicina y la ciencia para documentar violaciones de derechos humanos; compartió el Premio Nobel de la Paz de 1997 como parte de la Campaña Internacional para la Prohibición de las Minas Terrestres.",
+   "url": "https://phr.org/",
+   "postura": "Con análisis médico, documenta el aumento del aislamiento, las muertes bajo custodia con sospecha de atención inadecuada y los daños a la salud de las personas expulsadas a terceros países.",
+   "destacados": [
+    "PHR-02",
+    "PHR-01",
+    "PHR-03"
+   ],
+   "cifras_destacadas": [
+    {
+     "valor": "10.500+",
+     "etiqueta": "personas puestas en aislamiento (abr 2024-may 2025)",
+     "fuente_id": "PHR-01"
+    },
+    {
+     "valor": "39",
+     "etiqueta": "muertes bajo custodia revisadas por médicos de PHR (primer año del mandato)",
+     "fuente_id": "PHR-02"
+    },
+    {
+     "valor": "53 de 66",
+     "etiqueta": "personas expulsadas a terceros países con un nuevo diagnóstico psiquiátrico",
+     "fuente_id": "PHR-03"
+    }
+   ],
+   "n_publicaciones": 3
+  }
+ ],
+ "categorias": [
+  "Arrestos y uso de la fuerza",
+  "Detención y condiciones",
+  "Muertes bajo custodia",
+  "Deportaciones y expulsiones",
+  "Niñez y familias",
+  "ONU y panorama general"
+ ],
+ "discrepancias": [
+  "Muertes bajo custodia: 46 (ene 2025-mar 2026, HRW-05) y al menos 52 (primeros 500 días, HRW-07). Son periodos distintos; no se suman.",
+  "Población detenida por ICE: +75 % hasta unas 70.000 (feb 2026, HRW-05) y +77 % hasta más de 71.000 (HRW-07). Fechas de corte distintas.",
+  "Krome: el informe de Florida da 249 % y “casi 240 %” para el mismo aumento (HRW-01).",
+  "CECOT: 3,1 % (8 personas) con condena violenta o potencialmente violenta en un apartado y 3,2 % con datos de ICE en otro (HRW-03).",
+  "Expulsiones a África: “más de 500” en el resumen y 536 según datos de ICE (HRW-11).",
+  "Muertes bajo custodia de ICE en 2025: “al menos 30” (ONU-01, enero de 2026) y 33 (ONU-04, junio de 2026). Fechas de corte distintas.",
+  "Traslados a terceros países: casi 28.000 a más de 50 países hasta el 5 ago 2026 según datos de ICE (HRW-11; PHR-03 da también casi 28.000) y al menos 23.000 a 29 países y territorios (ONU-05). Fuentes y fechas distintas."
+ ],
+ "publicaciones": [
+  {
+   "id": "CIDH-01",
+   "organizacion": "CIDH",
+   "categoria": "Deportaciones y expulsiones",
+   "tipo": "Comunicado",
+   "fecha": "2025-02-12",
+   "titulo": "IACHR expresses concern over recent migration and asylum policies and measures in the United States (No. 037/25)",
+   "titulo_es": "La CIDH expresa preocupación por las recientes políticas y medidas migratorias y de asilo en Estados Unidos (n.º 037/25)",
+   "medio": "Comisión Interamericana de Derechos Humanos (CIDH-OEA)",
+   "socios": [],
+   "autor": null,
+   "resumen": "La CIDH advierte que las medidas de detención y deportación masivas coordinadas por ICE, incluido un operativo que ya no exceptúa escuelas, iglesias y hospitales, han creado un clima de miedo e incertidumbre en las comunidades migrantes. Recuerda que cada expulsión debe basarse en una decisión individual y respetar la no devolución, recoge quejas de Estados de la región por el uso de esposas y tratos degradantes en las deportaciones, y reitera su llamado a cerrar el centro de detención de Guantánamo.",
+   "cifras": [
+    {
+     "dato": "La suspensión del estatus de protección temporal (TPS) de 2023 para venezolanos rige desde el 7 de abril de 2025.",
+     "cita_original": "the TPS designation was terminated, effective as of April 7, 2025"
+    }
+   ],
+   "url": "https://www.oas.org/es/cidh/jsForm/?File=/es/cidh/prensa/comunicados/2025/037.asp",
+   "url_informe": null,
+   "url_es": null,
+   "verificado": true,
+   "nota_verificacion": "Versión en inglés leída completa el 9 dic 2026 (url_alternativa). El enlace principal es la versión en español del mismo comunicado.",
+   "tipo_afirmacion": "Evidencia",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "muertes_relacionadas": [],
+   "muro_de_pago": false,
+   "url_alternativa": "https://www.oas.org/en/iachr/jsForm/?File=/en/iachr/media_center/preleases/2025/037.asp"
+  },
+  {
+   "id": "CIDH-02",
+   "organizacion": "CIDH",
+   "categoria": "Deportaciones y expulsiones",
+   "tipo": "Comunicado",
+   "fecha": "2025-03-31",
+   "titulo": "IACHR concerned over United States’ measures that impact the effective exercise of human rights (No. 065/25)",
+   "titulo_es": "La CIDH, preocupada por medidas de Estados Unidos que afectan el ejercicio efectivo de los derechos humanos (n.º 065/25)",
+   "medio": "Comisión Interamericana de Derechos Humanos (CIDH-OEA)",
+   "socios": [],
+   "autor": null,
+   "resumen": "Sobre movilidad humana, la CIDH observa detenciones y deportaciones de migrantes en condiciones contrarias a los estándares internacionales, que podrían violar el debido proceso y la protección contra el arresto arbitrario. Cuestiona las deportaciones a terceros países y el uso de la Ley de Enemigos Extranjeros de 1798 sin pleno respeto del debido proceso. Incluye además la detención y deportación de académicos extranjeros por sus opiniones políticas, como Mahmoud Khalil.",
+   "cifras": [
+    {
+     "dato": "En febrero de 2025, cerca de 300 personas deportadas fueron trasladadas a un tercer país y retenidas en un hotel; algunas fueron llevadas luego a un campamento en la selva.",
+     "cita_original": "nearly 300 deportees were transferred to a third country and held at a hotel"
+    },
+    {
+     "dato": "En marzo de 2025, más de 200 venezolanos fueron deportados a un tercer país para ser detenidos en una cárcel de máxima seguridad, en aplicación de la Ley de Enemigos Extranjeros.",
+     "cita_original": "more than 200 Venezuelan nationals … were deported to a third country to be detained at a maximum-security prison"
+    }
+   ],
+   "url": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2025/065.asp",
+   "url_informe": null,
+   "url_es": null,
+   "verificado": true,
+   "nota_verificacion": "Versión en inglés leída completa el 9 dic 2026 (url_alternativa). El enlace principal es la versión en español del mismo comunicado.",
+   "tipo_afirmacion": "Evidencia",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [
+    "CE-01"
+   ],
+   "muertes_relacionadas": [],
+   "muro_de_pago": false,
+   "url_alternativa": "https://www.oas.org/en/IACHR/jsForm/?File=/en/iachr/media_center/PReleases/2025/065.asp"
+  },
+  {
+   "id": "HRW-01",
+   "organizacion": "HRW",
+   "categoria": "Detención y condiciones",
+   "tipo": "Informe",
+   "fecha": "2025-07-21",
+   "titulo": "“You Feel Like Your Life Is Over”: Abusive Practices at Three Florida Immigration Detention Centers Since January 2025",
+   "titulo_es": "“Sientes que tu vida se acabó”: prácticas abusivas en tres centros de detención migratoria de Florida desde enero de 2025",
+   "medio": "Human Rights Watch",
+   "socios": [
+    "Americans for Immigrant Justice",
+    "Catholic Legal Services",
+    "Sanctuary of the South"
+   ],
+   "autor": null,
+   "resumen": "Documenta hacinamiento, falta de higiene, atención médica deficiente y traslados constantes en Krome North Service Processing Center, Broward Transitional Center y el Federal Detention Center de Miami. HRW señala que la atención médica deficiente puede estar relacionada con dos muertes, una en Krome y otra en Broward.",
+   "cifras": [
+    {
+     "dato": "Una celda de Krome diseñada para 66 personas llegó a tener hasta 155 hombres.",
+     "cita_original": "designed for 66 individuals based on the number of bunk beds … as many as 155 men at one point"
+    },
+    {
+     "dato": "Para marzo de 2025, la población detenida en Krome había aumentado 249 %, según el resumen del informe; en otro apartado el informe dice “casi 240 %, más del triple”.",
+     "cita_original": "the number of people in immigration detention at Krome had increased 249 percent / nearly 240 percent, or over three-fold"
+    },
+    {
+     "dato": "Más del 56 % de las personas detenidas en Krome no tenía ninguna condena penal.",
+     "cita_original": "Over 56 percent of the detained population at Krome did not have any criminal conviction"
+    },
+    {
+     "dato": "El informe documenta en detalle la experiencia de 17 personas detenidas; HRW entrevistó además a familiares y a 14 abogados.",
+     "cita_original": "documented in detail the experiences of 17 immigrants in detention … 14 immigration lawyers"
+    }
+   ],
+   "url": "https://www.hrw.org/report/2025/07/21/you-feel-like-your-life-is-over/abusive-practices-at-three-florida-immigration",
+   "url_informe": null,
+   "url_es": null,
+   "verificado": true,
+   "nota_verificacion": "Página leída el 9 dic 2026. Es un informe largo: se leyeron unos 100.000 de 120.000 caracteres (faltó el final). Las cifras citadas aparecen en la parte leída. El propio informe da dos cifras para el aumento en Krome (249 % y “casi 240 %”); se citan ambas.",
+   "tipo_afirmacion": "Evidencia",
+   "lugar": "Krome North Service Processing Center, Miami (Florida)",
+   "lat": 25.7509,
+   "lon": -80.4867,
+   "casos_relacionados": [],
+   "muertes_relacionadas": [
+    "CU-03",
+    "CU-07"
+   ],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "PHR-01",
+   "organizacion": "PHR",
+   "categoria": "Detención y condiciones",
+   "tipo": "Informe",
+   "fecha": "2025-09-17",
+   "titulo": "Cruelty Campaign: Solitary Confinement in U.S. Immigration Detention",
+   "titulo_es": "Campaña de crueldad: el aislamiento en la detención migratoria de EE. UU.",
+   "medio": "Physicians for Human Rights",
+   "socios": [
+    "Harvard Law School (Empirical Research Services)",
+    "Harvard Immigration and Refugee Clinical Program",
+    "Peeler Immigration Lab"
+   ],
+   "autor": null,
+   "resumen": "Análisis de datos de ICE sobre el uso del aislamiento (confinamiento solitario) en la detención migratoria. Documenta que las estancias se alargaron, que muchas personas aisladas tenían condiciones de salud mental y casos en que el aislamiento se usó como castigo por quejas o denuncias.",
+   "cifras": [
+    {
+     "dato": "Entre abril de 2024 y mayo de 2025, más de 10.500 personas fueron puestas en aislamiento en centros de detención migratoria.",
+     "cita_original": "more than 10,500 people were placed in solitary confinement"
+    },
+    {
+     "dato": "En los primeros cuatro meses del segundo mandato de Trump, el aumento mensual del uso del aislamiento duplicó el ritmo observado entre 2018 y 2023.",
+     "cita_original": "twice the rate observed between 2018 and 2023"
+    },
+    {
+     "dato": "La duración media de cada aislamiento pasó de 14 días (finales de 2021) a 38 días (principios de 2025).",
+     "cita_original": "[Sin frase textual: dato leído en paráfrasis, ver nota_verificacion]"
+    }
+   ],
+   "url": "https://phr.org/our-work/resources/cruelty-campaign-solitary-confinement-in-u-s-immigration-detention/",
+   "url_informe": "https://phr.org/wp-content/uploads/2025/09/PHR-Report-Cruelty-Campaign-ICE-Solitary-Confinement-September-2025.pdf",
+   "url_es": null,
+   "verificado": true,
+   "nota_verificacion": "Página leída completa el 9 dic 2026. La cifra de 14 a 38 días se leyó parafraseada; confirmar en el informe.",
+   "tipo_afirmacion": "Evidencia",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "muertes_relacionadas": [],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "HRW-02",
+   "organizacion": "HRW",
+   "categoria": "Arrestos y uso de la fuerza",
+   "tipo": "Comunicado",
+   "fecha": "2025-11-04",
+   "titulo": "US: ICE Abuses in Los Angeles Set Stage for Other Cities",
+   "titulo_es": "EE. UU.: los abusos de ICE en Los Ángeles marcan la pauta para otras ciudades",
+   "medio": "Human Rights Watch",
+   "socios": [],
+   "autor": null,
+   "resumen": "Documenta redadas en estacionamientos de Home Depot, lugares de trabajo y espacios públicos de Los Ángeles entre mayo y agosto de 2025, con detenciones de trabajadores, vendedores ambulantes y residentes de larga data. HRW entrevistó a 39 personas.",
+   "cifras": [
+    {
+     "dato": "Del 28 de mayo al 28 de julio de 2025, los agentes de ICE arrestaron en Los Ángeles un promedio de 540 personas por semana, frente a 139 entre la investidura de Trump y finales de mayo, y 87 en los 16 meses previos a su llegada.",
+     "cita_original": "arrested 540 people per week on average … from the 139 people per week on average from President Trump’s inauguration … and the 87 per week in the 16 months before Trump became president"
+    },
+    {
+     "dato": "Cerca del 66 % de las personas detenidas en las redadas, de finales de mayo a julio, no tenía antecedentes penales en EE. UU.; solo 5 % tenía condenas previas por delitos violentos o sexuales.",
+     "cita_original": "about 66 percent of those detained during the raids from late May through July had no US criminal history at all … only 5 percent had previous violent or sex offense convictions"
+    },
+    {
+     "dato": "HRW documentó nueve redadas en estacionamientos de Home Depot.",
+     "cita_original": "Human Rights Watch documented nine raids at Home Depot parking lots"
+    },
+    {
+     "dato": "Al menos dos personas murieron al huir de los agentes.",
+     "cita_original": "At least two people have died fleeing raiding agents."
+    }
+   ],
+   "url": "https://www.hrw.org/news/2025/11/04/us-ice-abuses-in-los-angeles-set-stage-for-other-cities",
+   "url_informe": null,
+   "url_es": null,
+   "verificado": true,
+   "nota_verificacion": "Página leída completa el 9 dic 2026.",
+   "tipo_afirmacion": "Evidencia",
+   "lugar": "Los Ángeles (California)",
+   "lat": 34.0522,
+   "lon": -118.2437,
+   "casos_relacionados": [
+    "CE-03"
+   ],
+   "muertes_relacionadas": [],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "HRW-03",
+   "organizacion": "HRW",
+   "categoria": "Deportaciones y expulsiones",
+   "tipo": "Informe",
+   "fecha": "2025-11-12",
+   "titulo": "“You Have Arrived in Hell”: Torture and Other Abuses Against Venezuelans in El Salvador’s Mega Prison",
+   "titulo_es": "“Llegaste al infierno”: tortura y otros abusos contra venezolanos en la megacárcel de El Salvador",
+   "medio": "Human Rights Watch",
+   "socios": [
+    "Cristosal"
+   ],
+   "autor": null,
+   "resumen": "Informe conjunto sobre los 252 venezolanos enviados por EE. UU. a la cárcel CECOT en marzo y abril de 2025 y retenidos allí incomunicados unos cuatro meses, hasta el 18 de julio de 2025. HRW y Cristosal concluyen que la tortura y los malos tratos “no fueron incidentes aislados” sino “violaciones sistemáticas”, y que hubo detención arbitraria y desaparición forzada según el derecho internacional.",
+   "cifras": [
+    {
+     "dato": "252 venezolanos fueron enviados al CECOT; HRW y Cristosal entrevistaron a 40 de ellos y a otras 150 personas con conocimiento creíble de lo ocurrido.",
+     "cita_original": "The United States removed Gonzalo and 251 other Venezuelans … We interviewed 40 people who had been held in CECOT … and another 150 people"
+    },
+    {
+     "dato": "De los 40 exdetenidos entrevistados, 32 dijeron haber sufrido golpizas graves.",
+     "cita_original": "Of the 40 former detainees we interviewed, 32 said they were subjected to severe beatings"
+    },
+    {
+     "dato": "Solo 8 (3,1 %) tenían una condena por un delito violento o potencialmente violento. Los datos cubren 226 de los 252.",
+     "cita_original": "Only 8 (3.1 percent) had been convicted of a violent or potentially violent offense. … The data only includes information on 226 of the 252"
+    },
+    {
+     "dato": "Tres personas dijeron a HRW y Cristosal que sufrieron violencia sexual.",
+     "cita_original": "Three people held in CECOT told Human Rights Watch and Cristosal that they were subjected to sexual violence."
+    }
+   ],
+   "url": "https://www.hrw.org/report/2025/11/12/you-have-arrived-in-hell/torture-and-other-abuses-against-venezuelans-in-el",
+   "url_informe": null,
+   "url_es": null,
+   "verificado": true,
+   "nota_verificacion": "Página leída el 9 dic 2026. Es un informe largo: se leyeron unos 100.000 de 120.000 caracteres (faltó el final). Las cifras citadas aparecen en la parte leída. En otro apartado, con datos de ICE, el informe da 3,2 % de condenas violentas o potencialmente violentas entre los venezolanos enviados al CECOT.",
+   "tipo_afirmacion": "Evidencia",
+   "lugar": "CECOT, Tecoluca (El Salvador)",
+   "lat": 13.5458,
+   "lon": -88.7983,
+   "casos_relacionados": [
+    "CE-01"
+   ],
+   "muertes_relacionadas": [],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "AI-01",
+   "organizacion": "AI",
+   "categoria": "Detención y condiciones",
+   "tipo": "Informe",
+   "fecha": "2025-12-04",
+   "titulo": "Torture and Enforced Disappearances in the Sunshine State: Human Rights Violations at “Alligator Alcatraz” and Krome in Florida",
+   "titulo_es": "Tortura y desapariciones forzadas en el Estado del Sol: violaciones de derechos humanos en “Alligator Alcatraz” y Krome (Florida)",
+   "medio": "Amnistía Internacional",
+   "socios": [],
+   "autor": null,
+   "resumen": "Amnistía visitó Florida en septiembre de 2025 y concluye que las condiciones en el centro estatal “Alligator Alcatraz” (Everglades) y en Krome equivalen a trato cruel, inhumano y degradante, y que algunas prácticas equivalen a tortura, como el aislamiento prolongado en Krome y la “caja” en Alligator Alcatraz. Sostiene que la falta de registro de detenidos en Alligator Alcatraz constituye desaparición forzada cuando se niega a las familias el paradero. Pide cerrar Alligator Alcatraz, prohibir los grilletes y el aislamiento, y crear una supervisión independiente.",
+   "cifras": [
+    {
+     "dato": "Desde enero de 2025, Florida aumentó en más de 50 % el número de personas en detención migratoria.",
+     "cita_original": "Since January 2025, Florida has increased the number of people in immigrant detention by more than 50 percent."
+    },
+    {
+     "dato": "Entre junio y agosto de 2025, el estado firmó 34 contratos sin licitación por más de 360 millones de dólares; el costo anual previsto es de 450 millones.",
+     "cita_original": "the state issued 34 no-bid contracts totaling more than $360 million … with annual operating costs projected at $450 million"
+    },
+    {
+     "dato": "De al menos 24 personas muertas bajo custodia de ICE desde octubre de 2024, seis murieron en centros de Florida, cuatro de ellas en Krome.",
+     "cita_original": "Of the at least 24 people who have died in ICE custody since October 2024 … six deaths occurred in Florida facilities, including four at Krome."
+    },
+    {
+     "dato": "La “caja”: una estructura tipo jaula de 2×2 pies (unos 60×60 cm) usada como castigo.",
+     "cita_original": "2×2 foot cage-like structure people are put in as punishment"
+    }
+   ],
+   "url": "https://www.amnesty.org/en/latest/news/2025/12/estados-unidos-nuevas-investigaciones-revelan-violaciones-de-derechos-humanos-en-los-centros-de-detencion-de-alligator-alcatraz-y-krome-en-florida/",
+   "url_informe": "https://www.amnesty.org/en/wp-content/uploads/2025/12/AMR5105112025ENGLISH.pdf",
+   "url_es": null,
+   "verificado": true,
+   "nota_verificacion": "Página leída completa el 9 dic 2026. Se leyó el comunicado completo y el resumen del informe (AMR 51/0511/2025); del PDF se leyeron unos 100.000 de 120.000 caracteres.",
+   "tipo_afirmacion": "Evidencia",
+   "lugar": "“Alligator Alcatraz”, Everglades (Florida)",
+   "lat": 25.8547,
+   "lon": -80.8981,
+   "casos_relacionados": [],
+   "muertes_relacionadas": [
+    "CU-03"
+   ],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "ONU-01",
+   "organizacion": "ONU",
+   "categoria": "ONU y panorama general",
+   "tipo": "Declaración",
+   "fecha": "2026-01-23",
+   "titulo": "USA migrant crackdown: UN Human Rights Chief decries dehumanisation, harmful policies and practices",
+   "titulo_es": "Ofensiva migratoria en EE. UU.: el Alto Comisionado de la ONU denuncia la deshumanización y políticas y prácticas dañinas",
+   "medio": "Oficina del Alto Comisionado de la ONU para los Derechos Humanos (ACNUDH)",
+   "socios": [],
+   "autor": "Volker Türk, Alto Comisionado de la ONU para los Derechos Humanos",
+   "resumen": "Türk afirma que hay personas vigiladas y detenidas, a veces con violencia, solo por la sospecha de ser migrantes indocumentados; que los agentes han usado de forma recurrente fuerza que parece innecesaria o desproporcionada; que los detenidos a menudo no tienen acceso oportuno a un abogado, y que algunas deportaciones se hicieron sin considerar el riesgo de tortura. Pide una investigación independiente y transparente sobre el aumento de muertes bajo custodia de ICE y que se ponga fin a las prácticas que separan a las familias.",
+   "cifras": [
+    {
+     "dato": "Al menos 30 muertes bajo custodia de ICE se reportaron en 2025 y otras seis en lo que iba de 2026.",
+     "cita_original": "At least 30 such deaths were reported last year, and a further six have been reported so far this year."
+    }
+   ],
+   "url": "https://www.ohchr.org/en/press-releases/2026/01/usa-migrant-crackdown-un-human-rights-chief-decries-dehumanisation-harmful",
+   "url_informe": null,
+   "url_es": null,
+   "verificado": true,
+   "nota_verificacion": "Página leída completa el 9 dic 2026.",
+   "tipo_afirmacion": "Evidencia",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [
+    "CE-06"
+   ],
+   "muertes_relacionadas": [],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "ONU-02",
+   "organizacion": "ONU",
+   "categoria": "Arrestos y uso de la fuerza",
+   "tipo": "Declaración de expertos",
+   "fecha": "2026-02-11",
+   "titulo": "Minneapolis: Fatal shootings may amount to extrajudicial killing, warn UN experts",
+   "titulo_es": "Minneapolis: los tiroteos mortales pueden constituir ejecuciones extrajudiciales, advierten expertos de la ONU",
+   "medio": "Relatores especiales de la ONU (Procedimientos Especiales)",
+   "socios": [],
+   "autor": "Siete relatores especiales de la ONU, entre ellos los de ejecuciones extrajudiciales (Morris Tidball-Binz) y tortura (Alice Jill Edwards)",
+   "resumen": "Los expertos advierten que el uso de fuerza letal contra dos ciudadanos estadounidenses en Minneapolis, el 7 y el 24 de enero de 2026, durante la Operación Metro Surge, “podría constituir una ejecución extrajudicial”. Recuerdan que toda muerte en operativos policiales debe tratarse como potencialmente ilícita y que no investigarla puede violar por sí mismo el derecho a la vida. Expresan preocupación porque funcionarios calificaron a las víctimas de “terroristas domésticos”.",
+   "cifras": [
+    {
+     "dato": "Dos ciudadanos estadounidenses muertos por disparos el 7 y el 24 de enero de 2026; miles de agentes de ICE y CBP desplegados en Minneapolis y Saint Paul desde diciembre.",
+     "cita_original": "could constitute extrajudicial killing"
+    }
+   ],
+   "url": "https://www.ohchr.org/en/press-releases/2026/02/minneapolis-fatal-shootings-may-amount-extrajudicial-killing-warn-un-experts",
+   "url_informe": null,
+   "url_es": null,
+   "verificado": true,
+   "nota_verificacion": "Página leída completa el 9 dic 2026. El comunicado no nombra a las víctimas; las fechas (7 y 24 ene 2026) coinciden con las muertes de Renée Good y Alex Pretti, por eso se vinculan a CE-07 y CE-09.",
+   "tipo_afirmacion": "Evidencia",
+   "lugar": "Minneapolis (Minnesota)",
+   "lat": 44.9778,
+   "lon": -93.265,
+   "casos_relacionados": [
+    "CE-07",
+    "CE-09"
+   ],
+   "muertes_relacionadas": [
+    "DA-05",
+    "DA-06"
+   ],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "ONU-03",
+   "organizacion": "ONU",
+   "categoria": "ONU y panorama general",
+   "tipo": "Decisión de comité",
+   "fecha": "2026-03-11",
+   "titulo": "USA: Racial profiling and racist hate speech by political leaders heightened human rights violations against migrants and asylum seekers, UN committee warns",
+   "titulo_es": "EE. UU.: el perfilamiento racial y el discurso de odio de líderes políticos agravaron las violaciones contra migrantes, advierte un comité de la ONU",
+   "medio": "Comité de la ONU para la Eliminación de la Discriminación Racial (CERD)",
+   "socios": [],
+   "autor": "Comité para la Eliminación de la Discriminación Racial (CERD)",
+   "resumen": "Decisión del CERD dentro de su procedimiento de alerta temprana y acción urgente. El comité señala el uso de perfilamiento racial y controles de identidad arbitrarios por ICE y CBP contra personas de origen hispano/latino, africano o asiático, y el uso excesivo de la fuerza en operativos migratorios. Recomienda prohibir de forma explícita el perfilamiento racial, suspender los operativos cerca de escuelas, hospitales e iglesias, y adoptar alternativas a la detención, en especial para niños y familias.",
+   "cifras": [
+    {
+     "dato": "Al menos ocho personas murieron entre enero de 2026 y la fecha de la decisión durante operativos de ICE o bajo su custodia, entre ellas manifestantes y personas migrantes detenidas.",
+     "cita_original": "[Sin frase textual: dato leído en paráfrasis, ver nota_verificacion]"
+    }
+   ],
+   "url": "https://www.ohchr.org/en/press-releases/2026/03/usa-racial-profiling-and-racist-hate-speech-political-leaders-heightened",
+   "url_informe": null,
+   "url_es": null,
+   "verificado": true,
+   "nota_verificacion": "Página leída completa el 9 dic 2026. La cifra de ocho muertes se leyó parafraseada; confirmar la frase exacta en la página.",
+   "tipo_afirmacion": "Evidencia",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [
+    "CE-07",
+    "CE-09"
+   ],
+   "muertes_relacionadas": [],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "HRW-04",
+   "organizacion": "HRW",
+   "categoria": "Deportaciones y expulsiones",
+   "tipo": "Comunicado",
+   "fecha": "2026-03-16",
+   "titulo": "US/El Salvador: Deportees Forcibly Disappeared",
+   "titulo_es": "EE. UU./El Salvador: desaparición forzada de personas deportadas",
+   "medio": "Human Rights Watch",
+   "socios": [],
+   "autor": null,
+   "resumen": "HRW concluye que El Salvador está sometiendo a desaparición forzada y detención arbitraria a salvadoreños deportados por EE. UU. Documenta 11 hombres deportados entre mediados de marzo y mediados de octubre de 2025, detenidos al llegar y sin contacto con familiares ni abogados.",
+   "cifras": [
+    {
+     "dato": "Más de 9.000 salvadoreños fueron deportados por EE. UU. desde el inicio de 2025.",
+     "cita_original": "The detained people are among more than 9,000 Salvadorans deported by the United States since the start of 2025."
+    },
+    {
+     "dato": "HRW entrevistó a 20 familiares y abogados de 11 salvadoreños deportados.",
+     "cita_original": "Human Rights Watch interviewed 20 relatives and lawyers of 11 Salvadorans who were deported from the United States"
+    },
+    {
+     "dato": "Según el análisis de HRW de datos de ICE, solo 10,5 % de los deportados a El Salvador desde enero de 2025 tenía una condena en EE. UU. por un delito violento o potencialmente violento.",
+     "cita_original": "of the at least 9,000 Salvadorans deported to El Salvador since January 2025, only 10.5 percent had a conviction in the United States for a violent or potentially violent crime"
+    }
+   ],
+   "url": "https://www.hrw.org/news/2026/03/16/us/el-salvador-deportees-forcibly-disappeared",
+   "url_informe": null,
+   "url_es": null,
+   "verificado": true,
+   "nota_verificacion": "Página leída completa el 9 dic 2026. La página indica una modificación posterior, del 5 ago 2026.",
+   "tipo_afirmacion": "Evidencia",
+   "lugar": "San Salvador (El Salvador)",
+   "lat": 13.6929,
+   "lon": -89.2182,
+   "casos_relacionados": [
+    "CE-01"
+   ],
+   "muertes_relacionadas": [],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "HRW-05",
+   "organizacion": "HRW",
+   "categoria": "ONU y panorama general",
+   "tipo": "Presentación ante la ONU",
+   "fecha": "2026-04-10",
+   "titulo": "Supplement Submission to the Universal Periodic Review of the United States",
+   "titulo_es": "Presentación complementaria al Examen Periódico Universal de Estados Unidos (ONU)",
+   "medio": "Human Rights Watch",
+   "socios": [],
+   "autor": null,
+   "resumen": "Documento de HRW para el 53.º periodo del Examen Periódico Universal de la ONU. Cubre perfilamiento racial y uso excesivo de la fuerza, el aumento de la detención, muertes bajo custodia y deportaciones sin debido proceso. Recomienda, entre otras cosas, detener las deportaciones a terceros países, derogar la Ley de Enemigos Extranjeros, poner fin a la detención de niños y crear mecanismos de supervisión del DHS.",
+   "cifras": [
+    {
+     "dato": "La población detenida por ICE aumentó 75 %, de unas 40.000 personas en enero de 2025 a unas 70.000 en febrero de 2026.",
+     "cita_original": "the overall ICE detention population has increased by 75 percent from around 40,000 people in January 2025 … about 70,000 in February 2026"
+    },
+    {
+     "dato": "46 personas murieron en centros de detención migratoria entre enero de 2025 y marzo de 2026.",
+     "cita_original": "46 people have died in immigration detention facilities between January 2025 and March 2026"
+    },
+    {
+     "dato": "Según el DHS, ICE deportó a 363 mujeres embarazadas, en posparto o lactantes entre el 1 de enero de 2025 y el 16 de febrero de 2026.",
+     "cita_original": "ICE deported 363 pregnant, postpartum, or nursing women between January 1, 2025, and February 16, 2026, according to DHS."
+    },
+    {
+     "dato": "Agentes federales mataron en Minneapolis a dos ciudadanos estadounidenses, Renée Good y Alex Pretti.",
+     "cita_original": "federal agents in Minneapolis shot and killed two American citizens, Renee Good and Alex Pretti"
+    }
+   ],
+   "url": "https://www.hrw.org/news/2026/04/10/supplement-submission-to-the-universal-periodic-review-of-the-united-states",
+   "url_informe": null,
+   "url_es": null,
+   "verificado": true,
+   "nota_verificacion": "Página leída completa el 9 dic 2026. La cifra de 46 muertes cubre ene 2025-mar 2026; la de 52 (HRW-07) cubre los primeros 500 días. Son periodos distintos.",
+   "tipo_afirmacion": "Evidencia",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [
+    "CE-06",
+    "CE-07",
+    "CE-09"
+   ],
+   "muertes_relacionadas": [
+    "DA-05",
+    "DA-06"
+   ],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "HRW-06",
+   "organizacion": "HRW",
+   "categoria": "Arrestos y uso de la fuerza",
+   "tipo": "Informe",
+   "fecha": "2026-06-18",
+   "titulo": "“A Manufactured Crisis”: Minnesota Communities Terrorized by the Federal Government",
+   "titulo_es": "“Una crisis fabricada”: comunidades de Minnesota aterrorizadas por el gobierno federal",
+   "medio": "Human Rights Watch",
+   "socios": [],
+   "autor": null,
+   "resumen": "Informe sobre la Operación Metro Surge en Minnesota. HRW concluye que el tiroteo que mató a la ciudadana estadounidense Renée Good, de 37 años, el 7 de enero de 2026, fue un uso ilegal de fuerza letal por parte de ICE. Sobre Alex Pretti, de 37 años, muerto por agentes de la Patrulla Fronteriza el 24 de enero de 2026, dice que ninguna evidencia disponible muestra que amenazara la vida de los agentes. HRW entrevistó a 136 personas y analizó 52 videos.",
+   "cifras": [
+    {
+     "dato": "Los agentes de ICE ERO arrestaron a unas 4.000 personas en Minnesota entre el 1 de diciembre de 2025 y el 28 de febrero de 2026; en el punto más alto, más de 100 por día.",
+     "cita_original": "ICE ERO officers alone arrested approximately 4,000 immigrants in Minnesota between December 1, 2025 and February 28, 2026 … over 100 people per day"
+    },
+    {
+     "dato": "Según datos de ICE ERO, casi dos de cada tres personas arrestadas no tenían antecedentes penales en EE. UU.",
+     "cita_original": "nearly two out of three individuals they arrested had no US criminal record"
+    },
+    {
+     "dato": "La línea legal del National Lawyers Guild de Minnesota documentó 524 casos de ciudadanos estadounidenses detenidos durante la Operación Metro Surge: 245 por agentes federales y 279 por policías locales.",
+     "cita_original": "documented 524 cases of US citizens detained during Operation Metro Surge … including 245 detentions by federal agents and 279 detentions by local law enforcement"
+    },
+    {
+     "dato": "Un juez determinó en febrero que el gobierno había incumplido 210 órdenes judiciales en 143 casos.",
+     "cita_original": "the administration had violated 210 court orders across 143 cases"
+    }
+   ],
+   "url": "https://www.hrw.org/report/2026/06/18/a-manufactured-crisis/minnesota-communities-terrorized-by-the-federal-government",
+   "url_informe": null,
+   "url_es": "https://www.hrw.org/es/news/2026/06/18/estados-unidos-el-gobierno-federal-sembro-el-terror-en-comunidades-de-minnesota",
+   "verificado": true,
+   "nota_verificacion": "Página leída el 9 dic 2026. Es un informe largo: se leyeron unos 100.000 de 120.000 caracteres (faltó el final). Las cifras citadas aparecen en la parte leída. La cifra de 524 ciudadanos detenidos es del National Lawyers Guild de Minnesota, citada por HRW.",
+   "tipo_afirmacion": "Evidencia",
+   "lugar": "Minneapolis (Minnesota)",
+   "lat": 44.9778,
+   "lon": -93.265,
+   "casos_relacionados": [
+    "CE-07",
+    "CE-09"
+   ],
+   "muertes_relacionadas": [
+    "DA-05",
+    "DA-06"
+   ],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "HRW-07",
+   "organizacion": "HRW",
+   "categoria": "Muertes bajo custodia",
+   "tipo": "Comunicado",
+   "fecha": "2026-06-25",
+   "titulo": "US: Deaths in ICE Custody Surge Under Trump",
+   "titulo_es": "EE. UU.: se disparan las muertes bajo custodia de ICE con Trump",
+   "medio": "Human Rights Watch",
+   "socios": [
+    "Physicians for Human Rights"
+   ],
+   "autor": null,
+   "resumen": "Comunicado sobre un informe conjunto de 73 páginas de HRW y Physicians for Human Rights. HRW analizó las muertes bajo custodia de ICE del 1 de octubre de 2015 al 4 de junio de 2026; PHR hizo el análisis médico de las 39 muertes del primer año del actual gobierno de Trump.",
+   "cifras": [
+    {
+     "dato": "Al menos 52 personas murieron bajo custodia de ICE en los primeros 500 días del segundo mandato de Trump.",
+     "cita_original": "52 people died in US Immigration and Customs Enforcement (ICE) custody during the first 500 days"
+    },
+    {
+     "dato": "La población detenida por ICE aumentó 77 %, de unas 40.000 a más de 71.000 personas; en el mismo periodo, la tasa de muertes bajo custodia subió 140 %.",
+     "cita_original": "the number of people in ICE detention increased 77 percent, from about 40,000 to over 71,000. At the same time, the rate of deaths in ICE custody rose 140 percent."
+    }
+   ],
+   "url": "https://www.hrw.org/news/2026/06/25/us-deaths-in-ice-custody-surge-under-trump",
+   "url_informe": null,
+   "url_es": null,
+   "verificado": true,
+   "nota_verificacion": "Página leída completa el 9 dic 2026. Se leyó el comunicado, no el informe completo de 73 páginas.",
+   "tipo_afirmacion": "Evidencia",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [
+    "CE-06"
+   ],
+   "muertes_relacionadas": [
+    "CU-03",
+    "CU-14"
+   ],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "PHR-02",
+   "organizacion": "PHR",
+   "categoria": "Muertes bajo custodia",
+   "tipo": "Informe",
+   "fecha": "2026-06-25",
+   "titulo": "Dying in Detention: Rising Deaths in an Expanding US Immigration Detention System",
+   "titulo_es": "Morir en detención: aumentan las muertes en un sistema de detención migratoria en expansión",
+   "medio": "Physicians for Human Rights",
+   "socios": [
+    "Human Rights Watch"
+   ],
+   "autor": "Payal Shah y Katherine Peeler",
+   "resumen": "Informe conjunto con Human Rights Watch (ver HRW-07). Los médicos de PHR revisaron las 39 muertes bajo custodia de ICE del 20 de enero de 2025 al 19 de enero de 2026. En ninguno de los 39 casos el gobierno publicó información suficiente para una evaluación clínica definitiva; PHR tuvo una “alta sospecha” de atención médica inadecuada o tardía en varios de ellos, lo que plantea serias dudas sobre si eran evitables.",
+   "cifras": [
+    {
+     "dato": "52 personas murieron bajo custodia de ICE en los primeros 500 días del segundo mandato de Trump.",
+     "cita_original": "52 people died in Immigration and Customs Enforcement (ICE) custody"
+    },
+    {
+     "dato": "Según registros de ICE, siete personas murieron por aparente suicidio del 20 de enero de 2025 al 19 de enero de 2026, frente a un suicidio reportado en 2024.",
+     "cita_original": "seven people died by apparent suicide from January 20, 2025 to January 19, 2026"
+    }
+   ],
+   "url": "https://phr.org/our-work/resources/dying-in-detention/",
+   "url_informe": "https://phr.org/wp-content/uploads/2026/06/PHR-HRW-Report-US-Deaths-ICE-detention-2026.pdf",
+   "url_es": null,
+   "verificado": true,
+   "nota_verificacion": "Página leída completa el 9 dic 2026.",
+   "tipo_afirmacion": "Evidencia",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [
+    "CE-06"
+   ],
+   "muertes_relacionadas": [
+    "CU-03",
+    "CU-14"
+   ],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "ONU-04",
+   "organizacion": "ONU",
+   "categoria": "Muertes bajo custodia",
+   "tipo": "Declaración",
+   "fecha": "2026-06-26",
+   "titulo": "Deaths in US immigration custody must be investigated: UN rights chief",
+   "titulo_es": "Las muertes bajo custodia migratoria en EE. UU. deben investigarse: Alto Comisionado de la ONU",
+   "medio": "Noticias ONU / ACNUDH",
+   "socios": [],
+   "autor": "Volker Türk, Alto Comisionado de la ONU para los Derechos Humanos",
+   "resumen": "Türk pide investigar todas las muertes bajo custodia de ICE, que los responsables rindan cuentas, reforzar la supervisión independiente y más transparencia. Dice que la falta de información sobre las circunstancias plantea serias dudas sobre si algunas muertes pudieron evitarse.",
+   "cifras": [
+    {
+     "dato": "En 2025 murieron 33 personas bajo custodia de ICE, frente a 11 en 2024.",
+     "cita_original": "In 2025, 33 people died in ICE custody, compared with 11 in 2024."
+    },
+    {
+     "dato": "En los primeros cinco meses de 2026 murieron 18 personas, frente a 8 en el mismo periodo de 2025; con una muerte más el 4 de junio, el total de 2026 llegó a 19. Cinco se clasificaron como suicidios.",
+     "cita_original": "18 people died while in ICE detention in the first five months of this year … an increase from eight people in the same period last year"
+    },
+    {
+     "dato": "ICE tiene detenidas a más de 60.000 personas y prevé llegar a 90.000 a fin de año.",
+     "cita_original": "ICE currently holds more than 60,000 people in detention … 90,000 people by the end of the year"
+    }
+   ],
+   "url": "https://news.un.org/en/story/2026/06/1167816",
+   "url_informe": null,
+   "url_es": null,
+   "verificado": true,
+   "nota_verificacion": "Se leyó la nota de Noticias ONU (26 jun 2026). El comunicado original del ACNUDH (url_alternativa) no se pudo abrir desde aquí; revisarlo antes de publicar.",
+   "tipo_afirmacion": "Evidencia",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [
+    "CE-06"
+   ],
+   "muertes_relacionadas": [],
+   "muro_de_pago": false,
+   "url_alternativa": "https://www.ohchr.org/en/press-releases/2026/06/us-turk-alarmed-deaths-ice-custody-calls-urgent-preventive-action"
+  },
+  {
+   "id": "HRW-08",
+   "organizacion": "HRW",
+   "categoria": "Detención y condiciones",
+   "tipo": "Informe",
+   "fecha": "2026-07-15",
+   "titulo": "“You’re Only Getting Out Deported or Dead”: Abusive US Immigration Detention at Ft. Bliss",
+   "titulo_es": "“Solo sales deportado o muerto”: detención migratoria abusiva en Fort Bliss",
+   "medio": "Human Rights Watch",
+   "socios": [
+    "ACLU (Aryeh Neier Fellowship)"
+   ],
+   "autor": null,
+   "resumen": "Informe sobre Camp East Montana, el centro de detención en la base militar de Fort Bliss (El Paso, Texas), con capacidad para hasta 5.000 personas. Recoge el caso de Geraldo Lunas Campos, cubano de 55 años muerto el 3 de enero de 2026: la Oficina del Médico Forense del condado de El Paso determinó que la causa fue asfixia por compresión de cuello y torso y que la forma de muerte fue “homicidio”.",
+   "cifras": [
+    {
+     "dato": "HRW hizo 80 entrevistas, 71 de ellas con personas detenidas en Camp East Montana, entre octubre de 2025 y junio de 2026.",
+     "cita_original": "Human Rights Watch conducted 80 interviews for this report, including 71 interviews … between October 2025 and June 2026"
+    },
+    {
+     "dato": "64 de las personas entrevistadas, alojadas en al menos cinco carpas distintas, dijeron haber sufrido golpizas o haber visto a guardias golpear a otros detenidos.",
+     "cita_original": "Sixty-four of the people interviewed by Human Rights Watch, housed across at least five different tent units, …"
+    },
+    {
+     "dato": "La población del centro llegó a un máximo de 3.880 personas en enero de 2026.",
+     "cita_original": "The population peaked at 3,880 in January 2026"
+    },
+    {
+     "dato": "Informe del médico forense sobre Lunas Campos: “la forma de muerte es homicidio”.",
+     "cita_original": "The medical examiner's report concluded \"the manner of death is homicide.\""
+    }
+   ],
+   "url": "https://www.hrw.org/report/2026/07/15/youre-only-getting-out-deported-or-dead/abusive-us-immigration-detention-at-ft",
+   "url_informe": null,
+   "url_es": null,
+   "verificado": true,
+   "nota_verificacion": "Página leída el 9 dic 2026. Es un informe largo: se leyeron unos 100.000 de 120.000 caracteres (faltó el final). Las cifras citadas aparecen en la parte leída. La frase sobre las 64 personas se leyó de forma parcial: el final (golpizas sufridas o presenciadas) viene de una paráfrasis de la página; conviene confirmarlo en el informe.",
+   "tipo_afirmacion": "Evidencia",
+   "lugar": "Camp East Montana, Fort Bliss, El Paso (Texas)",
+   "lat": 31.856,
+   "lon": -106.383,
+   "casos_relacionados": [],
+   "muertes_relacionadas": [
+    "CU-32"
+   ],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "HRW-09",
+   "organizacion": "HRW",
+   "categoria": "Deportaciones y expulsiones",
+   "tipo": "Despacho",
+   "fecha": "2026-08-26",
+   "titulo": "Not Even Risk of Torture Deters Trump Administration Deportations",
+   "titulo_es": "Ni siquiera el riesgo de tortura frena las deportaciones del gobierno de Trump",
+   "medio": "Human Rights Watch",
+   "socios": [],
+   "autor": "Bill Frelick, director de la División de Derechos de Refugiados y Migrantes de HRW",
+   "resumen": "Texto de opinión de HRW sobre un hombre deportado a México el 1 de agosto de 2026 pese a que un juez de inmigración había determinado que corría un riesgo significativo de tortura; el gobierno se apoyó en garantías diplomáticas mexicanas. Un juez federal ordenó su regreso el 21 de agosto. Frelick sostiene que las garantías diplomáticas contra la tortura no son fiables.",
+   "cifras": [
+    {
+     "dato": "176 países han firmado la Convención contra la Tortura.",
+     "cita_original": "Nearly all countries – 176 in total – have signed the Convention against Torture"
+    }
+   ],
+   "url": "https://www.hrw.org/news/2026/08/26/not-even-risk-of-torture-deters-trump-administration-deportations",
+   "url_informe": null,
+   "url_es": null,
+   "verificado": true,
+   "nota_verificacion": "Página leída completa el 9 dic 2026. Es un texto de análisis firmado, no un informe de investigación.",
+   "tipo_afirmacion": "Opinión experta",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "muertes_relacionadas": [],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "AI-02",
+   "organizacion": "AI",
+   "categoria": "Arrestos y uso de la fuerza",
+   "tipo": "Informe",
+   "fecha": "2026-09-24",
+   "titulo": "“We Had Whistles, They Had Guns”: Human Rights Violations in U.S. Immigration Enforcement Operations and the Case to Abolish ICE",
+   "titulo_es": "“Nosotros teníamos silbatos, ellos tenían armas”: violaciones de derechos humanos en los operativos migratorios de EE. UU. y argumentos para abolir ICE",
+   "medio": "Amnistía Internacional",
+   "socios": [],
+   "autor": null,
+   "resumen": "Informe sobre los operativos militarizados de Chicago, Minneapolis-St. Paul, Nueva Orleans y Washington D. C. Amnistía concluye que las violaciones documentadas no son incidentes aislados sino que reflejan patrones nacionales; documenta posibles ejecuciones extrajudiciales, tortura, desapariciones forzadas y decenas de ejemplos de aparente perfilamiento racial. Pide abolir ICE de inmediato y sustituirlo por un sistema que cumpla el derecho internacional de los derechos humanos.",
+   "cifras": [
+    {
+     "dato": "Amnistía entrevistó a 154 personas en las cuatro ciudades.",
+     "cita_original": "Amnesty International researchers interviewed 154 people across the four locations"
+    },
+    {
+     "dato": "Recomendación central: abolir ICE.",
+     "cita_original": "ICE needs to be abolished and we need to start over."
+    }
+   ],
+   "url": "https://www.amnesty.org/en/latest/news/2026/09/ee-uu-amnistia-internacional-pide-la-disolucion-del-ice-tras-documentar-violaciones-generalizadas-de-derechos-humanos-en-operaciones-contra-inmigrantes/",
+   "url_informe": "https://www.amnesty.org/en/documents/amr51/1443/2026/en/",
+   "url_es": null,
+   "verificado": true,
+   "nota_verificacion": "Página leída completa el 9 dic 2026. Se leyó el comunicado; el informe completo no se leyó.",
+   "tipo_afirmacion": "Evidencia",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [
+    "CE-05",
+    "CE-07",
+    "CE-09"
+   ],
+   "muertes_relacionadas": [],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "HRW-10",
+   "organizacion": "HRW",
+   "categoria": "Niñez y familias",
+   "tipo": "Testimonio",
+   "fecha": "2026-09-28",
+   "titulo": "Children in Anguish as US Immigration Arrests Surge",
+   "titulo_es": "Niños angustiados ante el aumento de arrestos migratorios en EE. UU.",
+   "medio": "Human Rights Watch",
+   "socios": [],
+   "autor": "Margaret Wurth, asesora sénior de la División de Derechos del Niño de HRW",
+   "resumen": "Testimonios de familias separadas por arrestos y deportaciones, como Teresa M. (Guatemala, detenida en Alabama, madre de tres hijos) y Pierre R. (Haití, deportado el 20 de agosto de 2026, padre de una niña estadounidense de 2 años). Describe la angustia de los niños y, en algunos casos, crisis de salud mental.",
+   "cifras": [
+    {
+     "dato": "Más de 540.000 personas han sido deportadas desde el inicio del segundo gobierno de Trump, en enero de 2025.",
+     "cita_original": "Over 540,000 people have been deported since the start of the second Trump administration in January 2025."
+    }
+   ],
+   "url": "https://www.hrw.org/news/2026/09/28/children-in-anguish-as-us-immigration-arrests-surge",
+   "url_informe": null,
+   "url_es": null,
+   "verificado": true,
+   "nota_verificacion": "Página leída completa el 9 dic 2026. HRW lo publica en la sección “Witness” (testimonios). Hay versiones en francés y español enlazadas desde la página.",
+   "tipo_afirmacion": "Evidencia",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "muertes_relacionadas": [],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "ONU-05",
+   "organizacion": "ONU",
+   "categoria": "Deportaciones y expulsiones",
+   "tipo": "Declaración de expertos",
+   "fecha": "2026-09-28",
+   "titulo": "US migration externalization scheme mires over 35 other states, triggering cascade of human rights violations including torture: Human Rights Experts",
+   "titulo_es": "El esquema de externalización migratoria de EE. UU. arrastra a más de 35 Estados y desata una cascada de violaciones, incluida la tortura: expertos de la ONU",
+   "medio": "Relatores especiales y grupos de trabajo de la ONU",
+   "socios": [],
+   "autor": "Más de 30 expertos de la ONU, entre ellos el relator sobre los derechos de los migrantes (Gehad Madi) y el Grupo de Trabajo sobre Desapariciones Forzadas",
+   "resumen": "Los expertos advierten que los acuerdos de traslado a terceros países exponen a las personas a tortura, desaparición forzada, detención arbitraria e incomunicada y devolución en cadena, y violan el principio de no devolución. Piden a todos los Estados involucrados detener de inmediato estos acuerdos. Enviaron comunicaciones a EE. UU. y a los 35 países y territorios con acuerdos vigentes a junio de 2026.",
+   "cifras": [
+    {
+     "dato": "EE. UU. ya envió al menos 23.000 personas de terceros países a 29 países y territorios.",
+     "cita_original": "the US Government has already sent at least 23,000 third country nationals to 29 countries and territories"
+    },
+    {
+     "dato": "Los acuerdos de externalización abarcan 35 países y territorios.",
+     "cita_original": "a total of 35 countries and territories so far"
+    }
+   ],
+   "url": "https://www.ohchr.org/en/press-releases/2026/09/us-migration-externalization-scheme-mires-over-35-other-states-triggering",
+   "url_informe": null,
+   "url_es": null,
+   "verificado": true,
+   "nota_verificacion": "Página leída completa el 9 dic 2026.",
+   "tipo_afirmacion": "Evidencia",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [
+    "CE-01"
+   ],
+   "muertes_relacionadas": [],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "HRW-11",
+   "organizacion": "HRW",
+   "categoria": "Deportaciones y expulsiones",
+   "tipo": "Informe",
+   "fecha": "2026-10-08",
+   "titulo": "“To Scare People”: US Expulsions of Third-Country Nationals to Countries in Africa",
+   "titulo_es": "“Para asustar a la gente”: expulsiones de EE. UU. de ciudadanos de terceros países a naciones africanas",
+   "medio": "Human Rights Watch",
+   "socios": [],
+   "autor": null,
+   "resumen": "Informe sobre personas enviadas por EE. UU. a países africanos que no son el suyo ni su residencia habitual. HRW entrevistó a 24 de ellas entre febrero y julio de 2026 y concluye que los acuerdos opacos que permiten estos traslados forman parte de una política que viola el derecho internacional de los derechos humanos y que “está diseñada para instrumentalizar el sufrimiento humano como elemento disuasorio de la migración”.",
+   "cifras": [
+    {
+     "dato": "Según datos de ICE, entre el 20 de enero de 2025 y el 5 de agosto de 2026 EE. UU. trasladó a casi 28.000 personas a más de 50 terceros países; 536 fueron enviadas a países de África.",
+     "cita_original": "transferred nearly 28,000 people to more than 50 countries … of whom 536 were sent to countries in Africa"
+    },
+    {
+     "dato": "EE. UU. tenía acuerdos de traslado a terceros países con al menos 36 países, al menos 14 de ellos en África.",
+     "cita_original": "had third-country transfer arrangements with at least 36 countries, including at least 14 on the African continent"
+    }
+   ],
+   "url": "https://www.hrw.org/report/2026/10/08/to-scare-people/us-expulsions-of-third-country-nationals-to-countries-in-africa",
+   "url_informe": null,
+   "url_es": null,
+   "verificado": true,
+   "nota_verificacion": "Página leída el 9 dic 2026. Es un informe largo: se leyeron unos 100.000 de 120.000 caracteres (faltó el final). Las cifras citadas aparecen en la parte leída. En el resumen, HRW dice “más de 500 personas”; el dato exacto de 536 viene de los datos de ICE citados en el informe.",
+   "tipo_afirmacion": "Evidencia",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "muertes_relacionadas": [],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  },
+  {
+   "id": "PHR-03",
+   "organizacion": "PHR",
+   "categoria": "Deportaciones y expulsiones",
+   "tipo": "Informe breve",
+   "fecha": "2026-12-07",
+   "titulo": "“We Will Take You Wherever We Want”: Health Harms from U.S. Third-Country Removals",
+   "titulo_es": "“Te llevaremos adonde queramos”: daños a la salud por las expulsiones de EE. UU. a terceros países",
+   "medio": "Physicians for Human Rights",
+   "socios": [
+    "HEAL Refugee Health and Asylum Collaborative"
+   ],
+   "autor": null,
+   "resumen": "Análisis de 66 evaluaciones médico-forenses de personas enviadas por EE. UU. a terceros países (como Costa Rica, El Salvador y Panamá) entre febrero de 2025 y julio de 2026. PHR advierte que, como la mayoría fueron remitidas por abogados, los resultados no indican con qué frecuencia ocurren estos daños en general.",
+   "cifras": [
+    {
+     "dato": "62 de las 66 personas evaluadas denunciaron maltrato en la detención migratoria de EE. UU., y 63 en el tercer país.",
+     "cita_original": "Sixty-two of the 66 people evaluated reported mistreatment in U.S. immigration detention. … Sixty-three of the 66 people reported mistreatment in the third country."
+    },
+    {
+     "dato": "Los evaluadores documentaron un nuevo diagnóstico psiquiátrico en 53 de las 66 personas; 44 cumplían criterios de estrés postraumático.",
+     "cita_original": "[Sin frase textual: dato leído en paráfrasis, ver nota_verificacion]"
+    },
+    {
+     "dato": "Desde enero de 2025, EE. UU. envió a casi 28.000 personas a países de los que no son ciudadanos.",
+     "cita_original": "Since January 2025, the United States has sent nearly 28,000 people to countries where they are not citizens."
+    }
+   ],
+   "url": "https://phr.org/our-work/resources/we-will-take-you-wherever-we-want-health-harms-from-u-s-third-country-removals/",
+   "url_informe": null,
+   "url_es": null,
+   "verificado": true,
+   "nota_verificacion": "Página leída completa el 9 dic 2026. La cifra de 53 y 44 se leyó parafraseada; confirmar en el informe.",
+   "tipo_afirmacion": "Evidencia",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "muertes_relacionadas": [],
+   "muro_de_pago": false,
+   "url_alternativa": null
+  }
+ ]
+}
