@@ -1,4 +1,4 @@
-// Capa "Recuento ProPublica" (data/Ciudadanos_ProPublica_519.json): los 302 incidentes y 519 ciudadanos
+// Capa "Recuento ProPublica" (data/Ciudadanos_ProPublica_519.json): las 302 detenciones distintas ("incidents" de ProPublica) y 519 ciudadanos
 // detenidos por agentes de inmigración que documenta ProPublica (ene 2025 – 21 oct 2026). Casi ninguno tiene nombre.
 // Un círculo por localidad, de área proporcional a los ciudadanos detenidos allí; respeta la línea del tiempo y los
 // filtros de ProPublica (grabando, menores, armas de control de multitudes, retenidos sin contacto).
@@ -12,7 +12,7 @@ const PP_FLAGS = [
   { key: "retenidos_sin_contacto",   label: "Retenidos sin poder contactar a nadie", en: "People held with no contact" },
 ];
 
-function initPropublica({ data, projection, path, states, gPp, zoomTo, getK, getMonth, setMonth, onOpen = () => {} }) {
+function initPropublica({ data, projection, path, states, gPp, zoomTo, getK, getMonth, setMonth, onOpen = () => {}, named = { n: 0, verified: 0 } }) {
   const panel = d3.select("#pp-panel");
   const legend = d3.select("#legend-pp");
   const meta = data.metadata || {};
@@ -53,17 +53,17 @@ function initPropublica({ data, projection, path, states, gPp, zoomTo, getK, get
   // ---------- Leyenda ----------
   legend.html(`
     <label class="layer-h"><input type="checkbox" id="pp-on" class="switch" checked><b class="ic ic-pp">${totalCit}</b>
-      <span>Recuento ProPublica<small>${items.length} incidentes · casi todos sin nombre</small></span></label>
+      <span>Recuento de ProPublica<small>${items.length} detenciones distintas · casi todos sin nombre</small></span></label>
     <div class="pp-legend-body layer-b">
       <div class="pp-sizes" title="El área del círculo es proporcional a los ciudadanos detenidos en esa localidad">
         <svg width="74" height="26" aria-hidden="true"><circle cx="9" cy="17" r="4" class="pp-bub"/><circle cx="27" cy="14" r="7" class="pp-bub"/><circle cx="55" cy="11" r="11" class="pp-bub"/></svg>
         <span>ciudadanos por localidad</span>
       </div>
-      <label class="pp-flag-sel">Incidentes con
-        <select id="pp-flag"><option value="">todos</option>${PP_FLAGS.map((f) => `<option value="${f.key}">${esc(f.label.toLowerCase())}</option>`).join("")}</select>
+      <label class="pp-flag-sel">Detenciones con
+        <select id="pp-flag"><option value="">todas</option>${PP_FLAGS.map((f) => `<option value="${f.key}">${esc(f.label.toLowerCase())}</option>`).join("")}</select>
       </label>
       <p class="cd-counter" id="pp-counter"></p>
-      <button type="button" class="cd-open-list pp-open-list" id="pp-open-list">Ver incidentes por lugar →</button>
+      <button type="button" class="cd-open-list pp-open-list" id="pp-open-list">Ver detenciones por lugar →</button>
     </div>`);
   legend.select("#pp-on").on("change", function () { F.on = this.checked; render(); });
   legend.select("#pp-flag").on("change", function () { F.flag = this.value; render(); });
@@ -87,7 +87,7 @@ function initPropublica({ data, projection, path, states, gPp, zoomTo, getK, get
       .call((g) => g.select("circle").attr("r", (d) => Math.max(3, rOf(d.n))))
       .on("click", (e, d) => { e.stopPropagation(); open(d.key, { fly: false }); })
       .on("mousemove", (e, d) => showTip(e, `<b>${esc(d.nombre)}</b><br>${d.n} ${d.n === 1 ? "ciudadano detenido" : "ciudadanos detenidos"}`
-        + ` en ${d.inc.length} ${d.inc.length === 1 ? "incidente" : "incidentes"}<br><i>Recuento de ProPublica · clic para ver</i>`))
+        + ` en ${d.inc.length} ${d.inc.length === 1 ? "detención" : "detenciones distintas"}<br><i>Recuento de ProPublica · clic para ver</i>`))
       .on("mouseleave", hideTip);
     gPp.selectAll("g.pp-node").sort((a, b) => b.n - a.n); // los pequeños encima de los grandes
     gPp.selectAll("g.pp-node.active").raise();
@@ -103,7 +103,7 @@ function initPropublica({ data, projection, path, states, gPp, zoomTo, getK, get
     const nCit = d3.sum(vis, citOf);
     const flag = PP_FLAGS.find((f) => f.key === F.flag);
     legend.select("#pp-counter").html(`<b>${nCit} de ${totalCit}</b> ciudadanos${flag ? ` (${esc(flag.label.toLowerCase())})` : ""}
-      en ${vis.length} incidentes hasta la fecha elegida. Fuente: ${link(URL_PP, "ProPublica")}, sin nombres en la mayoría de los casos.`);
+      en ${vis.length} detenciones distintas hasta la fecha elegida. Fuente: ${link(URL_PP, "ProPublica")}, sin nombres en la mayoría de los casos.`);
     if (Side.current === "propublica") active ? showSite(active) : showIndex();
   }
 
@@ -127,22 +127,34 @@ function initPropublica({ data, projection, path, states, gPp, zoomTo, getK, get
   }
 
   // ---------- Panel ----------
-  const switchHtml = () => `<div class="cd-switch" role="group" aria-label="Ciudadanos detenidos">
-      <button type="button" data-pane="ciudadanos">Con nombre (46)</button>
-      <button type="button" data-pane="propublica" class="on">Recuento ProPublica (${totalCit})</button></div>`;
-  const bindSwitch = () => panel.selectAll(".cd-switch button").on("click", function () { Side.show(this.dataset.pane); });
+  const bindSwitch = () => panel.selectAll(".cd-switch button, .pp-named-go").on("click", function () { Side.show(this.dataset.pane); });
+  // Cifra destacada (ProPublica) y recuadro con los ciudadanos con nombre del mapa
+  const nSolo = items.filter((d) => d.ciudadanos === 1).length;
+  const heroHtml = () => `<div class="pp-hero">
+      <b class="pp-hero-n">${totalCit}</b>
+      <span class="pp-hero-t"><b>ciudadanos estadounidenses detenidos</b> por agentes de inmigración en ${items.length} detenciones distintas
+        (${esc(meta.periodo || "")}), según ${link(URL_PP, "ProPublica")}. Es casi seguro un recuento incompleto: el gobierno no registra estos casos.</span>
+    </div>
+    <p class="pp-explica"><b>¿Qué es una detención distinta?</b> Cada vez que agentes retuvieron a uno o más ciudadanos en un mismo hecho,
+      en un mismo lugar y momento (ProPublica lo llama <i lang="en">incident</i>). Por eso hay menos detenciones que personas:
+      en ${nSolo} solo había un ciudadano; en las otras ${items.length - nSolo}, varios a la vez. Por ejemplo, en la redada de Camarillo (California)
+      del 10 de julio de 2025 detuvieron a 4. ProPublica solo cuenta una detención si la confirman al menos dos fuentes.</p>
+    <div class="pp-named">
+      <div class="pp-named-h"><b class="pp-named-n">${named.verified}</b><span><b>ciudadanos con nombre</b>, verificados uno por uno en prensa, ProPublica, ACLU o el informe del Senado${named.n > named.verified ? ` (más ${named.n - named.verified} con ciudadanía disputada, que no se cuenta)` : ""}. En el mapa son los marcadores violeta.</span></div>
+      <button type="button" class="pp-named-go" data-pane="ciudadanos">Ver los casos con nombre →</button>
+    </div>`;
 
   function showIndex() {
     const ss = sites(visible());
     const flag = PP_FLAGS.find((f) => f.key === F.flag);
-    panel.html(`${switchHtml()}
-      <div class="pp-tag pp-tag-c">Recuento de ProPublica</div>
+    panel.html(`${heroHtml()}
+      <div class="pp-tag pp-tag-c">Recuento de ProPublica por lugar</div>
       <h3>${d3.sum(ss, (s) => s.n)} ciudadanos detenidos en ${ss.length} localidades</h3>
-      <p class="caso-intro">${esc(meta.metodo_propublica || "")} Datos de ${link(URL_PP, "ProPublica")} (${esc(meta.periodo || "")}).
+      <p class="caso-intro">${esc((meta.metodo_propublica || "").replace(/^Cada incidente/, "Cada detención"))} Datos de ${link(URL_PP, "ProPublica")} (${esc(meta.periodo || "")}).
         ${flag ? `Filtro: <b>${esc(flag.label.toLowerCase())}</b>.` : ""} Los puntos están en el centro de cada localidad, no en el lugar exacto.</p>
       <ol class="pp-index">${ss.map((s) => `<li><button type="button" data-key="${esc(s.key)}">
-        <b class="pp-n">${s.n}</b><span class="t">${esc(s.nombre)}<small>${s.inc.length} ${s.inc.length === 1 ? "incidente" : "incidentes"} · último: ${esc(s.inc[0].fecha_texto)}</small></span></button></li>`).join("")}</ol>
-      ${ss.length ? "" : '<p class="fu-empty">Ningún incidente con el filtro y la fecha actuales.</p>'}`);
+        <b class="pp-n">${s.n}</b><span class="t">${esc(s.nombre)}<small>${s.inc.length} ${s.inc.length === 1 ? "detención" : "detenciones distintas"} · última: ${esc(s.inc[0].fecha_texto)}</small></span></button></li>`).join("")}</ol>
+      ${ss.length ? "" : '<p class="fu-empty">Ninguna detención con el filtro y la fecha actuales.</p>'}`);
     bindSwitch();
     panel.selectAll(".pp-index button").on("click", function () { open(this.dataset.key, { fly: true }); });
   }
@@ -151,12 +163,11 @@ function initPropublica({ data, projection, path, states, gPp, zoomTo, getK, get
   function showSite(key) {
     const s = sites(visible()).find((x) => x.key === key);
     if (!s) { active = null; return showIndex(); }
-    panel.html(`${switchHtml()}
-      <button class="pp-close" aria-label="Volver a la lista">×</button>
+    panel.html(`<button class="pp-close" aria-label="Volver a la lista">×</button>
       <div class="pp-tag pp-tag-c">Recuento de ProPublica</div>
       <h3>${esc(s.lugares.length > 2 ? s.lugares[0] : s.nombre)}</h3>
       ${s.lugares.length > 2 ? `<p class="pp-also">Incluye: ${esc(s.lugares.slice(1).join(" · "))}</p>` : ""}
-      <p class="pp-site-sum"><b>${s.n}</b> ${s.n === 1 ? "ciudadano detenido" : "ciudadanos detenidos"} en ${s.inc.length} ${s.inc.length === 1 ? "incidente" : "incidentes"}</p>
+      <p class="pp-site-sum"><b>${s.n}</b> ${s.n === 1 ? "ciudadano detenido" : "ciudadanos detenidos"} en ${s.inc.length} ${s.inc.length === 1 ? "detención" : "detenciones distintas"}</p>
       <ol class="pp-incs">${s.inc.map((d) => `<li>
         <div class="pp-inc-h"><span>${esc(d.fecha_texto)}${d.fecha_aproximada ? " (aprox.)" : ""}</span><b>${d.ciudadanos} ${d.ciudadanos === 1 ? "ciudadano" : "ciudadanos"}</b></div>
         ${PP_FLAGS.some((f) => d[f.key] > 0) ? `<div class="pp-chips">${PP_FLAGS.filter((f) => d[f.key] > 0).map((f) => `<span>${esc(f.label)}${d[f.key] > 1 ? ` (${d[f.key]})` : ""}</span>`).join("")}</div>` : ""}
@@ -203,7 +214,7 @@ function initPropublica({ data, projection, path, states, gPp, zoomTo, getK, get
     },
     total: totalCit,
     switchHtml: (on) => `<div class="cd-switch" role="group" aria-label="Ciudadanos detenidos">
-      <button type="button" data-pane="ciudadanos" class="${on === "ciudadanos" ? "on" : ""}">Con nombre (46)</button>
-      <button type="button" data-pane="propublica" class="${on === "propublica" ? "on" : ""}">Recuento ProPublica (${totalCit})</button></div>`,
+      <button type="button" data-pane="propublica" class="${on === "propublica" ? "on" : ""}">Recuento ProPublica (${totalCit})</button>
+      <button type="button" data-pane="ciudadanos" class="${on === "ciudadanos" ? "on" : ""}">Con nombre (${named.verified})</button></div>`,
   };
 }

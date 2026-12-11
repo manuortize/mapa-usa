@@ -338,12 +338,12 @@ function initInfografias({ ice, casos, ciudadanos, propublica, fuentes, videos, 
     return {
       kicker: "Recuento ProPublica", color: C.pp, title: pm.titulo || "Recuento ProPublica",
       periodo: [pm.periodo ? `Periodo: ${pm.periodo}` : "", pm.extraido ? `Extraído: ${pm.extraido}` : ""].filter(Boolean).join(" · "),
-      body: cifras([{ n: nCit, label: "ciudadanos detenidos" }, { n: inc.length, label: "incidentes" }, { n: est.length, label: "estados" }])
-        + sec("Personas con cada marca de ProPublica", hbars(FLAGS.map(([k, l]) => ({ label: `${l} (${inc.filter((d) => d[k] > 0).length} incidentes)`, n: d3.sum(inc, (d) => d[k] || 0), color: C.pp }))))
+      body: cifras([{ n: nCit, label: "ciudadanos detenidos" }, { n: inc.length, label: "detenciones distintas" }, { n: est.length, label: "estados" }])
+        + sec("Personas con cada marca de ProPublica", hbars(FLAGS.map(([k, l]) => ({ label: `${l} (${inc.filter((d) => d[k] > 0).length} detenciones)`, n: d3.sum(inc, (d) => d[k] || 0), color: C.pp }))))
         + sec("Ciudadanos por mes", '<div class="ig-months"></div>')
         + sec(`Estados con más ciudadanos detenidos (10 de ${est.length})`, hbars(est.slice(0, 10).map(([e, n]) => ({ label: e, n, color: C.pp })))),
       after: [(n) => monthBars(n.querySelector(".ig-months"), byMonth, [{ key: "n", label: "Ciudadanos", color: C.pp }], { label: "ciudadanos" })],
-      footNotes: [pm.metodo_propublica, `Incidentes con fecha aproximada: ${inc.filter((d) => d.fecha_aproximada).length}.`].filter(Boolean),
+      footNotes: ["Detención distinta: cada hecho en un mismo lugar y momento en que agentes retuvieron a uno o más ciudadanos (ProPublica lo llama «incident»).", (pm.metodo_propublica || "").replace(/^Cada incidente/, "Cada detención"), `Detenciones con fecha aproximada: ${inc.filter((d) => d.fecha_aproximada).length}.`].filter(Boolean),
       fuentes: [{ nombre: pm.fuente || "ProPublica", url: pm.url }],
       archivo: "Ciudadanos_ProPublica_519.json",
     };

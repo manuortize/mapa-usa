@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ICE, 2025–2026: lo que pasó y cómo cambió la opinión pública</title>
-  <link rel="stylesheet" href="css/styles.css?v=13">
+  <link rel="stylesheet" href="css/styles.css?v=16">
 </head>
 <body data-mode="casos">
   <!-- Barra superior: solo el botón del menú y el título -->
@@ -44,12 +44,8 @@
             <input type="checkbox" class="switch mx-switch" data-key="casos" role="switch" aria-label="Mostrar «Casos emblemáticos» en el mapa">
           </li>
           <li class="mx-item mx-layer" data-key="cd">
-            <button type="button" class="mx-open" data-view="ciudadanos" data-key="cd"><i class="sw sw-cd" aria-hidden="true"></i><span class="mx-name">Ciudadanos detenidos</span><span class="mx-n" data-count="cd"></span></button>
+            <button type="button" class="mx-open" data-view="propublica" data-key="cd"><i class="sw sw-pp" aria-hidden="true"></i><span class="mx-name">Ciudadanos detenidos</span><span class="mx-n" data-count="cd"></span></button>
             <input type="checkbox" class="switch mx-switch" data-key="cd" role="switch" aria-label="Mostrar «Ciudadanos detenidos» en el mapa">
-          </li>
-          <li class="mx-item mx-layer" data-key="pp">
-            <button type="button" class="mx-open" data-view="propublica" data-key="pp"><i class="sw sw-pp" aria-hidden="true"></i><span class="mx-name">Recuento ProPublica</span><span class="mx-n" data-count="pp"></span></button>
-            <input type="checkbox" class="switch mx-switch" data-key="pp" role="switch" aria-label="Mostrar «Recuento ProPublica» en el mapa">
           </li>
           <li class="mx-item mx-layer" data-key="mu">
             <button type="button" class="mx-open" data-view="muertes" data-key="mu"><i class="sw sw-mu" aria-hidden="true"></i><span class="mx-name">Muertes vinculadas a ICE</span><span class="mx-n" data-count="mu"></span></button>
@@ -66,6 +62,9 @@
           <li class="mx-item mx-layer" data-key="io">
             <button type="button" class="mx-open" data-view="calendario" data-key="io"><i class="sw sw-io" aria-hidden="true"></i><span class="mx-name">Calendario ICE Out</span><span class="mx-n" data-count="io"></span></button>
             <input type="checkbox" class="switch mx-switch" data-key="io" role="switch" aria-label="Mostrar «Calendario ICE Out» en el mapa">
+          </li>
+          <li class="mx-item">
+            <button type="button" class="mx-open" id="doc-open" aria-haspopup="dialog" aria-controls="doc-view"><i class="sw sw-doc" aria-hidden="true"></i><span class="mx-name">Documental</span><span class="mx-go" aria-hidden="true">↗</span></button>
           </li>
         </ul>
         </div>
@@ -134,7 +133,7 @@
       <li><b>Capas.</b> Cada capa tiene su interruptor en «Menú»; puede haber varias encendidas a la vez. Su leyenda y sus filtros están dentro de la capa, y las leyendas de las capas encendidas se reúnen al pie del menú. El enlace de la página guarda las capas encendidas y la sección abierta.</li>
       <li><b>Historia.</b> Se abre en «Vista del mapa y recorrido». Avanza solo cuando pulsas “Siguiente” o la flecha →, y puedes salir en cualquier capítulo.</li>
       <li><b>Línea del tiempo.</b> Abajo, como un reproductor: ▶ avanza mes a mes, ‹ › salta de fecha en fecha y también se puede arrastrar. Cada capa tiene su pista. Los casos posteriores a la fecha elegida se atenúan.</li>
-      <li><b>Ciudadanos detenidos.</b> <i>Con nombre</i>: 46 casos con ficha; el borde indica cuánto está verificado, el aro exterior marca a los deportados y los casos cercanos se agrupan con un número. <i>Recuento ProPublica</i>: los 519 ciudadanos (302 incidentes) que documenta ProPublica, casi todos sin nombre; el tamaño del círculo indica cuántos hubo en cada localidad.</li>
+      <li><b>Ciudadanos detenidos.</b> Una sola capa. Destaca el recuento de ProPublica: 519 ciudadanos en 302 detenciones distintas (cada una es un mismo hecho en un lugar y momento, a veces con varias personas detenidas a la vez), casi todos sin nombre; el tamaño del círculo indica cuántos hubo en cada localidad. En un recuadro aparte, los ciudadanos con nombre y ficha propia (marcadores violeta): el borde indica cuánto está verificado, el aro exterior marca a los deportados y los casos cercanos se agrupan con un número. Cada parte se puede apagar por separado en «Leyenda y filtros».</li>
       <li><b>Muertes vinculadas a ICE.</b> Interruptor en «Menú». Tres categorías con forma y color propios (disparos de agentes, otras muertes durante operativos y muertes bajo custodia), borde según la verificación y aro para ciudadanos de EE. UU. Son casos con nombre, no un conteo completo: la <i>Infografía</i> muestra la cifra de cada fuente sin sumarlas.</li>
       <li><b>Org Human Rights.</b> Qué han publicado sobre ICE cinco organizaciones de derechos humanos (Human Rights Watch, Amnistía Internacional, la ONU, la CIDH y Physicians for Human Rights). Se abre en su <i>Infografía</i>; en el mapa, un ícono de documento por publicación con lugar, del color de su organización. Cada cifra se cita como la da su organización y nunca se suman cifras de organizaciones distintas.</li>
       <li><b>Papers.</b> Investigación académica sobre ICE y el control migratorio (29 papers en revistas como PNAS, JAMA o Harvard Law Review). Se abre en su <i>Infografía</i>; cada paper indica si tuvo revisión por pares y si tiene autores de Stanford, y enlaza a su fuente original. En la línea del tiempo de abajo solo aparecen los de 2025 y 2026.</li>
@@ -243,8 +242,7 @@
               <div class="lg-row"><i class="sw sw-caso sw-small"></i>Lugar adicional</div>
             </div>
           </section>
-          <section class="layer" id="layer-cd"><div id="legend-cd"></div></section>
-          <section class="layer" id="layer-pp"><div id="legend-pp"></div></section>
+          <section class="layer" id="layer-cd"><div id="legend-pp"></div><div id="legend-cd" class="cd-box"></div></section>
           <section class="layer" id="layer-mu"><div id="legend-mu"></div></section>
           <section class="layer" id="layer-dh"><div id="legend-dh"></div></section>
           <section class="layer" id="layer-pa"><div id="legend-pa"></div></section>
@@ -287,6 +285,17 @@
     </div>
   </div>
 
+  <div id="doc-view" class="doc-view" role="dialog" aria-modal="true" aria-labelledby="doc-title" hidden>
+    <div class="doc-bar">
+      <button type="button" class="doc-back" id="doc-back">← Volver al mapa</button>
+      <h2 id="doc-title">Documental · Muro narrativo</h2>
+      <button type="button" class="doc-zoom" id="doc-zoom" aria-pressed="false">Ampliar</button>
+    </div>
+    <div class="doc-body" id="doc-body">
+      <img src="img/documental.png" width="3140" height="1500" loading="lazy" alt="Muro narrativo del documental: una línea del tiempo con tres protagonistas, Lorenzo, Salgado y Araujo, y siete temas numerados: 1 Historia (la narrativa antimigrante y las elecciones en EU), 2 Renee Good y Alex Pretti (Minneapolis, enero 2026), 3 Expertos (migración, democracia y autoritarismo, abogados, periodistas), 4 Trumpistas afectados (votantes de Trump golpeados por las redadas), 5 Activistas (observadores, LULAC, vigilias), 6 Datos duros y opinión pública (65% cree que ICE fue demasiado lejos) y 7 Detenidos, deportados y maltrato (los 3 testigos de Lorenzo, presionados a «autodeportarse»). La línea termina en una diana el 3 nov 2026: trato inhumano contra migrantes = alto costo político electoral. Lugares: California (redadas en Los Ángeles, 2025), Minnesota (Renee Good y Alex Pretti), Texas (Lorenzo, Houston), Chicago (Operación Midway Blitz, 2025) y Florida («Alligator Alcatraz», 2025).">
+    </div>
+  </div>
+
   <script src="lib/d3.min.js"></script>
   <script src="lib/topojson-client.min.js"></script>
   <script src="js/ice.js?v=10"></script>
@@ -297,16 +306,17 @@
   <script src="js/opinion.js?v=10"></script>
   <script src="js/casos.js?v=12"></script>
   <script src="js/ciudadanos.js?v=10"></script>
-  <script src="js/propublica.js?v=10"></script>
+  <script src="js/propublica.js?v=12"></script>
   <script src="lib/html2canvas.min.js"></script>
   <script src="js/muertes.js?v=12"></script>
-  <script src="js/infografia.js?v=11"></script>
+  <script src="js/infografia.js?v=12"></script>
   <script src="js/calendario.js?v=10"></script>
   <script src="js/orgdh.js?v=2"></script>
   <script src="js/papers.js?v=1"></script>
-  <script src="js/menu.js?v=12"></script>
+  <script src="js/menu.js?v=14"></script>
   <script src="js/linea.js?v=12"></script>
   <script src="js/tour.js?v=10"></script>
-  <script src="js/map.js?v=12"></script>
+  <script src="js/map.js?v=13"></script>
+  <script src="js/documental.js?v=1"></script>
 </body>
 </html>

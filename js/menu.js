@@ -22,8 +22,8 @@ function initMenu({ layout, ice, casos, ciudadanos, propublica, muertes, muertes
     "cal-ev": [evs.length, `${evs.length} eventos`],
     "cal-gr": [grs.length, `${grs.length} grupos`],
     casos: [casos.features.length, `${casos.features.length} casos`],
-    cd: [ciudadanos.features.length, `${ciudadanos.features.length} casos con nombre`],
-    pp: [inc.length, `${inc.length} incidentes, ${d3.sum(inc, (d) => d.ciudadanos || 0)} ciudadanos`],
+    // Una sola capa: destaca el recuento de ProPublica; los casos con nombre van en un recuadro
+    cd: [d3.sum(inc, (d) => d.ciudadanos || 0), `${d3.sum(inc, (d) => d.ciudadanos || 0)} ciudadanos según ProPublica (${inc.length} detenciones distintas) y ${ciudadanos.features.length} casos con nombre`],
     mu: [muertes.features.length, `${muertes.features.length} casos`],
     dh: [(orgdh.publicaciones || []).length, `${(orgdh.publicaciones || []).length} publicaciones de ${(orgdh.organizaciones || []).length} organizaciones`],
     pa: [(papers.papers || []).length, `${(papers.papers || []).length} papers académicos`],
@@ -44,12 +44,15 @@ function initMenu({ layout, ice, casos, ciudadanos, propublica, muertes, muertes
   // ---------- Capas: encendido y apagado ----------
   // Las de California (eventos y grupos) dependen del modo "california" y de sus casillas en la cronología
   const evBox = () => document.getElementById("ice-show-events"), grBox = () => document.getElementById("ice-show-groups");
-  const SWITCH = { casos: "casos-on", cd: "cd-on", pp: "pp-on", mu: "mu-on", dh: "dh-on", pa: "pa-on", io: "io-on" };
-  const LAYER_KEYS = ["cal-ev", "cal-gr", "casos", "cd", "pp", "mu", "dh", "pa", "io"];
+  const SWITCH = { casos: "casos-on", mu: "mu-on", dh: "dh-on", pa: "pa-on", io: "io-on" };
+  const LAYER_KEYS = ["cal-ev", "cal-gr", "casos", "cd", "mu", "dh", "pa", "io"];
+  // "Ciudadanos detenidos" reúne dos interruptores: el recuento de ProPublica (#pp-on) y los casos con nombre (#cd-on)
+  const CD_BOXES = () => ["pp-on", "cd-on"].map((id) => document.getElementById(id)).filter(Boolean);
   const setBox = (el, v) => { if (el && el.checked !== v) { el.checked = v; el.dispatchEvent(new Event("change", { bubbles: true })); } };
   function isOn(key) {
     if (key === "cal-ev") return layout.mode === "california" && evBox().checked;
     if (key === "cal-gr") return layout.mode === "california" && grBox().checked;
+    if (key === "cd") return CD_BOXES().some((el) => el.checked);
     const el = document.getElementById(SWITCH[key]);
     return !!(el && el.checked);
   }
@@ -63,7 +66,8 @@ function initMenu({ layout, ice, casos, ciudadanos, propublica, muertes, muertes
         setBox(mine, false);
         if (!evBox().checked && !grBox().checked && layout.mode === "california") layout.setMode("casos", { tab: false, fly: false });
       }
-    } else setBox(document.getElementById(SWITCH[key]), v);
+    } else if (key === "cd") CD_BOXES().forEach((el) => setBox(el, v));
+    else setBox(document.getElementById(SWITCH[key]), v);
     sync();
   }
   index.selectAll(".mx-switch").on("change", function () { setOn(this.dataset.key, this.checked); });
@@ -74,8 +78,7 @@ function initMenu({ layout, ice, casos, ciudadanos, propublica, muertes, muertes
     "cal-gr": { pane: "crono", title: "Grupos de resistencia", block: "#layer-cal" },
     caldet: { pane: "caldet", title: "California: detalle del punto", block: null },
     casos: { pane: "caso", title: "Casos emblemáticos", block: "#layer-casos" },
-    cd: { pane: "ciudadanos", title: "Ciudadanos detenidos", block: "#layer-cd" },
-    pp: { pane: "propublica", title: "Recuento ProPublica", block: "#layer-pp" },
+    cd: { pane: "propublica", panes: ["propublica", "ciudadanos"], title: "Ciudadanos detenidos", block: "#layer-cd" },
     mu: { pane: "muertes", title: "Muertes vinculadas a ICE", block: "#layer-mu" },
     dh: { pane: "orgdh", title: "Org Human Rights", block: "#layer-dh" },
     pa: { pane: "papers", title: "Papers", block: "#layer-pa" },
@@ -85,7 +88,7 @@ function initMenu({ layout, ice, casos, ciudadanos, propublica, muertes, muertes
     opinion: { pane: "opinion", title: "Opinión pública: inmigración y Trump", block: null },
   };
   const keyOfPane = (pane) => (pane === "crono" ? (state.view === "cal-gr" ? "cal-gr" : "cal-ev")
-    : Object.keys(VIEWS).find((k) => VIEWS[k].pane === pane && k !== "cal-gr"));
+    : Object.keys(VIEWS).find((k) => (VIEWS[k].panes || [VIEWS[k].pane]).includes(pane) && k !== "cal-gr"));
   const state = { view: null, opener: null };
 
   function returnBlock() { slot.selectAll(":scope > *").each(function () { store.node().appendChild(this); }); }
@@ -103,7 +106,7 @@ function initMenu({ layout, ice, casos, ciudadanos, propublica, muertes, muertes
       if (v.block) slot.node().appendChild(document.querySelector(v.block));
       mvLayer.property("hidden", !v.block).property("open", false);
     }
-    if (Side.current !== v.pane) Side.show(v.pane);
+    if (!(v.panes || [v.pane]).includes(Side.current)) Side.show(v.pane);
     setMenuOpen(true);
     if (focus) document.getElementById("menu-view-title").focus();
     updateURL();
@@ -179,8 +182,9 @@ function initMenu({ layout, ice, casos, ciudadanos, propublica, muertes, muertes
     "cal-ev": { name: "Línea del tiempo de California", parts: () => [...document.querySelectorAll("#layer-cal .lg-row")].filter((r) => !r.querySelector(".sw-gr")) },
     "cal-gr": { name: "Grupos de resistencia", parts: () => [...document.querySelectorAll("#layer-cal .lg-row")].filter((r) => r.querySelector(".sw-gr")) },
     casos: { name: "Casos emblemáticos", parts: () => [...document.querySelectorAll("#layer-casos .lg-row")] },
-    cd: { name: "Ciudadanos detenidos", parts: () => [...document.querySelectorAll("#legend-cd .cd-syms")] },
-    pp: { name: "Recuento ProPublica", parts: () => [...document.querySelectorAll("#legend-pp .pp-sizes")] },
+    cd: { name: "Ciudadanos detenidos", parts: () => [
+      ...(document.getElementById("pp-on")?.checked ? document.querySelectorAll("#legend-pp .pp-sizes") : []),
+      ...(document.getElementById("cd-on")?.checked ? document.querySelectorAll("#legend-cd .cd-syms") : [])] },
     mu: { name: "Muertes vinculadas a ICE", parts: () => [...document.querySelectorAll("#legend-mu .mu-cats, #legend-mu .mu-syms")] },
     dh: { name: "Org Human Rights", parts: () => [...document.querySelectorAll("#legend-dh .dh-syms")] },
     pa: { name: "Papers", parts: () => [...document.querySelectorAll("#legend-pa .pa-syms")] },
@@ -287,13 +291,13 @@ function initMenu({ layout, ice, casos, ciudadanos, propublica, muertes, muertes
   const params = new URLSearchParams(location.search);
   const capas = params.get("capas");
   if (capas !== null) {
-    const want = new Set(capas.split(",").filter(Boolean));
+    const want = new Set(capas.split(",").filter(Boolean).map((k) => (k === "pp" ? "cd" : k))); // "pp" = enlaces antiguos
     // Primero se apagan y luego se encienden (California necesita su modo antes de sus casillas)
     LAYER_KEYS.forEach((k) => { if (!want.has(k) && isOn(k)) setOn(k, false, { fly: false }); });
     LAYER_KEYS.forEach((k) => { if (want.has(k) && !isOn(k)) setOn(k, true, { fly: false }); });
   }
   setMenuOpen(!small.matches);
-  const ver = params.get("ver");
+  const ver = params.get("ver") === "pp" ? "cd" : params.get("ver");
   if (ver && VIEWS[ver] && !location.hash) openView(ver);
   urlReady = true;
   sync();

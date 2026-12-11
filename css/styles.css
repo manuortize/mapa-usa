@@ -1630,3 +1630,36 @@ body.io-wide #menu { width: min(900px, 64vw); }
   .pa-big { grid-template-columns: 1fr; }
   .pa-cards { grid-template-columns: 1fr; }
 }
+
+/* ---------- Ciudadanos detenidos: una sola capa (ProPublica destacado + recuadro con los casos con nombre) ---------- */
+.pp-hero { display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; margin: 0 0 10px; border-left: 4px solid var(--c-pp-dark); background: #f6f4fb; border-radius: 0 8px 8px 0; }
+.pp-hero-n { font-size: 40px; line-height: 1; font-weight: 800; color: var(--c-pp-dark); font-variant-numeric: tabular-nums; }
+.pp-hero-t { font-size: 12.5px; line-height: 1.45; color: #3f3f46; }
+.pp-hero-t b { color: var(--ink); }
+.pp-explica { font-size: 12px; line-height: 1.45; color: #52525b; margin: -4px 0 10px; padding: 8px 14px; background: #faf9fd; border-left: 4px solid #d9d2ee; border-radius: 0 8px 8px 0; }
+.pp-explica b { color: var(--c-pp-dark); }
+.pp-named { border: 1px solid #d9d6e4; border-radius: 8px; padding: 9px 11px; margin: 0 0 14px; background: #fff; }
+.pp-named-h { display: flex; gap: 10px; align-items: flex-start; font-size: 12px; line-height: 1.4; color: #55554f; }
+.pp-named-n { font-size: 22px; line-height: 1; font-weight: 700; color: var(--c-cd); }
+.pp-named-h b:not(.pp-named-n) { color: var(--ink); }
+.pp-named-go { margin-top: 7px; font: inherit; font-size: 12px; font-weight: 600; color: var(--c-cd); background: none; border: 0; padding: 0; cursor: pointer; }
+.pp-named-go:hover { text-decoration: underline; }
+#layer-cd #legend-cd.cd-box { margin-top: 10px; padding: 8px 10px; border: 1px solid #d9d6e4; border-radius: 8px; background: #fff; }
+
+/* ---------- Documental: imagen a pantalla completa ---------- */
+.sw-doc { background: #ffd84d; border: 1.5px solid #1f2328; border-radius: 3px; }
+body.doc-open { overflow: hidden; }
+.doc-view { position: fixed; inset: 0; z-index: 3000; display: flex; flex-direction: column; background: #fff; }
+.doc-view[hidden] { display: none; }
+.doc-bar { display: flex; align-items: center; gap: 14px; padding: 10px 16px; background: #1f2328; color: #fff; flex: none; }
+.doc-bar h2 { flex: 1; margin: 0; font-size: 15px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.doc-back, .doc-zoom { font: inherit; font-size: 13px; font-weight: 600; padding: 7px 12px; border-radius: 8px; cursor: pointer; }
+.doc-back { background: #fff; color: #1f2328; border: 0; }
+.doc-zoom { background: transparent; color: #fff; border: 1px solid #ffffff66; }
+.doc-back:hover { background: #ffd84d; }
+.doc-zoom:hover { border-color: #fff; }
+.doc-back:focus-visible, .doc-zoom:focus-visible { outline: 3px solid #ffd84d; outline-offset: 2px; }
+.doc-body { flex: 1; min-height: 0; overflow: auto; display: flex; align-items: center; justify-content: center; padding: 12px; }
+.doc-body img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; cursor: zoom-in; }
+.doc-view.zoomed .doc-body { display: block; padding: 0; }
+.doc-view.zoomed .doc-body img { max-width: none; max-height: none; width: 3140px; cursor: zoom-out; }

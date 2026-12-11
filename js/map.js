@@ -252,6 +252,7 @@ function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ci
   // ---------- Capa "Recuento ProPublica" (519 ciudadanos en 302 incidentes; comparte la leyenda de Ciudadanos) ----------
   ppLayer = initPropublica({
     data: propublica, projection, path, states, gPp, zoomTo, getK: () => k,
+    named: { n: ciudadanos.features.length, verified: ciudadanos.features.filter((f) => !/^No verificado/.test(f.properties.verificacion || "")).length },
     getMonth: () => iceLayer.getMonth(), setMonth: (m) => iceLayer.setMonth(m),
     onOpen: () => { if (iceLayer) iceLayer.close(); if (cdLayer) cdLayer.close(); if (casosLayer) casosLayer.close(); },
   });
