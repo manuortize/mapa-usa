@@ -201,6 +201,30 @@
    ],
    "nota": "Voluntarios con español conversacional y disponibilidad entre semana. No dan asesoría legal.",
    "fecha_consulta": "2026-12-09"
+  },
+  {
+   "id": "M-06",
+   "titulo": "MN Against Hate Rally (en honor de Mohamed Yusuf)",
+   "organizador": "CAIR-Minnesota y una coalición de más de 40 organizaciones sindicales, religiosas, de derechos civiles y de derechos de los inmigrantes",
+   "tipo": "Mitin / protesta",
+   "enfoque_ice": "Secundario",
+   "region": "Minnesota",
+   "ciudad": "St. Paul",
+   "estado": "MN",
+   "lugar": "Capitolio del Estado de Minnesota",
+   "direccion": "75 Rev. Dr. Martin Luther King Jr. Blvd., St. Paul, MN",
+   "lat": 44.9551,
+   "lon": -93.1022,
+   "precision_geo": "Aproximada (edificio; asignada a mano)",
+   "zona_horaria": "America/Chicago",
+   "fechas": [{"fecha": "2026-12-19", "hora_inicio": "13:00", "hora_fin": "", "horario_texto": "1 p. m. (hora de cierre no publicada)"}],
+   "verificacion": "Anunciado por el organizador y reportado por un medio",
+   "fuentes": [
+    {"nombre": "CAIR, comunicado de CAIR-Minnesota", "url": "https://www.cair.com/press_releases/cair-minnesota-coalition-of-more-than-40-organizations-to-announce-mn-against-hate-rally-in-honor-of-mohamed-yusuf/"},
+    {"nombre": "Sun Sailor (Hometown Source), 11 dic 2026", "url": "https://www.hometownsource.com/sun_sailor/community/hopkins/mn-against-hate-rally-dec-19-will-honor-somali-man-killed-during-hopkins-incident/article_85bd81ba-1fa8-4226-a7a3-57c2f82db005.html"}
+   ],
+   "nota": "Mitin contra el odio en honor de Mohamed Yusuf, conductor de Uber somalí-estadounidense atacado en Hopkins el 14 de noviembre. No es una protesta centrada en ICE: CAIR-MN lo presenta como cierre del año tras la Operación Metro Surge y la llegada de los agentes federales de inmigración. La dirección viene de Sun Sailor; el comunicado de CAIR da la fecha y la hora.",
+   "fecha_consulta": "2026-12-14"
   }
  ]
 }
