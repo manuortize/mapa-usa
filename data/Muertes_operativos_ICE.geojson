@@ -2,9 +2,9 @@
  "type": "FeatureCollection",
  "name": "Muertes_operativos_ICE",
  "metadata": {
-  "titulo": "Muertes vinculadas a operativos de ICE y de agentes de inmigración (20 ene 2025 – 9 dic 2026)",
-  "fecha": "2026-12-09",
-  "nota": "No hay un total oficial único. Tres categorías que no deben sumarse sin revisar: algunas fuentes cuentan un mismo caso en dos categorías (The Guardian cuenta a Josué Castro Rivera como muerte bajo custodia; aquí aparece solo en 'Otras muertes'). Los puntos de custodia de 2026 llegan hasta el 24 oct; la carta del Congreso del 2 dic habla de 31 muertes en 2026 y aquí hay 30 con nombre. Coordenadas aproximadas.",
+  "titulo": "Muertes vinculadas a operativos de ICE y de agentes de inmigración (20 ene 2025 – 14 dic 2026)",
+  "fecha": "2026-12-14",
+  "nota": "No hay un total oficial único. Tres categorías que no deben sumarse sin revisar: algunas fuentes cuentan un mismo caso en dos categorías (The Guardian cuenta a Josué Castro Rivera como muerte bajo custodia; aquí aparece solo en 'Otras muertes'). Los puntos de custodia de 2026 llegan hasta el 29 oct, la última muerte en la lista de ICE (actualizada el 9 dic); la carta del Congreso del 2 dic habla de 31 muertes en 2026 y aquí hay 31 con nombre. Coordenadas aproximadas.",
   "valores_verificacion": [
    "Verificado (2 o más fuentes)",
    "Verificado (1 fuente oficial o de investigación)",
@@ -3219,9 +3219,9 @@
     "estado": "CA",
     "agencia": "ICE",
     "precision_geo": "Ciudad (centroide)",
-    "resumen": "En investigación. ICE lo identificó primero como \"Roberto Jiménez Gutiérrez\".",
+    "resumen": "Detenido el 9 oct 2026 en Escondido y llevado a Otay Mesa. ICE lo identificó primero como «Roberto Jiménez Gutiérrez»; su informe de muerte lo llama Pasqual Jiménez Gutiérrez (alias Guillermo Pascual Veranga). Según ICE, estuvo en una celda de observación por riesgo de suicidio y fue operado de un dedo.",
     "verificacion": "Verificado (2 o más fuentes)",
-    "nota": "",
+    "nota": "Cotejado el 14 dic 2026 con el informe de muerte de ICE (PDF).",
     "fuentes": [
      {
       "nombre": "OB Rag (cita comunicado de ICE), oct 2026",
@@ -3234,6 +3234,57 @@
      {
       "nombre": "ICE, Detainee Death Reporting",
       "url": "https://www.ice.gov/detain/detainee-death-reporting"
+     },
+     {
+      "nombre": "ICE, Detainee Death Report (PDF)",
+      "url": "https://www.ice.gov/doclib/foia/reports/ddrPasqualJimenezGutierrez.pdf"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.4936,
+     29.4241
+    ]
+   },
+   "properties": {
+    "id": "CU-62",
+    "orden": 76,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Fran Gregory Portillo-Zapata",
+    "edad": "53",
+    "nacionalidad": "Venezolana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-10-29",
+    "fecha_texto": "29 de octubre de 2026",
+    "lugar": "North Central Baptist Hospital, San Antonio (detenido en el Karnes County Immigration Processing Center)",
+    "estado": "TX",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Detenido el 30 ago 2026 en un control de tráfico de ICE en San Antonio y llevado al centro de Karnes. El 30 sep lo trasladaron de urgencia al hospital, donde murió un mes después tras dos paros cardíacos. ICE menciona sepsis grave, pancreatitis aguda e insuficiencia renal terminal; la causa oficial está pendiente. Su hermana dice que tenía asma y que no lo atendieron a tiempo.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Cotejado el 14 dic 2026 con el informe de muerte de ICE y dos medios. ICE no lo anunció hasta el 2 nov. El informe de ICE (PDF del 24 nov) repite casi palabra por palabra la cronología médica del informe de Pasqual Jiménez Gutiérrez (CU-60) y no menciona el traslado del 30 sep, que sí dan los medios. Presentó un habeas corpus contra el director de Karnes el mismo 30 sep.",
+    "fuentes": [
+     {
+      "nombre": "ICE, Detainee Death Report (PDF, 24 nov 2026)",
+      "url": "https://www.ice.gov/doclib/foia/reports/ddrFranPortilloZapata.pdf"
+     },
+     {
+      "nombre": "ICE, comunicado, 2 nov 2026 (citado por Latin Times)",
+      "url": "https://www.ice.gov/news/releases/illegal-alien-venezuela-passes-away-texas-after-lengthy-hospital-stay"
+     },
+     {
+      "nombre": "Latin Times, 5 nov 2026",
+      "url": "https://www.latintimes.com/venezuelan-man-dies-ice-custody-texas-hospital-600955"
+     },
+     {
+      "nombre": "N+ Univision, nov 2026",
+      "url": "https://www.univision.com/noticias/inmigracion/muere-el-venezolano-fran-gregory-portillo-zapata-bajo-custodia-de-ice-en-texas-tras-casi-un-mes-hospitalizado"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
@@ -3252,8 +3303,8 @@
     "id": "OM-05",
     "orden": 75,
     "categoria": "Otras muertes durante operativos",
-    "titulo": "Conductor sin identificar (ajeno al operativo)",
-    "edad": "",
+    "titulo": "Xavier Hall (conductor ajeno al operativo)",
+    "edad": "49",
     "nacionalidad": "No consta",
     "ciudadano_eeuu": "",
     "fecha_inicio": "2026-12-08",
@@ -3262,13 +3313,25 @@
     "estado": "FL",
     "agencia": "ICE",
     "precision_geo": "Calle (aproximada)",
-    "resumen": "Dos personas que huían de un control de ICE se saltan un semáforo y chocan con su auto. La Patrulla de Carreteras de Florida dice que los agentes no los perseguían en ese momento.",
-    "verificacion": "Verificado (1 fuente oficial o de investigación)",
-    "nota": "Solo un medio local, que cita a la Patrulla de Carreteras de Florida. Hecho de hace un día: puede haber cambios.",
+    "resumen": "Un SUV huye de una parada de tráfico de ICE, se salta un semáforo en rojo y choca con su auto. La Patrulla de Carreteras de Florida dice que los agentes habían dejado de perseguirlo. El conductor, de 18 años, está acusado de homicidio con vehículo y de huir del lugar.",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Identificado por su familia (News4Jax, 10 dic). El DHS dice que el conductor tenía una orden de deportación de 2024; es la versión del gobierno.",
     "fuentes": [
      {
       "nombre": "Jax Today, 8 dic 2026 (cita a la Patrulla de Carreteras de Florida)",
-      "url": "https://jaxtoday.org/2026/12/08/fatal-crash-fleeing-ice-agents"
+      "url": "https://jaxtoday.org/2026/12/08/fatal-crash-fleeing-ice-agents/"
+     },
+     {
+      "nombre": "News4Jax, 9 dic 2026 (cargos)",
+      "url": "https://www.news4jax.com/news/local/2026/12/09/2-men-face-charges-after-deadly-crash-involving-suv-fleeing-ice-traffic-stop/"
+     },
+     {
+      "nombre": "News4Jax, 10 dic 2026 (la familia lo identifica)",
+      "url": "https://www.news4jax.com/news/local/2026/12/10/phenomenal-human-being-family-remembers-jacksonville-man-killed-in-crash-after-suv-fled-ice-stop/"
+     },
+     {
+      "nombre": "First Coast News (FHP)",
+      "url": "https://www.firstcoastnews.com/article/news/local/deadly-crash-baymeadows-road-philips-highway-ice-traffic-stop-jacksonville/77-162eee54-5901-484a-8886-479460dc9e2a"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
