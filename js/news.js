@@ -1,7 +1,11 @@
-// Capa y sección "News" (data/News_ICE.json): 99 noticias sobre ICE de 13 medios en cinco subcapas
-// (California, Texas, Minnesota, Chicago y General).
+// Capa y sección "News" (data/News_ICE.json): noticias sobre ICE de 13 medios en cinco subcapas
+// (California, Texas, Minnesota, Chicago y General). Todo (conteos, títulos, fechas) se lee del archivo.
+// - Portada (#np): el clic en "News" del menú abre una portada de periódico a pantalla completa con su URL
+//   (#news, #news/california…): destacados D-1 y D-2, "Lo último", bloques por región, "Nacionales",
+//   columna de demandas (D-3) y "Sobre los medios"; cada región es una sección con filtros. "← Volver al mapa",
+//   Esc y el botón atrás la cierran; "Ver en el mapa" la cierra, centra el marcador y abre su ficha en el panel.
 // - Menú: entrada "News" con su interruptor y, debajo, un interruptor por subcapa (#nw-subs-menu; copia en la
-//   leyenda de la capa). "General" muestra las 99 (también las nacionales sin ubicación); mientras está encendido,
+//   leyenda de la capa). "General" muestra todas (también las nacionales sin ubicación); mientras está encendido,
 //   los otros quedan marcados y deshabilitados, y al apagarlo vuelven a su estado anterior.
 // - Mapa: un círculo por noticia con lat/lon, del color de su medio (NW_COLORS); las demandas llevan un borde
 //   grueso oscuro. Clusters a menos de 16 px: muestran el número y el clic abre su lista en el panel.
@@ -436,6 +440,263 @@ function initNews({ data, projection, gNw, zoomTo, getK, nationalBounds }) {
     renderMarks();
   }
 
+  // ---------- Portada a pantalla completa (#news, #news/california…) ----------
+  // Se abre con el clic en "News" del menú; "← Volver al mapa", Esc y el botón atrás del navegador la cierran.
+  // Cada sección es una entrada del historial (pushState con {nwDepth}); al cerrar se vuelve atrás esas entradas.
+  const P = { open: false, sec: null, opener: null, inerted: [], f: null };
+  const DIAS = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"];
+  const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+  const ymd = (iso) => /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || "");
+  const fLarga = (iso) => { const m = ymd(iso); return m ? `${+m[3]} de ${MESES[+m[2] - 1]} de ${m[1]}` : String(iso || ""); };
+  const fDia = (iso) => {
+    const m = ymd(iso);
+    if (!m) return String(iso || "");
+    const dia = DIAS[new Date(Date.UTC(+m[1], +m[2] - 1, +m[3])).getUTCDay()];
+    return `${dia[0].toUpperCase()}${dia.slice(1)}, ${fLarga(iso)}`;
+  };
+  const slugOf = (r) => FK.norm(r).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const regBySlug = new Map(regiones.map((r) => [slugOf(r), r]));
+  const regNombre = (r) => (subcapas.find((s) => s.id === r) || {}).nombre || r;
+  const hashOf = (sec) => (sec ? `#news/${slugOf(sec)}` : "#news");
+  const nacionales = news.filter((d) => !d.geo && d.n.region === "General");
+
+  const ov = d3.select("body").append("div").attr("id", "np").attr("class", "np").attr("role", "dialog")
+    .attr("aria-modal", "true").attr("aria-labelledby", "np-title").property("hidden", true);
+  ov.html(`<button type="button" class="np-back">← Volver al mapa</button><div class="np-page"></div>`);
+  const page = ov.select(".np-page");
+
+  // Piezas de una nota
+  const placeTxt = (n) => n.lugar || (n.region === "General" ? "Nacional" : regNombre(n.region));
+  const warnHtml = (n) => (n.aviso_titulo ? ` <span class="np-warn" tabindex="0" role="img" title="${esc(n.aviso_titulo)}" aria-label="Aviso sobre el título: ${esc(n.aviso_titulo)}">⚠</span>` : "");
+  const blockedHtml = (n) => (n.verificacion === "Bloqueada" ? ` <span class="np-blocked" tabindex="0" title="${esc(n.nota_verificacion || "")}" aria-label="No abierta: ${esc(n.nota_verificacion || "")}">No abierta</span>` : "");
+  const origHtml = (n) => (n.titulo_original && String(n.titulo_original).trim() !== String(n.titulo_es || "").trim() ? `<p class="np-orig" lang="${esc(n.idioma || "")}">${esc(n.titulo_original)}</p>` : "");
+  const readHtml = (n) => (FK.safeUrl(n.url) ? `<a class="np-read" href="${esc(n.url)}" target="_blank" rel="noopener noreferrer">Leer en ${esc(n.medio)} ↗</a>` : "");
+  const mapBtn = (d) => (d.geo ? `<button type="button" class="np-map" data-id="${esc(d.id)}">Ver en el mapa</button>` : "");
+  const timeHtml = (iso) => `<time datetime="${esc(iso)}">${esc(fecha(iso))}</time>`;
+  // size: "lead" (sección), "md" (bloque), "sm" (lista, sin resumen)
+  function story(d, { size = "md", h = "h3", resumen = true } = {}) {
+    const n = d.n;
+    return `<article class="np-st np-${size}" data-id="${esc(d.id)}">
+      <p class="np-kick"><b>${esc(n.medio)}</b> · ${esc(placeTxt(n))}</p>
+      <${h} class="np-h">${esc(n.titulo_es)}${warnHtml(n)}</${h}>
+      ${origHtml(n)}
+      <p class="np-by">${n.autor ? `<span>${esc(n.autor)}</span> · ` : ""}${timeHtml(n.fecha)}${blockedHtml(n)}</p>
+      ${resumen && n.resumen_es ? `<p class="np-res">${esc(n.resumen_es)}</p>` : ""}
+      ${(n.temas || []).length ? `<ul class="np-chips" aria-label="Temas">${n.temas.map((t) => `<li class="np-chip${t === "Demanda" ? " np-chip-dem" : ""}">${esc(t)}</li>`).join("")}</ul>` : ""}
+      <p class="np-links">${readHtml(n)}${mapBtn(d)}</p>
+      ${n.nota ? `<p class="np-nota">${linkText(n.nota)}</p>` : ""}
+    </article>`;
+  }
+  // Línea de cobertura: medio en negrita, título enlazado y fecha
+  const covLine = (d) => `<li><b>${esc(d.n.medio)}</b> ${FK.safeUrl(d.n.url) ? `<a href="${esc(d.n.url)}" target="_blank" rel="noopener noreferrer">${esc(d.n.titulo_es)} ↗</a>` : esc(d.n.titulo_es)}${warnHtml(d.n)}
+    <span class="np-cov-f">· ${timeHtml(d.n.fecha)}${blockedHtml(d.n)}</span></li>`;
+  const membersOf = (dd) => (dd.noticias || []).map((id) => byId.get(id)).filter(Boolean);
+  // Antetítulo de un destacado: región más frecuente de sus noticias · tema de su fuente primaria o el más propio
+  function destKicker(dd) {
+    const ms = membersOf(dd);
+    const reg = d3.greatest(d3.rollups(ms, (v) => v.length, (d) => d.n.region), (x) => x[1]);
+    const fp = fpById.get(dd.fuente_primaria);
+    const all = new Map(temas);
+    const tema = fp && fp.tema ? fp.tema : (d3.greatest(d3.rollups(ms.flatMap((d) => d.n.temas || []), (v) => v.length, (t) => t),
+      (a, b) => a[1] - b[1] || all.get(b[0]) - all.get(a[0])) || [""])[0];
+    return [reg && reg[0] !== "General" ? regNombre(reg[0]) : "", tema].filter(Boolean).join(" · ");
+  }
+  const dest = (id) => (data.destacados || []).find((x) => x.id === id);
+
+  function headHtml2() {
+    const cnt = (r) => (r ? conteoRegion[r] : news.length);
+    return `<div class="np-top"><span>${esc(fDia(data.fecha))}</span><span>Actualizado: ${esc(fLarga(data.fecha))}</span></div>
+      <header class="np-mast"><h1 id="np-title">${esc(data.titulo || "News")}</h1>${data.subtitulo ? `<p>${esc(data.subtitulo)}</p>` : ""}</header>
+      <nav class="np-nav" aria-label="Secciones de News"><ul>
+        ${["", ...regiones].map((r) => `<li><a href="${hashOf(r)}" data-sec="${esc(r)}"${P.sec === r ? ' aria-current="page"' : ""}>${esc(r ? regNombre(r) : "Portada")} <span class="np-n">${esc(cnt(r) ?? "")}</span></a></li>`).join("")}
+      </ul></nav>
+      ${data.nota || data.aviso_verificacion ? `<details class="np-how"><summary>Cómo se verificaron estas noticias</summary>
+        ${data.nota ? `<p>${esc(data.nota)}</p>` : ""}${data.aviso_verificacion ? `<p>${esc(data.aviso_verificacion)}</p>` : ""}</details>` : ""}`;
+  }
+  function footHtml() {
+    return `<footer class="np-foot"><h2 class="np-sh">Sobre los medios</h2>
+      <div class="np-foot-g">
+        ${Object.keys(data.notas_medios || {}).length ? `<ul class="np-notas">${Object.entries(data.notas_medios).map(([m, t]) => `<li><b>${esc(m)}</b>: ${esc(t)}</li>`).join("")}</ul>` : ""}
+        <table class="np-ctable"><caption>Noticias por medio</caption><thead><tr><th scope="col">Medio</th><th scope="col">Noticias</th></tr></thead>
+          <tbody>${Object.entries(data.conteo_por_medio || {}).map(([m, c]) => `<tr><td>${esc(m)}</td><td>${esc(c)}</td></tr>`).join("")}</tbody></table>
+      </div></footer>`;
+  }
+  // Bloque con nota grande y 3 en lista
+  function blockHtml(title, list, link = "") {
+    const [lead, ...rest] = [...list].sort(byDateDesc);
+    if (!lead) return "";
+    return `<section class="np-block"><h2 class="np-sh">${esc(title)}</h2>
+      <div class="np-block-g"><div class="np-block-lead">${story(lead, { size: "md" })}</div>
+        <div class="np-block-list">${rest.slice(0, 3).map((d) => story(d, { size: "sm", resumen: false })).join("")}</div></div>
+      ${link}</section>`;
+  }
+  function portadaHtml() {
+    const d1 = dest("D-1"), d2 = dest("D-2"), d3d = dest("D-3");
+    const fp = d1 && fpById.get(d1.fuente_primaria);
+    const latest = [...news].sort(byDateDesc).slice(0, 8);
+    const dems = news.filter((d) => d.n.es_demanda === true).sort(byDateDesc);
+    const nacRest = [...nacionales].sort(byDateDesc).slice(4);
+    return `<div class="np-grid">
+      ${d1 ? `<section class="np-lead c8" aria-labelledby="np-d1"><p class="np-kick np-kick-up">${esc(destKicker(d1))}</p>
+        <h2 class="np-h1" id="np-d1">${esc(d1.titulo)}</h2>
+        <p class="np-dek">${esc(d1.texto || "")}</p>
+        ${fp && FK.safeUrl(fp.url) ? `<p class="np-fp"><a href="${esc(fp.url)}" target="_blank" rel="noopener noreferrer">Comunicado oficial de la fiscalía ↗</a>
+          <small>${esc(fp.titulo || "")} · ${timeHtml(fp.fecha)}${fp.nota ? ` · ${esc(fp.nota)}` : ""}</small></p>` : ""}
+        ${membersOf(d1).length ? `<h3 class="np-cov-h">Cobertura en otros medios</h3><ul class="np-cov">${membersOf(d1).map(covLine).join("")}</ul>` : ""}
+      </section>` : ""}
+      ${d2 ? `<aside class="np-d2 c4" aria-labelledby="np-d2"><p class="np-kick np-kick-up">${esc(destKicker(d2))}</p>
+        <h2 class="np-h2" id="np-d2">${esc(d2.titulo)}</h2>
+        <p class="np-dek np-dek-s">${esc(d2.texto || "")}</p>
+        ${membersOf(d2).length ? `<ul class="np-cov">${membersOf(d2).map(covLine).join("")}</ul>` : ""}
+        ${d2.nota_verificacion ? `<div class="np-amber" role="note"><p>${esc(d2.nota_verificacion)}</p>
+          ${(d2.fuentes_verificacion || []).filter(FK.safeUrl).length ? `<p class="np-amber-f">${d2.fuentes_verificacion.filter(FK.safeUrl).map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(hostOf(u))} ↗</a>`).join(" · ")}</p>` : ""}</div>` : ""}
+      </aside>` : ""}
+      <section class="np-latest c12" aria-labelledby="np-lat"><h2 class="np-sh" id="np-lat">Lo último</h2>
+        <ol class="np-lat-l">${latest.map((d) => `<li>${story(d, { size: "sm", resumen: false })}</li>`).join("")}</ol></section>
+      <div class="np-main c8">
+        ${regiones.map((r) => blockHtml(regNombre(r), news.filter((d) => d.n.region === r),
+          `<p class="np-more"><a href="${hashOf(r)}" data-sec="${esc(r)}">Todas las noticias de ${esc(regNombre(r))} →</a></p>`)).join("")}
+        ${blockHtml("Nacionales", nacionales, nacRest.length ? `<details class="np-nac-more"><summary>Más noticias nacionales</summary>
+          <div class="np-cards">${nacRest.map((d) => story(d, { size: "sm", resumen: false })).join("")}</div></details>` : "")}
+      </div>
+      ${d3d ? `<aside class="np-dem c4" aria-labelledby="np-d3"><h2 class="np-sh" id="np-d3">${esc(d3d.titulo)}</h2>
+        ${d3d.texto ? `<p class="np-dek-s">${esc(d3d.texto)}</p>` : ""}
+        <ol class="np-dem-l">${dems.map((d) => `<li><h3 class="np-dem-h">${FK.safeUrl(d.n.url) ? `<a href="${esc(d.n.url)}" target="_blank" rel="noopener noreferrer">${esc(d.n.titulo_es)} ↗</a>` : esc(d.n.titulo_es)}${warnHtml(d.n)}</h3>
+          <p class="np-by"><b>${esc(d.n.medio)}</b> · ${timeHtml(d.n.fecha)}${blockedHtml(d.n)}</p></li>`).join("")}</ol>
+      </aside>` : ""}
+    </div>`;
+  }
+  // Sección por región: nota más reciente arriba, filtros y cuadrícula de 3 columnas
+  const secList = (r) => news.filter((d) => d.n.region === r).sort(byDateDesc);
+  const fActive = () => P.f.medio || P.f.tema || P.f.dem || P.f.q;
+  function secCardsHtml() {
+    const all = secList(P.sec);
+    const ok = (d) => (!P.f.medio || d.n.medio === P.f.medio) && (!P.f.tema || (d.n.temas || []).includes(P.f.tema))
+      && (!P.f.dem || d.n.es_demanda === true)
+      && (!P.f.q || [d.n.titulo_es, d.n.titulo_original, d.n.resumen_es, d.n.autor].some((v) => FK.norm(v).includes(P.f.q)));
+    const list = (fActive() ? all : all.slice(1)).filter(ok);
+    const msg = fActive() ? `${list.length} de ${all.length} noticias con estos filtros` : `${list.length} noticias más, de la más reciente a la más antigua`;
+    return { msg, html: list.length ? list.map((d) => story(d, { size: "md" })).join("") : '<p class="np-empty">Ninguna noticia con estos filtros.</p>' };
+  }
+  function sectionHtml() {
+    const all = secList(P.sec);
+    const ms = [...new Set(all.map((d) => d.n.medio))].sort((a, b) => a.localeCompare(b, "es"));
+    const ts = d3.rollups(all.flatMap((d) => d.n.temas || []), (v) => v.length, (t) => t).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "es"));
+    const c = secCardsHtml();
+    return `<section class="np-sec" aria-labelledby="np-sec-h">
+      <h2 class="np-sh np-sec-h" id="np-sec-h">${esc(regNombre(P.sec))} <span class="np-n">${esc(conteoRegion[P.sec] ?? all.length)} noticias</span></h2>
+      ${all[0] ? `<div class="np-sec-lead">${story(all[0], { size: "lead" })}</div>` : ""}
+      <div class="np-filters" role="search" aria-label="Filtrar noticias de ${esc(regNombre(P.sec))}">
+        <label class="np-f-l">Medio <select class="np-f-medio"><option value="">Todos los medios</option>${ms.map((m) => `<option value="${esc(m)}"${P.f.medio === m ? " selected" : ""}>${esc(m)}</option>`).join("")}</select></label>
+        <label class="np-f-l np-f-chk"><input type="checkbox" class="np-f-dem"${P.f.dem ? " checked" : ""}> Solo demandas</label>
+        <label class="np-f-l np-f-ql">Buscar <input type="search" class="np-f-q" value="${esc(P.f.qRaw)}" placeholder="Títulos, resúmenes y autores"></label>
+        <div class="np-f-temas" role="group" aria-label="Tema">${[["", "Todos los temas"], ...ts.map(([t]) => [t, t])].map(([v, l]) => `<button type="button" data-tema="${esc(v)}" class="np-tchip${v === "Demanda" ? " np-chip-dem" : ""}${P.f.tema === v ? " on" : ""}" aria-pressed="${P.f.tema === v}">${esc(l)}</button>`).join("")}</div>
+      </div>
+      <p class="np-count" aria-live="polite">${esc(c.msg)}</p>
+      <div class="np-cards np-cards-3">${c.html}</div>
+    </section>`;
+  }
+  function renderSecCards() {
+    const c = secCardsHtml();
+    page.select(".np-count").text(c.msg);
+    page.select(".np-cards-3").html(c.html);
+    page.selectAll(".np-tchip").classed("on", function () { return this.dataset.tema === P.f.tema; }).attr("aria-pressed", function () { return String(this.dataset.tema === P.f.tema); });
+  }
+  function renderPortada() {
+    page.html(`${headHtml2()}<main class="np-body">${P.sec ? sectionHtml() : portadaHtml()}</main>${footHtml()}`);
+  }
+
+  // Abrir, cambiar de sección y cerrar
+  const baseUrl = () => `${location.pathname}${location.search}`;
+  function showPortada(sec) {
+    const first = !P.open;
+    if (!first && P.sec === sec) return;
+    P.sec = sec;
+    P.f = { medio: "", tema: "", dem: false, q: "", qRaw: "" };
+    if (first) {
+      P.open = true;
+      if (!S.on) setOn(true);
+      ov.property("hidden", false);
+      document.body.classList.add("np-open");
+      P.inerted = [...document.body.children].filter((el) => el !== ov.node() && el.tagName !== "SCRIPT" && !el.hasAttribute("inert"));
+      P.inerted.forEach((el) => el.setAttribute("inert", ""));
+    }
+    renderPortada();
+    ov.node().scrollTop = 0;
+    if (first) ov.select(".np-back").node().focus();
+    else { const a = page.select(`.np-nav a[data-sec="${sec}"]`).node(); if (a) a.focus(); }
+  }
+  function hidePortada() {
+    if (!P.open) return;
+    P.open = false; P.sec = null;
+    P.inerted.forEach((el) => el.removeAttribute("inert"));
+    P.inerted = [];
+    ov.property("hidden", true);
+    document.body.classList.remove("np-open");
+    page.html("");
+    // El foco vuelve a quien abrió la portada o, si ya no se ve (el índice del menú se oculta), al título de la vista
+    const visible = (el) => el && document.contains(el) && el.getClientRects().length;
+    const back = [P.opener, document.getElementById("menu-view-title"), document.querySelector(".mx-open[data-key='nw']")].find(visible);
+    P.opener = null;
+    if (!P.keepFocus) { if (back) back.focus(); else document.activeElement.blur(); }
+    P.keepFocus = false;
+  }
+  function route() {
+    const m = /^#news(?:\/([^/?#]*))?$/.exec(location.hash);
+    if (!m) { hidePortada(); return; }
+    showPortada(m[1] ? regBySlug.get(decodeURIComponent(m[1]).toLowerCase()) || "" : "");
+  }
+  function goSection(sec) {
+    if (P.open && P.sec === sec) return;
+    const depth = (P.open && history.state && history.state.nwDepth) || 0;
+    history.pushState({ nwDepth: depth + 1 }, "", `${baseUrl()}${hashOf(sec)}`);
+    route();
+  }
+  function closePortada({ keepFocus = false } = {}) {
+    if (!P.open) return;
+    P.keepFocus = keepFocus;
+    const depth = (history.state && history.state.nwDepth) || 0;
+    if (depth > 0) history.go(-depth); // el popstate cierra la portada
+    else { history.replaceState(history.state, "", baseUrl()); route(); }
+  }
+  window.addEventListener("popstate", route);
+  window.addEventListener("hashchange", route);
+  const menuBtn = document.querySelector('.mx-open[data-key="nw"]');
+  if (menuBtn) menuBtn.addEventListener("click", () => { P.opener = menuBtn; setTimeout(() => goSection(""), 0); });
+  ov.select(".np-back").on("click", () => closePortada());
+  document.addEventListener("keydown", (e) => {
+    if (!P.open || e.key !== "Escape") return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    closePortada();
+  }, true);
+  ov.on("click", (e) => {
+    const t = e.target;
+    const a = t.closest(".np-nav a, .np-more a");
+    if (a) { e.preventDefault(); goSection(a.dataset.sec || ""); return; }
+    const mb = t.closest(".np-map");
+    if (mb) {
+      const d = byId.get(mb.dataset.id);
+      if (!d) return;
+      // Que su marcador se vea: su subcapa encendida y sin filtros que lo oculten
+      if (!S.general && !S.subs[d.n.region]) { S.subs[d.n.region] = true; renderSubs(); }
+      if (!filterOk(d)) Object.assign(F, { medios: new Set(medios), tema: "", demandas: false, desde: "", hasta: "", q: "", qRaw: "" });
+      closePortada({ keepFocus: true });
+      setTimeout(() => { openNews(d.id, { fly: true }); const b = panel.select(".nw-back").node(); if (b) b.focus(); }, 0);
+      return;
+    }
+    const tc = t.closest(".np-tchip");
+    if (tc) { P.f.tema = tc.dataset.tema; renderSecCards(); }
+  });
+  ov.on("input", (e) => {
+    if (e.target.matches(".np-f-q")) { P.f.qRaw = e.target.value; P.f.q = FK.norm(e.target.value.trim()); renderSecCards(); }
+  });
+  ov.on("change", (e) => {
+    const t = e.target;
+    if (t.matches(".np-f-medio")) { P.f.medio = t.value; renderSecCards(); }
+    else if (t.matches(".np-f-dem")) { P.f.dem = t.checked; renderSecCards(); }
+  });
+  if (/^#news(\/|$)/.test(location.hash)) setTimeout(route, 0);
+
   // Al abrir la sección por primera vez se enciende la capa (vista Mapa)
   let opened = false;
   Side.onChange((name) => {
@@ -456,5 +717,6 @@ function initNews({ data, projection, gNw, zoomTo, getK, nationalBounds }) {
     list: () => news.map((d) => ({ id: d.id, titulo: d.n.titulo_es, sub: `${d.n.medio} · ${fecha(d.n.fecha)}`, key: `${d.n.titulo_es} ${d.n.titulo_original} ${d.id} ${d.n.medio}` })),
     get on() { return S.on; },
     n: news.length, nMedios: medios.length, fecha: data.fecha, nota: data.nota,
+    openPortada: (sec = "") => goSection(sec), closePortada: () => closePortada(),
   };
 }

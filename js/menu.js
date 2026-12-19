@@ -238,7 +238,7 @@ function initMenu({ layout, ice, casos, ciudadanos, propublica, muertes, muertes
     p.set("capas", LAYER_KEYS.filter(isOn).join(","));
     if (state.view && state.view !== "caldet") p.set("ver", state.view); else p.delete("ver");
     const qs = p.toString().replace(/%2C/g, ",");
-    history.replaceState(null, "", `${location.pathname}?${qs}${location.hash}`);
+    history.replaceState(history.state, "", `${location.pathname}?${qs}${location.hash}`);
   }
   document.addEventListener("change", (e) => { if (!e.target.closest || !e.target.closest("#menu-index")) setTimeout(sync, 0); });
   new MutationObserver(() => sync()).observe(document.body, { attributes: true, attributeFilter: ["data-mode"] });
