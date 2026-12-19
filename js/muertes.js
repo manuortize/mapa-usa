@@ -285,7 +285,8 @@ function initMuertes({ data, totales, projection, path, states, gMu, zoomTo, get
       ${F.on ? "" : '<p class="fu-empty">La capa está apagada. Enciéndela en el panel de capas o con el botón «Muertes».</p>'}
       <ol class="cd-index mu-index">${vis.map((d) => `<li><button type="button" data-id="${esc(d.id)}">${iconOf(d)}
         <span class="t">${esc(d.p.titulo)}<small>${esc(fechaTxt(d))} · ${esc(d.p.lugar)}, ${esc(d.p.estado)}</small></span></button></li>`).join("")}</ol>
-      ${F.on && !vis.length ? '<p class="fu-empty">Ningún caso con los filtros y la fecha actuales.</p>' : ""}`);
+      ${F.on && !vis.length ? '<p class="fu-empty">Ningún caso con los filtros y la fecha actuales.</p>' : ""}
+      ${typeof TrackingICE !== "undefined" ? TrackingICE.sectionHtml("Muertes vinculadas a ICE") : ""}`);
     bindSwitch();
     panel.select(".mu-see-info").on("click", (e) => { e.preventDefault(); showInfo(); });
     panel.selectAll(".mu-index button").on("click", function () { open(byId.get(this.dataset.id), { fly: true }); });
@@ -349,6 +350,7 @@ function initMuertes({ data, totales, projection, path, states, gMu, zoomTo, get
         ${fuentes.length ? `<ul class="cd-fuentes">${fuentes.map((f) => `<li>${link(f.url, f.nombre || f.url)}</li>`).join("")}</ul>` : '<p class="fu-empty">Sin fuentes registradas.</p>'}
       </div>
       ${typeof OrgDH !== "undefined" ? OrgDH.sectionHtml("muerte", p.id) : ""}
+      ${typeof TrackingICE !== "undefined" ? TrackingICE.sectionHtml("Muertes vinculadas a ICE") : ""}
       <div class="caso-precision">Ubicación aproximada: ${esc(p.precision_geo)}${d.inInset ? ` · fuera de la proyección del mapa (recuadro de ${esc(d.box.nombre)})` : ""}</div>
       <div class="caso-nav cd-nav">
         ${i > 0 ? `<button type="button" class="mu-prev" data-id="${esc(items[i - 1].id)}">‹ ${esc(items[i - 1].id)}</button>` : "<span></span>"}

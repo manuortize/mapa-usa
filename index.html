@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ICE, 2025–2026: lo que pasó y cómo cambió la opinión pública</title>
-  <link rel="stylesheet" href="css/styles.css?v=16">
+  <link rel="stylesheet" href="css/styles.css?v=18">
 </head>
 <body data-mode="casos">
   <!-- Barra superior: solo el botón del menú y el título -->
@@ -62,6 +62,14 @@
           <li class="mx-item mx-layer" data-key="io">
             <button type="button" class="mx-open" data-view="calendario" data-key="io"><i class="sw sw-io" aria-hidden="true"></i><span class="mx-name">Calendario ICE Out</span><span class="mx-n" data-count="io"></span></button>
             <input type="checkbox" class="switch mx-switch" data-key="io" role="switch" aria-label="Mostrar «Calendario ICE Out» en el mapa">
+          </li>
+          <li class="mx-item mx-layer" data-key="nw">
+            <button type="button" class="mx-open" data-view="news" data-key="nw"><i class="sw sw-nw" aria-hidden="true"></i><span class="mx-name">News</span><span class="mx-n" data-count="nw"></span></button>
+            <input type="checkbox" class="switch mx-switch" data-key="nw" role="switch" aria-label="Mostrar «News» en el mapa">
+          </li>
+          <li class="mx-item nw-subs-item"><div class="nw-subs-slot" id="nw-subs-menu"></div></li>
+          <li class="mx-item">
+            <button type="button" class="mx-open" data-view="tracking" data-key="tr"><i class="sw sw-tr" aria-hidden="true"></i><span class="mx-name">Tracking ICE</span><span class="mx-n" data-count="tr"></span></button>
           </li>
           <li class="mx-item">
             <button type="button" class="mx-open" id="doc-open" aria-haspopup="dialog" aria-controls="doc-view"><i class="sw sw-doc" aria-hidden="true"></i><span class="mx-name">Documental</span><span class="mx-go" aria-hidden="true">↗</span></button>
@@ -137,12 +145,13 @@
       <li><b>Muertes vinculadas a ICE.</b> Interruptor en «Menú». Tres categorías con forma y color propios (disparos de agentes, otras muertes durante operativos y muertes bajo custodia), borde según la verificación y aro para ciudadanos de EE. UU. Son casos con nombre, no un conteo completo: la <i>Infografía</i> muestra la cifra de cada fuente sin sumarlas.</li>
       <li><b>Org Human Rights.</b> Qué han publicado sobre ICE cinco organizaciones de derechos humanos (Human Rights Watch, Amnistía Internacional, la ONU, la CIDH y Physicians for Human Rights). Se abre en su <i>Infografía</i>; en el mapa, un ícono de documento por publicación con lugar, del color de su organización. Cada cifra se cita como la da su organización y nunca se suman cifras de organizaciones distintas.</li>
       <li><b>Papers.</b> Investigación académica sobre ICE y el control migratorio (29 papers en revistas como PNAS, JAMA o Harvard Law Review). Se abre en su <i>Infografía</i>; cada paper indica si tuvo revisión por pares y si tiene autores de Stanford, y enlaza a su fuente original. En la línea del tiempo de abajo solo aparecen los de 2025 y 2026.</li>
+      <li><b>News.</b> Noticias sobre ICE de 13 medios, en cinco subcapas (California, Texas, Minnesota, Chicago y General; «General» muestra todas, también las nacionales sin ubicación). En el mapa, un círculo por noticia del color de su medio; las demandas llevan un borde grueso oscuro. Las notas de medios que bloquean la lectura automática llevan la etiqueta «No abierta»: conviene abrir el enlace antes de citar.</li>
       <li><b>Buscador.</b> Encuentra personas, casos, localidades del recuento de ProPublica, estados y ciudades.</li>
       <li><b>Ubicaciones aproximadas.</b> Ningún punto marca una dirección exacta. Los de “ubicación general” llevan un halo punteado, y cada ficha indica su precisión.</li>
       <li><b>Tipo de afirmación.</b> Las fuentes se marcan como <i>Evidencia</i>, <i>Opinión experta</i> o <i>Dato oficial no verificado</i>.</li>
       <li><b>Encuestas.</b> Una línea une solo datos de una misma encuestadora. Que un caso y un cambio de opinión coincidan en el tiempo no prueba que uno cause el otro.</li>
     </ul>
-    <p class="credits">Datos: <a href="https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html" target="_blank" rel="noopener noreferrer">US Census Bureau</a> vía <a href="https://github.com/topojson/us-atlas" target="_blank" rel="noopener noreferrer"><code>us-atlas</code></a>; ciudades (top 1000) de <a href="https://github.com/plotly/datasets/blob/master/us-cities-top-1k.csv" target="_blank" rel="noopener noreferrer">plotly/datasets</a>; relieve de <a href="https://www.naturalearthdata.com/downloads/50m-raster-data/50m-shaded-relief/" target="_blank" rel="noopener noreferrer">Natural Earth</a>. Capa ICE: <code>California_ICE_mapa.geojson</code>. Casos: <code>Casos_emblematicos_ICE.geojson</code>. Ciudadanos detenidos: <code>Ciudadanos_detenidos_ICE.geojson</code> y recuento de <a href="https://projects.propublica.org/american-citizens-detained-dhs-civil-rights/" target="_blank" rel="noopener noreferrer">ProPublica</a> (<code>Ciudadanos_ProPublica_519.json</code>, coordenadas del <a href="https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html" target="_blank" rel="noopener noreferrer">Census Gazetteer 2024</a>). Muertes: <code>Muertes_operativos_ICE.geojson</code> y <code>Muertes_totales_por_fuente.json</code>; exportación PNG con <a href="https://html2canvas.hertzen.com/" target="_blank" rel="noopener noreferrer">html2canvas</a>. Org Human Rights: <code>Org_Human_Rights_ICE.json</code> (enlaces a <a href="https://www.hrw.org/united-states/immigration" target="_blank" rel="noopener noreferrer">HRW</a>, <a href="https://www.amnesty.org/" target="_blank" rel="noopener noreferrer">Amnistía Internacional</a>, <a href="https://www.ohchr.org/" target="_blank" rel="noopener noreferrer">ONU</a>, <a href="https://www.oas.org/es/cidh/" target="_blank" rel="noopener noreferrer">CIDH</a> y <a href="https://phr.org/" target="_blank" rel="noopener noreferrer">PHR</a>). Papers: <code>Papers_ICE.json</code> (cada paper enlaza a su revista o a su DOI). Fuentes: <code>Fuentes_opinion_publica_ICE.json</code>, <code>Fuentes_videos_ICE.json</code> y <code>Opinion_inmigracion_Trump.json</code>.</p>
+    <p class="credits">Datos: <a href="https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html" target="_blank" rel="noopener noreferrer">US Census Bureau</a> vía <a href="https://github.com/topojson/us-atlas" target="_blank" rel="noopener noreferrer"><code>us-atlas</code></a>; ciudades (top 1000) de <a href="https://github.com/plotly/datasets/blob/master/us-cities-top-1k.csv" target="_blank" rel="noopener noreferrer">plotly/datasets</a>; relieve de <a href="https://www.naturalearthdata.com/downloads/50m-raster-data/50m-shaded-relief/" target="_blank" rel="noopener noreferrer">Natural Earth</a>. Capa ICE: <code>California_ICE_mapa.geojson</code>. Casos: <code>Casos_emblematicos_ICE.geojson</code>. Ciudadanos detenidos: <code>Ciudadanos_detenidos_ICE.geojson</code> y recuento de <a href="https://projects.propublica.org/american-citizens-detained-dhs-civil-rights/" target="_blank" rel="noopener noreferrer">ProPublica</a> (<code>Ciudadanos_ProPublica_519.json</code>, coordenadas del <a href="https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html" target="_blank" rel="noopener noreferrer">Census Gazetteer 2024</a>). Muertes: <code>Muertes_operativos_ICE.geojson</code> y <code>Muertes_totales_por_fuente.json</code>; exportación PNG con <a href="https://html2canvas.hertzen.com/" target="_blank" rel="noopener noreferrer">html2canvas</a>. Org Human Rights: <code>Org_Human_Rights_ICE.json</code> (enlaces a <a href="https://www.hrw.org/united-states/immigration" target="_blank" rel="noopener noreferrer">HRW</a>, <a href="https://www.amnesty.org/" target="_blank" rel="noopener noreferrer">Amnistía Internacional</a>, <a href="https://www.ohchr.org/" target="_blank" rel="noopener noreferrer">ONU</a>, <a href="https://www.oas.org/es/cidh/" target="_blank" rel="noopener noreferrer">CIDH</a> y <a href="https://phr.org/" target="_blank" rel="noopener noreferrer">PHR</a>). Papers: <code>Papers_ICE.json</code> (cada paper enlaza a su revista o a su DOI). News: <code>News_ICE.json</code> (cada noticia enlaza al medio original). Fuentes: <code>Fuentes_opinion_publica_ICE.json</code>, <code>Fuentes_videos_ICE.json</code> y <code>Opinion_inmigracion_Trump.json</code>.</p>
           </div>
       </section>
       </nav>
@@ -184,6 +193,8 @@
         <div id="fuentes-panel" class="pane" data-pane="fuentes" role="region" aria-label="Fuentes" hidden></div>
         <div id="videos-panel" class="pane" data-pane="videos" role="region" aria-label="Videos y opinión" hidden></div>
         <div id="opinion-panel" class="pane" data-pane="opinion" role="region" aria-label="Opinión pública" hidden></div>
+        <div id="nw-panel" class="pane" data-pane="news" role="region" aria-label="News" hidden></div>
+        <div id="tr-panel" class="pane" data-pane="tracking" role="region" aria-label="Tracking ICE" hidden></div>
         <!-- Detalle de un punto de California (antes, ventana emergente sobre el mapa) -->
         <div id="io-panel" class="pane" data-pane="calendario" role="region" aria-label="Calendario ICE Out" hidden></div>
         <div id="caldet-panel" class="pane" data-pane="caldet" role="region" aria-label="Detalle del punto de California" hidden><div id="ice-popup" hidden></div></div>
@@ -246,6 +257,7 @@
           <section class="layer" id="layer-mu"><div id="legend-mu"></div></section>
           <section class="layer" id="layer-dh"><div id="legend-dh"></div></section>
           <section class="layer" id="layer-pa"><div id="legend-pa"></div></section>
+          <section class="layer" id="layer-nw"><div id="legend-nw"></div></section>
           <section class="layer" id="layer-io"><input type="checkbox" id="io-on" hidden><div id="io-legend"></div></section>
           <section class="layer" id="layer-cal">
             <label class="layer-h"><input type="checkbox" id="cal-on" class="switch"><b class="ic ic-cal" id="cal-n">57</b><span>California<small>Eventos de ICE y grupos de resistencia</small></span></label>
@@ -304,19 +316,21 @@
   <script src="js/fuentes.js?v=10"></script>
   <script src="js/videos.js?v=10"></script>
   <script src="js/opinion.js?v=10"></script>
-  <script src="js/casos.js?v=12"></script>
-  <script src="js/ciudadanos.js?v=10"></script>
-  <script src="js/propublica.js?v=12"></script>
+  <script src="js/casos.js?v=13"></script>
+  <script src="js/ciudadanos.js?v=11"></script>
+  <script src="js/propublica.js?v=13"></script>
   <script src="lib/html2canvas.min.js"></script>
-  <script src="js/muertes.js?v=12"></script>
+  <script src="js/muertes.js?v=13"></script>
   <script src="js/infografia.js?v=12"></script>
   <script src="js/calendario.js?v=10"></script>
   <script src="js/orgdh.js?v=2"></script>
   <script src="js/papers.js?v=1"></script>
-  <script src="js/menu.js?v=14"></script>
+  <script src="js/tracking.js?v=1"></script>
+  <script src="js/news.js?v=1"></script>
+  <script src="js/menu.js?v=16"></script>
   <script src="js/linea.js?v=12"></script>
   <script src="js/tour.js?v=10"></script>
-  <script src="js/map.js?v=13"></script>
+  <script src="js/map.js?v=15"></script>
   <script src="js/documental.js?v=1"></script>
 </body>
 </html>

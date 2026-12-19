@@ -154,7 +154,8 @@ function initPropublica({ data, projection, path, states, gPp, zoomTo, getK, get
         ${flag ? `Filtro: <b>${esc(flag.label.toLowerCase())}</b>.` : ""} Los puntos están en el centro de cada localidad, no en el lugar exacto.</p>
       <ol class="pp-index">${ss.map((s) => `<li><button type="button" data-key="${esc(s.key)}">
         <b class="pp-n">${s.n}</b><span class="t">${esc(s.nombre)}<small>${s.inc.length} ${s.inc.length === 1 ? "detención" : "detenciones distintas"} · última: ${esc(s.inc[0].fecha_texto)}</small></span></button></li>`).join("")}</ol>
-      ${ss.length ? "" : '<p class="fu-empty">Ninguna detención con el filtro y la fecha actuales.</p>'}`);
+      ${ss.length ? "" : '<p class="fu-empty">Ninguna detención con el filtro y la fecha actuales.</p>'}
+      ${typeof TrackingICE !== "undefined" ? TrackingICE.sectionHtml("Ciudadanos detenidos") : ""}`);
     bindSwitch();
     panel.selectAll(".pp-index button").on("click", function () { open(this.dataset.key, { fly: true }); });
   }

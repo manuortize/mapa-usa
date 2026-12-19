@@ -230,7 +230,8 @@ function initCiudadanos({ data, projection, gCd, zoomTo, getK, getMonth, setMont
       <ol class="cd-index">${vis.map((d) => `<li><button type="button" data-id="${esc(d.id)}">
         <svg width="20" height="20" aria-hidden="true">${d.deportado ? '<circle cx="10" cy="10" r="8.5" class="cd-ring"/>' : ""}<circle cx="10" cy="10" r="5" class="cd-dot ${d.verif.cls}"/>${d.verif.key === "nv" ? '<text x="10" y="10" dy="0.35em" class="cd-q">?</text>' : ""}${d.verif.key === "par" ? '<text x="15" y="6" class="cd-flag">!</text>' : ""}</svg>
         <span class="t">${esc(d.p.titulo)}<small>${esc(d.p.fecha_texto)} · ${esc(d.p.lugar)}, ${esc(d.p.estado)}</small></span></button></li>`).join("")}</ol>
-      ${vis.length ? "" : '<p class="fu-empty">Ningún caso con los filtros y la fecha actuales.</p>'}`);
+      ${vis.length ? "" : '<p class="fu-empty">Ningún caso con los filtros y la fecha actuales.</p>'}
+      ${list ? "" : (typeof TrackingICE !== "undefined" ? TrackingICE.sectionHtml("Ciudadanos detenidos") : "")}`);
     panel.selectAll(".cd-index button").on("click", function () { open(byId.get(this.dataset.id), { fly: true }); });
     panel.selectAll(".cd-switch button").on("click", function () { Side.show(this.dataset.pane); });
   }

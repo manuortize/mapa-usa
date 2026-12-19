@@ -6,7 +6,7 @@
 // - La URL guarda las capas encendidas (?capas=casos,cd) y la sección abierta (&ver=muertes).
 // No cambia los datos ni el contenido de los paneles. Usa esc(), fechaLarga() y monthIdx() de js/ice.js.
 
-function initMenu({ layout, ice, casos, ciudadanos, propublica, muertes, muertesTot, fuentes, videos, opinion, muLayer, ioLayer, orgdh = {}, dhLayer = null, papers = {} }) {
+function initMenu({ layout, ice, casos, ciudadanos, propublica, muertes, muertesTot, fuentes, videos, opinion, muLayer, ioLayer, orgdh = {}, dhLayer = null, papers = {}, trSection = null, nwLayer = null }) {
   const body = d3.select("body"), menu = d3.select("#menu");
   const index = d3.select("#menu-index"), view = d3.select("#menu-view");
   const store = d3.select("#layer-store"), slot = d3.select("#mv-layer-slot"), mvLayer = d3.select("#mv-layer");
@@ -30,6 +30,8 @@ function initMenu({ layout, ice, casos, ciudadanos, propublica, muertes, muertes
     io: [ioLayer.nEvents, `${ioLayer.nEvents} actividades próximas (${ioLayer.nOccs} fechas)`],
     fuentes: [(fuentes.fuentes || []).length, `${(fuentes.fuentes || []).length} fuentes`],
     videos: [(videos.fuentes || []).length, `${(videos.fuentes || []).length} fuentes`],
+    nw: [nwLayer ? nwLayer.n : 0, `${nwLayer ? nwLayer.n : 0} noticias de ${nwLayer ? nwLayer.nMedios : 0} medios`],
+    tr: [trSection ? trSection.n : 0, `${trSection ? trSection.n : 0} trackers, tableros y bases de datos`],
     opinion: [Object.keys(opinion.series || {}).length, `${Object.keys(opinion.series || {}).length} series de encuestas`],
   };
   index.selectAll("[data-count]").each(function () {
@@ -44,8 +46,8 @@ function initMenu({ layout, ice, casos, ciudadanos, propublica, muertes, muertes
   // ---------- Capas: encendido y apagado ----------
   // Las de California (eventos y grupos) dependen del modo "california" y de sus casillas en la cronología
   const evBox = () => document.getElementById("ice-show-events"), grBox = () => document.getElementById("ice-show-groups");
-  const SWITCH = { casos: "casos-on", mu: "mu-on", dh: "dh-on", pa: "pa-on", io: "io-on" };
-  const LAYER_KEYS = ["cal-ev", "cal-gr", "casos", "cd", "mu", "dh", "pa", "io"];
+  const SWITCH = { casos: "casos-on", mu: "mu-on", dh: "dh-on", pa: "pa-on", io: "io-on", nw: "nw-on" };
+  const LAYER_KEYS = ["cal-ev", "cal-gr", "casos", "cd", "mu", "dh", "pa", "io", "nw"];
   // "Ciudadanos detenidos" reúne dos interruptores: el recuento de ProPublica (#pp-on) y los casos con nombre (#cd-on)
   const CD_BOXES = () => ["pp-on", "cd-on"].map((id) => document.getElementById(id)).filter(Boolean);
   const setBox = (el, v) => { if (el && el.checked !== v) { el.checked = v; el.dispatchEvent(new Event("change", { bubbles: true })); } };
@@ -86,6 +88,8 @@ function initMenu({ layout, ice, casos, ciudadanos, propublica, muertes, muertes
     fuentes: { pane: "fuentes", title: "Fuentes", block: null },
     videos: { pane: "videos", title: "Videos y opinión", block: null },
     opinion: { pane: "opinion", title: "Opinión pública: inmigración y Trump", block: null },
+    tr: { pane: "tracking", title: "Tracking ICE", block: null },
+    nw: { pane: "news", title: "News", block: "#layer-nw" },
   };
   const keyOfPane = (pane) => (pane === "crono" ? (state.view === "cal-gr" ? "cal-gr" : "cal-ev")
     : Object.keys(VIEWS).find((k) => (VIEWS[k].panes || [VIEWS[k].pane]).includes(pane) && k !== "cal-gr"));
@@ -188,6 +192,7 @@ function initMenu({ layout, ice, casos, ciudadanos, propublica, muertes, muertes
     mu: { name: "Muertes vinculadas a ICE", parts: () => [...document.querySelectorAll("#legend-mu .mu-cats, #legend-mu .mu-syms")] },
     dh: { name: "Org Human Rights", parts: () => [...document.querySelectorAll("#legend-dh .dh-syms")] },
     pa: { name: "Papers", parts: () => [...document.querySelectorAll("#legend-pa .pa-syms")] },
+    nw: { name: "News", parts: () => [...document.querySelectorAll("#legend-nw .nw-syms")] },
     io: { name: "Calendario ICE Out", parts: () => [...document.querySelectorAll("#io-legend .lg-row")] },
   };
   const legend = d3.select("#menu-legend");
@@ -273,13 +278,13 @@ function initMenu({ layout, ice, casos, ciudadanos, propublica, muertes, muertes
     ["Recuento ProPublica", fecha(pm.extraido), pm.periodo ? `periodo: ${pm.periodo}` : ""],
     ["Muertes vinculadas a ICE", fecha((muertes.metadata || {}).fecha), muertesTot.fecha ? `cifras por fuente: ${fecha(muertesTot.fecha)}` : ""],
     ["Fuentes", fecha(fuentes.fecha)], ["Videos y opinión", fecha(videos.fecha)], ["Opinión pública", fecha(opinion.fecha)],
-    ["Org Human Rights", fecha(orgdh.fecha)], ["Papers", fecha(papers.fecha)],
+    ["Org Human Rights", fecha(orgdh.fecha)], ["Papers", fecha(papers.fecha)], ["Tracking ICE", fecha(trSection && trSection.fecha)], ["News", fecha(nwLayer && nwLayer.fecha)],
     ["Calendario ICE Out", fecha(ioLayer.meta.fecha_consulta), "se regenera cada día; lo pasado se oculta al cargar"],
   ];
   const NOTES = [
     ["Casos emblemáticos", (casos.metadata || {}).nota], ["Ciudadanos detenidos", (ciudadanos.metadata || {}).nota],
     ["Recuento ProPublica", pm.metodo_propublica], ["Muertes vinculadas a ICE", (muertes.metadata || {}).nota],
-    ["Fuentes", fuentes.nota], ["Org Human Rights", orgdh.nota], ["Papers", papers.nota], ["Videos y opinión", videos.nota], ["Opinión pública", opinion.nota],
+    ["Fuentes", fuentes.nota], ["Org Human Rights", orgdh.nota], ["Papers", papers.nota], ["Tracking ICE", trSection && trSection.nota], ["News", nwLayer && nwLayer.nota], ["Videos y opinión", videos.nota], ["Opinión pública", opinion.nota],
     ["Calendario ICE Out", ioLayer.meta.nota],
   ].filter(([, t]) => t);
   d3.select("#about-dates").html(`<h4>Fecha de los datos</h4>

@@ -175,7 +175,8 @@ function initCasos({ data, projection, path, states, gCasos, zoomTo, getK, onOpe
       <h3>Diez casos que marcaron la opinión pública</h3>
       <p class="caso-intro">Elige un caso en el mapa, en la línea del tiempo o en esta lista. También puedes seguir la <b>historia</b> capítulo a capítulo.</p>
       <ol class="caso-index">${casos.map((c) => `<li><button type="button" data-id="${esc(c.p.id)}" class="${isFuture(c) ? "future" : ""}">
-        <span class="n">${esc(c.orden)}</span><span class="t">${esc(c.p.titulo)}<small>${esc(c.p.fecha_texto)} · ${esc(c.p.lugar.split(/[,(·]/)[0].trim())}</small></span></button></li>`).join("")}</ol>`);
+        <span class="n">${esc(c.orden)}</span><span class="t">${esc(c.p.titulo)}<small>${esc(c.p.fecha_texto)} · ${esc(c.p.lugar.split(/[,(·]/)[0].trim())}</small></span></button></li>`).join("")}</ol>
+      ${typeof TrackingICE !== "undefined" ? TrackingICE.sectionHtml("Casos emblemáticos") : ""}`);
     panel.selectAll(".caso-index button").on("click", function () { open(casos.find((c) => c.p.id === this.dataset.id), { fly: true }); });
   }
 
@@ -215,6 +216,7 @@ function initCasos({ data, projection, path, states, gCasos, zoomTo, getK, onOpe
       ${videosApi ? videosApi.casoHtml(p.id) : ""}
       ${typeof OrgDH !== "undefined" ? OrgDH.sectionHtml("caso", p.id) : ""}
       ${typeof PapersICE !== "undefined" ? PapersICE.sectionHtml(p.id) : ""}
+      ${typeof TrackingICE !== "undefined" ? TrackingICE.sectionHtml("Casos emblemáticos") : ""}
       ${p.foto ? `<div class="caso-foto">Foto: ${esc(p.foto)}</div>` : ""}
       <div class="caso-precision">Ubicación aproximada: ${esc(p.precision_geo)}${d.inInset ? " · fuera de la proyección de EE. UU., se muestra en el recuadro" : ""}
         ${extra.map((l) => `<br>Lugar adicional: ${esc(l.lugar)} (${esc(l.precision_geo)})`).join("")}</div>
