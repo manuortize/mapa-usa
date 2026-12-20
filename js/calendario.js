@@ -280,14 +280,30 @@ function initCalendario({ data, projection, gIo, zoomTo, getK }) {
     const h0 = Math.min(9, ...timed.map((o) => Math.floor(o.start / 60))), h1 = Math.max(20, ...timed.map((o) => Math.ceil((o.end ?? o.start + 60) / 60)));
     const HPX = 34, top = (m) => ((m - h0 * 60) / 60) * HPX;
     const col = (d) => {
-      const ds = timed.filter((o) => o.date === d).map((o) => ({ o, s: o.start, e: Math.max(o.start + 45, o.end ?? o.start + 60) }));
+      // Los turnos de una misma actividad en el mismo día forman un solo bloque (de su primer inicio a su último fin)
+      const byEvDay = new Map();
+      for (const o of timed.filter((o) => o.date === d)) {
+        const s0 = o.start, e0 = Math.max(o.start + 45, o.end ?? o.start + 60), it = byEvDay.get(o.ev);
+        if (!it) byEvDay.set(o.ev, { o, s: s0, e: e0 });
+        else { if (s0 < it.s) { it.s = s0; it.o = o; } it.e = Math.max(it.e, e0); }
+      }
+      const ds = [...byEvDay.values()].sort((x, y) => x.s - y.s);
       // Columnas para las que se solapan
       const groups = [];
       for (const it of ds) { const g = groups.find((gr) => gr.some((x) => x.s < it.e && it.s < x.e)); g ? g.push(it) : groups.push([it]); }
-      // Como mucho tres columnas: si coinciden más, la tercera es un botón "+N" que abre ese día en la Lista
+      // Como mucho tres columnas: si coinciden más, la tercera es un botón "+N" que abre ese día en la Lista.
+      // Las columnas se reparten primero a mítines, protestas y marchas, y después a lo centrado en ICE,
+      // y entre ellos a los más cortos (un bloque de todo el día no tapa a los demás), para que lo que más
+      // interesa no quede escondido en "+N".
+      const prio = (it) => (it.o.fam.key === "mitin" ? 0 : 2) + (it.o.sec ? 1 : 0);
       const mores = [];
       for (const g of groups) {
-        const cols = []; for (const it of g) { let c = 0; while (cols[c] && cols[c] > it.s) c++; cols[c] = it.e; it.c = c; }
+        const cols = [];
+        for (const it of [...g].sort((x, y) => prio(x) - prio(y) || (x.e - x.s) - (y.e - y.s) || x.s - y.s)) {
+          let c = 0;
+          while (cols[c] && cols[c].some((q) => q.s < it.e && it.s < q.e)) c++;
+          (cols[c] = cols[c] || []).push(it); it.c = c;
+        }
         const n = cols.length;
         g.forEach((it) => { it.n = Math.min(n, 3); });
         if (n > 3) {
@@ -455,9 +471,20 @@ function initCalendario({ data, projection, gIo, zoomTo, getK }) {
     .observe(mv, { attributes: true, attributeFilter: ["hidden"] });
   small.addEventListener("change", () => { if (Side.current === "calendario") render(); });
 
+  // Enlace propio: #MOB-1085556 (evento_id) o el id de una fecha abre su próxima fecha en su semana y centra el mapa
+  function openById(id) {
+    const o = occs.filter((x) => x.ev === id || x.id === id).sort((a, b) => String(a.date).localeCompare(String(b.date)))[0];
+    if (!o) return false;
+    if (o.date) { S.mode = "semana"; S.anchor = o.date; }
+    S.place = null;
+    openDetail(o, { fly: true });
+    return true;
+  }
+
   renderMap();
   return {
     onZoom: renderMap,
+    openById,
     nEvents: new Set(occs.map((o) => o.ev)).size,
     nOccs: occs.filter((o) => !o.perm).length,
     meta,

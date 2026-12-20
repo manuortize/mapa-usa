@@ -401,7 +401,7 @@ function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ci
     .on("focus", () => { if (sInput.property("value").trim().length >= 2) searchRender(); });
   sInput.on("click", (e) => e.stopPropagation());
 
-  // ---------- Enlace propio por caso: #CE-03 abre el caso, #CD-46 el ciudadano ----------
+  // ---------- Enlace propio por caso: #CE-03 abre el caso, #CD-46 el ciudadano, #MOB-1085556 una actividad del calendario ----------
   const openHash = () => {
     const id = decodeURIComponent(location.hash.slice(1));
     if (/^CE-/.test(id)) casosLayer.openById(id);
@@ -410,6 +410,7 @@ function init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ci
     else if (/^(HRW|AI|ONU|CIDH|PHR)-\d/.test(id)) dhLayer.openById(id);
     else if (/^PA-\d/.test(id)) paLayer.openById(id);
     else if (/^N-\d/.test(id)) nwLayer.openById(id);
+    else if (/^(MOB|M)-\d/.test(id)) ioLayer.openById(id);
   };
   if (location.hash) setTimeout(openHash, 50);
   window.addEventListener("hashchange", openHash);
