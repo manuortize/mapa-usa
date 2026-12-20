@@ -1994,3 +1994,6 @@ body.np-open { overflow: hidden; }
   .np-f-ql input { width: 100%; max-width: none; }
   .np-f-ql { flex: 1 1 100%; }
 }
+.np-otro { display: inline-block; margin-left: 4px; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em;
+  color: #3f3f46; border: 1px solid #a1a1aa; border-radius: 3px; padding: 0 4px; vertical-align: 1px; }
+.np-side-d + .np-side-d { margin-top: 26px; padding-top: 18px; border-top: 2px solid #18181b; }

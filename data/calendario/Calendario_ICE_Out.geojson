@@ -2,644 +2,12 @@
  "type": "FeatureCollection",
  "name": "Calendario_ICE_Out",
  "metadata": {
-  "titulo": "Calendario ICE Out",
-  "actualizado": "2026-12-14T13:45-08:00",
-  "fecha_consulta": "2026-12-14",
-  "alcance": [
-   "Condado de San Mateo",
-   "Condado de Santa Clara",
-   "San Francisco",
-   "Oakland",
-   "Santa Rosa",
-   "Valle Central",
-   "Los Ángeles",
-   "Oxnard",
-   "Minnesota",
-   "Texas",
-   "Chicago",
-   "Chicago (área metropolitana)"
-  ],
-  "nota": "Los eventos de Mobilize los publica cada organizador y se actualizan a diario de forma automática; no han sido verificados de forma independiente. Los eventos manuales se verificaron en la fuente indicada en la fecha de consulta. Las actividades pueden cancelarse o cambiar: consulte siempre el anuncio original.",
-  "valores_verificacion": [
-   "Anunciado por el organizador (redes o sitio oficial)",
-   "Anunciado por el organizador y reportado por un medio",
-   "Reportado por un medio",
-   "Anunciado por el organizador (Mobilize)"
-  ],
-  "valores_enfoque": {
-   "Principal": "ICE o inmigración en el título, resumen o etiquetas del anuncio",
-   "Secundario": "ICE o inmigración mencionados solo en la descripción, junto a otros temas"
-  },
-  "eventos_mobilize": 188,
+  "actualizado": "2026-12-19T16:03-08:00",
+  "fecha_consulta": "2026-12-19",
+  "eventos_mobilize": 212,
   "avisos": []
  },
  "features": [
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.80547,
-     30.51438
-    ]
-   },
-   "properties": {
-    "id": "MOB-1084007-20261214",
-    "evento_id": "MOB-1084007",
-    "fecha": "2026-12-14",
-    "hora_inicio": "16:00",
-    "hora_fin": "17:30",
-    "zona_horaria": "America/Chicago",
-    "titulo": "East Park Street over US 183A",
-    "organizador": "Indivisible 1431",
-    "tipo": "Reunión de organización",
-    "enfoque_ice": "Secundario",
-    "region": "Texas",
-    "ciudad": "Cedar Park",
-    "estado": "TX",
-    "lugar": "East Park Street over US 183A",
-    "direccion": "E Park St",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 8,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/indivisible1431/event/1084007/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Indivisible 1431",
-      "url": "https://www.mobilize.us/indivisible1431/event/1084007/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-14T16:00:00-06:00",
-    "fin_iso": "2026-12-14T17:30:00-06:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -121.9533,
-     37.2802
-    ]
-   },
-   "properties": {
-    "id": "MOB-794664-20261214",
-    "evento_id": "MOB-794664",
-    "fecha": "2026-12-14",
-    "hora_inicio": "18:30",
-    "hora_fin": "20:30",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "OCI: Monthly Member Meeting",
-    "organizador": "Indivisible",
-    "tipo": "Reunión de organización",
-    "enfoque_ice": "Secundario",
-    "region": "Condado de Santa Clara",
-    "ciudad": "Campbell",
-    "estado": "CA",
-    "lugar": "",
-    "direccion": "",
-    "precision_geo": "Centro de la ciudad (dirección privada: se obtiene al inscribirse)",
-    "recurrente": false,
-    "n_fechas": 1,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/indivisible/event/794664/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Indivisible",
-      "url": "https://www.mobilize.us/indivisible/event/794664/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-14T18:30:00-08:00",
-    "fin_iso": "2026-12-14T20:30:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -121.47231,
-     38.57217
-    ]
-   },
-   "properties": {
-    "id": "MOB-813753-20261216",
-    "evento_id": "MOB-813753",
-    "fecha": "2026-12-16",
-    "hora_inicio": "11:30",
-    "hora_fin": "13:00",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "Wednesday Lunch Hour @ the Capitol - Resist Fascism &  Medicare for All",
-    "organizador": "Coalition Against Project 2025",
-    "tipo": "Acción de solidaridad",
-    "enfoque_ice": "Secundario",
-    "region": "Valle Central",
-    "ciudad": "Sacramento",
-    "estado": "CA",
-    "lugar": "On the corner",
-    "direccion": "15th and L st.",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 3,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/cap25/event/813753/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Coalition Against Project 2025",
-      "url": "https://www.mobilize.us/cap25/event/813753/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-16T11:30:00-08:00",
-    "fin_iso": "2026-12-16T13:00:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -92.9237,
-     44.9063
-    ]
-   },
-   "properties": {
-    "id": "MOB-957505-20261216",
-    "evento_id": "MOB-957505",
-    "fecha": "2026-12-16",
-    "hora_inicio": "14:00",
-    "hora_fin": "15:00",
-    "zona_horaria": "America/Chicago",
-    "titulo": "Woodbury Bridge Rally",
-    "organizador": "Woodbury Indivisible",
-    "tipo": "Mitin / protesta",
-    "enfoque_ice": "Secundario",
-    "region": "Minnesota",
-    "ciudad": "Woodbury",
-    "estado": "MN",
-    "lugar": "",
-    "direccion": "",
-    "precision_geo": "Centro de la ciudad (dirección privada: se obtiene al inscribirse)",
-    "recurrente": true,
-    "n_fechas": 3,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/woodburyindivisible/event/957505/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Woodbury Indivisible",
-      "url": "https://www.mobilize.us/woodburyindivisible/event/957505/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-16T14:00:00-06:00",
-    "fin_iso": "2026-12-16T15:00:00-06:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -121.29624,
-     38.25307
-    ]
-   },
-   "properties": {
-    "id": "MOB-1037083-20261216",
-    "evento_id": "MOB-1037083",
-    "fecha": "2026-12-16",
-    "hora_inicio": "17:45",
-    "hora_fin": "19:45",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "Galt Elementary/Middle School Board Protest",
-    "organizador": "Coalition Against Project 2025",
-    "tipo": "Sesión de gobierno local",
-    "enfoque_ice": "Secundario",
-    "region": "Valle Central",
-    "ciudad": "Galt",
-    "estado": "CA",
-    "lugar": "Galt City Council & Meeting",
-    "direccion": "C Street & Civic Drive",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": false,
-    "n_fechas": 1,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/cap25/event/1037083/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Coalition Against Project 2025",
-      "url": "https://www.mobilize.us/cap25/event/1037083/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-16T17:45:00-08:00",
-    "fin_iso": "2026-12-16T19:45:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -93.35236,
-     44.86886
-    ]
-   },
-   "properties": {
-    "id": "MOB-896393-20261217",
-    "evento_id": "MOB-896393",
-    "fecha": "2026-12-17",
-    "hora_inicio": "11:30",
-    "hora_fin": "12:30",
-    "zona_horaria": "America/Chicago",
-    "titulo": "MN Republican Party HQ Protest (Thursdays mid-day)",
-    "organizador": "Indivisible MN03",
-    "tipo": "Mitin / protesta",
-    "enfoque_ice": "Secundario",
-    "region": "Minnesota",
-    "ciudad": "Edina",
-    "estado": "MN",
-    "lugar": "Edina, Minnesota",
-    "direccion": "7400 Metro Blvd",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 12,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/indivisiblemn03/event/896393/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Indivisible MN03",
-      "url": "https://www.mobilize.us/indivisiblemn03/event/896393/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-17T11:30:00-06:00",
-    "fin_iso": "2026-12-17T12:30:00-06:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -93.00962,
-     45.08539
-    ]
-   },
-   "properties": {
-    "id": "MOB-1081853-20261217",
-    "evento_id": "MOB-1081853",
-    "fecha": "2026-12-17",
-    "hora_inicio": "15:00",
-    "hora_fin": "16:00",
-    "zona_horaria": "America/Chicago",
-    "titulo": "Every Thursday Protest & Food Drive",
-    "organizador": "Indivisible",
-    "tipo": "Mitin / protesta",
-    "enfoque_ice": "Secundario",
-    "region": "Minnesota",
-    "ciudad": "White Bear Lake",
-    "estado": "MN",
-    "lugar": "Railroad Park",
-    "direccion": "Highway 61 North & 4th Street",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 12,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/indivisible/event/1081853/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Indivisible",
-      "url": "https://www.mobilize.us/indivisible/event/1081853/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-17T15:00:00-06:00",
-    "fin_iso": "2026-12-17T16:00:00-06:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -118.46057,
-     33.99822
-    ]
-   },
-   "properties": {
-    "id": "MOB-893106-20261217",
-    "evento_id": "MOB-893106",
-    "fecha": "2026-12-17",
-    "hora_inicio": "15:00",
-    "hora_fin": "17:00",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "Venice & Santa Monica   Let's Take Back Our Streets Weekly Protest",
-    "organizador": "Indivisible Westside Los Angeles",
-    "tipo": "Mitin / protesta",
-    "enfoque_ice": "Principal",
-    "region": "Los Ángeles",
-    "ciudad": "Los Angeles",
-    "estado": "CA",
-    "lugar": "Corner of Lincoln Blvd & California Ave- between Ralph's & Ross",
-    "direccion": "1400 Lincoln Blvd",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 12,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/indivisiblewestsidela/event/893106/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Indivisible Westside Los Angeles",
-      "url": "https://www.mobilize.us/indivisiblewestsidela/event/893106/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-17T15:00:00-08:00",
-    "fin_iso": "2026-12-17T17:00:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -122.4031,
-     37.7843
-    ]
-   },
-   "properties": {
-    "id": "M-02-20261217",
-    "evento_id": "M-02",
-    "fecha": "2026-12-17",
-    "hora_inicio": "16:00",
-    "hora_fin": "18:00",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "Tell Target to Stand Up To ICE! (protesta y boicot)",
-    "organizador": "Convocantes en Indybay: Jamie, Hazel, Cat; difundido por Indivisible SF",
-    "tipo": "Mitin / protesta",
-    "enfoque_ice": "Principal",
-    "region": "San Francisco",
-    "ciudad": "San Francisco",
-    "estado": "CA",
-    "lugar": "Target del Metreon (acera de la entrada de Mission St.)",
-    "direccion": "789 Mission St, San Francisco, CA",
-    "precision_geo": "Aproximada (asignada a mano)",
-    "recurrente": true,
-    "n_fechas": 2,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (redes o sitio oficial)",
-    "fuente_tipo": "Manual (verificado por DAL)",
-    "url": "https://www.indybay.org/newsitems/2026/12/01/18890683.php",
-    "fuentes": [
-     {
-      "nombre": "Indybay, calendario (10 dic)",
-      "url": "https://www.indybay.org/newsitems/2026/12/01/18890683.php"
-     },
-     {
-      "nombre": "Indivisible SF, eventos (10 dic)",
-      "url": "https://indivisiblesf.org/events/2026/11/26/tell-target-to-stand-up-to-ice-jn79p-h8snz"
-     },
-     {
-      "nombre": "Indivisible SF, eventos (17 dic)",
-      "url": "https://indivisiblesf.org/events/2026/11/26/tell-target-to-stand-up-to-ice-jn79p-h8snz-x6fmr"
-     }
-    ],
-    "nota": "Según el anuncio, puede suspenderse por lluvia.",
-    "fecha_consulta": "2026-12-09",
-    "inicio_iso": "2026-12-17T16:00:00-08:00",
-    "fin_iso": "2026-12-17T18:00:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -121.9137,
-     37.2958
-    ]
-   },
-   "properties": {
-    "id": "M-05-20261217",
-    "evento_id": "M-05",
-    "fecha": "2026-12-17",
-    "hora_inicio": "19:00",
-    "hora_fin": "",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "Clases gratuitas de defensa personal",
-    "organizador": "HERO Tent",
-    "tipo": "Taller / Conozca sus derechos",
-    "enfoque_ice": "Secundario",
-    "region": "Condado de Santa Clara",
-    "ciudad": "San Jose",
-    "estado": "CA",
-    "lugar": "Birch + Iron Fitness",
-    "direccion": "1525 Meridian Ave, San Jose, CA 95125",
-    "precision_geo": "Aproximada (asignada a mano)",
-    "recurrente": true,
-    "n_fechas": 2,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (redes o sitio oficial)",
-    "fuente_tipo": "Manual (verificado por DAL)",
-    "url": "https://www.instagram.com/hero_tent/p/DgdX78lEsiu/",
-    "fuentes": [
-     {
-      "nombre": "HERO Tent en Instagram, calendario mensual de capacitaciones, 2 dic 2026",
-      "url": "https://www.instagram.com/hero_tent/p/DgdX78lEsiu/"
-     }
-    ],
-    "nota": "El cartel dice \"Thursdays @ 7 PM\". Se incluyen solo dos jueves; confirmar las fechas de fin de año en el calendario del organizador.",
-    "fecha_consulta": "2026-12-09",
-    "inicio_iso": "2026-12-17T19:00:00-08:00",
-    "fin_iso": "2026-12-17T21:00:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -121.51006,
-     38.65754
-    ]
-   },
-   "properties": {
-    "id": "MOB-873691-20261218",
-    "evento_id": "MOB-873691",
-    "fecha": "2026-12-18",
-    "hora_inicio": "11:30",
-    "hora_fin": "13:00",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "Natomas Resists!",
-    "organizador": "Coalition Against Project 2025",
-    "tipo": "Acción de visibilidad",
-    "enfoque_ice": "Principal",
-    "region": "Valle Central",
-    "ciudad": "Sacramento",
-    "estado": "CA",
-    "lugar": "Corner of Truxel Rd & Del Paso Rd",
-    "direccion": "4650 Natomas Blvd",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 5,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/cap25/event/873691/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Coalition Against Project 2025",
-      "url": "https://www.mobilize.us/cap25/event/873691/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-18T11:30:00-08:00",
-    "fin_iso": "2026-12-18T13:00:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -122.24351,
-     37.76647
-    ]
-   },
-   "properties": {
-    "id": "MOB-1085373-20261218",
-    "evento_id": "MOB-1085373",
-    "fecha": "2026-12-18",
-    "hora_inicio": "16:30",
-    "hora_fin": "17:30",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "Vigil to End ICE Child and Family Detention",
-    "organizador": "Indivisible Alameda",
-    "tipo": "Vigilia",
-    "enfoque_ice": "Principal",
-    "region": "Oakland",
-    "ciudad": "Alameda",
-    "estado": "CA",
-    "lugar": "Alameda City Hall",
-    "direccion": "2263 Santa Clara Ave",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": false,
-    "n_fechas": 1,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/indivisiblealameda/event/1085373/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Indivisible Alameda",
-      "url": "https://www.mobilize.us/indivisiblealameda/event/1085373/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-18T16:30:00-08:00",
-    "fin_iso": "2026-12-18T17:30:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -121.4682,
-     38.5677
-    ]
-   },
-   "properties": {
-    "id": "MOB-776124-20261218",
-    "evento_id": "MOB-776124",
-    "fecha": "2026-12-18",
-    "hora_inicio": "16:30",
-    "hora_fin": "18:00",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "Join 48th Street RESISTANCE Overpass Fridays",
-    "organizador": "Coalition Against Project 2025",
-    "tipo": "Acción de visibilidad",
-    "enfoque_ice": "Principal",
-    "region": "Valle Central",
-    "ciudad": "Sacramento",
-    "estado": "CA",
-    "lugar": "",
-    "direccion": "",
-    "precision_geo": "Centro de la ciudad (dirección privada: se obtiene al inscribirse)",
-    "recurrente": true,
-    "n_fechas": 5,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/cap25/event/776124/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Coalition Against Project 2025",
-      "url": "https://www.mobilize.us/cap25/event/776124/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-18T16:30:00-08:00",
-    "fin_iso": "2026-12-18T18:00:00-08:00"
-   }
-  },
   {
    "type": "Feature",
    "geometry": {
@@ -691,884 +59,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -121.11559,
-     38.64816
-    ]
-   },
-   "properties": {
-    "id": "MOB-1011745-20261219",
-    "evento_id": "MOB-1011745",
-    "fecha": "2026-12-19",
-    "hora_inicio": "10:00",
-    "hora_fin": "12:00",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "Folsom Speaks:  We Will Not Be Silent!",
-    "organizador": "Sunrise Solidarity",
-    "tipo": "Acción de visibilidad",
-    "enfoque_ice": "Secundario",
-    "region": "Valle Central",
-    "ciudad": "Folsom",
-    "estado": "CA",
-    "lugar": "",
-    "direccion": "Iron Point Road & East Bidwell Street",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 7,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/sunrisesolidarity/event/1011745/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Sunrise Solidarity",
-      "url": "https://www.mobilize.us/sunrisesolidarity/event/1011745/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-19T10:00:00-08:00",
-    "fin_iso": "2026-12-19T12:00:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.70728,
-     30.29717
-    ]
-   },
-   "properties": {
-    "id": "MOB-1084899-20261219",
-    "evento_id": "MOB-1084899",
-    "fecha": "2026-12-19",
-    "hora_inicio": "10:00",
-    "hora_fin": "12:00",
-    "zona_horaria": "America/Chicago",
-    "titulo": "Katie Naranjo for Texas Senate: Campaign Launch",
-    "organizador": "Katie Naranjo for Texas",
-    "tipo": "Actividad comunitaria",
-    "enfoque_ice": "Secundario",
-    "region": "Texas",
-    "ciudad": "Austin",
-    "estado": "TX",
-    "lugar": "Browning Hangar",
-    "direccion": "4550 Mueller Blvd",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": false,
-    "n_fechas": 1,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/katienaranjofortexas/event/1084899/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Katie Naranjo for Texas",
-      "url": "https://www.mobilize.us/katienaranjofortexas/event/1084899/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-19T10:00:00-06:00",
-    "fin_iso": "2026-12-19T12:00:00-06:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -121.44253,
-     38.52503
-    ]
-   },
-   "properties": {
-    "id": "MOB-909432-20261219",
-    "evento_id": "MOB-909432",
-    "fecha": "2026-12-19",
-    "hora_inicio": "10:00",
-    "hora_fin": "11:30",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "ICE Out Everywhere - Fruitridge",
-    "organizador": "Coalition Against Project 2025",
-    "tipo": "Acción de solidaridad",
-    "enfoque_ice": "Principal",
-    "region": "Valle Central",
-    "ciudad": "Sacramento",
-    "estado": "CA",
-    "lugar": "",
-    "direccion": "Stockton Boulevard & Fruitridge Road",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 2,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/cap25/event/909432/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Coalition Against Project 2025",
-      "url": "https://www.mobilize.us/cap25/event/909432/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-19T10:00:00-08:00",
-    "fin_iso": "2026-12-19T11:30:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -121.32093,
-     37.95369
-    ]
-   },
-   "properties": {
-    "id": "MOB-946336-20261219",
-    "evento_id": "MOB-946336",
-    "fecha": "2026-12-19",
-    "hora_inicio": "10:00",
-    "hora_fin": "13:00",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "ICE Out of Stockton",
-    "organizador": "Central Velley Community Resistance Network",
-    "tipo": "Actividad comunitaria",
-    "enfoque_ice": "Principal",
-    "region": "Valle Central",
-    "ciudad": "Stockton",
-    "estado": "CA",
-    "lugar": "Community Check-In Booth",
-    "direccion": "603 San Juan Ave",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 2,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Central Velley Community Resistance Network",
-      "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-19T10:00:00-08:00",
-    "fin_iso": "2026-12-19T13:00:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -118.60455,
-     34.18542
-    ]
-   },
-   "properties": {
-    "id": "MOB-984375-20261219",
-    "evento_id": "MOB-984375",
-    "fecha": "2026-12-19",
-    "hora_inicio": "10:00",
-    "hora_fin": "12:00",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "Stand Up For Your Rights! Woodland Hills Indivisible",
-    "organizador": "Stand Up For Your Rights! Woodland Hills Indivisible",
-    "tipo": "Mitin / protesta",
-    "enfoque_ice": "Secundario",
-    "region": "Los Ángeles",
-    "ciudad": "Woodland Hills",
-    "estado": "CA",
-    "lugar": "NE corner of Topanga Cyn and Victory Blvds.",
-    "direccion": "6600 Topanga Canyon Blvd",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 2,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/standupforyourrightswoodlandhillsindivisible/event/984375/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Stand Up For Your Rights! Woodland Hills Indivisible",
-      "url": "https://www.mobilize.us/standupforyourrightswoodlandhillsindivisible/event/984375/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-19T10:00:00-08:00",
-    "fin_iso": "2026-12-19T12:00:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -87.85421,
-     41.62285
-    ]
-   },
-   "properties": {
-    "id": "MOB-1084981-20261219",
-    "evento_id": "MOB-1084981",
-    "fecha": "2026-12-19",
-    "hora_inicio": "11:00",
-    "hora_fin": "13:00",
-    "zona_horaria": "America/Chicago",
-    "titulo": "South Suburban Relentless",
-    "organizador": "Indivisible",
-    "tipo": "Mitin / protesta",
-    "enfoque_ice": "Secundario",
-    "region": "Chicago (área metropolitana)",
-    "ciudad": "Orland Park",
-    "estado": "IL",
-    "lugar": "",
-    "direccion": "14700 LaGrange Rd",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": false,
-    "n_fechas": 1,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/indivisible/event/1084981/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Indivisible",
-      "url": "https://www.mobilize.us/indivisible/event/1084981/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-19T11:00:00-06:00",
-    "fin_iso": "2026-12-19T13:00:00-06:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -118.39548,
-     34.02099
-    ]
-   },
-   "properties": {
-    "id": "MOB-870896-20261219",
-    "evento_id": "MOB-870896",
-    "fecha": "2026-12-19",
-    "hora_inicio": "11:00",
-    "hora_fin": "12:30",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "Keep Showing Up",
-    "organizador": "Indivisible",
-    "tipo": "Mitin / protesta",
-    "enfoque_ice": "Secundario",
-    "region": "Los Ángeles",
-    "ciudad": "Culver City",
-    "estado": "CA",
-    "lugar": "Culver City Hall",
-    "direccion": "9770 Culver Blvd",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 7,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/indivisible/event/870896/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Indivisible",
-      "url": "https://www.mobilize.us/indivisible/event/870896/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-19T11:00:00-08:00",
-    "fin_iso": "2026-12-19T12:30:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -118.55939,
-     34.41286
-    ]
-   },
-   "properties": {
-    "id": "MOB-873803-20261219",
-    "evento_id": "MOB-873803",
-    "fecha": "2026-12-19",
-    "hora_inicio": "11:00",
-    "hora_fin": "14:30",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "✊ALL OF IT  - STOP ICE & DEFUND ICE: Weekly Events — Saturdays Santa Clarita iCA27",
-    "organizador": "Indivisible CA27",
-    "tipo": "Actividad comunitaria",
-    "enfoque_ice": "Principal",
-    "region": "Los Ángeles",
-    "ciudad": "Santa Clarita",
-    "estado": "CA",
-    "lugar": "GOOD TROUBLE - NECESSARY TROUBLE Corner",
-    "direccion": "24292 Valencia Blvd, Corner of McBean Pkwy. and Valencia Blvd.",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 11,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/indivisibleca27/event/873803/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Indivisible CA27",
-      "url": "https://www.mobilize.us/indivisibleca27/event/873803/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-19T11:00:00-08:00",
-    "fin_iso": "2026-12-19T14:30:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -92.78919,
-     44.95322
-    ]
-   },
-   "properties": {
-    "id": "MOB-880412-20261219",
-    "evento_id": "MOB-880412",
-    "fecha": "2026-12-19",
-    "hora_inicio": "11:00",
-    "hora_fin": "12:00",
-    "zona_horaria": "America/Chicago",
-    "titulo": "ICE OUT for GOOD - Bridge Brigade Visibility Action",
-    "organizador": "Afton Indivisible",
-    "tipo": "Actividad comunitaria",
-    "enfoque_ice": "Principal",
-    "region": "Minnesota",
-    "ciudad": "Lake Saint Croix Beach",
-    "estado": "MN",
-    "lugar": "Overpass adjacent to Lucy Winton Bell Fields",
-    "direccion": "15601 Hudson Rd N",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 2,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/aftonindivisible/event/880412/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Afton Indivisible",
-      "url": "https://www.mobilize.us/aftonindivisible/event/880412/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-19T11:00:00-06:00",
-    "fin_iso": "2026-12-19T12:00:00-06:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -118.1506,
-     34.14563
-    ]
-   },
-   "properties": {
-    "id": "MOB-888856-20261219",
-    "evento_id": "MOB-888856",
-    "fecha": "2026-12-19",
-    "hora_inicio": "11:00",
-    "hora_fin": "13:00",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "SAVE U.S. SATURDAYS - POST ELECTION EDITIONS",
-    "organizador": "San Gabriel Foothills Indivisible (SGFI)",
-    "tipo": "Mitin / protesta",
-    "enfoque_ice": "Secundario",
-    "region": "Los Ángeles",
-    "ciudad": "Pasadena",
-    "estado": "CA",
-    "lugar": "",
-    "direccion": "2 W Colorado Blvd, Corner of Colorado Blvd. and Fair Oaks Ave.",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 3,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/sangabrielfoothillsindivisible/event/888856/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: San Gabriel Foothills Indivisible (SGFI)",
-      "url": "https://www.mobilize.us/sangabrielfoothillsindivisible/event/888856/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-19T11:00:00-08:00",
-    "fin_iso": "2026-12-19T13:00:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -118.35765,
-     33.80789
-    ]
-   },
-   "properties": {
-    "id": "MOB-916557-20261219",
-    "evento_id": "MOB-916557",
-    "fecha": "2026-12-19",
-    "hora_inicio": "11:30",
-    "hora_fin": "13:00",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "Liberty and Justice for ALL, South Bay Rally & Protest",
-    "organizador": "Indivisible South Bay LA",
-    "tipo": "Mitin / protesta",
-    "enfoque_ice": "Secundario",
-    "region": "Los Ángeles",
-    "ciudad": "Torrance",
-    "estado": "CA",
-    "lugar": "Northeast corner Anza at PCH",
-    "direccion": "4135 Pacific Coast Hwy",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 6,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/indivisiblesouthbayla/event/916557/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Indivisible South Bay LA",
-      "url": "https://www.mobilize.us/indivisiblesouthbayla/event/916557/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-19T11:30:00-08:00",
-    "fin_iso": "2026-12-19T13:00:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -121.41742,
-     38.59511
-    ]
-   },
-   "properties": {
-    "id": "MOB-857077-20261219",
-    "evento_id": "MOB-857077",
-    "fecha": "2026-12-19",
-    "hora_inicio": "12:00",
-    "hora_fin": "14:00",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "Howe & Arden RESISTS “ICE OUT FOR GOOD”",
-    "organizador": "Coalition Against Project 2025",
-    "tipo": "Acción de solidaridad",
-    "enfoque_ice": "Principal",
-    "region": "Valle Central",
-    "ciudad": "Sacramento",
-    "estado": "CA",
-    "lugar": "Howe 'Bout Arden",
-    "direccion": "2100 Arden Way",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 12,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/cap25/event/857077/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Coalition Against Project 2025",
-      "url": "https://www.mobilize.us/cap25/event/857077/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-19T12:00:00-08:00",
-    "fin_iso": "2026-12-19T14:00:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -122.42197,
-     37.78457
-    ]
-   },
-   "properties": {
-    "id": "MOB-882395-20261219",
-    "evento_id": "MOB-882395",
-    "fecha": "2026-12-19",
-    "hora_inicio": "12:00",
-    "hora_fin": "14:00",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "Trump Regime Takedown Saturdays",
-    "organizador": "Indivisible San Francisco",
-    "tipo": "Mitin / protesta",
-    "enfoque_ice": "Principal",
-    "region": "San Francisco",
-    "ciudad": "San Francisco",
-    "estado": "CA",
-    "lugar": "",
-    "direccion": "999 Van Ness Ave",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 3,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/indivisiblesf/event/882395/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Indivisible San Francisco",
-      "url": "https://www.mobilize.us/indivisiblesf/event/882395/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-19T12:00:00-08:00",
-    "fin_iso": "2026-12-19T14:00:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -93.1022,
-     44.9551
-    ]
-   },
-   "properties": {
-    "id": "M-06-20261219",
-    "evento_id": "M-06",
-    "fecha": "2026-12-19",
-    "hora_inicio": "13:00",
-    "hora_fin": "",
-    "zona_horaria": "America/Chicago",
-    "titulo": "MN Against Hate Rally (en honor de Mohamed Yusuf)",
-    "organizador": "CAIR-Minnesota y una coalición de más de 40 organizaciones sindicales, religiosas, de derechos civiles y de derechos de los inmigrantes",
-    "tipo": "Mitin / protesta",
-    "enfoque_ice": "Secundario",
-    "region": "Minnesota",
-    "ciudad": "St. Paul",
-    "estado": "MN",
-    "lugar": "Capitolio del Estado de Minnesota",
-    "direccion": "75 Rev. Dr. Martin Luther King Jr. Blvd., St. Paul, MN",
-    "precision_geo": "Aproximada (edificio; asignada a mano)",
-    "recurrente": false,
-    "n_fechas": 1,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "1 p. m. (hora de cierre no publicada)",
-    "verificacion": "Anunciado por el organizador y reportado por un medio",
-    "fuente_tipo": "Manual (verificado por DAL)",
-    "url": "https://www.cair.com/press_releases/cair-minnesota-coalition-of-more-than-40-organizations-to-announce-mn-against-hate-rally-in-honor-of-mohamed-yusuf/",
-    "fuentes": [
-     {
-      "nombre": "CAIR, comunicado de CAIR-Minnesota",
-      "url": "https://www.cair.com/press_releases/cair-minnesota-coalition-of-more-than-40-organizations-to-announce-mn-against-hate-rally-in-honor-of-mohamed-yusuf/"
-     },
-     {
-      "nombre": "Sun Sailor (Hometown Source), 11 dic 2026",
-      "url": "https://www.hometownsource.com/sun_sailor/community/hopkins/mn-against-hate-rally-dec-19-will-honor-somali-man-killed-during-hopkins-incident/article_85bd81ba-1fa8-4226-a7a3-57c2f82db005.html"
-     }
-    ],
-    "nota": "Mitin contra el odio en honor de Mohamed Yusuf, conductor de Uber somalí-estadounidense atacado en Hopkins el 14 de noviembre. No es una protesta centrada en ICE: CAIR-MN lo presenta como cierre del año tras la Operación Metro Surge y la llegada de los agentes federales de inmigración. La dirección viene de Sun Sailor; el comunicado de CAIR da la fecha y la hora.",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-19T13:00:00-06:00",
-    "fin_iso": "2026-12-19T15:00:00-06:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -87.62385,
-     41.88268
-    ]
-   },
-   "properties": {
-    "id": "MOB-1084083-20261219",
-    "evento_id": "MOB-1084083",
-    "fecha": "2026-12-19",
-    "hora_inicio": "13:00",
-    "hora_fin": "14:00",
-    "zona_horaria": "America/Chicago",
-    "titulo": "Love as Action: Chicago",
-    "organizador": "AFSC Quaker Engagement",
-    "tipo": "Otra actividad",
-    "enfoque_ice": "Secundario",
-    "region": "Chicago",
-    "ciudad": "Chicago",
-    "estado": "IL",
-    "lugar": "",
-    "direccion": "11 N Michigan Ave",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": false,
-    "n_fechas": 1,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/afscfriendsengagement/event/1084083/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: AFSC Quaker Engagement",
-      "url": "https://www.mobilize.us/afscfriendsengagement/event/1084083/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-19T13:00:00-06:00",
-    "fin_iso": "2026-12-19T14:00:00-06:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -122.30178,
-     37.53809
-    ]
-   },
-   "properties": {
-    "id": "MOB-1084334-20261219",
-    "evento_id": "MOB-1084334",
-    "fecha": "2026-12-19",
-    "hora_inicio": "13:00",
-    "hora_fin": "14:30",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "Indivisible San Mateo: ICE Out! No to Slush Fund! No to Ballroom! No to War!",
-    "organizador": "Indivisible",
-    "tipo": "Actividad comunitaria",
-    "enfoque_ice": "Principal",
-    "region": "Condado de San Mateo",
-    "ciudad": "San Mateo",
-    "estado": "CA",
-    "lugar": "",
-    "direccion": "60 31st Ave",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 12,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/indivisible/event/1084334/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Indivisible",
-      "url": "https://www.mobilize.us/indivisible/event/1084334/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-19T13:00:00-08:00",
-    "fin_iso": "2026-12-19T14:30:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -122.01999,
-     37.35707
-    ]
-   },
-   "properties": {
-    "id": "MOB-982899-20261219",
-    "evento_id": "MOB-982899",
-    "fecha": "2026-12-19",
-    "hora_inicio": "14:00",
-    "hora_fin": "16:00",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "Defend Democracy",
-    "organizador": "Blue Turn Indivisible",
-    "tipo": "Acción de visibilidad",
-    "enfoque_ice": "Secundario",
-    "region": "Condado de Santa Clara",
-    "ciudad": "Sunnyvale",
-    "estado": "CA",
-    "lugar": "",
-    "direccion": "760 E El Camino Real",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": false,
-    "n_fechas": 1,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/itsblueturn/event/982899/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Blue Turn Indivisible",
-      "url": "https://www.mobilize.us/itsblueturn/event/982899/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-19T14:00:00-08:00",
-    "fin_iso": "2026-12-19T16:00:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -122.46295,
-     37.67074
-    ]
-   },
-   "properties": {
-    "id": "MOB-984550-20261219",
-    "evento_id": "MOB-984550",
-    "fecha": "2026-12-19",
-    "hora_inicio": "14:00",
-    "hora_fin": "15:00",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "Colma: Stand Up for Good",
-    "organizador": "Indivisible",
-    "tipo": "Acción de visibilidad",
-    "enfoque_ice": "Secundario",
-    "region": "Condado de San Mateo",
-    "ciudad": "Colma",
-    "estado": "CA",
-    "lugar": "Meet at the corners of Junipero Serra and Serramonte Blvd for sign waving",
-    "direccion": "1500 Collins Ave",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 2,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/indivisible/event/984550/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Indivisible",
-      "url": "https://www.mobilize.us/indivisible/event/984550/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-19T14:00:00-08:00",
-    "fin_iso": "2026-12-19T15:00:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -122.22966,
-     37.48667
-    ]
-   },
-   "properties": {
-    "id": "MOB-1085366-20261219",
-    "evento_id": "MOB-1085366",
-    "fecha": "2026-12-19",
-    "hora_inicio": "15:30",
-    "hora_fin": "16:30",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "This Land Is Our Land (Not ICE's Land)",
-    "organizador": "The Wolves",
-    "tipo": "Mitin / protesta",
-    "enfoque_ice": "Principal",
-    "region": "Condado de San Mateo",
-    "ciudad": "Redwood City",
-    "estado": "CA",
-    "lugar": "Courthouse Square",
-    "direccion": "2200 Broadway Street",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": false,
-    "n_fechas": 1,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/thewolves/event/1085366/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: The Wolves",
-      "url": "https://www.mobilize.us/thewolves/event/1085366/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-19T15:30:00-08:00",
-    "fin_iso": "2026-12-19T16:30:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -118.1329,
      33.85041
     ]
@@ -1605,9 +95,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-20T10:30:00-08:00",
     "fin_iso": "2026-12-20T12:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.6849,
+     41.837
+    ]
+   },
+   "properties": {
+    "id": "MOB-1086042-20261220",
+    "evento_id": "MOB-1086042",
+    "fecha": "2026-12-20",
+    "hora_inicio": "12:00",
+    "hora_fin": "15:00",
+    "zona_horaria": "America/Chicago",
+    "titulo": "Knock Doors for Byron 🚪 Weekend Canvass | Toca Puertas por Byron",
+    "organizador": "Re-elect Byron Sigcho-Lopez",
+    "tipo": "Otra actividad",
+    "enfoque_ice": "Secundario",
+    "region": "Chicago",
+    "ciudad": "Chicago",
+    "estado": "IL",
+    "lugar": "",
+    "direccion": "",
+    "precision_geo": "Centro de la ciudad (dirección privada: se obtiene al inscribirse)",
+    "recurrente": false,
+    "n_fechas": 1,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/reelectbyronsigcholopez/event/1086042/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Re-elect Byron Sigcho-Lopez",
+      "url": "https://www.mobilize.us/reelectbyronsigcholopez/event/1086042/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2026-12-20T12:00:00-06:00",
+    "fin_iso": "2026-12-20T15:00:00-06:00"
    }
   },
   {
@@ -1651,7 +187,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-20T13:00:00-08:00",
     "fin_iso": "2026-12-20T14:00:00-08:00"
    }
@@ -1697,7 +233,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-20T13:00:00-06:00",
     "fin_iso": "2026-12-20T14:30:00-06:00"
    }
@@ -1743,7 +279,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-20T14:00:00-08:00",
     "fin_iso": "2026-12-20T16:00:00-08:00"
    }
@@ -1789,7 +325,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-20T14:00:00-06:00",
     "fin_iso": "2026-12-20T21:00:00-06:00"
    }
@@ -1835,7 +371,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-21T07:00:00-08:00",
     "fin_iso": "2026-12-21T09:00:00-08:00"
    }
@@ -1881,7 +417,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-21T07:30:00-08:00",
     "fin_iso": "2026-12-21T08:45:00-08:00"
    }
@@ -1891,73 +427,27 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -97.80547,
-     30.51438
+     -118.15126,
+     33.81611
     ]
    },
    "properties": {
-    "id": "MOB-1084007-20261221",
-    "evento_id": "MOB-1084007",
+    "id": "MOB-1085561-20261221",
+    "evento_id": "MOB-1085561",
     "fecha": "2026-12-21",
-    "hora_inicio": "16:00",
-    "hora_fin": "17:30",
-    "zona_horaria": "America/Chicago",
-    "titulo": "East Park Street over US 183A",
-    "organizador": "Indivisible 1431",
-    "tipo": "Reunión de organización",
-    "enfoque_ice": "Secundario",
-    "region": "Texas",
-    "ciudad": "Cedar Park",
-    "estado": "TX",
-    "lugar": "East Park Street over US 183A",
-    "direccion": "E Park St",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 8,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/indivisible1431/event/1084007/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Indivisible 1431",
-      "url": "https://www.mobilize.us/indivisible1431/event/1084007/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-21T16:00:00-06:00",
-    "fin_iso": "2026-12-21T17:30:00-06:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -94.1984,
-     46.3553
-    ]
-   },
-   "properties": {
-    "id": "MOB-965131-20261221",
-    "evento_id": "MOB-965131",
-    "fecha": "2026-12-21",
-    "hora_inicio": "17:30",
-    "hora_fin": "18:30",
-    "zona_horaria": "America/Chicago",
-    "titulo": "287g Action Planning",
-    "organizador": "Brainerd Lakes Area Indivisible",
-    "tipo": "Reunión de organización",
+    "hora_inicio": "10:00",
+    "hora_fin": "12:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE OUT of Our Skies at Long Beach Airport",
+    "organizador": "Long Beach Indivisible",
+    "tipo": "Mitin / protesta",
     "enfoque_ice": "Principal",
-    "region": "Minnesota",
-    "ciudad": "Brainerd",
-    "estado": "MN",
-    "lugar": "",
-    "direccion": "",
-    "precision_geo": "Centro de la ciudad (dirección privada: se obtiene al inscribirse)",
+    "region": "Los Ángeles",
+    "ciudad": "Long Beach",
+    "estado": "CA",
+    "lugar": "Long Beach Airport entrance on Lakewood Blvd",
+    "direccion": "4100 Donald Douglas Dr",
+    "precision_geo": "Dirección publicada por el organizador",
     "recurrente": false,
     "n_fechas": 1,
     "virtual": false,
@@ -1965,17 +455,753 @@
     "horario_texto": "",
     "verificacion": "Anunciado por el organizador (Mobilize)",
     "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/brainerdlakesindivisible/event/965131/",
+    "url": "https://www.mobilize.us/longbeachindivisible/event/1085561/",
     "fuentes": [
      {
-      "nombre": "Mobilize: Brainerd Lakes Area Indivisible",
-      "url": "https://www.mobilize.us/brainerdlakesindivisible/event/965131/"
+      "nombre": "Mobilize: Long Beach Indivisible",
+      "url": "https://www.mobilize.us/longbeachindivisible/event/1085561/"
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-21T17:30:00-06:00",
-    "fin_iso": "2026-12-21T18:30:00-06:00"
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2026-12-21T10:00:00-08:00",
+    "fin_iso": "2026-12-21T12:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.9213,
+     37.36212
+    ]
+   },
+   "properties": {
+    "id": "MOB-1085710-20261221",
+    "evento_id": "MOB-1085710",
+    "fecha": "2026-12-21",
+    "hora_inicio": "10:00",
+    "hora_fin": "11:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Our SKIES",
+    "organizador": "The Wolves",
+    "tipo": "Mitin / protesta",
+    "enfoque_ice": "Principal",
+    "region": "Condado de Santa Clara",
+    "ciudad": "San Jose",
+    "estado": "CA",
+    "lugar": "San Jose Mineta International Airport",
+    "direccion": "1701 Airport Blvd",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 9,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/thewolves/event/1085710/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: The Wolves",
+      "url": "https://www.mobilize.us/thewolves/event/1085710/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2026-12-21T10:00:00-08:00",
+    "fin_iso": "2026-12-21T11:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.9213,
+     37.36212
+    ]
+   },
+   "properties": {
+    "id": "MOB-1085710-20261221",
+    "evento_id": "MOB-1085710",
+    "fecha": "2026-12-21",
+    "hora_inicio": "10:00",
+    "hora_fin": "18:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Our SKIES",
+    "organizador": "The Wolves",
+    "tipo": "Mitin / protesta",
+    "enfoque_ice": "Principal",
+    "region": "Condado de Santa Clara",
+    "ciudad": "San Jose",
+    "estado": "CA",
+    "lugar": "San Jose Mineta International Airport",
+    "direccion": "1701 Airport Blvd",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 9,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/thewolves/event/1085710/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: The Wolves",
+      "url": "https://www.mobilize.us/thewolves/event/1085710/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2026-12-21T10:00:00-08:00",
+    "fin_iso": "2026-12-21T18:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.9213,
+     37.36212
+    ]
+   },
+   "properties": {
+    "id": "MOB-1085710-20261221",
+    "evento_id": "MOB-1085710",
+    "fecha": "2026-12-21",
+    "hora_inicio": "11:00",
+    "hora_fin": "12:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Our SKIES",
+    "organizador": "The Wolves",
+    "tipo": "Mitin / protesta",
+    "enfoque_ice": "Principal",
+    "region": "Condado de Santa Clara",
+    "ciudad": "San Jose",
+    "estado": "CA",
+    "lugar": "San Jose Mineta International Airport",
+    "direccion": "1701 Airport Blvd",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 9,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/thewolves/event/1085710/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: The Wolves",
+      "url": "https://www.mobilize.us/thewolves/event/1085710/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2026-12-21T11:00:00-08:00",
+    "fin_iso": "2026-12-21T12:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.38159,
+     37.62391
+    ]
+   },
+   "properties": {
+    "id": "MOB-1085556-20261221",
+    "evento_id": "MOB-1085556",
+    "fecha": "2026-12-21",
+    "hora_inicio": "11:30",
+    "hora_fin": "15:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Our Skies: San Francisco Airport",
+    "organizador": "Indivisible San Francisco",
+    "tipo": "Mitin / protesta",
+    "enfoque_ice": "Principal",
+    "region": "San Francisco",
+    "ciudad": "San Francisco",
+    "estado": "CA",
+    "lugar": "San Francisco International Airport, International Terminal",
+    "direccion": "Intl' Terminal Departures between Doors 5 and 6, Outside",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": false,
+    "n_fechas": 1,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisiblesf/event/1085556/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible San Francisco",
+      "url": "https://www.mobilize.us/indivisiblesf/event/1085556/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2026-12-21T11:30:00-08:00",
+    "fin_iso": "2026-12-21T15:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.9213,
+     37.36212
+    ]
+   },
+   "properties": {
+    "id": "MOB-1085710-20261221",
+    "evento_id": "MOB-1085710",
+    "fecha": "2026-12-21",
+    "hora_inicio": "12:00",
+    "hora_fin": "13:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Our SKIES",
+    "organizador": "The Wolves",
+    "tipo": "Mitin / protesta",
+    "enfoque_ice": "Principal",
+    "region": "Condado de Santa Clara",
+    "ciudad": "San Jose",
+    "estado": "CA",
+    "lugar": "San Jose Mineta International Airport",
+    "direccion": "1701 Airport Blvd",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 9,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/thewolves/event/1085710/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: The Wolves",
+      "url": "https://www.mobilize.us/thewolves/event/1085710/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2026-12-21T12:00:00-08:00",
+    "fin_iso": "2026-12-21T13:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.80568,
+     38.51049
+    ]
+   },
+   "properties": {
+    "id": "MOB-1085796-20261221",
+    "evento_id": "MOB-1085796",
+    "fecha": "2026-12-21",
+    "hora_inicio": "12:00",
+    "hora_fin": "15:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE OUT of Our Skies! National Day of Action",
+    "organizador": "Indivisible Sonoma County",
+    "tipo": "Acción de visibilidad",
+    "enfoque_ice": "Principal",
+    "region": "Santa Rosa",
+    "ciudad": "Santa Rosa",
+    "estado": "CA",
+    "lugar": "Sonoma County Airport",
+    "direccion": "2200 Airport Blvd",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": false,
+    "n_fechas": 1,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisiblesonomacounty/event/1085796/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible Sonoma County",
+      "url": "https://www.mobilize.us/indivisiblesonomacounty/event/1085796/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2026-12-21T12:00:00-08:00",
+    "fin_iso": "2026-12-21T15:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.80568,
+     38.51049
+    ]
+   },
+   "properties": {
+    "id": "MOB-1086106-20261221",
+    "evento_id": "MOB-1086106",
+    "fecha": "2026-12-21",
+    "hora_inicio": "12:00",
+    "hora_fin": "15:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE OUT OF OUR SKIES SANTA ROSA, CA",
+    "organizador": "Indivisible",
+    "tipo": "Acción de visibilidad",
+    "enfoque_ice": "Principal",
+    "region": "Santa Rosa",
+    "ciudad": "Santa Rosa",
+    "estado": "CA",
+    "lugar": "Sonoma County - Charles Schulz Airport",
+    "direccion": "2200 Airport Blvd",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": false,
+    "n_fechas": 1,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisible/event/1086106/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible",
+      "url": "https://www.mobilize.us/indivisible/event/1086106/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2026-12-21T12:00:00-08:00",
+    "fin_iso": "2026-12-21T15:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.9213,
+     37.36212
+    ]
+   },
+   "properties": {
+    "id": "MOB-1085710-20261221",
+    "evento_id": "MOB-1085710",
+    "fecha": "2026-12-21",
+    "hora_inicio": "13:00",
+    "hora_fin": "14:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Our SKIES",
+    "organizador": "The Wolves",
+    "tipo": "Mitin / protesta",
+    "enfoque_ice": "Principal",
+    "region": "Condado de Santa Clara",
+    "ciudad": "San Jose",
+    "estado": "CA",
+    "lugar": "San Jose Mineta International Airport",
+    "direccion": "1701 Airport Blvd",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 9,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/thewolves/event/1085710/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: The Wolves",
+      "url": "https://www.mobilize.us/thewolves/event/1085710/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2026-12-21T13:00:00-08:00",
+    "fin_iso": "2026-12-21T14:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.9213,
+     37.36212
+    ]
+   },
+   "properties": {
+    "id": "MOB-1085710-20261221",
+    "evento_id": "MOB-1085710",
+    "fecha": "2026-12-21",
+    "hora_inicio": "14:00",
+    "hora_fin": "15:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Our SKIES",
+    "organizador": "The Wolves",
+    "tipo": "Mitin / protesta",
+    "enfoque_ice": "Principal",
+    "region": "Condado de Santa Clara",
+    "ciudad": "San Jose",
+    "estado": "CA",
+    "lugar": "San Jose Mineta International Airport",
+    "direccion": "1701 Airport Blvd",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 9,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/thewolves/event/1085710/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: The Wolves",
+      "url": "https://www.mobilize.us/thewolves/event/1085710/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2026-12-21T14:00:00-08:00",
+    "fin_iso": "2026-12-21T15:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.9213,
+     37.36212
+    ]
+   },
+   "properties": {
+    "id": "MOB-1085710-20261221",
+    "evento_id": "MOB-1085710",
+    "fecha": "2026-12-21",
+    "hora_inicio": "15:00",
+    "hora_fin": "16:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Our SKIES",
+    "organizador": "The Wolves",
+    "tipo": "Mitin / protesta",
+    "enfoque_ice": "Principal",
+    "region": "Condado de Santa Clara",
+    "ciudad": "San Jose",
+    "estado": "CA",
+    "lugar": "San Jose Mineta International Airport",
+    "direccion": "1701 Airport Blvd",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 9,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/thewolves/event/1085710/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: The Wolves",
+      "url": "https://www.mobilize.us/thewolves/event/1085710/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2026-12-21T15:00:00-08:00",
+    "fin_iso": "2026-12-21T16:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.34885,
+     34.19936
+    ]
+   },
+   "properties": {
+    "id": "MOB-1085557-20261221",
+    "evento_id": "MOB-1085557",
+    "fecha": "2026-12-21",
+    "hora_inicio": "15:30",
+    "hora_fin": "19:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE OUT of Our Skies",
+    "organizador": "East Valley Indivisibles",
+    "tipo": "Acción de visibilidad",
+    "enfoque_ice": "Principal",
+    "region": "Los Ángeles",
+    "ciudad": "Burbank",
+    "estado": "CA",
+    "lugar": "near Burbank Airport",
+    "direccion": "North Hollywood Way & Winona Avenue, Southwest corner",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": false,
+    "n_fechas": 1,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/eastvalleyindivisibles/event/1085557/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: East Valley Indivisibles",
+      "url": "https://www.mobilize.us/eastvalleyindivisibles/event/1085557/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2026-12-21T15:30:00-08:00",
+    "fin_iso": "2026-12-21T19:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.3492,
+     34.1827
+    ]
+   },
+   "properties": {
+    "id": "MOB-1085858-20261221",
+    "evento_id": "MOB-1085858",
+    "fecha": "2026-12-21",
+    "hora_inicio": "15:30",
+    "hora_fin": "19:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE OUT OF OUR SKIES!  Join San Gabriel Foothills Indivisible at Burbank Airport",
+    "organizador": "San Gabriel Foothills Indivisible (SGFI)",
+    "tipo": "Actividad comunitaria",
+    "enfoque_ice": "Principal",
+    "region": "Los Ángeles",
+    "ciudad": "Los Angeles County",
+    "estado": "CA",
+    "lugar": "Southwest Corner of Hollywood Way and Winona",
+    "direccion": "N Hollywood Way, Pasadena, CA 91103",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": false,
+    "n_fechas": 1,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/sangabrielfoothillsindivisible/event/1085858/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: San Gabriel Foothills Indivisible (SGFI)",
+      "url": "https://www.mobilize.us/sangabrielfoothillsindivisible/event/1085858/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2026-12-21T15:30:00-08:00",
+    "fin_iso": "2026-12-21T19:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.9213,
+     37.36212
+    ]
+   },
+   "properties": {
+    "id": "MOB-1085710-20261221",
+    "evento_id": "MOB-1085710",
+    "fecha": "2026-12-21",
+    "hora_inicio": "16:00",
+    "hora_fin": "17:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Our SKIES",
+    "organizador": "The Wolves",
+    "tipo": "Mitin / protesta",
+    "enfoque_ice": "Principal",
+    "region": "Condado de Santa Clara",
+    "ciudad": "San Jose",
+    "estado": "CA",
+    "lugar": "San Jose Mineta International Airport",
+    "direccion": "1701 Airport Blvd",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 9,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/thewolves/event/1085710/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: The Wolves",
+      "url": "https://www.mobilize.us/thewolves/event/1085710/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2026-12-21T16:00:00-08:00",
+    "fin_iso": "2026-12-21T17:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.58881,
+     38.6944
+    ]
+   },
+   "properties": {
+    "id": "MOB-1085709-20261221",
+    "evento_id": "MOB-1085709",
+    "fecha": "2026-12-21",
+    "hora_inicio": "17:00",
+    "hora_fin": "17:30",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Our Skies SMF",
+    "organizador": "Coalition Against Project 2025",
+    "tipo": "Actividad comunitaria",
+    "enfoque_ice": "Principal",
+    "region": "Valle Central",
+    "ciudad": "Sacramento",
+    "estado": "CA",
+    "lugar": "Sacramento International Airport",
+    "direccion": "6900 Airport Blvd",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": false,
+    "n_fechas": 1,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/cap25/event/1085709/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Coalition Against Project 2025",
+      "url": "https://www.mobilize.us/cap25/event/1085709/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2026-12-21T17:00:00-08:00",
+    "fin_iso": "2026-12-21T17:30:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.9213,
+     37.36212
+    ]
+   },
+   "properties": {
+    "id": "MOB-1085710-20261221",
+    "evento_id": "MOB-1085710",
+    "fecha": "2026-12-21",
+    "hora_inicio": "17:00",
+    "hora_fin": "18:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Our SKIES",
+    "organizador": "The Wolves",
+    "tipo": "Mitin / protesta",
+    "enfoque_ice": "Principal",
+    "region": "Condado de Santa Clara",
+    "ciudad": "San Jose",
+    "estado": "CA",
+    "lugar": "San Jose Mineta International Airport",
+    "direccion": "1701 Airport Blvd",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 9,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/thewolves/event/1085710/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: The Wolves",
+      "url": "https://www.mobilize.us/thewolves/event/1085710/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2026-12-21T17:00:00-08:00",
+    "fin_iso": "2026-12-21T18:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.25148,
+     37.89689
+    ]
+   },
+   "properties": {
+    "id": "MOB-1085993-20261221",
+    "evento_id": "MOB-1085993",
+    "fecha": "2026-12-21",
+    "hora_inicio": "18:00",
+    "hora_fin": "20:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Our Skies",
+    "organizador": "Central Velley Community Resistance Network",
+    "tipo": "Actividad comunitaria",
+    "enfoque_ice": "Principal",
+    "region": "Valle Central",
+    "ciudad": "Stockton",
+    "estado": "CA",
+    "lugar": "Stockton Metropolitan Airport",
+    "direccion": "5000 S Airport Way",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": false,
+    "n_fechas": 1,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/1085993/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Central Velley Community Resistance Network",
+      "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/1085993/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2026-12-21T18:00:00-08:00",
+    "fin_iso": "2026-12-21T20:00:00-08:00"
    }
   },
   {
@@ -2005,7 +1231,7 @@
     "direccion": "15th and L st.",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 3,
+    "n_fechas": 2,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -2019,7 +1245,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-23T11:30:00-08:00",
     "fin_iso": "2026-12-23T13:00:00-08:00"
    }
@@ -2051,7 +1277,7 @@
     "direccion": "",
     "precision_geo": "Centro de la ciudad (dirección privada: se obtiene al inscribirse)",
     "recurrente": true,
-    "n_fechas": 3,
+    "n_fechas": 2,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -2065,7 +1291,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-23T14:00:00-06:00",
     "fin_iso": "2026-12-23T15:00:00-06:00"
    }
@@ -2111,7 +1337,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-24T11:30:00-06:00",
     "fin_iso": "2026-12-24T12:30:00-06:00"
    }
@@ -2157,7 +1383,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-24T15:00:00-06:00",
     "fin_iso": "2026-12-24T16:00:00-06:00"
    }
@@ -2203,7 +1429,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-24T15:00:00-08:00",
     "fin_iso": "2026-12-24T17:00:00-08:00"
    }
@@ -2235,7 +1461,7 @@
     "direccion": "",
     "precision_geo": "Centro de la ciudad (dirección privada: se obtiene al inscribirse)",
     "recurrente": true,
-    "n_fechas": 5,
+    "n_fechas": 4,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -2249,7 +1475,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-25T16:30:00-08:00",
     "fin_iso": "2026-12-25T18:00:00-08:00"
    }
@@ -2327,7 +1553,7 @@
     "direccion": "24292 Valencia Blvd, Corner of McBean Pkwy. and Valencia Blvd.",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 11,
+    "n_fechas": 10,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -2341,7 +1567,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-26T09:00:00-08:00",
     "fin_iso": "2026-12-26T10:30:00-08:00"
    }
@@ -2373,7 +1599,7 @@
     "direccion": "Iron Point Road & East Bidwell Street",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 7,
+    "n_fechas": 6,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -2387,7 +1613,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-26T10:00:00-08:00",
     "fin_iso": "2026-12-26T12:00:00-08:00"
    }
@@ -2418,8 +1644,8 @@
     "lugar": "",
     "direccion": "Stockton Boulevard & Fruitridge Road",
     "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 2,
+    "recurrente": false,
+    "n_fechas": 1,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -2433,55 +1659,9 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-26T10:00:00-08:00",
     "fin_iso": "2026-12-26T11:30:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -121.32093,
-     37.95369
-    ]
-   },
-   "properties": {
-    "id": "MOB-946336-20261226",
-    "evento_id": "MOB-946336",
-    "fecha": "2026-12-26",
-    "hora_inicio": "10:00",
-    "hora_fin": "13:00",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "ICE Out of Stockton",
-    "organizador": "Central Velley Community Resistance Network",
-    "tipo": "Actividad comunitaria",
-    "enfoque_ice": "Principal",
-    "region": "Valle Central",
-    "ciudad": "Stockton",
-    "estado": "CA",
-    "lugar": "Community Check-In Booth",
-    "direccion": "603 San Juan Ave",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 2,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Central Velley Community Resistance Network",
-      "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-26T10:00:00-08:00",
-    "fin_iso": "2026-12-26T13:00:00-08:00"
    }
   },
   {
@@ -2510,8 +1690,8 @@
     "lugar": "NE corner of Topanga Cyn and Victory Blvds.",
     "direccion": "6600 Topanga Canyon Blvd",
     "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 2,
+    "recurrente": false,
+    "n_fechas": 1,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -2525,7 +1705,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-26T10:00:00-08:00",
     "fin_iso": "2026-12-26T12:00:00-08:00"
    }
@@ -2557,7 +1737,7 @@
     "direccion": "9770 Culver Blvd",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 7,
+    "n_fechas": 6,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -2571,7 +1751,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-26T11:00:00-08:00",
     "fin_iso": "2026-12-26T12:30:00-08:00"
    }
@@ -2602,8 +1782,8 @@
     "lugar": "Overpass adjacent to Lucy Winton Bell Fields",
     "direccion": "15601 Hudson Rd N",
     "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 2,
+    "recurrente": false,
+    "n_fechas": 1,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -2617,9 +1797,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-26T11:00:00-06:00",
     "fin_iso": "2026-12-26T12:00:00-06:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.32093,
+     37.95369
+    ]
+   },
+   "properties": {
+    "id": "MOB-946336-20261226",
+    "evento_id": "MOB-946336",
+    "fecha": "2026-12-26",
+    "hora_inicio": "11:00",
+    "hora_fin": "14:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Stockton (Fuck ICE)",
+    "organizador": "Central Velley Community Resistance Network",
+    "tipo": "Actividad comunitaria",
+    "enfoque_ice": "Principal",
+    "region": "Valle Central",
+    "ciudad": "Stockton",
+    "estado": "CA",
+    "lugar": "Community Check-In Booth",
+    "direccion": "603 San Juan Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Central Velley Community Resistance Network",
+      "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2026-12-26T11:00:00-08:00",
+    "fin_iso": "2026-12-26T14:00:00-08:00"
    }
   },
   {
@@ -2663,7 +1889,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-26T12:00:00-08:00",
     "fin_iso": "2026-12-26T14:00:00-08:00"
    }
@@ -2695,7 +1921,7 @@
     "direccion": "999 Van Ness Ave",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 3,
+    "n_fechas": 2,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -2709,55 +1935,9 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-26T12:00:00-08:00",
     "fin_iso": "2026-12-26T14:00:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -122.30178,
-     37.53809
-    ]
-   },
-   "properties": {
-    "id": "MOB-1084334-20261226",
-    "evento_id": "MOB-1084334",
-    "fecha": "2026-12-26",
-    "hora_inicio": "13:00",
-    "hora_fin": "14:30",
-    "zona_horaria": "America/Los_Angeles",
-    "titulo": "Indivisible San Mateo: ICE Out! No to Slush Fund! No to Ballroom! No to War!",
-    "organizador": "Indivisible",
-    "tipo": "Actividad comunitaria",
-    "enfoque_ice": "Principal",
-    "region": "Condado de San Mateo",
-    "ciudad": "San Mateo",
-    "estado": "CA",
-    "lugar": "",
-    "direccion": "60 31st Ave",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 12,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/indivisible/event/1084334/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Indivisible",
-      "url": "https://www.mobilize.us/indivisible/event/1084334/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-26T13:00:00-08:00",
-    "fin_iso": "2026-12-26T14:30:00-08:00"
    }
   },
   {
@@ -2787,7 +1967,7 @@
     "direccion": "1500 Collins Ave",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 2,
+    "n_fechas": 12,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -2801,7 +1981,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-26T14:00:00-08:00",
     "fin_iso": "2026-12-26T15:00:00-08:00"
    }
@@ -2847,7 +2027,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-27T10:30:00-08:00",
     "fin_iso": "2026-12-27T12:00:00-08:00"
    }
@@ -2893,7 +2073,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-27T13:00:00-08:00",
     "fin_iso": "2026-12-27T14:00:00-08:00"
    }
@@ -2939,7 +2119,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-28T07:00:00-08:00",
     "fin_iso": "2026-12-28T09:00:00-08:00"
    }
@@ -2985,55 +2165,9 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-28T07:30:00-08:00",
     "fin_iso": "2026-12-28T08:45:00-08:00"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -97.80547,
-     30.51438
-    ]
-   },
-   "properties": {
-    "id": "MOB-1084007-20261228",
-    "evento_id": "MOB-1084007",
-    "fecha": "2026-12-28",
-    "hora_inicio": "16:00",
-    "hora_fin": "17:30",
-    "zona_horaria": "America/Chicago",
-    "titulo": "East Park Street over US 183A",
-    "organizador": "Indivisible 1431",
-    "tipo": "Reunión de organización",
-    "enfoque_ice": "Secundario",
-    "region": "Texas",
-    "ciudad": "Cedar Park",
-    "estado": "TX",
-    "lugar": "East Park Street over US 183A",
-    "direccion": "E Park St",
-    "precision_geo": "Dirección publicada por el organizador",
-    "recurrente": true,
-    "n_fechas": 8,
-    "virtual": false,
-    "permanente": false,
-    "horario_texto": "",
-    "verificacion": "Anunciado por el organizador (Mobilize)",
-    "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/indivisible1431/event/1084007/",
-    "fuentes": [
-     {
-      "nombre": "Mobilize: Indivisible 1431",
-      "url": "https://www.mobilize.us/indivisible1431/event/1084007/"
-     }
-    ],
-    "nota": "",
-    "fecha_consulta": "2026-12-14",
-    "inicio_iso": "2026-12-28T16:00:00-06:00",
-    "fin_iso": "2026-12-28T17:30:00-06:00"
    }
   },
   {
@@ -3063,7 +2197,7 @@
     "direccion": "15th and L st.",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 3,
+    "n_fechas": 2,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -3077,7 +2211,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-30T11:30:00-08:00",
     "fin_iso": "2026-12-30T13:00:00-08:00"
    }
@@ -3109,7 +2243,7 @@
     "direccion": "",
     "precision_geo": "Centro de la ciudad (dirección privada: se obtiene al inscribirse)",
     "recurrente": true,
-    "n_fechas": 3,
+    "n_fechas": 2,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -3123,7 +2257,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-30T14:00:00-06:00",
     "fin_iso": "2026-12-30T15:00:00-06:00"
    }
@@ -3169,7 +2303,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-31T11:30:00-06:00",
     "fin_iso": "2026-12-31T12:30:00-06:00"
    }
@@ -3215,7 +2349,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-31T15:00:00-06:00",
     "fin_iso": "2026-12-31T16:00:00-06:00"
    }
@@ -3261,7 +2395,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2026-12-31T15:00:00-08:00",
     "fin_iso": "2026-12-31T17:00:00-08:00"
    }
@@ -3293,7 +2427,7 @@
     "direccion": "",
     "precision_geo": "Centro de la ciudad (dirección privada: se obtiene al inscribirse)",
     "recurrente": true,
-    "n_fechas": 5,
+    "n_fechas": 4,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -3307,7 +2441,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-01T16:30:00-08:00",
     "fin_iso": "2027-01-01T18:00:00-08:00"
    }
@@ -3339,7 +2473,7 @@
     "direccion": "24292 Valencia Blvd, Corner of McBean Pkwy. and Valencia Blvd.",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 11,
+    "n_fechas": 10,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -3353,7 +2487,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-02T09:00:00-08:00",
     "fin_iso": "2027-01-02T10:30:00-08:00"
    }
@@ -3385,7 +2519,7 @@
     "direccion": "Iron Point Road & East Bidwell Street",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 7,
+    "n_fechas": 6,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -3399,7 +2533,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-02T10:00:00-08:00",
     "fin_iso": "2027-01-02T12:00:00-08:00"
    }
@@ -3431,7 +2565,7 @@
     "direccion": "9770 Culver Blvd",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 7,
+    "n_fechas": 6,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -3445,7 +2579,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-02T11:00:00-08:00",
     "fin_iso": "2027-01-02T12:30:00-08:00"
    }
@@ -3477,7 +2611,7 @@
     "direccion": "2 W Colorado Blvd, Corner of Colorado Blvd. and Fair Oaks Ave.",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 3,
+    "n_fechas": 2,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -3491,9 +2625,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-02T11:00:00-08:00",
     "fin_iso": "2027-01-02T13:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.32093,
+     37.95369
+    ]
+   },
+   "properties": {
+    "id": "MOB-946336-20270102",
+    "evento_id": "MOB-946336",
+    "fecha": "2027-01-02",
+    "hora_inicio": "11:00",
+    "hora_fin": "14:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Stockton (Fuck ICE)",
+    "organizador": "Central Velley Community Resistance Network",
+    "tipo": "Actividad comunitaria",
+    "enfoque_ice": "Principal",
+    "region": "Valle Central",
+    "ciudad": "Stockton",
+    "estado": "CA",
+    "lugar": "Community Check-In Booth",
+    "direccion": "603 San Juan Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Central Velley Community Resistance Network",
+      "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-01-02T11:00:00-08:00",
+    "fin_iso": "2027-01-02T14:00:00-08:00"
    }
   },
   {
@@ -3523,7 +2703,7 @@
     "direccion": "4135 Pacific Coast Hwy",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 6,
+    "n_fechas": 5,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -3537,7 +2717,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-02T11:30:00-08:00",
     "fin_iso": "2027-01-02T13:00:00-08:00"
    }
@@ -3583,7 +2763,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-02T12:00:00-08:00",
     "fin_iso": "2027-01-02T14:00:00-08:00"
    }
@@ -3615,7 +2795,7 @@
     "direccion": "999 Van Ness Ave",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 3,
+    "n_fechas": 2,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -3629,7 +2809,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-02T12:00:00-08:00",
     "fin_iso": "2027-01-02T14:00:00-08:00"
    }
@@ -3661,7 +2841,7 @@
     "direccion": "60 31st Ave",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 12,
+    "n_fechas": 11,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -3675,9 +2855,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-02T13:00:00-08:00",
     "fin_iso": "2027-01-02T14:30:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.46295,
+     37.67074
+    ]
+   },
+   "properties": {
+    "id": "MOB-984550-20270102",
+    "evento_id": "MOB-984550",
+    "fecha": "2027-01-02",
+    "hora_inicio": "14:00",
+    "hora_fin": "15:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "Colma: Stand Up for Good",
+    "organizador": "Indivisible",
+    "tipo": "Acción de visibilidad",
+    "enfoque_ice": "Secundario",
+    "region": "Condado de San Mateo",
+    "ciudad": "Colma",
+    "estado": "CA",
+    "lugar": "Meet at the corners of Junipero Serra and Serramonte Blvd for sign waving",
+    "direccion": "1500 Collins Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisible/event/984550/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible",
+      "url": "https://www.mobilize.us/indivisible/event/984550/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-01-02T14:00:00-08:00",
+    "fin_iso": "2027-01-02T15:00:00-08:00"
    }
   },
   {
@@ -3721,7 +2947,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-03T10:30:00-08:00",
     "fin_iso": "2027-01-03T12:00:00-08:00"
    }
@@ -3767,7 +2993,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-03T13:00:00-06:00",
     "fin_iso": "2027-01-03T14:30:00-06:00"
    }
@@ -3813,7 +3039,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-04T07:30:00-08:00",
     "fin_iso": "2027-01-04T08:45:00-08:00"
    }
@@ -3823,43 +3049,43 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -97.80547,
-     30.51438
+     -97.80558,
+     30.51445
     ]
    },
    "properties": {
-    "id": "MOB-1084007-20270104",
-    "evento_id": "MOB-1084007",
+    "id": "MOB-1086072-20270104",
+    "evento_id": "MOB-1086072",
     "fecha": "2027-01-04",
     "hora_inicio": "16:00",
     "hora_fin": "17:30",
     "zona_horaria": "America/Chicago",
-    "titulo": "East Park Street over US 183A",
+    "titulo": "Bannering in Cedar Park: Blue won! Let's improve Texas!",
     "organizador": "Indivisible 1431",
     "tipo": "Reunión de organización",
-    "enfoque_ice": "Secundario",
+    "enfoque_ice": "Principal",
     "region": "Texas",
     "ciudad": "Cedar Park",
     "estado": "TX",
-    "lugar": "East Park Street over US 183A",
+    "lugar": "East Park Street",
     "direccion": "E Park St",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 8,
+    "n_fechas": 10,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
     "verificacion": "Anunciado por el organizador (Mobilize)",
     "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/indivisible1431/event/1084007/",
+    "url": "https://www.mobilize.us/indivisible1431/event/1086072/",
     "fuentes": [
      {
       "nombre": "Mobilize: Indivisible 1431",
-      "url": "https://www.mobilize.us/indivisible1431/event/1084007/"
+      "url": "https://www.mobilize.us/indivisible1431/event/1086072/"
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-04T16:00:00-06:00",
     "fin_iso": "2027-01-04T17:30:00-06:00"
    }
@@ -3905,7 +3131,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-06T16:00:00-08:00",
     "fin_iso": "2027-01-06T17:30:00-08:00"
    }
@@ -3951,7 +3177,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-06T16:30:00-08:00",
     "fin_iso": "2027-01-06T17:30:00-08:00"
    }
@@ -3997,7 +3223,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-07T11:30:00-06:00",
     "fin_iso": "2027-01-07T12:30:00-06:00"
    }
@@ -4043,7 +3269,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-07T15:00:00-06:00",
     "fin_iso": "2027-01-07T16:00:00-06:00"
    }
@@ -4089,7 +3315,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-07T15:00:00-08:00",
     "fin_iso": "2027-01-07T17:00:00-08:00"
    }
@@ -4135,7 +3361,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-07T18:00:00-08:00",
     "fin_iso": "2027-01-07T20:00:00-08:00"
    }
@@ -4167,7 +3393,7 @@
     "direccion": "4650 Natomas Blvd",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 5,
+    "n_fechas": 4,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -4181,7 +3407,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-08T11:30:00-08:00",
     "fin_iso": "2027-01-08T13:00:00-08:00"
    }
@@ -4213,7 +3439,7 @@
     "direccion": "",
     "precision_geo": "Centro de la ciudad (dirección privada: se obtiene al inscribirse)",
     "recurrente": true,
-    "n_fechas": 5,
+    "n_fechas": 4,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -4227,7 +3453,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-08T16:30:00-08:00",
     "fin_iso": "2027-01-08T18:00:00-08:00"
    }
@@ -4273,7 +3499,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-09T09:00:00-06:00",
     "fin_iso": "2027-01-09T10:30:00-06:00"
    }
@@ -4305,7 +3531,7 @@
     "direccion": "Iron Point Road & East Bidwell Street",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 7,
+    "n_fechas": 6,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -4319,7 +3545,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-09T10:00:00-08:00",
     "fin_iso": "2027-01-09T12:00:00-08:00"
    }
@@ -4351,7 +3577,7 @@
     "direccion": "24292 Valencia Blvd, Corner of McBean Pkwy. and Valencia Blvd.",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 11,
+    "n_fechas": 10,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -4365,7 +3591,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-09T10:30:00-08:00",
     "fin_iso": "2027-01-09T13:30:00-08:00"
    }
@@ -4397,7 +3623,7 @@
     "direccion": "9770 Culver Blvd",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 7,
+    "n_fechas": 6,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -4411,7 +3637,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-09T11:00:00-08:00",
     "fin_iso": "2027-01-09T12:30:00-08:00"
    }
@@ -4443,7 +3669,7 @@
     "direccion": "2 W Colorado Blvd, Corner of Colorado Blvd. and Fair Oaks Ave.",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 3,
+    "n_fechas": 2,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -4457,9 +3683,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-09T11:00:00-08:00",
     "fin_iso": "2027-01-09T13:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.32093,
+     37.95369
+    ]
+   },
+   "properties": {
+    "id": "MOB-946336-20270109",
+    "evento_id": "MOB-946336",
+    "fecha": "2027-01-09",
+    "hora_inicio": "11:00",
+    "hora_fin": "14:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Stockton (Fuck ICE)",
+    "organizador": "Central Velley Community Resistance Network",
+    "tipo": "Actividad comunitaria",
+    "enfoque_ice": "Principal",
+    "region": "Valle Central",
+    "ciudad": "Stockton",
+    "estado": "CA",
+    "lugar": "Community Check-In Booth",
+    "direccion": "603 San Juan Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Central Velley Community Resistance Network",
+      "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-01-09T11:00:00-08:00",
+    "fin_iso": "2027-01-09T14:00:00-08:00"
    }
   },
   {
@@ -4503,7 +3775,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-09T12:00:00-08:00",
     "fin_iso": "2027-01-09T14:00:00-08:00"
    }
@@ -4535,7 +3807,7 @@
     "direccion": "60 31st Ave",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 12,
+    "n_fechas": 11,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -4549,9 +3821,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-09T13:00:00-08:00",
     "fin_iso": "2027-01-09T14:30:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.46295,
+     37.67074
+    ]
+   },
+   "properties": {
+    "id": "MOB-984550-20270109",
+    "evento_id": "MOB-984550",
+    "fecha": "2027-01-09",
+    "hora_inicio": "14:00",
+    "hora_fin": "15:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "Colma: Stand Up for Good",
+    "organizador": "Indivisible",
+    "tipo": "Acción de visibilidad",
+    "enfoque_ice": "Secundario",
+    "region": "Condado de San Mateo",
+    "ciudad": "Colma",
+    "estado": "CA",
+    "lugar": "Meet at the corners of Junipero Serra and Serramonte Blvd for sign waving",
+    "direccion": "1500 Collins Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisible/event/984550/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible",
+      "url": "https://www.mobilize.us/indivisible/event/984550/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-01-09T14:00:00-08:00",
+    "fin_iso": "2027-01-09T15:00:00-08:00"
    }
   },
   {
@@ -4595,7 +3913,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-10T10:30:00-08:00",
     "fin_iso": "2027-01-10T12:00:00-08:00"
    }
@@ -4641,7 +3959,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-10T15:00:00-06:00",
     "fin_iso": "2027-01-10T16:30:00-06:00"
    }
@@ -4687,7 +4005,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-11T07:30:00-08:00",
     "fin_iso": "2027-01-11T08:45:00-08:00"
    }
@@ -4697,45 +4015,137 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -97.80547,
-     30.51438
+     -97.80558,
+     30.51445
     ]
    },
    "properties": {
-    "id": "MOB-1084007-20270111",
-    "evento_id": "MOB-1084007",
+    "id": "MOB-1086072-20270111",
+    "evento_id": "MOB-1086072",
     "fecha": "2027-01-11",
     "hora_inicio": "16:00",
     "hora_fin": "17:30",
     "zona_horaria": "America/Chicago",
-    "titulo": "East Park Street over US 183A",
+    "titulo": "Bannering in Cedar Park: Blue won! Let's improve Texas!",
     "organizador": "Indivisible 1431",
     "tipo": "Reunión de organización",
-    "enfoque_ice": "Secundario",
+    "enfoque_ice": "Principal",
     "region": "Texas",
     "ciudad": "Cedar Park",
     "estado": "TX",
-    "lugar": "East Park Street over US 183A",
+    "lugar": "East Park Street",
     "direccion": "E Park St",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 8,
+    "n_fechas": 10,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
     "verificacion": "Anunciado por el organizador (Mobilize)",
     "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/indivisible1431/event/1084007/",
+    "url": "https://www.mobilize.us/indivisible1431/event/1086072/",
     "fuentes": [
      {
       "nombre": "Mobilize: Indivisible 1431",
-      "url": "https://www.mobilize.us/indivisible1431/event/1084007/"
+      "url": "https://www.mobilize.us/indivisible1431/event/1086072/"
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-11T16:00:00-06:00",
     "fin_iso": "2027-01-11T17:30:00-06:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.9533,
+     37.2802
+    ]
+   },
+   "properties": {
+    "id": "MOB-794664-20270111",
+    "evento_id": "MOB-794664",
+    "fecha": "2027-01-11",
+    "hora_inicio": "18:30",
+    "hora_fin": "20:30",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "OCI: Monthly Member Meeting",
+    "organizador": "Indivisible",
+    "tipo": "Reunión de organización",
+    "enfoque_ice": "Secundario",
+    "region": "Condado de Santa Clara",
+    "ciudad": "Campbell",
+    "estado": "CA",
+    "lugar": "",
+    "direccion": "",
+    "precision_geo": "Centro de la ciudad (dirección privada: se obtiene al inscribirse)",
+    "recurrente": false,
+    "n_fechas": 1,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisible/event/794664/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible",
+      "url": "https://www.mobilize.us/indivisible/event/794664/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-01-11T18:30:00-08:00",
+    "fin_iso": "2027-01-11T20:30:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.1984,
+     46.3553
+    ]
+   },
+   "properties": {
+    "id": "MOB-965131-20270112",
+    "evento_id": "MOB-965131",
+    "fecha": "2027-01-12",
+    "hora_inicio": "17:30",
+    "hora_fin": "18:30",
+    "zona_horaria": "America/Chicago",
+    "titulo": "287g Action Planning",
+    "organizador": "Brainerd Lakes Area Indivisible",
+    "tipo": "Reunión de organización",
+    "enfoque_ice": "Principal",
+    "region": "Minnesota",
+    "ciudad": "Brainerd",
+    "estado": "MN",
+    "lugar": "",
+    "direccion": "",
+    "precision_geo": "Centro de la ciudad (dirección privada: se obtiene al inscribirse)",
+    "recurrente": true,
+    "n_fechas": 5,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/brainerdlakesindivisible/event/965131/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Brainerd Lakes Area Indivisible",
+      "url": "https://www.mobilize.us/brainerdlakesindivisible/event/965131/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-01-12T17:30:00-06:00",
+    "fin_iso": "2027-01-12T18:30:00-06:00"
    }
   },
   {
@@ -4779,7 +4189,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-14T11:30:00-06:00",
     "fin_iso": "2027-01-14T12:30:00-06:00"
    }
@@ -4825,7 +4235,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-14T15:00:00-06:00",
     "fin_iso": "2027-01-14T16:00:00-06:00"
    }
@@ -4871,9 +4281,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-14T15:00:00-08:00",
     "fin_iso": "2027-01-14T17:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.44713,
+     30.12781
+    ]
+   },
+   "properties": {
+    "id": "MOB-1085248-20270114",
+    "evento_id": "MOB-1085248",
+    "fecha": "2027-01-14",
+    "hora_inicio": "18:00",
+    "hora_fin": "20:30",
+    "zona_horaria": "America/Chicago",
+    "titulo": "Greater Woodlands Indivisible All Hands Meet-Up",
+    "organizador": "Indivisible",
+    "tipo": "Reunión de organización",
+    "enfoque_ice": "Secundario",
+    "region": "Texas",
+    "ciudad": "Spring",
+    "estado": "TX",
+    "lugar": "Cilantro's Mexican Grill",
+    "direccion": "314 Sawdust Rd",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": false,
+    "n_fechas": 1,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisible/event/1085248/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible",
+      "url": "https://www.mobilize.us/indivisible/event/1085248/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-01-14T18:00:00-06:00",
+    "fin_iso": "2027-01-14T20:30:00-06:00"
    }
   },
   {
@@ -4903,7 +4359,7 @@
     "direccion": "4650 Natomas Blvd",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 5,
+    "n_fechas": 4,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -4917,7 +4373,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-15T11:30:00-08:00",
     "fin_iso": "2027-01-15T13:00:00-08:00"
    }
@@ -4949,7 +4405,7 @@
     "direccion": "Iron Point Road & East Bidwell Street",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 7,
+    "n_fechas": 6,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -4963,7 +4419,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-16T10:00:00-08:00",
     "fin_iso": "2027-01-16T12:00:00-08:00"
    }
@@ -4995,7 +4451,7 @@
     "direccion": "24292 Valencia Blvd, Corner of McBean Pkwy. and Valencia Blvd.",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 11,
+    "n_fechas": 10,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -5009,7 +4465,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-16T10:30:00-08:00",
     "fin_iso": "2027-01-16T13:30:00-08:00"
    }
@@ -5041,7 +4497,7 @@
     "direccion": "9770 Culver Blvd",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 7,
+    "n_fechas": 6,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -5055,9 +4511,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-16T11:00:00-08:00",
     "fin_iso": "2027-01-16T12:30:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.32093,
+     37.95369
+    ]
+   },
+   "properties": {
+    "id": "MOB-946336-20270116",
+    "evento_id": "MOB-946336",
+    "fecha": "2027-01-16",
+    "hora_inicio": "11:00",
+    "hora_fin": "14:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Stockton (Fuck ICE)",
+    "organizador": "Central Velley Community Resistance Network",
+    "tipo": "Actividad comunitaria",
+    "enfoque_ice": "Principal",
+    "region": "Valle Central",
+    "ciudad": "Stockton",
+    "estado": "CA",
+    "lugar": "Community Check-In Booth",
+    "direccion": "603 San Juan Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Central Velley Community Resistance Network",
+      "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-01-16T11:00:00-08:00",
+    "fin_iso": "2027-01-16T14:00:00-08:00"
    }
   },
   {
@@ -5087,7 +4589,7 @@
     "direccion": "4135 Pacific Coast Hwy",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 6,
+    "n_fechas": 5,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -5101,7 +4603,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-16T11:30:00-08:00",
     "fin_iso": "2027-01-16T13:00:00-08:00"
    }
@@ -5147,7 +4649,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-16T12:00:00-08:00",
     "fin_iso": "2027-01-16T14:00:00-08:00"
    }
@@ -5179,7 +4681,7 @@
     "direccion": "60 31st Ave",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 12,
+    "n_fechas": 11,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -5193,7 +4695,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-16T13:00:00-08:00",
     "fin_iso": "2027-01-16T14:30:00-08:00"
    }
@@ -5239,9 +4741,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-16T14:00:00-06:00",
     "fin_iso": "2027-01-16T16:00:00-06:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.46295,
+     37.67074
+    ]
+   },
+   "properties": {
+    "id": "MOB-984550-20270116",
+    "evento_id": "MOB-984550",
+    "fecha": "2027-01-16",
+    "hora_inicio": "14:00",
+    "hora_fin": "15:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "Colma: Stand Up for Good",
+    "organizador": "Indivisible",
+    "tipo": "Acción de visibilidad",
+    "enfoque_ice": "Secundario",
+    "region": "Condado de San Mateo",
+    "ciudad": "Colma",
+    "estado": "CA",
+    "lugar": "Meet at the corners of Junipero Serra and Serramonte Blvd for sign waving",
+    "direccion": "1500 Collins Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisible/event/984550/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible",
+      "url": "https://www.mobilize.us/indivisible/event/984550/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-01-16T14:00:00-08:00",
+    "fin_iso": "2027-01-16T15:00:00-08:00"
    }
   },
   {
@@ -5285,7 +4833,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-17T10:30:00-08:00",
     "fin_iso": "2027-01-17T12:00:00-08:00"
    }
@@ -5331,7 +4879,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-17T13:00:00-06:00",
     "fin_iso": "2027-01-17T14:30:00-06:00"
    }
@@ -5377,7 +4925,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-18T07:30:00-08:00",
     "fin_iso": "2027-01-18T08:45:00-08:00"
    }
@@ -5387,43 +4935,43 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -97.80547,
-     30.51438
+     -97.80558,
+     30.51445
     ]
    },
    "properties": {
-    "id": "MOB-1084007-20270118",
-    "evento_id": "MOB-1084007",
+    "id": "MOB-1086072-20270118",
+    "evento_id": "MOB-1086072",
     "fecha": "2027-01-18",
     "hora_inicio": "16:00",
     "hora_fin": "17:30",
     "zona_horaria": "America/Chicago",
-    "titulo": "East Park Street over US 183A",
+    "titulo": "Bannering in Cedar Park: Blue won! Let's improve Texas!",
     "organizador": "Indivisible 1431",
     "tipo": "Reunión de organización",
-    "enfoque_ice": "Secundario",
+    "enfoque_ice": "Principal",
     "region": "Texas",
     "ciudad": "Cedar Park",
     "estado": "TX",
-    "lugar": "East Park Street over US 183A",
+    "lugar": "East Park Street",
     "direccion": "E Park St",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 8,
+    "n_fechas": 10,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
     "verificacion": "Anunciado por el organizador (Mobilize)",
     "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/indivisible1431/event/1084007/",
+    "url": "https://www.mobilize.us/indivisible1431/event/1086072/",
     "fuentes": [
      {
       "nombre": "Mobilize: Indivisible 1431",
-      "url": "https://www.mobilize.us/indivisible1431/event/1084007/"
+      "url": "https://www.mobilize.us/indivisible1431/event/1086072/"
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-18T16:00:00-06:00",
     "fin_iso": "2027-01-18T17:30:00-06:00"
    }
@@ -5469,7 +5017,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-21T11:30:00-06:00",
     "fin_iso": "2027-01-21T12:30:00-06:00"
    }
@@ -5515,7 +5063,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-21T15:00:00-06:00",
     "fin_iso": "2027-01-21T16:00:00-06:00"
    }
@@ -5561,7 +5109,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-21T15:00:00-08:00",
     "fin_iso": "2027-01-21T17:00:00-08:00"
    }
@@ -5593,7 +5141,7 @@
     "direccion": "4650 Natomas Blvd",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 5,
+    "n_fechas": 4,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -5607,7 +5155,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-22T11:30:00-08:00",
     "fin_iso": "2027-01-22T13:00:00-08:00"
    }
@@ -5639,7 +5187,7 @@
     "direccion": "Iron Point Road & East Bidwell Street",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 7,
+    "n_fechas": 6,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -5653,7 +5201,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-23T10:00:00-08:00",
     "fin_iso": "2027-01-23T12:00:00-08:00"
    }
@@ -5685,7 +5233,7 @@
     "direccion": "24292 Valencia Blvd, Corner of McBean Pkwy. and Valencia Blvd.",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 11,
+    "n_fechas": 10,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -5699,7 +5247,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-23T10:30:00-08:00",
     "fin_iso": "2027-01-23T13:30:00-08:00"
    }
@@ -5731,7 +5279,7 @@
     "direccion": "9770 Culver Blvd",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 7,
+    "n_fechas": 6,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -5745,9 +5293,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-23T11:00:00-08:00",
     "fin_iso": "2027-01-23T12:30:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.32093,
+     37.95369
+    ]
+   },
+   "properties": {
+    "id": "MOB-946336-20270123",
+    "evento_id": "MOB-946336",
+    "fecha": "2027-01-23",
+    "hora_inicio": "11:00",
+    "hora_fin": "14:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Stockton (Fuck ICE)",
+    "organizador": "Central Velley Community Resistance Network",
+    "tipo": "Actividad comunitaria",
+    "enfoque_ice": "Principal",
+    "region": "Valle Central",
+    "ciudad": "Stockton",
+    "estado": "CA",
+    "lugar": "Community Check-In Booth",
+    "direccion": "603 San Juan Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Central Velley Community Resistance Network",
+      "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-01-23T11:00:00-08:00",
+    "fin_iso": "2027-01-23T14:00:00-08:00"
    }
   },
   {
@@ -5791,7 +5385,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-23T12:00:00-08:00",
     "fin_iso": "2027-01-23T14:00:00-08:00"
    }
@@ -5823,7 +5417,7 @@
     "direccion": "60 31st Ave",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 12,
+    "n_fechas": 11,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -5837,9 +5431,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-23T13:00:00-08:00",
     "fin_iso": "2027-01-23T14:30:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.46295,
+     37.67074
+    ]
+   },
+   "properties": {
+    "id": "MOB-984550-20270123",
+    "evento_id": "MOB-984550",
+    "fecha": "2027-01-23",
+    "hora_inicio": "14:00",
+    "hora_fin": "15:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "Colma: Stand Up for Good",
+    "organizador": "Indivisible",
+    "tipo": "Acción de visibilidad",
+    "enfoque_ice": "Secundario",
+    "region": "Condado de San Mateo",
+    "ciudad": "Colma",
+    "estado": "CA",
+    "lugar": "Meet at the corners of Junipero Serra and Serramonte Blvd for sign waving",
+    "direccion": "1500 Collins Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisible/event/984550/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible",
+      "url": "https://www.mobilize.us/indivisible/event/984550/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-01-23T14:00:00-08:00",
+    "fin_iso": "2027-01-23T15:00:00-08:00"
    }
   },
   {
@@ -5883,7 +5523,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-24T10:30:00-08:00",
     "fin_iso": "2027-01-24T12:00:00-08:00"
    }
@@ -5929,7 +5569,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-25T07:30:00-08:00",
     "fin_iso": "2027-01-25T08:45:00-08:00"
    }
@@ -5939,45 +5579,91 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -97.80547,
-     30.51438
+     -97.80558,
+     30.51445
     ]
    },
    "properties": {
-    "id": "MOB-1084007-20270125",
-    "evento_id": "MOB-1084007",
+    "id": "MOB-1086072-20270125",
+    "evento_id": "MOB-1086072",
     "fecha": "2027-01-25",
     "hora_inicio": "16:00",
     "hora_fin": "17:30",
     "zona_horaria": "America/Chicago",
-    "titulo": "East Park Street over US 183A",
+    "titulo": "Bannering in Cedar Park: Blue won! Let's improve Texas!",
     "organizador": "Indivisible 1431",
     "tipo": "Reunión de organización",
-    "enfoque_ice": "Secundario",
+    "enfoque_ice": "Principal",
     "region": "Texas",
     "ciudad": "Cedar Park",
     "estado": "TX",
-    "lugar": "East Park Street over US 183A",
+    "lugar": "East Park Street",
     "direccion": "E Park St",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 8,
+    "n_fechas": 10,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
     "verificacion": "Anunciado por el organizador (Mobilize)",
     "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/indivisible1431/event/1084007/",
+    "url": "https://www.mobilize.us/indivisible1431/event/1086072/",
     "fuentes": [
      {
       "nombre": "Mobilize: Indivisible 1431",
-      "url": "https://www.mobilize.us/indivisible1431/event/1084007/"
+      "url": "https://www.mobilize.us/indivisible1431/event/1086072/"
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-25T16:00:00-06:00",
     "fin_iso": "2027-01-25T17:30:00-06:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.1984,
+     46.3553
+    ]
+   },
+   "properties": {
+    "id": "MOB-965131-20270126",
+    "evento_id": "MOB-965131",
+    "fecha": "2027-01-26",
+    "hora_inicio": "17:30",
+    "hora_fin": "18:30",
+    "zona_horaria": "America/Chicago",
+    "titulo": "287g Action Planning",
+    "organizador": "Brainerd Lakes Area Indivisible",
+    "tipo": "Reunión de organización",
+    "enfoque_ice": "Principal",
+    "region": "Minnesota",
+    "ciudad": "Brainerd",
+    "estado": "MN",
+    "lugar": "",
+    "direccion": "",
+    "precision_geo": "Centro de la ciudad (dirección privada: se obtiene al inscribirse)",
+    "recurrente": true,
+    "n_fechas": 5,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/brainerdlakesindivisible/event/965131/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Brainerd Lakes Area Indivisible",
+      "url": "https://www.mobilize.us/brainerdlakesindivisible/event/965131/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-01-26T17:30:00-06:00",
+    "fin_iso": "2027-01-26T18:30:00-06:00"
    }
   },
   {
@@ -6021,7 +5707,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-28T11:30:00-06:00",
     "fin_iso": "2027-01-28T12:30:00-06:00"
    }
@@ -6067,7 +5753,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-28T15:00:00-06:00",
     "fin_iso": "2027-01-28T16:00:00-06:00"
    }
@@ -6113,7 +5799,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-28T15:00:00-08:00",
     "fin_iso": "2027-01-28T17:00:00-08:00"
    }
@@ -6159,7 +5845,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-28T19:00:00-06:00",
     "fin_iso": "2027-01-28T20:30:00-06:00"
    }
@@ -6191,7 +5877,7 @@
     "direccion": "4650 Natomas Blvd",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 5,
+    "n_fechas": 4,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -6205,7 +5891,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-29T11:30:00-08:00",
     "fin_iso": "2027-01-29T13:00:00-08:00"
    }
@@ -6237,7 +5923,7 @@
     "direccion": "",
     "precision_geo": "Centro de la ciudad (dirección privada: se obtiene al inscribirse)",
     "recurrente": true,
-    "n_fechas": 5,
+    "n_fechas": 4,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -6251,7 +5937,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-29T16:30:00-08:00",
     "fin_iso": "2027-01-29T18:00:00-08:00"
    }
@@ -6283,7 +5969,7 @@
     "direccion": "Iron Point Road & East Bidwell Street",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 7,
+    "n_fechas": 6,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -6297,7 +5983,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-30T10:00:00-08:00",
     "fin_iso": "2027-01-30T12:00:00-08:00"
    }
@@ -6329,7 +6015,7 @@
     "direccion": "24292 Valencia Blvd, Corner of McBean Pkwy. and Valencia Blvd.",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 11,
+    "n_fechas": 10,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -6343,7 +6029,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-30T10:30:00-08:00",
     "fin_iso": "2027-01-30T13:30:00-08:00"
    }
@@ -6389,7 +6075,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-30T11:00:00-06:00",
     "fin_iso": "2027-01-30T12:00:00-06:00"
    }
@@ -6421,7 +6107,7 @@
     "direccion": "9770 Culver Blvd",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 7,
+    "n_fechas": 6,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -6435,9 +6121,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-30T11:00:00-08:00",
     "fin_iso": "2027-01-30T12:30:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.32093,
+     37.95369
+    ]
+   },
+   "properties": {
+    "id": "MOB-946336-20270130",
+    "evento_id": "MOB-946336",
+    "fecha": "2027-01-30",
+    "hora_inicio": "11:00",
+    "hora_fin": "14:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Stockton (Fuck ICE)",
+    "organizador": "Central Velley Community Resistance Network",
+    "tipo": "Actividad comunitaria",
+    "enfoque_ice": "Principal",
+    "region": "Valle Central",
+    "ciudad": "Stockton",
+    "estado": "CA",
+    "lugar": "Community Check-In Booth",
+    "direccion": "603 San Juan Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Central Velley Community Resistance Network",
+      "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-01-30T11:00:00-08:00",
+    "fin_iso": "2027-01-30T14:00:00-08:00"
    }
   },
   {
@@ -6481,7 +6213,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-30T12:00:00-08:00",
     "fin_iso": "2027-01-30T14:00:00-08:00"
    }
@@ -6513,7 +6245,7 @@
     "direccion": "60 31st Ave",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 12,
+    "n_fechas": 11,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -6527,9 +6259,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-30T13:00:00-08:00",
     "fin_iso": "2027-01-30T14:30:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.46295,
+     37.67074
+    ]
+   },
+   "properties": {
+    "id": "MOB-984550-20270130",
+    "evento_id": "MOB-984550",
+    "fecha": "2027-01-30",
+    "hora_inicio": "14:00",
+    "hora_fin": "15:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "Colma: Stand Up for Good",
+    "organizador": "Indivisible",
+    "tipo": "Acción de visibilidad",
+    "enfoque_ice": "Secundario",
+    "region": "Condado de San Mateo",
+    "ciudad": "Colma",
+    "estado": "CA",
+    "lugar": "Meet at the corners of Junipero Serra and Serramonte Blvd for sign waving",
+    "direccion": "1500 Collins Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisible/event/984550/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible",
+      "url": "https://www.mobilize.us/indivisible/event/984550/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-01-30T14:00:00-08:00",
+    "fin_iso": "2027-01-30T15:00:00-08:00"
    }
   },
   {
@@ -6573,7 +6351,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-01-31T10:30:00-08:00",
     "fin_iso": "2027-01-31T12:00:00-08:00"
    }
@@ -6619,7 +6397,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-01T07:30:00-08:00",
     "fin_iso": "2027-02-01T08:45:00-08:00"
    }
@@ -6629,43 +6407,43 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -97.80547,
-     30.51438
+     -97.80558,
+     30.51445
     ]
    },
    "properties": {
-    "id": "MOB-1084007-20270201",
-    "evento_id": "MOB-1084007",
+    "id": "MOB-1086072-20270201",
+    "evento_id": "MOB-1086072",
     "fecha": "2027-02-01",
     "hora_inicio": "16:00",
     "hora_fin": "17:30",
     "zona_horaria": "America/Chicago",
-    "titulo": "East Park Street over US 183A",
+    "titulo": "Bannering in Cedar Park: Blue won! Let's improve Texas!",
     "organizador": "Indivisible 1431",
     "tipo": "Reunión de organización",
-    "enfoque_ice": "Secundario",
+    "enfoque_ice": "Principal",
     "region": "Texas",
     "ciudad": "Cedar Park",
     "estado": "TX",
-    "lugar": "East Park Street over US 183A",
+    "lugar": "East Park Street",
     "direccion": "E Park St",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 8,
+    "n_fechas": 10,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
     "verificacion": "Anunciado por el organizador (Mobilize)",
     "fuente_tipo": "Automática (API de Mobilize)",
-    "url": "https://www.mobilize.us/indivisible1431/event/1084007/",
+    "url": "https://www.mobilize.us/indivisible1431/event/1086072/",
     "fuentes": [
      {
       "nombre": "Mobilize: Indivisible 1431",
-      "url": "https://www.mobilize.us/indivisible1431/event/1084007/"
+      "url": "https://www.mobilize.us/indivisible1431/event/1086072/"
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-01T16:00:00-06:00",
     "fin_iso": "2027-02-01T17:30:00-06:00"
    }
@@ -6711,7 +6489,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-03T16:00:00-08:00",
     "fin_iso": "2027-02-03T17:30:00-08:00"
    }
@@ -6757,7 +6535,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-03T16:30:00-08:00",
     "fin_iso": "2027-02-03T17:30:00-08:00"
    }
@@ -6803,7 +6581,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-04T11:30:00-06:00",
     "fin_iso": "2027-02-04T12:30:00-06:00"
    }
@@ -6849,7 +6627,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-04T15:00:00-06:00",
     "fin_iso": "2027-02-04T16:00:00-06:00"
    }
@@ -6895,7 +6673,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-04T15:00:00-08:00",
     "fin_iso": "2027-02-04T17:00:00-08:00"
    }
@@ -6927,7 +6705,7 @@
     "direccion": "24292 Valencia Blvd, Corner of McBean Pkwy. and Valencia Blvd.",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 11,
+    "n_fechas": 10,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -6941,9 +6719,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-06T10:30:00-08:00",
     "fin_iso": "2027-02-06T13:30:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.32093,
+     37.95369
+    ]
+   },
+   "properties": {
+    "id": "MOB-946336-20270206",
+    "evento_id": "MOB-946336",
+    "fecha": "2027-02-06",
+    "hora_inicio": "11:00",
+    "hora_fin": "14:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Stockton (Fuck ICE)",
+    "organizador": "Central Velley Community Resistance Network",
+    "tipo": "Actividad comunitaria",
+    "enfoque_ice": "Principal",
+    "region": "Valle Central",
+    "ciudad": "Stockton",
+    "estado": "CA",
+    "lugar": "Community Check-In Booth",
+    "direccion": "603 San Juan Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Central Velley Community Resistance Network",
+      "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-02-06T11:00:00-08:00",
+    "fin_iso": "2027-02-06T14:00:00-08:00"
    }
   },
   {
@@ -6973,7 +6797,7 @@
     "direccion": "4135 Pacific Coast Hwy",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 6,
+    "n_fechas": 5,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -6987,7 +6811,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-06T11:30:00-08:00",
     "fin_iso": "2027-02-06T13:00:00-08:00"
    }
@@ -7033,7 +6857,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-06T12:00:00-08:00",
     "fin_iso": "2027-02-06T14:00:00-08:00"
    }
@@ -7065,7 +6889,7 @@
     "direccion": "60 31st Ave",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 12,
+    "n_fechas": 11,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -7079,9 +6903,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-06T13:00:00-08:00",
     "fin_iso": "2027-02-06T14:30:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.46295,
+     37.67074
+    ]
+   },
+   "properties": {
+    "id": "MOB-984550-20270206",
+    "evento_id": "MOB-984550",
+    "fecha": "2027-02-06",
+    "hora_inicio": "14:00",
+    "hora_fin": "15:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "Colma: Stand Up for Good",
+    "organizador": "Indivisible",
+    "tipo": "Acción de visibilidad",
+    "enfoque_ice": "Secundario",
+    "region": "Condado de San Mateo",
+    "ciudad": "Colma",
+    "estado": "CA",
+    "lugar": "Meet at the corners of Junipero Serra and Serramonte Blvd for sign waving",
+    "direccion": "1500 Collins Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisible/event/984550/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible",
+      "url": "https://www.mobilize.us/indivisible/event/984550/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-02-06T14:00:00-08:00",
+    "fin_iso": "2027-02-06T15:00:00-08:00"
    }
   },
   {
@@ -7125,7 +6995,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-07T10:30:00-08:00",
     "fin_iso": "2027-02-07T12:00:00-08:00"
    }
@@ -7171,9 +7041,101 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-08T07:30:00-08:00",
     "fin_iso": "2027-02-08T08:45:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.80558,
+     30.51445
+    ]
+   },
+   "properties": {
+    "id": "MOB-1086072-20270208",
+    "evento_id": "MOB-1086072",
+    "fecha": "2027-02-08",
+    "hora_inicio": "16:00",
+    "hora_fin": "17:30",
+    "zona_horaria": "America/Chicago",
+    "titulo": "Bannering in Cedar Park: Blue won! Let's improve Texas!",
+    "organizador": "Indivisible 1431",
+    "tipo": "Reunión de organización",
+    "enfoque_ice": "Principal",
+    "region": "Texas",
+    "ciudad": "Cedar Park",
+    "estado": "TX",
+    "lugar": "East Park Street",
+    "direccion": "E Park St",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 10,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisible1431/event/1086072/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible 1431",
+      "url": "https://www.mobilize.us/indivisible1431/event/1086072/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-02-08T16:00:00-06:00",
+    "fin_iso": "2027-02-08T17:30:00-06:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.1984,
+     46.3553
+    ]
+   },
+   "properties": {
+    "id": "MOB-965131-20270209",
+    "evento_id": "MOB-965131",
+    "fecha": "2027-02-09",
+    "hora_inicio": "17:30",
+    "hora_fin": "18:30",
+    "zona_horaria": "America/Chicago",
+    "titulo": "287g Action Planning",
+    "organizador": "Brainerd Lakes Area Indivisible",
+    "tipo": "Reunión de organización",
+    "enfoque_ice": "Principal",
+    "region": "Minnesota",
+    "ciudad": "Brainerd",
+    "estado": "MN",
+    "lugar": "",
+    "direccion": "",
+    "precision_geo": "Centro de la ciudad (dirección privada: se obtiene al inscribirse)",
+    "recurrente": true,
+    "n_fechas": 5,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/brainerdlakesindivisible/event/965131/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Brainerd Lakes Area Indivisible",
+      "url": "https://www.mobilize.us/brainerdlakesindivisible/event/965131/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-02-09T17:30:00-06:00",
+    "fin_iso": "2027-02-09T18:30:00-06:00"
    }
   },
   {
@@ -7217,7 +7179,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-11T11:30:00-06:00",
     "fin_iso": "2027-02-11T12:30:00-06:00"
    }
@@ -7263,7 +7225,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-11T15:00:00-06:00",
     "fin_iso": "2027-02-11T16:00:00-06:00"
    }
@@ -7309,7 +7271,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-11T15:00:00-08:00",
     "fin_iso": "2027-02-11T17:00:00-08:00"
    }
@@ -7341,7 +7303,7 @@
     "direccion": "24292 Valencia Blvd, Corner of McBean Pkwy. and Valencia Blvd.",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 11,
+    "n_fechas": 10,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -7355,9 +7317,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-13T10:30:00-08:00",
     "fin_iso": "2027-02-13T13:30:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.32093,
+     37.95369
+    ]
+   },
+   "properties": {
+    "id": "MOB-946336-20270213",
+    "evento_id": "MOB-946336",
+    "fecha": "2027-02-13",
+    "hora_inicio": "11:00",
+    "hora_fin": "14:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Stockton (Fuck ICE)",
+    "organizador": "Central Velley Community Resistance Network",
+    "tipo": "Actividad comunitaria",
+    "enfoque_ice": "Principal",
+    "region": "Valle Central",
+    "ciudad": "Stockton",
+    "estado": "CA",
+    "lugar": "Community Check-In Booth",
+    "direccion": "603 San Juan Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Central Velley Community Resistance Network",
+      "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-02-13T11:00:00-08:00",
+    "fin_iso": "2027-02-13T14:00:00-08:00"
    }
   },
   {
@@ -7401,7 +7409,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-13T12:00:00-08:00",
     "fin_iso": "2027-02-13T14:00:00-08:00"
    }
@@ -7433,7 +7441,7 @@
     "direccion": "60 31st Ave",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 12,
+    "n_fechas": 11,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -7447,9 +7455,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-13T13:00:00-08:00",
     "fin_iso": "2027-02-13T14:30:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.46295,
+     37.67074
+    ]
+   },
+   "properties": {
+    "id": "MOB-984550-20270213",
+    "evento_id": "MOB-984550",
+    "fecha": "2027-02-13",
+    "hora_inicio": "14:00",
+    "hora_fin": "15:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "Colma: Stand Up for Good",
+    "organizador": "Indivisible",
+    "tipo": "Acción de visibilidad",
+    "enfoque_ice": "Secundario",
+    "region": "Condado de San Mateo",
+    "ciudad": "Colma",
+    "estado": "CA",
+    "lugar": "Meet at the corners of Junipero Serra and Serramonte Blvd for sign waving",
+    "direccion": "1500 Collins Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisible/event/984550/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible",
+      "url": "https://www.mobilize.us/indivisible/event/984550/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-02-13T14:00:00-08:00",
+    "fin_iso": "2027-02-13T15:00:00-08:00"
    }
   },
   {
@@ -7493,7 +7547,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-14T10:30:00-08:00",
     "fin_iso": "2027-02-14T12:00:00-08:00"
    }
@@ -7539,9 +7593,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-15T07:30:00-08:00",
     "fin_iso": "2027-02-15T08:45:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.80558,
+     30.51445
+    ]
+   },
+   "properties": {
+    "id": "MOB-1086072-20270215",
+    "evento_id": "MOB-1086072",
+    "fecha": "2027-02-15",
+    "hora_inicio": "16:00",
+    "hora_fin": "17:30",
+    "zona_horaria": "America/Chicago",
+    "titulo": "Bannering in Cedar Park: Blue won! Let's improve Texas!",
+    "organizador": "Indivisible 1431",
+    "tipo": "Reunión de organización",
+    "enfoque_ice": "Principal",
+    "region": "Texas",
+    "ciudad": "Cedar Park",
+    "estado": "TX",
+    "lugar": "East Park Street",
+    "direccion": "E Park St",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 10,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisible1431/event/1086072/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible 1431",
+      "url": "https://www.mobilize.us/indivisible1431/event/1086072/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-02-15T16:00:00-06:00",
+    "fin_iso": "2027-02-15T17:30:00-06:00"
    }
   },
   {
@@ -7585,7 +7685,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-18T11:30:00-06:00",
     "fin_iso": "2027-02-18T12:30:00-06:00"
    }
@@ -7631,7 +7731,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-18T15:00:00-06:00",
     "fin_iso": "2027-02-18T16:00:00-06:00"
    }
@@ -7677,7 +7777,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-18T15:00:00-08:00",
     "fin_iso": "2027-02-18T17:00:00-08:00"
    }
@@ -7709,7 +7809,7 @@
     "direccion": "24292 Valencia Blvd, Corner of McBean Pkwy. and Valencia Blvd.",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 11,
+    "n_fechas": 10,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -7723,9 +7823,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-20T10:30:00-08:00",
     "fin_iso": "2027-02-20T13:30:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.32093,
+     37.95369
+    ]
+   },
+   "properties": {
+    "id": "MOB-946336-20270220",
+    "evento_id": "MOB-946336",
+    "fecha": "2027-02-20",
+    "hora_inicio": "11:00",
+    "hora_fin": "14:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Stockton (Fuck ICE)",
+    "organizador": "Central Velley Community Resistance Network",
+    "tipo": "Actividad comunitaria",
+    "enfoque_ice": "Principal",
+    "region": "Valle Central",
+    "ciudad": "Stockton",
+    "estado": "CA",
+    "lugar": "Community Check-In Booth",
+    "direccion": "603 San Juan Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Central Velley Community Resistance Network",
+      "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-02-20T11:00:00-08:00",
+    "fin_iso": "2027-02-20T14:00:00-08:00"
    }
   },
   {
@@ -7755,7 +7901,7 @@
     "direccion": "4135 Pacific Coast Hwy",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 6,
+    "n_fechas": 5,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -7769,7 +7915,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-20T11:30:00-08:00",
     "fin_iso": "2027-02-20T13:00:00-08:00"
    }
@@ -7815,7 +7961,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-20T12:00:00-08:00",
     "fin_iso": "2027-02-20T14:00:00-08:00"
    }
@@ -7847,7 +7993,7 @@
     "direccion": "60 31st Ave",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 12,
+    "n_fechas": 11,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -7861,9 +8007,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-20T13:00:00-08:00",
     "fin_iso": "2027-02-20T14:30:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.46295,
+     37.67074
+    ]
+   },
+   "properties": {
+    "id": "MOB-984550-20270220",
+    "evento_id": "MOB-984550",
+    "fecha": "2027-02-20",
+    "hora_inicio": "14:00",
+    "hora_fin": "15:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "Colma: Stand Up for Good",
+    "organizador": "Indivisible",
+    "tipo": "Acción de visibilidad",
+    "enfoque_ice": "Secundario",
+    "region": "Condado de San Mateo",
+    "ciudad": "Colma",
+    "estado": "CA",
+    "lugar": "Meet at the corners of Junipero Serra and Serramonte Blvd for sign waving",
+    "direccion": "1500 Collins Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisible/event/984550/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible",
+      "url": "https://www.mobilize.us/indivisible/event/984550/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-02-20T14:00:00-08:00",
+    "fin_iso": "2027-02-20T15:00:00-08:00"
    }
   },
   {
@@ -7907,7 +8099,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-21T10:30:00-08:00",
     "fin_iso": "2027-02-21T12:00:00-08:00"
    }
@@ -7953,9 +8145,101 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-22T07:30:00-08:00",
     "fin_iso": "2027-02-22T08:45:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.80558,
+     30.51445
+    ]
+   },
+   "properties": {
+    "id": "MOB-1086072-20270222",
+    "evento_id": "MOB-1086072",
+    "fecha": "2027-02-22",
+    "hora_inicio": "16:00",
+    "hora_fin": "17:30",
+    "zona_horaria": "America/Chicago",
+    "titulo": "Bannering in Cedar Park: Blue won! Let's improve Texas!",
+    "organizador": "Indivisible 1431",
+    "tipo": "Reunión de organización",
+    "enfoque_ice": "Principal",
+    "region": "Texas",
+    "ciudad": "Cedar Park",
+    "estado": "TX",
+    "lugar": "East Park Street",
+    "direccion": "E Park St",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 10,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisible1431/event/1086072/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible 1431",
+      "url": "https://www.mobilize.us/indivisible1431/event/1086072/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-02-22T16:00:00-06:00",
+    "fin_iso": "2027-02-22T17:30:00-06:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.1984,
+     46.3553
+    ]
+   },
+   "properties": {
+    "id": "MOB-965131-20270223",
+    "evento_id": "MOB-965131",
+    "fecha": "2027-02-23",
+    "hora_inicio": "17:30",
+    "hora_fin": "18:30",
+    "zona_horaria": "America/Chicago",
+    "titulo": "287g Action Planning",
+    "organizador": "Brainerd Lakes Area Indivisible",
+    "tipo": "Reunión de organización",
+    "enfoque_ice": "Principal",
+    "region": "Minnesota",
+    "ciudad": "Brainerd",
+    "estado": "MN",
+    "lugar": "",
+    "direccion": "",
+    "precision_geo": "Centro de la ciudad (dirección privada: se obtiene al inscribirse)",
+    "recurrente": true,
+    "n_fechas": 5,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/brainerdlakesindivisible/event/965131/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Brainerd Lakes Area Indivisible",
+      "url": "https://www.mobilize.us/brainerdlakesindivisible/event/965131/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-02-23T17:30:00-06:00",
+    "fin_iso": "2027-02-23T18:30:00-06:00"
    }
   },
   {
@@ -7999,7 +8283,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-25T11:30:00-06:00",
     "fin_iso": "2027-02-25T12:30:00-06:00"
    }
@@ -8045,7 +8329,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-25T15:00:00-06:00",
     "fin_iso": "2027-02-25T16:00:00-06:00"
    }
@@ -8091,7 +8375,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-25T15:00:00-08:00",
     "fin_iso": "2027-02-25T17:00:00-08:00"
    }
@@ -8137,7 +8421,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-25T19:00:00-06:00",
     "fin_iso": "2027-02-25T20:30:00-06:00"
    }
@@ -8169,7 +8453,7 @@
     "direccion": "24292 Valencia Blvd, Corner of McBean Pkwy. and Valencia Blvd.",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 11,
+    "n_fechas": 10,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -8183,7 +8467,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-27T10:30:00-08:00",
     "fin_iso": "2027-02-27T13:30:00-08:00"
    }
@@ -8229,9 +8513,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-27T11:00:00-06:00",
     "fin_iso": "2027-02-27T12:00:00-06:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.32093,
+     37.95369
+    ]
+   },
+   "properties": {
+    "id": "MOB-946336-20270227",
+    "evento_id": "MOB-946336",
+    "fecha": "2027-02-27",
+    "hora_inicio": "11:00",
+    "hora_fin": "14:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Stockton (Fuck ICE)",
+    "organizador": "Central Velley Community Resistance Network",
+    "tipo": "Actividad comunitaria",
+    "enfoque_ice": "Principal",
+    "region": "Valle Central",
+    "ciudad": "Stockton",
+    "estado": "CA",
+    "lugar": "Community Check-In Booth",
+    "direccion": "603 San Juan Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Central Velley Community Resistance Network",
+      "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-02-27T11:00:00-08:00",
+    "fin_iso": "2027-02-27T14:00:00-08:00"
    }
   },
   {
@@ -8275,7 +8605,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-27T12:00:00-08:00",
     "fin_iso": "2027-02-27T14:00:00-08:00"
    }
@@ -8307,7 +8637,7 @@
     "direccion": "60 31st Ave",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 12,
+    "n_fechas": 11,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -8321,9 +8651,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-27T13:00:00-08:00",
     "fin_iso": "2027-02-27T14:30:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.46295,
+     37.67074
+    ]
+   },
+   "properties": {
+    "id": "MOB-984550-20270227",
+    "evento_id": "MOB-984550",
+    "fecha": "2027-02-27",
+    "hora_inicio": "14:00",
+    "hora_fin": "15:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "Colma: Stand Up for Good",
+    "organizador": "Indivisible",
+    "tipo": "Acción de visibilidad",
+    "enfoque_ice": "Secundario",
+    "region": "Condado de San Mateo",
+    "ciudad": "Colma",
+    "estado": "CA",
+    "lugar": "Meet at the corners of Junipero Serra and Serramonte Blvd for sign waving",
+    "direccion": "1500 Collins Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisible/event/984550/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible",
+      "url": "https://www.mobilize.us/indivisible/event/984550/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-02-27T14:00:00-08:00",
+    "fin_iso": "2027-02-27T15:00:00-08:00"
    }
   },
   {
@@ -8367,7 +8743,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-02-28T10:30:00-08:00",
     "fin_iso": "2027-02-28T12:00:00-08:00"
    }
@@ -8413,9 +8789,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-03-01T07:30:00-08:00",
     "fin_iso": "2027-03-01T08:45:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.80558,
+     30.51445
+    ]
+   },
+   "properties": {
+    "id": "MOB-1086072-20270301",
+    "evento_id": "MOB-1086072",
+    "fecha": "2027-03-01",
+    "hora_inicio": "16:00",
+    "hora_fin": "17:30",
+    "zona_horaria": "America/Chicago",
+    "titulo": "Bannering in Cedar Park: Blue won! Let's improve Texas!",
+    "organizador": "Indivisible 1431",
+    "tipo": "Reunión de organización",
+    "enfoque_ice": "Principal",
+    "region": "Texas",
+    "ciudad": "Cedar Park",
+    "estado": "TX",
+    "lugar": "East Park Street",
+    "direccion": "E Park St",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 10,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisible1431/event/1086072/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible 1431",
+      "url": "https://www.mobilize.us/indivisible1431/event/1086072/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-03-01T16:00:00-06:00",
+    "fin_iso": "2027-03-01T17:30:00-06:00"
    }
   },
   {
@@ -8459,7 +8881,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-03-03T16:30:00-08:00",
     "fin_iso": "2027-03-03T17:30:00-08:00"
    }
@@ -8505,7 +8927,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-03-03T16:30:00-08:00",
     "fin_iso": "2027-03-03T17:30:00-08:00"
    }
@@ -8551,7 +8973,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-03-04T11:30:00-06:00",
     "fin_iso": "2027-03-04T12:30:00-06:00"
    }
@@ -8597,7 +9019,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-03-04T15:00:00-06:00",
     "fin_iso": "2027-03-04T16:00:00-06:00"
    }
@@ -8643,9 +9065,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-03-04T15:00:00-08:00",
     "fin_iso": "2027-03-04T17:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.32093,
+     37.95369
+    ]
+   },
+   "properties": {
+    "id": "MOB-946336-20270306",
+    "evento_id": "MOB-946336",
+    "fecha": "2027-03-06",
+    "hora_inicio": "11:00",
+    "hora_fin": "14:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Stockton (Fuck ICE)",
+    "organizador": "Central Velley Community Resistance Network",
+    "tipo": "Actividad comunitaria",
+    "enfoque_ice": "Principal",
+    "region": "Valle Central",
+    "ciudad": "Stockton",
+    "estado": "CA",
+    "lugar": "Community Check-In Booth",
+    "direccion": "603 San Juan Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Central Velley Community Resistance Network",
+      "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-03-06T11:00:00-08:00",
+    "fin_iso": "2027-03-06T14:00:00-08:00"
    }
   },
   {
@@ -8675,7 +9143,7 @@
     "direccion": "4135 Pacific Coast Hwy",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 6,
+    "n_fechas": 5,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -8689,7 +9157,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-03-06T11:30:00-08:00",
     "fin_iso": "2027-03-06T13:00:00-08:00"
    }
@@ -8735,7 +9203,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-03-06T12:00:00-08:00",
     "fin_iso": "2027-03-06T14:00:00-08:00"
    }
@@ -8767,7 +9235,7 @@
     "direccion": "60 31st Ave",
     "precision_geo": "Dirección publicada por el organizador",
     "recurrente": true,
-    "n_fechas": 12,
+    "n_fechas": 11,
     "virtual": false,
     "permanente": false,
     "horario_texto": "",
@@ -8781,9 +9249,55 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-03-06T13:00:00-08:00",
     "fin_iso": "2027-03-06T14:30:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.46295,
+     37.67074
+    ]
+   },
+   "properties": {
+    "id": "MOB-984550-20270306",
+    "evento_id": "MOB-984550",
+    "fecha": "2027-03-06",
+    "hora_inicio": "14:00",
+    "hora_fin": "15:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "Colma: Stand Up for Good",
+    "organizador": "Indivisible",
+    "tipo": "Acción de visibilidad",
+    "enfoque_ice": "Secundario",
+    "region": "Condado de San Mateo",
+    "ciudad": "Colma",
+    "estado": "CA",
+    "lugar": "Meet at the corners of Junipero Serra and Serramonte Blvd for sign waving",
+    "direccion": "1500 Collins Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisible/event/984550/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible",
+      "url": "https://www.mobilize.us/indivisible/event/984550/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-03-06T14:00:00-08:00",
+    "fin_iso": "2027-03-06T15:00:00-08:00"
    }
   },
   {
@@ -8827,7 +9341,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-03-07T10:30:00-08:00",
     "fin_iso": "2027-03-07T12:00:00-08:00"
    }
@@ -8873,7 +9387,7 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-03-07T14:00:00-08:00",
     "fin_iso": "2027-03-07T16:00:00-08:00"
    }
@@ -8919,9 +9433,423 @@
      }
     ],
     "nota": "",
-    "fecha_consulta": "2026-12-14",
+    "fecha_consulta": "2026-12-19",
     "inicio_iso": "2027-03-08T07:30:00-08:00",
     "fin_iso": "2027-03-08T08:45:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.80558,
+     30.51445
+    ]
+   },
+   "properties": {
+    "id": "MOB-1086072-20270308",
+    "evento_id": "MOB-1086072",
+    "fecha": "2027-03-08",
+    "hora_inicio": "16:00",
+    "hora_fin": "17:30",
+    "zona_horaria": "America/Chicago",
+    "titulo": "Bannering in Cedar Park: Blue won! Let's improve Texas!",
+    "organizador": "Indivisible 1431",
+    "tipo": "Reunión de organización",
+    "enfoque_ice": "Principal",
+    "region": "Texas",
+    "ciudad": "Cedar Park",
+    "estado": "TX",
+    "lugar": "East Park Street",
+    "direccion": "E Park St",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 10,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisible1431/event/1086072/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible 1431",
+      "url": "https://www.mobilize.us/indivisible1431/event/1086072/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-03-08T16:00:00-06:00",
+    "fin_iso": "2027-03-08T17:30:00-06:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.1984,
+     46.3553
+    ]
+   },
+   "properties": {
+    "id": "MOB-965131-20270309",
+    "evento_id": "MOB-965131",
+    "fecha": "2027-03-09",
+    "hora_inicio": "17:30",
+    "hora_fin": "18:30",
+    "zona_horaria": "America/Chicago",
+    "titulo": "287g Action Planning",
+    "organizador": "Brainerd Lakes Area Indivisible",
+    "tipo": "Reunión de organización",
+    "enfoque_ice": "Principal",
+    "region": "Minnesota",
+    "ciudad": "Brainerd",
+    "estado": "MN",
+    "lugar": "",
+    "direccion": "",
+    "precision_geo": "Centro de la ciudad (dirección privada: se obtiene al inscribirse)",
+    "recurrente": true,
+    "n_fechas": 5,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/brainerdlakesindivisible/event/965131/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Brainerd Lakes Area Indivisible",
+      "url": "https://www.mobilize.us/brainerdlakesindivisible/event/965131/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-03-09T17:30:00-06:00",
+    "fin_iso": "2027-03-09T18:30:00-06:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.35236,
+     44.86886
+    ]
+   },
+   "properties": {
+    "id": "MOB-896393-20270311",
+    "evento_id": "MOB-896393",
+    "fecha": "2027-03-11",
+    "hora_inicio": "11:30",
+    "hora_fin": "12:30",
+    "zona_horaria": "America/Chicago",
+    "titulo": "MN Republican Party HQ Protest (Thursdays mid-day)",
+    "organizador": "Indivisible MN03",
+    "tipo": "Mitin / protesta",
+    "enfoque_ice": "Secundario",
+    "region": "Minnesota",
+    "ciudad": "Edina",
+    "estado": "MN",
+    "lugar": "Edina, Minnesota",
+    "direccion": "7400 Metro Blvd",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisiblemn03/event/896393/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible MN03",
+      "url": "https://www.mobilize.us/indivisiblemn03/event/896393/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-03-11T11:30:00-06:00",
+    "fin_iso": "2027-03-11T12:30:00-06:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.00962,
+     45.08539
+    ]
+   },
+   "properties": {
+    "id": "MOB-1081853-20270311",
+    "evento_id": "MOB-1081853",
+    "fecha": "2027-03-11",
+    "hora_inicio": "15:00",
+    "hora_fin": "16:00",
+    "zona_horaria": "America/Chicago",
+    "titulo": "Every Thursday Protest & Food Drive",
+    "organizador": "Indivisible",
+    "tipo": "Mitin / protesta",
+    "enfoque_ice": "Secundario",
+    "region": "Minnesota",
+    "ciudad": "White Bear Lake",
+    "estado": "MN",
+    "lugar": "Railroad Park",
+    "direccion": "Highway 61 North & 4th Street",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisible/event/1081853/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible",
+      "url": "https://www.mobilize.us/indivisible/event/1081853/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-03-11T15:00:00-06:00",
+    "fin_iso": "2027-03-11T16:00:00-06:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.46057,
+     33.99822
+    ]
+   },
+   "properties": {
+    "id": "MOB-893106-20270311",
+    "evento_id": "MOB-893106",
+    "fecha": "2027-03-11",
+    "hora_inicio": "15:00",
+    "hora_fin": "17:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "Venice & Santa Monica   Let's Take Back Our Streets Weekly Protest",
+    "organizador": "Indivisible Westside Los Angeles",
+    "tipo": "Mitin / protesta",
+    "enfoque_ice": "Principal",
+    "region": "Los Ángeles",
+    "ciudad": "Los Angeles",
+    "estado": "CA",
+    "lugar": "Corner of Lincoln Blvd & California Ave- between Ralph's & Ross",
+    "direccion": "1400 Lincoln Blvd",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisiblewestsidela/event/893106/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible Westside Los Angeles",
+      "url": "https://www.mobilize.us/indivisiblewestsidela/event/893106/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-03-11T15:00:00-08:00",
+    "fin_iso": "2027-03-11T17:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.32093,
+     37.95369
+    ]
+   },
+   "properties": {
+    "id": "MOB-946336-20270313",
+    "evento_id": "MOB-946336",
+    "fecha": "2027-03-13",
+    "hora_inicio": "11:00",
+    "hora_fin": "14:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "ICE Out of Stockton (Fuck ICE)",
+    "organizador": "Central Velley Community Resistance Network",
+    "tipo": "Actividad comunitaria",
+    "enfoque_ice": "Principal",
+    "region": "Valle Central",
+    "ciudad": "Stockton",
+    "estado": "CA",
+    "lugar": "Community Check-In Booth",
+    "direccion": "603 San Juan Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Central Velley Community Resistance Network",
+      "url": "https://www.mobilize.us/centralvelleycommunityresistancenetwork/event/946336/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-03-13T11:00:00-08:00",
+    "fin_iso": "2027-03-13T14:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.41742,
+     38.59511
+    ]
+   },
+   "properties": {
+    "id": "MOB-857077-20270313",
+    "evento_id": "MOB-857077",
+    "fecha": "2027-03-13",
+    "hora_inicio": "12:00",
+    "hora_fin": "14:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "Howe & Arden RESISTS “ICE OUT FOR GOOD”",
+    "organizador": "Coalition Against Project 2025",
+    "tipo": "Acción de solidaridad",
+    "enfoque_ice": "Principal",
+    "region": "Valle Central",
+    "ciudad": "Sacramento",
+    "estado": "CA",
+    "lugar": "Howe 'Bout Arden",
+    "direccion": "2100 Arden Way",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/cap25/event/857077/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Coalition Against Project 2025",
+      "url": "https://www.mobilize.us/cap25/event/857077/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-03-13T12:00:00-08:00",
+    "fin_iso": "2027-03-13T14:00:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.30178,
+     37.53809
+    ]
+   },
+   "properties": {
+    "id": "MOB-1084334-20270313",
+    "evento_id": "MOB-1084334",
+    "fecha": "2027-03-13",
+    "hora_inicio": "13:00",
+    "hora_fin": "14:30",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "Indivisible San Mateo: ICE Out! No to Slush Fund! No to Ballroom! No to War!",
+    "organizador": "Indivisible",
+    "tipo": "Actividad comunitaria",
+    "enfoque_ice": "Principal",
+    "region": "Condado de San Mateo",
+    "ciudad": "San Mateo",
+    "estado": "CA",
+    "lugar": "",
+    "direccion": "60 31st Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 11,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisible/event/1084334/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible",
+      "url": "https://www.mobilize.us/indivisible/event/1084334/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-03-13T13:00:00-08:00",
+    "fin_iso": "2027-03-13T14:30:00-08:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.46295,
+     37.67074
+    ]
+   },
+   "properties": {
+    "id": "MOB-984550-20270313",
+    "evento_id": "MOB-984550",
+    "fecha": "2027-03-13",
+    "hora_inicio": "14:00",
+    "hora_fin": "15:00",
+    "zona_horaria": "America/Los_Angeles",
+    "titulo": "Colma: Stand Up for Good",
+    "organizador": "Indivisible",
+    "tipo": "Acción de visibilidad",
+    "enfoque_ice": "Secundario",
+    "region": "Condado de San Mateo",
+    "ciudad": "Colma",
+    "estado": "CA",
+    "lugar": "Meet at the corners of Junipero Serra and Serramonte Blvd for sign waving",
+    "direccion": "1500 Collins Ave",
+    "precision_geo": "Dirección publicada por el organizador",
+    "recurrente": true,
+    "n_fechas": 12,
+    "virtual": false,
+    "permanente": false,
+    "horario_texto": "",
+    "verificacion": "Anunciado por el organizador (Mobilize)",
+    "fuente_tipo": "Automática (API de Mobilize)",
+    "url": "https://www.mobilize.us/indivisible/event/984550/",
+    "fuentes": [
+     {
+      "nombre": "Mobilize: Indivisible",
+      "url": "https://www.mobilize.us/indivisible/event/984550/"
+     }
+    ],
+    "nota": "",
+    "fecha_consulta": "2026-12-19",
+    "inicio_iso": "2027-03-13T14:00:00-08:00",
+    "fin_iso": "2027-03-13T15:00:00-08:00"
    }
   },
   {

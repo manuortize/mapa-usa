@@ -49,7 +49,7 @@
  "conteo_por_region": {
   "California": 23,
   "Texas": 24,
-  "Minnesota": 27,
+  "Minnesota": 32,
   "Chicago": 15,
   "General": 37
  },
@@ -58,7 +58,11 @@
   "AP": 20,
   "American Community Media": 4,
   "El País": 14,
+  "Migrant Insider": 1,
+  "Minnesota Reformer": 1,
+  "NPR": 1,
   "New York Times": 16,
+  "Newsweek": 1,
   "Peninsula 360 Press": 3,
   "Politico": 4,
   "Reuters": 12,
@@ -66,6 +70,7 @@
   "Telemundo": 9,
   "The Economist": 4,
   "The Guardian": 23,
+  "The New Republic": 1,
   "Washington Post": 10
  },
  "destacados": [
@@ -107,6 +112,25 @@
    "fuentes_verificacion": [
     "https://www.nbcbayarea.com/news/local/ice-officers-testify-bay-area-arrests-without-warrants-san-francisco/4191287/",
     "https://www.ktvu.com/news/ice-officers-hearing-san-francisco-federal-court"
+   ]
+  },
+  {
+   "id": "D-4",
+   "titulo": "Demanda por la Ley del Ku Klux Klan contra Stephen Miller y Jonathan Ross (caso Renée Good)",
+   "noticias": [
+    "N-12",
+    "N-13",
+    "N-127",
+    "N-128",
+    "N-129",
+    "N-130",
+    "N-131"
+   ],
+   "texto": "El 1 de octubre de 2026, Becca Good y Brent Ganger presentaron en Minnesota una demanda civil (Ganger v. Ross, n.º 0:26-cv-04231) que invoca la Ley del Ku Klux Klan de 1871 contra el agente de ICE Jonathan Ross, Stephen Miller, Kristi Noem, Tom Homan, Gregory Bovino y otros funcionarios. Según una constancia del 16 de diciembre, la citación de Miller la aceptó una persona designada para recibirla en su nombre. Son acusaciones que no se han probado en un tribunal.",
+   "nota_verificacion": "Los datos de la notificación a Miller vienen de Migrant Insider (boletín independiente que cita el expediente) y de The New Republic. Ninguno de los 13 medios de la capa lo había publicado al 19 de diciembre. Cargo de Miller: en octubre, subjefe de gabinete de la Casa Blanca (Minnesota Reformer); en diciembre, jefe de gabinete (Migrant Insider).",
+   "fuentes_verificacion": [
+    "https://migrantinsider.com/p/stephen-miller-served-in-klan-act",
+    "https://www.yahoo.com/news/us/articles/stephen-miller-served-renee-good-172815149.html"
    ]
   },
   {
@@ -1589,7 +1613,7 @@
    "url": "https://apnews.com/article/renee-good-lawsuit-6fbc82cd33b6f9f67514b47f138e23c6",
    "verificacion": "Abierta",
    "nota_verificacion": "Abierta en el navegador: título, fecha y descripción confirmados en la página.",
-   "nota": null,
+   "nota": "La segunda demanda invoca la Ley del Ku Klux Klan de 1871 (ver N-127 a N-131).",
    "titulo_verificado": true,
    "aviso_titulo": null,
    "fecha_consulta": "2026-12-18"
@@ -1619,6 +1643,87 @@
    "titulo_verificado": false,
    "aviso_titulo": "Título según el buscador; puede estar incompleto.",
    "fecha_consulta": "2026-12-18"
+  },
+  {
+   "id": "N-128",
+   "region": "Minnesota",
+   "medio": "Minnesota Reformer",
+   "idioma": "en",
+   "fecha": "2026-10-01",
+   "titulo_original": "Family of Renee Good sues federal government, Trump officials over killing",
+   "titulo_es": "La familia de Renée Good demanda al Gobierno federal y a funcionarios de Trump por su muerte",
+   "autor": "Madison McVan",
+   "lugar": "Minneapolis, MN",
+   "lat": 44.9778,
+   "lon": -93.265,
+   "temas": [
+    "Caso Renée Good",
+    "Demanda",
+    "Ley del Ku Klux Klan"
+   ],
+   "es_demanda": true,
+   "resumen_es": "Los demandantes principales son Becca Good, viuda de Renée Good, y Brent Ganger, su hermano. Una demanda se ampara en la Ley Federal de Reclamaciones por Agravios (FTCA) y la otra en la Ley del Ku Klux Klan de 1871, contra el agente Jonathan Ross, Stephen Miller, Kristi Noem, Gregory Bovino y otros. Los representan Antonio Romanucci y Sarah Raisch (Romanucci & Blandin) y Kevin Riach.",
+   "url": "https://minnesotareformer.com/2026/10/01/family-of-renee-good-sues-federal-government-trump-officials-over-killing/",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta (lectura del texto de la página): título, autor, fecha y datos confirmados.",
+   "nota": null,
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-19"
+  },
+  {
+   "id": "N-129",
+   "region": "Minnesota",
+   "medio": "Newsweek",
+   "idioma": "en",
+   "fecha": "2026-10-01",
+   "titulo_original": "Renee Good's family invokes KKK law against Trump admin officials",
+   "titulo_es": "La familia de Renée Good invoca la ley contra el Ku Klux Klan frente a funcionarios de Trump",
+   "autor": "Dan Gooding",
+   "lugar": "Minneapolis, MN",
+   "lat": 44.9778,
+   "lon": -93.265,
+   "temas": [
+    "Caso Renée Good",
+    "Demanda",
+    "Ley del Ku Klux Klan"
+   ],
+   "es_demanda": true,
+   "resumen_es": "Newsweek explica por qué la demanda invoca la ley de 1871: los demandantes alegan que agentes enmascarados llevaron a cabo operativos discriminatorios y que la muerte de Good buscaba intimidar a observadores y comunidades. El Gobierno sostiene que Good usó su vehículo como arma.",
+   "url": "https://www.newsweek.com/renee-good-family-kkk-law-trump-officials-fatal-ice-shooting-12512049",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta (lectura del texto de la página): título, autor, fecha y datos confirmados.",
+   "nota": null,
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-19"
+  },
+  {
+   "id": "N-127",
+   "region": "Minnesota",
+   "medio": "NPR",
+   "idioma": "en",
+   "fecha": "2026-10-02",
+   "titulo_original": "The family of Renee Good files lawsuits over her death during Minneapolis ICE raids",
+   "titulo_es": "La familia de Renée Good presenta demandas por su muerte durante las redadas de ICE en Minneapolis",
+   "autor": "Meg Anderson",
+   "lugar": "Minneapolis, MN",
+   "lat": 44.9778,
+   "lon": -93.265,
+   "temas": [
+    "Caso Renée Good",
+    "Demanda",
+    "Ley del Ku Klux Klan"
+   ],
+   "es_demanda": true,
+   "resumen_es": "La familia presentó dos demandas civiles el 1 de octubre. La primera, contra el Gobierno de EE UU, alega uso excesivo de la fuerza en violación de la Cuarta Enmienda. La segunda, basada en la Ley del Ku Klux Klan de 1871, nombra al agente de ICE Jonathan Ross, a Stephen Miller, Kristi Noem, Tom Homan y Gregory Bovino, y a diez agentes sin identificar, y sostiene que la muerte de Good formó parte de una campaña planificada contra residentes somalíes e hispanos. La Casa Blanca dijo que defenderá 'enérgicamente' lo que llamó demandas 'sin fundamento'.",
+   "url": "https://www.opb.org/article/2026/10/02/the-family-of-renee-good-files-lawsuits-over-her-death-during-minneapolis-ice-raids/",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta (lectura del texto de la página): título, autor, fecha y datos confirmados.",
+   "nota": "Nota de NPR publicada por OPB.",
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-19"
   },
   {
    "id": "N-17",
@@ -2004,6 +2109,60 @@
    "verificacion": "Abierta",
    "nota_verificacion": "Abierta en el navegador: título, fecha y descripción confirmados en la página.",
    "nota": null,
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-19"
+  },
+  {
+   "id": "N-130",
+   "region": "Minnesota",
+   "medio": "The New Republic",
+   "idioma": "en",
+   "fecha": "2026-12-17",
+   "titulo_original": "Stephen Miller Served in Renee Good Lawsuit for Violating KKK Act",
+   "titulo_es": "Notifican a Stephen Miller la demanda por violar la Ley del Ku Klux Klan en el caso de Renée Good",
+   "autor": "Hafiz Rashid",
+   "lugar": "Minneapolis, MN",
+   "lat": 44.9778,
+   "lon": -93.265,
+   "temas": [
+    "Caso Renée Good",
+    "Demanda",
+    "Ley del Ku Klux Klan"
+   ],
+   "es_demanda": true,
+   "resumen_es": "Según The New Republic, el abogado de Miller recibió la citación de un notificador judicial. La demanda también nombra a Kristi Noem, Corey Lewandowski, Tom Homan, Todd Lyons, Gregory Bovino y diez agentes sin nombre.",
+   "url": "https://www.yahoo.com/news/us/articles/stephen-miller-served-renee-good-172815149.html",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta (lectura del texto de la página): título, autor, fecha y datos confirmados.",
+   "nota": "Nota de The New Republic leída en su copia de Yahoo News.",
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-19"
+  },
+  {
+   "id": "N-131",
+   "region": "Minnesota",
+   "medio": "Migrant Insider",
+   "idioma": "en",
+   "fecha": "2026-12-18",
+   "titulo_original": "Stephen Miller Served in Klan Act Suit Over Renee Good's Killing",
+   "titulo_es": "Stephen Miller, notificado en la demanda por la Ley del Ku Klux Klan por la muerte de Renée Good",
+   "autor": "Pablo Manríquez",
+   "lugar": "Minneapolis, MN",
+   "lat": 44.9778,
+   "lon": -93.265,
+   "temas": [
+    "Caso Renée Good",
+    "Demanda",
+    "Ley del Ku Klux Klan"
+   ],
+   "es_demanda": true,
+   "resumen_es": "Una constancia de notificación presentada el 16 de diciembre en el Tribunal de Distrito de Minnesota muestra que John B. F. Martin aceptó la citación en nombre de Miller. El caso es Ganger v. Ross (n.º 0:26-cv-04231), con una demanda de 149 páginas que invoca las secciones 1985(3) y 1986. Según el artículo, el plazo para notificar al agente Jonathan Ross vence el 30 de diciembre, y hasta entonces el expediente no mostraba que se le hubiera notificado.",
+   "url": "https://migrantinsider.com/p/stephen-miller-served-in-klan-act",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta (lectura del texto de la página): título, autor, fecha y datos confirmados.",
+   "nota": "Boletín independiente (Substack) que cita documentos del expediente judicial. Las acusaciones de la demanda no se han probado en un tribunal.",
    "titulo_verificado": true,
    "aviso_titulo": null,
    "fecha_consulta": "2026-12-19"
@@ -3365,6 +3524,7 @@
   }
  ],
  "notas_medios": {
+  "Otros medios": "NPR (vía OPB), Minnesota Reformer, Newsweek, The New Republic (vía Yahoo News) y Migrant Insider no están entre los 13 medios solicitados; se añadieron a pedido para cubrir la demanda por la Ley del Ku Klux Klan (N-127 a N-131).",
   "AFP": "AFP no tiene un sitio de noticias abierto; se enlazan despachos de AFP publicados por France 24 (N-10, N-65) y un reportaje propio de France 24 (N-62), marcado como tal.",
   "Peninsula 360 Press": "Sus notas sobre ICE son en su mayoría republicaciones de Bay City News, San José Spotlight y CalMatters; se indica el medio de origen.",
   "Reuters": "Reuters bloquea la apertura automática (401); título y fecha según buscador y URL."
