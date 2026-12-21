@@ -2,8 +2,8 @@
  "type": "FeatureCollection",
  "name": "Ciudadanos_detenidos_ICE",
  "metadata": {
-  "titulo": "Ciudadanos estadounidenses detenidos por ICE y otras agencias del DHS (enero 2025 – 9 diciembre 2026)",
-  "fecha": "2026-12-09",
+  "titulo": "Ciudadanos estadounidenses detenidos por ICE y otras agencias del DHS (enero 2025 – 20 diciembre 2026)",
+  "fecha": "2026-12-20",
   "nota": "Casos con nombre verificados en prensa, ProPublica, ACLU o el informe del Senado. No es un conteo completo: ProPublica documenta 519 casos hasta el 21 oct 2026. Coordenadas aproximadas.",
   "valores_verificacion": [
    "Verificado (2 o más fuentes)",
@@ -2000,6 +2000,106 @@
       "nombre": "Axios Denver, 7 dic 2026",
       "url": "https://www.axios.com/2026/12/07/denver-ice-detains-homeless-outreach-worker-us-citizen"
      }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "CD-48",
+    "titulo": "Jeury Concepcion",
+    "edad": "19",
+    "fecha_inicio": "2026-05-06",
+    "fecha_fin": "2026-05-06",
+    "fecha_texto": "6 de mayo de 2026",
+    "lugar": "Acera frente a una bodega, Norwood, el Bronx, Nueva York",
+    "estado": "NY",
+    "agencia": "ICE",
+    "precision_geo": "Barrio (aproximada)",
+    "resumen": "Tres agentes de ICE lo derribaron y detuvieron en la acera al confundirlo con otra persona. Según su abuela, al ver su identificación lo dejaron en un parque lejos de su casa, con la cabeza ensangrentada; necesitó puntos. El DHS dice que no fue arrestado: lo retuvieron temporalmente para terminar de interrogarlo y lo soltaron.",
+    "duracion": "No consta",
+    "resultado": "Liberado sin cargos.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Nacido y criado en el Bronx (familia); HRW y ProPublica lo describen como ciudadano",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Añadido el 20 dic 2026, tras el informe de HRW del 8 dic. Los documentos judiciales dicen que los agentes lo «identificaron mal». Según HRW, sufrió una conmoción cerebral.",
+    "orden": 48,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "Human Rights Watch, 8 dic 2026 («US: Excessive Force by ICE as Arrests Mount»)",
+      "url": "https://www.hrw.org/news/2026/12/08/us-excessive-force-by-ice-as-arrests-mount"
+     },
+     {
+      "nombre": "CBS New York, 8 may 2026",
+      "url": "https://www.cbsnews.com/newyork/news/bronx-man-wrongfully-detained-ice-stitches/"
+     },
+     {
+      "nombre": "NBC New York",
+      "url": "https://www.nbcnewyork.com/bronx/teen-wrongfully-detained-ice-bloody-takedown-bronx/6499581/"
+     },
+     {
+      "nombre": "ProPublica, 6 oct 2026 (act. 29 oct; incluido en su recuento)",
+      "url": "https://projects.propublica.org/american-citizens-detained-dhs-civil-rights/"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.88,
+     40.879
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "CD-49",
+    "titulo": "Isael Trejo",
+    "edad": "",
+    "fecha_inicio": "2026-09-23",
+    "fecha_fin": "2026-09-23",
+    "fecha_texto": "23 de septiembre de 2026",
+    "lugar": "Naples Manor (junto a un food truck, durante una protesta)",
+    "estado": "FL",
+    "agencia": "ICE",
+    "precision_geo": "Localidad (aproximada)",
+    "resumen": "Durante una protesta por una detención de ICE en su barrio, un agente lo derribó y, ya detenido, lo golpeó varias veces en las costillas; dice que también le echaron gas pimienta. Mostró su pasaporte estadounidense. Sufrió un colapso pulmonar y costillas fracturadas y estuvo hospitalizado.",
+    "duracion": "No consta",
+    "resultado": "Liberado sin cargos (según él); fue al hospital.",
+    "deportado": "No",
+    "destino": "",
+    "ciudadania": "Ciudadano de EE. UU. (pasaporte estadounidense, según Gulf Coast News)",
+    "verificacion": "Verificado (2 o más fuentes)",
+    "nota": "Añadido el 20 dic 2026, tras el informe de HRW del 8 dic. Un video muestra a un agente golpeándolo. ICE no había explicado por qué lo detuvo (Gulf Coast News, 28 sep).",
+    "orden": 49,
+    "capa": "Ciudadanos detenidos",
+    "fuentes": [
+     {
+      "nombre": "Human Rights Watch, 8 dic 2026 («US: Excessive Force by ICE as Arrests Mount»)",
+      "url": "https://www.hrw.org/news/2026/12/08/us-excessive-force-by-ice-as-arrests-mount"
+     },
+     {
+      "nombre": "Gulf Coast News (WBBH), 28 sep 2026",
+      "url": "https://www.gulfcoastnewsnow.com/article/florida-man-hospital-ice-protest-encounter-collier/73931742"
+     },
+     {
+      "nombre": "Gulf Coast News (WBBH), 2 oct 2026 (protesta)",
+      "url": "https://www.gulfcoastnewsnow.com/article/ice-protest-rally-force-naples-manor-florida/74001720"
+     },
+     {
+      "nombre": "ProPublica, 6 oct 2026 (act. 29 oct; incluido en su recuento)",
+      "url": "https://projects.propublica.org/american-citizens-detained-dhs-civil-rights/"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.7248,
+     26.0897
     ]
    }
   }

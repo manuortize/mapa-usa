@@ -1,6 +1,6 @@
 {
  "titulo": "Muertes vinculadas a operativos de ICE: cifras por fuente",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-20",
  "nota": "No hay un total oficial único. Cada cifra se presenta tal como la da su fuente; no se suman categorías.",
  "categorias": [
   {
@@ -47,6 +47,12 @@
      "valor": 36,
      "fuente": "NationofChange, 30 oct 2026 (recuento de la página de ICE)",
      "url": "https://www.nationofchange.org/2026/10/30/ice-lists-36-detainee-deaths-in-fiscal-2026-most-since-2018/"
+    },
+    {
+     "periodo": "Año fiscal 2026 (oct 2025 – sep 2026)",
+     "valor": 38,
+     "fuente": "Chicago Sun-Times / WBEZ, 18 dic 2026 («al menos 38»; no cita la fuente del dato)",
+     "url": "https://chicago.suntimes.com/morning-edition/2026/12/18/charging-ice-detainees-for-their-own-healthcare"
     },
     {
      "periodo": "2026 hasta el 19 nov",

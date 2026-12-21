@@ -1,7 +1,7 @@
 {
  "titulo": "Org Human Rights",
  "subtitulo": "Qué han publicado y dicho sobre ICE las principales organizaciones de derechos humanos (2025-2026)",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-20",
  "nota": "Cada cifra se tomó de la página original enlazada y se cita como la da la organización, con la frase original. Los títulos en español son traducciones propias; los enlaces llevan a los textos originales, muchos en inglés. Verificado = la página se abrió y se leyó.",
  "orden_organizaciones": [
   "HRW",
@@ -68,7 +68,7 @@
      "fuente_id": "HRW-11"
     }
    ],
-   "n_publicaciones": 11
+   "n_publicaciones": 14
   },
   {
    "id": "AI",
@@ -209,7 +209,8 @@
   "CECOT: 3,1 % (8 personas) con condena violenta o potencialmente violenta en un apartado y 3,2 % con datos de ICE en otro (HRW-03).",
   "Expulsiones a África: “más de 500” en el resumen y 536 según datos de ICE (HRW-11).",
   "Muertes bajo custodia de ICE en 2025: “al menos 30” (ONU-01, enero de 2026) y 33 (ONU-04, junio de 2026). Fechas de corte distintas.",
-  "Traslados a terceros países: casi 28.000 a más de 50 países hasta el 5 ago 2026 según datos de ICE (HRW-11; PHR-03 da también casi 28.000) y al menos 23.000 a 29 países y territorios (ONU-05). Fuentes y fechas distintas."
+  "Traslados a terceros países: casi 28.000 a más de 50 países hasta el 5 ago 2026 según datos de ICE (HRW-11; PHR-03 da también casi 28.000) y al menos 23.000 a 29 países y territorios (ONU-05). Fuentes y fechas distintas.",
+  "Acuerdos de traslado a terceros países: al menos 36 países (HRW-11, oct 2026) y al menos 37 (HRW-13, dic 2026). Fechas de corte distintas."
  ],
  "publicaciones": [
   {
@@ -1162,6 +1163,127 @@
    "muertes_relacionadas": [],
    "muro_de_pago": false,
    "url_alternativa": null
+  },
+  {
+   "medio": "Human Rights Watch",
+   "autor": null,
+   "url_informe": null,
+   "verificado": true,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "muertes_relacionadas": [],
+   "muro_de_pago": false,
+   "url_alternativa": null,
+   "id": "HRW-12",
+   "organizacion": "HRW",
+   "categoria": "Arrestos y uso de la fuerza",
+   "tipo": "Informe",
+   "fecha": "2026-12-08",
+   "titulo": "US: Excessive Force by ICE as Arrests Mount",
+   "titulo_es": "EE. UU.: Aumentan las detenciones de ICE y el uso excesivo de la fuerza",
+   "socios": [],
+   "resumen": "HRW investigó 14 incidentes ocurridos entre mayo y octubre de 2026 (disparos, golpizas, gas pimienta, armas apuntadas), algunos contra ciudadanos estadounidenses, y concluye que ICE usó repetidamente fuerza excesiva e injustificable desde que Markwayne Mullin asumió el DHS en marzo. Pide al nuevo Congreso y a las autoridades locales supervisión y rendición de cuentas. HRW escribió a ICE y al DHS el 18 de noviembre y no recibió respuesta.",
+   "cifras": [
+    {
+     "dato": "Entre el 24 de marzo, cuando Mullin asumió como secretario del DHS, y el 8 de agosto de 2026, ICE arrestó a casi 168.000 personas.",
+     "cita_original": "Between March 24, when Mullin was sworn in as DHS Secretary, and August 8, 2026, … ICE arrested nearly 168,000 people"
+    },
+    {
+     "dato": "En ese periodo de 4,5 meses ICE arrestó a 1.234 personas por día en promedio, 10 % más que las 1.124 de los 4,5 meses anteriores.",
+     "cita_original": "The average of 1,234 people arrested by ICE per day over that 4.5-month period compares with an average of 1,124 in the preceding 4.5 months, a 10 percent increase."
+    },
+    {
+     "dato": "Los arrestos de ICE promedian ahora 50.000 al mes.",
+     "cita_original": "These abuses have occurred against a backdrop of increasing ICE arrests, which now average 50,000 per month."
+    }
+   ],
+   "url": "https://www.hrw.org/news/2026/12/08/us-excessive-force-by-ice-as-arrests-mount",
+   "url_es": "https://www.hrw.org/es/news/2026/12/08/ee-uu-aumentan-las-detenciones-de-ice-y-el-uso-excesivo-de-la-fuerza",
+   "nota_verificacion": "Páginas en inglés y en español leídas completas el 20 dic 2026. Entre los incidentes con ciudadanos están los de Jeury Concepcion (Bronx) e Isael Trejo (Naples Manor), que se añadieron a la capa Ciudadanos (CD-48, CD-49). El último disparo que cita es el del 4 de diciembre en Texas (San Antonio).",
+   "tipo_afirmacion": "Evidencia"
+  },
+  {
+   "medio": "Human Rights Watch",
+   "autor": null,
+   "url_informe": "https://www.supremecourt.gov/DocketPDF/26/26-426/433557/20261123103432807_No.26_426_Brief_of_Human_Rights_Organizations_As_Amici_Curiae.pdf",
+   "verificado": true,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "muertes_relacionadas": [],
+   "muro_de_pago": false,
+   "url_alternativa": null,
+   "id": "HRW-13",
+   "organizacion": "HRW",
+   "categoria": "Deportaciones y expulsiones",
+   "tipo": "Comunicado",
+   "fecha": "2026-12-08",
+   "titulo": "US: Supreme Court to Meet on Third-Country Deportations",
+   "titulo_es": "Estados Unidos: la Corte Suprema analizará las deportaciones a terceros países",
+   "socios": [
+    "Al Otro Lado",
+    "Amnesty International USA",
+    "Asian Americans Advancing Justice-Atlanta",
+    "Center for Gender and Refugee Studies",
+    "Cristosal",
+    "Global Strategic Litigation Council",
+    "Physicians for Human Rights",
+    "Refugees International"
+   ],
+   "resumen": "Nueve organizaciones de derechos humanos presentaron un escrito amicus curiae ante la Corte Suprema de EE. UU., antes de la audiencia del 9 de diciembre de 2026 en Department of Homeland Security v. D.V.D., sobre la política de deportar a personas a países que no son el suyo. Sostienen que viola el debido proceso y las expone a tortura y devolución, con testimonios de personas enviadas a terceros países.",
+   "cifras": [
+    {
+     "dato": "EE. UU. tiene acuerdos de traslado a terceros países con al menos 37 países, varios con historiales bien documentados de violaciones sistemáticas de derechos humanos.",
+     "cita_original": "The United States has third-country transfer arrangements with at least 37 countries, including several with well-documented records of systematic human rights violations."
+    },
+    {
+     "dato": "Según datos de ICE, entre el 20 de enero de 2025 y el 5 de agosto de 2026 el gobierno de Trump envió a casi 28.000 personas a países que no eran ni su país de origen ni su país de ciudadanía.",
+     "cita_original": "the Trump administration sent nearly 28,000 people to countries that were neither their country of origin …"
+    }
+   ],
+   "url": "https://www.hrw.org/news/2026/12/08/us-supreme-court-to-meet-on-third-country-deportations",
+   "url_es": "https://www.hrw.org/es/news/2026/12/08/estados-unidos-la-corte-suprema-analizara-las-deportaciones-a-terceros-paises",
+   "nota_verificacion": "Página en inglés leída el 20 dic 2026; el escrito ante la Corte (PDF) no se abrió. El título en español se tomó de la dirección de la versión de HRW, que no se abrió.",
+   "tipo_afirmacion": "Opinión experta"
+  },
+  {
+   "medio": "Human Rights Watch",
+   "autor": null,
+   "url_informe": null,
+   "verificado": true,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "casos_relacionados": [],
+   "muertes_relacionadas": [],
+   "muro_de_pago": false,
+   "url_alternativa": null,
+   "id": "HRW-14",
+   "organizacion": "HRW",
+   "categoria": "Deportaciones y expulsiones",
+   "tipo": "Comunicado",
+   "fecha": "2026-12-16",
+   "titulo": "US: Deported Haitians Struggle to Survive",
+   "titulo_es": "Estados Unidos: haitianos deportados luchan por sobrevivir",
+   "socios": [],
+   "resumen": "HRW entrevistó a distancia a 23 personas deportadas a Haití entre octubre y principios de diciembre de 2026, que describen hambre, extorsión en retenes de grupos criminales y miedo a volver a sus comunidades. Pide a EE. UU. que suspenda las deportaciones a Haití y al Congreso que restablezca el TPS para los haitianos.",
+   "cifras": [
+    {
+     "dato": "Al 10 de diciembre de 2026, EE. UU. había hecho 17 vuelos de deportación a Cap-Haïtien tras el fin del TPS para los haitianos a fines de julio.",
+     "cita_original": "US authorities had operated 17 deportation flights to Cap-Haïtien following the termination of Temporary Protected Status (TPS) for Haitian nationals in late July."
+    },
+    {
+     "dato": "Esos vuelos llevaron a 1.373 personas: 1.206 hombres, 149 mujeres y 18 niños que viajaban con sus familias.",
+     "cita_original": "the flights carried 1,373 people: 1,206 men, 149 women, and 18 children traveling with their families."
+    }
+   ],
+   "url": "https://www.hrw.org/news/2026/12/16/us-deported-haitians-struggle-to-survive",
+   "url_es": "https://www.hrw.org/es/news/2026/12/16/estados-unidos-haitianos-deportados-luchan-por-sobrevivir",
+   "nota_verificacion": "Página en inglés leída el 20 dic 2026. Las cifras de vuelos vienen de la OIM y de la Oficina Nacional de Migración de Haití, citadas por HRW. El título en español se tomó de la dirección de la versión de HRW, que no se abrió.",
+   "tipo_afirmacion": "Evidencia"
   }
  ]
 }

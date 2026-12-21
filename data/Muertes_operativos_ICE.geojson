@@ -2,9 +2,9 @@
  "type": "FeatureCollection",
  "name": "Muertes_operativos_ICE",
  "metadata": {
-  "titulo": "Muertes vinculadas a operativos de ICE y de agentes de inmigración (20 ene 2025 – 14 dic 2026)",
-  "fecha": "2026-12-14",
-  "nota": "No hay un total oficial único. Tres categorías que no deben sumarse sin revisar: algunas fuentes cuentan un mismo caso en dos categorías (The Guardian cuenta a Josué Castro Rivera como muerte bajo custodia; aquí aparece solo en 'Otras muertes'). Los puntos de custodia de 2026 llegan hasta el 29 oct, la última muerte en la lista de ICE (actualizada el 9 dic); la carta del Congreso del 2 dic habla de 31 muertes en 2026 y aquí hay 31 con nombre. Coordenadas aproximadas.",
+  "titulo": "Muertes vinculadas a operativos de ICE y de agentes de inmigración (20 ene 2025 – 20 dic 2026)",
+  "fecha": "2026-12-20",
+  "nota": "No hay un total oficial único. Tres categorías que no deben sumarse sin revisar: algunas fuentes cuentan un mismo caso en dos categorías (The Guardian cuenta a Josué Castro Rivera como muerte bajo custodia; aquí aparece solo en 'Otras muertes'). Los puntos de custodia de 2026 llegan hasta el 29 oct, la última muerte en la lista de ICE (actualizada el 9 dic; sin cambios al 20 dic); la carta del Congreso del 2 dic habla de 31 muertes en 2026 y aquí hay 31 con nombre. Coordenadas aproximadas.",
   "valores_verificacion": [
    "Verificado (2 o más fuentes)",
    "Verificado (1 fuente oficial o de investigación)",
