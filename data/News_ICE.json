@@ -1,8 +1,8 @@
 {
  "titulo": "News",
  "subtitulo": "Noticias sobre ICE en 13 medios: California, Texas, Minnesota, Chicago y generales",
- "fecha": "2026-12-20",
- "nota": "Selección de noticias relevantes publicadas entre junio de 2025 y el 20 de diciembre de 2026. Cada nota enlaza al medio original. Los resúmenes son propios y se limitan a lo que dice cada fuente.",
+ "fecha": "2026-12-21",
+ "nota": "Selección de noticias relevantes publicadas entre junio de 2025 y el 19 de diciembre de 2026. Cada nota enlaza al medio original. Los resúmenes son propios y se limitan a lo que dice cada fuente.",
  "aviso_verificacion": "NYT, Washington Post y Reuters bloquean la lectura automática, y algunas notas de The Economist, Politico y AFP no se abrieron. En esos casos (verificacion = \"Bloqueada\") el título y la fecha vienen del buscador y de la URL; conviene abrir el enlace antes de citar.",
  "subcapas": [
   {
@@ -47,8 +47,8 @@
   "AFP"
  ],
  "conteo_por_region": {
-  "California": 23,
-  "Texas": 25,
+  "California": 28,
+  "Texas": 24,
   "Minnesota": 32,
   "Chicago": 15,
   "General": 39
@@ -57,24 +57,194 @@
   "AFP": 3,
   "AP": 20,
   "American Community Media": 4,
-  "CBS News": 1,
   "El País": 14,
   "Migrant Insider": 1,
   "Minnesota Reformer": 1,
+  "Mother Jones": 1,
+  "MundoNow": 1,
   "NPR": 1,
   "New York Times": 16,
   "Newsweek": 1,
-  "Peninsula 360 Press": 3,
+  "Peninsula 360 Press": 4,
   "Politico": 4,
+  "Redwood City Pulse": 1,
   "Reuters": 12,
   "San Francisco Chronicle": 4,
-  "Telemundo": 11,
+  "Telemundo": 10,
+  "The Almanac": 1,
   "The Economist": 4,
-  "The Guardian": 23,
+  "The Guardian": 24,
   "The New Republic": 1,
   "Washington Post": 10
  },
  "destacados": [
+  {
+   "id": "D-5",
+   "prioridad": "portada",
+   "titulo": "Informe del inspector general: ICE recortó hasta un 45% la formación de sus nuevos agentes para acelerar las contrataciones",
+   "region": "General",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "fecha": "2026-12-02",
+   "fuente_primaria": "FP-02",
+   "noticias": [
+    "N-137",
+    "N-138",
+    "N-83"
+   ],
+   "resumen": "El 2 de diciembre de 2026, la Oficina del Inspector General (OIG) del Departamento de Seguridad Nacional publicó una auditoría sobre la formación de los agentes de deportación que ICE contrató tras la aprobación de la ley presupuestaria de 2025 (One Big Beautiful Bill Act). Según el informe, ICE incorporó 7.405 nuevos agentes entre julio de 2025 y junio de 2026. Los reclutas sin experiencia policial recibieron hasta un 45% menos de formación básica presencial, y los que tenían experiencia pasaron de un curso presencial de 29 días a un programa virtual a su propio ritmo. La OIG dice que no encontró pruebas de que ICE analizara los recortes antes de hacerlos. En junio de 2026, el secretario Markwayne Mullin anunció la vuelta a los estándares de formación presencial previos a agosto de 2025. ICE aceptó las cuatro recomendaciones del informe.",
+   "infografia": {
+    "titulo": "Lo que encontró el inspector general",
+    "fuente": "DHS OIG, informe OIG-27-04 (2 dic 2026)",
+    "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf",
+    "cifras": [
+     {
+      "valor": "7.405",
+      "etiqueta": "nuevos agentes de deportación contratados entre julio de 2025 y junio de 2026",
+      "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf",
+      "nota": "En todo el año fiscal 2024, ICE contrató 438."
+     },
+     {
+      "valor": "hasta 45%",
+      "etiqueta": "menos formación básica presencial para reclutas sin experiencia policial",
+      "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf"
+     },
+     {
+      "valor": "2.253",
+      "etiqueta": "agentes graduados con el programa básico recortado (23% de la plantilla activa de agentes de deportación)",
+      "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf"
+     },
+     {
+      "valor": "3.516",
+      "etiqueta": "agentes graduados con el programa virtual (36% de la plantilla activa)",
+      "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf"
+     },
+     {
+      "valor": "32",
+      "etiqueta": "intentos que necesitó un recluta para aprobar un examen, en 3 días",
+      "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf"
+     }
+    ],
+    "antes_despues": {
+     "titulo": "Formación básica presencial para reclutas sin experiencia policial",
+     "nota": "Antes = programa vigente hasta agosto de 2025. Después = programa recortado, según el informe.",
+     "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf",
+     "filas": [
+      {
+       "concepto": "Duración",
+       "antes": 72,
+       "despues": 42,
+       "unidad": "días"
+      },
+      {
+       "concepto": "Horas de instrucción",
+       "antes": 543,
+       "despues": 297.5,
+       "unidad": "horas"
+      },
+      {
+       "concepto": "Armas de fuego",
+       "antes": 74,
+       "despues": 38,
+       "unidad": "horas"
+      },
+      {
+       "concepto": "Facultades legales del agente",
+       "antes": 32,
+       "despues": 14,
+       "unidad": "horas"
+      }
+     ]
+    },
+    "programa_virtual": {
+     "titulo": "Programa virtual para reclutas con experiencia policial: tiempo de finalización de 997 graduados revisados",
+     "nota": "Antes, estos reclutas hacían un curso presencial de 29 días.",
+     "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf",
+     "filas": [
+      {
+       "etiqueta": "Menos de 10 días",
+       "cantidad": 818,
+       "porcentaje": 82
+      },
+      {
+       "etiqueta": "Menos de 5 días",
+       "cantidad": 541,
+       "porcentaje": 54
+      },
+      {
+       "etiqueta": "Menos de 24 horas",
+       "cantidad": 116,
+       "porcentaje": 12
+      },
+      {
+       "etiqueta": "Menos de 2 horas",
+       "cantidad": 5,
+       "porcentaje": null
+      }
+     ]
+    },
+    "hallazgos": [
+     {
+      "texto": "La OIG no encontró pruebas de que ICE analizara los recortes antes de hacerlos, ni una justificación clara para los cambios.",
+      "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf"
+     },
+     {
+      "texto": "Los exámenes del programa virtual se podían repetir sin límite.",
+      "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf"
+     },
+     {
+      "texto": "Una revisión interna de ICE de noviembre de 2024 halló que 21 de 25 oficinas de campo (84%) no aplicaban bien el programa de formación en el trabajo; con la ola de contrataciones, algunas lo aplazaron.",
+      "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf"
+     }
+    ],
+    "citas": [
+     {
+      "texto": "catastrophic failure",
+      "traduccion": "un fracaso catastrófico",
+      "autor": "Un instructor de ERO, sobre la formación revisada (citado por la OIG)",
+      "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf"
+     },
+     {
+      "texto": "under-trained students could become liabilities",
+      "traduccion": "los alumnos con formación insuficiente podrían convertirse en un riesgo",
+      "autor": "Otro instructor (citado por la OIG)",
+      "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf"
+     }
+    ],
+    "cronologia": [
+     {
+      "fecha": "2025-07",
+      "texto": "Empieza la ola de contrataciones tras la ley presupuestaria de 2025.",
+      "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf"
+     },
+     {
+      "fecha": "2025-08",
+      "texto": "ICE empieza a recortar la formación básica presencial.",
+      "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf"
+     },
+     {
+      "fecha": "2026-06-03",
+      "texto": "El secretario Mullin anuncia la vuelta a los estándares de formación previos.",
+      "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf"
+     },
+     {
+      "fecha": "2026-12-02",
+      "texto": "La OIG publica el informe final OIG-27-04.",
+      "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf"
+     }
+    ],
+    "respuesta_ice": {
+     "texto": "ICE aceptó las cuatro recomendaciones. La OIG dio por cerrada la primera (análisis de las carencias de formación); las otras tres siguen abiertas: formación adicional obligatoria para los graduados de los programas recortado y virtual, seguimiento de esa formación y revisiones anuales del programa de formación en el trabajo.",
+     "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf"
+    }
+   },
+   "nota_verificacion": "Todas las cifras de la infografía vienen del informe original OIG-27-04. La frase 'catastrophic failure' la dijo un instructor, no el inspector general. No pudimos confirmar el borrador que The New York Times habría adelantado el 20 de noviembre, así que no se incluye.",
+   "fuentes_verificacion": [
+    "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf",
+    "https://www.motherjones.com/politics/2026/12/ice-dhs-oig-inspector-general-report-training-shortened-hours/"
+   ]
+  },
   {
    "id": "D-1",
    "titulo": "Orden de arresto contra el agente que mató a Alex Pretti",
@@ -94,7 +264,7 @@
     "N-102"
    ],
    "fuente_primaria": "FP-01",
-   "texto": "El 15 de diciembre de 2026 la fiscalía del condado de Hennepin acusó de asesinato en segundo grado a Jesus Ochoa, agente de la Patrulla Fronteriza, por la muerte de Alex Pretti el 24 de enero. Una jueza de Minnesota emitió una orden de arresto de alcance nacional. AP informó el 16 de diciembre que su paradero era desconocido. Al 20 de diciembre, ninguno de los medios revisados informa de su detención ni de que se haya entregado."
+   "texto": "El 15 de diciembre de 2026 la fiscalía del condado de Hennepin acusó de asesinato en segundo grado a Jesus Ochoa, agente de la Patrulla Fronteriza, por la muerte de Alex Pretti el 24 de enero. Una jueza de Minnesota emitió una orden de arresto de alcance nacional. AP informó el 16 de diciembre que su paradero era desconocido. Al 19 de diciembre, ninguno de los medios revisados informa de su detención ni de que se haya entregado."
   },
   {
    "id": "D-2",
@@ -150,6 +320,15 @@
    "url": "https://content.govdelivery.com/accounts/MNHENNE/bulletins/436832c",
    "resumen": "Comunicado oficial: un cargo de asesinato intencional en segundo grado y uno de felony murder por la muerte de Alex Pretti el 24 de enero de 2026; orden de arresto nacional. Cita de Mary Moriarty: \"I would not rush to judgment, and I would not delay when we're ready. Today, we're ready.\"",
    "nota": "Son cargos, no una condena."
+  },
+  {
+   "id": "FP-02",
+   "tema": "Formación de agentes",
+   "titulo": "DHS OIG, OIG-27-04: ICE Hiring and Training: Curriculum Cuts and Virtual Training Weakened Officer Readiness",
+   "fecha": "2026-12-02",
+   "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf",
+   "resumen": "Auditoría de la Oficina del Inspector General del DHS sobre la reducción de la formación de los nuevos agentes de deportación de ICE contratados durante la ola de contrataciones de 2025-2026. Hace cuatro recomendaciones; ICE aceptó las cuatro.",
+   "nota": "Informe final, 2 de diciembre de 2026."
   }
  ],
  "noticias": [
@@ -491,6 +670,32 @@
    "fecha_consulta": "2026-12-18"
   },
   {
+   "id": "N-135",
+   "region": "California",
+   "medio": "Peninsula 360 Press",
+   "idioma": "es",
+   "fecha": "2026-11-30",
+   "titulo_original": "Faith in Action reporta 13 detenciones de ICE en el condado de San Mateo tras el Día de Acción de Gracias",
+   "titulo_es": "Faith in Action reporta 13 detenciones de ICE en el condado de San Mateo tras el Día de Acción de Gracias",
+   "autor": "Pamela Cruz",
+   "lugar": "Redwood City, CA (Centro Correccional Maguire)",
+   "lat": 37.4869,
+   "lon": -122.2296,
+   "temas": [
+    "Detención en Maguire",
+    "Operativos"
+   ],
+   "es_demanda": false,
+   "resumen_es": "Según Faith in Action Bay Area, hubo 5 detenciones el 28 de noviembre y 8 el 29 en el condado, entre ellas una persona arrestada al salir de la cárcel Maguire hacia las 7 de la mañana del 29. Antes de ese fin de semana, la organización contaba al menos 57 residentes detenidos en seis semanas, incluidos tres niños y 17 padres de menores.",
+   "url": "https://peninsula360press.com/ice-en-el-condado-de-san-mateo/",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta (lectura del texto de la página): título, autor, fecha y datos confirmados.",
+   "nota": "Cifras de Faith in Action Bay Area, no oficiales.",
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-21"
+  },
+  {
    "id": "N-43",
    "region": "California",
    "medio": "Peninsula 360 Press",
@@ -515,6 +720,32 @@
    "titulo_verificado": true,
    "aviso_titulo": null,
    "fecha_consulta": "2026-12-18"
+  },
+  {
+   "id": "N-136",
+   "region": "California",
+   "medio": "Telemundo",
+   "idioma": "es",
+   "fecha": "2026-12-07",
+   "titulo_original": "Agentes ICE detienen a 2 personas fuera de la cárcel de Redwood City",
+   "titulo_es": "Agentes de ICE detienen a dos personas fuera de la cárcel de Redwood City",
+   "autor": null,
+   "lugar": "Redwood City, CA (Centro Correccional Maguire)",
+   "lat": 37.4869,
+   "lon": -122.2296,
+   "temas": [
+    "Detención en Maguire",
+    "Detención"
+   ],
+   "es_demanda": false,
+   "resumen_es": "Video de Telemundo Área de la Bahía: agentes rodearon un vehículo e interrogaron a un hombre que acababa de salir en libertad.",
+   "url": "https://www.telemundoareadelabahia.com/video/noticias/local/agentes-ice-detienen-personas-fuera-carcel-redwood-city/2577420/",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta (lectura del texto de la página): título, autor, fecha y datos confirmados.",
+   "nota": "Telemundo Área de la Bahía (estación local). Detalles tomados de la descripción del video.",
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-21"
   },
   {
    "id": "N-42",
@@ -724,6 +955,33 @@
    "fecha_consulta": "2026-12-18"
   },
   {
+   "id": "N-132",
+   "region": "California",
+   "medio": "Redwood City Pulse",
+   "idioma": "en",
+   "fecha": "2026-12-17",
+   "titulo_original": "Nearly a dozen ICE agents wait hours to arrest woman outside Redwood City jail",
+   "titulo_es": "Casi una docena de agentes de ICE esperan horas para detener a una mujer a la salida de la cárcel de Redwood City",
+   "autor": "Miranda de Moraes, Seeger Gray",
+   "lugar": "Redwood City, CA (Centro Correccional Maguire)",
+   "lat": 37.4869,
+   "lon": -122.2296,
+   "temas": [
+    "Detención en Maguire",
+    "Operativos",
+    "Detención"
+   ],
+   "es_demanda": false,
+   "resumen_es": "Cerca de una docena de agentes de ICE pasaron horas afuera del Centro Correccional Maguire. Poco antes de las 2 de la tarde, un funcionario de la Oficina del Sheriff de San Mateo acompañó a una mujer hasta el vestíbulo, y segundos después los agentes la detuvieron y la subieron a una camioneta blanca sin distintivos. Decenas de voluntarios, abogados y líderes religiosos esperaron al menos cinco horas; algunos intentaron bloquear la camioneta y los agentes los apartaron. La camioneta estaba en un lugar reservado para empleados del condado. Faith in Action informó de una segunda detención. ICE no respondió a tiempo para la publicación.",
+   "url": "https://www.rwcpulse.com/public-safety/2026/12/17/nearly-a-dozen-ice-agents-wait-hours-to-arrest-woman-outside-redwood-city-jail/",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta (lectura del texto de la página): título, autor, fecha y datos confirmados.",
+   "nota": "Medio local, fuera de los 13 solicitados. El artículo no publica el nombre de la mujer.",
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-21"
+  },
+  {
    "id": "N-28",
    "region": "California",
    "medio": "San Francisco Chronicle",
@@ -748,6 +1006,58 @@
    "titulo_verificado": true,
    "aviso_titulo": null,
    "fecha_consulta": "2026-12-18"
+  },
+  {
+   "id": "N-133",
+   "region": "California",
+   "medio": "The Almanac",
+   "idioma": "en",
+   "fecha": "2026-12-18",
+   "titulo_original": "San Mateo County supervisor, supporters lambaste ICE over dust-up in men's restroom at Redwood City jail",
+   "titulo_es": "La presidenta de la Junta de Supervisores de San Mateo y sus aliados arremeten contra ICE por el incidente en el baño de hombres de la cárcel de Redwood City",
+   "autor": "Neil Gonzales",
+   "lugar": "Redwood City, CA (Centro Correccional Maguire)",
+   "lat": 37.4869,
+   "lon": -122.2296,
+   "temas": [
+    "Detención en Maguire",
+    "Operativos"
+   ],
+   "es_demanda": false,
+   "resumen_es": "Noelia Corzo, presidenta de la Junta de Supervisores, respondió en una conferencia de prensa a ICE, que la acusa de entrar el 24 de noviembre al baño de hombres del vestíbulo de Maguire y grabar a agentes. Corzo dijo que no la silenciarán. El fiscal Steve Wagstaffe dijo que su oficina revisa tanto la denuncia de Corzo de que un agente la empujó el 21 de noviembre como la acusación de ICE. El artículo recuerda la detención del 17 de diciembre de una mujer recién liberada.",
+   "url": "https://www.almanacnews.com/news/2026/12/18/san-mateo-county-supervisor-and-supporters-lambaste-ice-over-dust-up-in-mens-restroom-at-redwood-city-jail/",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta (lectura del texto de la página): título, autor, fecha y datos confirmados.",
+   "nota": "Medio local, fuera de los 13 solicitados.",
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-21"
+  },
+  {
+   "id": "N-134",
+   "region": "California",
+   "medio": "MundoNow",
+   "idioma": "es",
+   "fecha": "2026-12-18",
+   "titulo_original": "ICE espera afuera de una cárcel durante horas y detiene a una mujer al recuperar su libertad",
+   "titulo_es": "ICE espera afuera de una cárcel durante horas y detiene a una mujer al recuperar su libertad",
+   "autor": "Ernesto Iván Vargas Martínez",
+   "lugar": "Redwood City, CA (Centro Correccional Maguire)",
+   "lat": 37.4869,
+   "lon": -122.2296,
+   "temas": [
+    "Detención en Maguire",
+    "Detención"
+   ],
+   "es_demanda": false,
+   "resumen_es": "Unos 12 agentes federales esperaron varias horas y detuvieron a la mujer justo después de que la liberaran. Su situación migratoria no se conocía públicamente e ICE no explicó el motivo.",
+   "url": "https://www.mundonow.com/ice-detiene-mujer-salir-carcel-california/",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta (lectura del texto de la página): título, autor, fecha y datos confirmados.",
+   "nota": "Medio fuera de los 13 solicitados; cita al Redwood City Pulse y The Almanac.",
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-21"
   },
   {
    "id": "N-59",
@@ -3039,6 +3349,31 @@
    "fecha_consulta": "2026-12-18"
   },
   {
+   "id": "N-138",
+   "region": "General",
+   "medio": "The Guardian",
+   "idioma": "en",
+   "fecha": "2026-12-02",
+   "titulo_original": "Watchdog finds ICE training 'ineffective' after sharp cuts for hiring spree",
+   "titulo_es": "Un organismo de control concluye que la formación de ICE es 'ineficaz' tras fuertes recortes para acelerar las contrataciones",
+   "autor": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "temas": [
+    "Formación de agentes"
+   ],
+   "es_demanda": false,
+   "resumen_es": "Según el inspector general del DHS, los agentes recibieron hasta un 45% menos de formación básica presencial antes de salir a campo.",
+   "url": "https://www.theguardian.com/us-news/2026/dec/02/ice-watchdog-training-hiring",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta en el navegador: título, fecha y descripción confirmados en la página.",
+   "nota": null,
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-21"
+  },
+  {
    "id": "N-83",
    "region": "General",
    "medio": "AP",
@@ -3058,10 +3393,35 @@
    "url": "https://apnews.com/article/ice-training-homeland-security-inspector-general-deportation-47fce7839e5b864b48cce12169bff420",
    "verificacion": "Abierta",
    "nota_verificacion": "Abierta en el navegador: título, fecha y descripción confirmados en la página.",
-   "nota": null,
+   "nota": "Basada en el informe OIG-27-04 del inspector general del DHS (ver especial D-5 y FP-02): https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf",
    "titulo_verificado": true,
    "aviso_titulo": null,
    "fecha_consulta": "2026-12-18"
+  },
+  {
+   "id": "N-137",
+   "region": "General",
+   "medio": "Mother Jones",
+   "idioma": "en",
+   "fecha": "2026-12-03",
+   "titulo_original": "Report: ICE Deployed Recruits After a Few Hours of Online Training",
+   "titulo_es": "Informe: ICE envió a la calle a reclutas tras unas pocas horas de formación en línea",
+   "autor": "Sophie Hurwitz",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "temas": [
+    "Formación de agentes"
+   ],
+   "es_demanda": false,
+   "resumen_es": "Mother Jones resume el informe de la Oficina del Inspector General del DHS publicado el 2 de diciembre: ICE recortó la formación presencial para acelerar la contratación, y los reclutas con experiencia policial pudieron formarse en un programa virtual a su propio ritmo. La nota cita a un instructor que calificó la formación revisada de 'fracaso catastrófico'.",
+   "url": "https://www.motherjones.com/politics/2026/12/ice-dhs-oig-inspector-general-report-training-shortened-hours/",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta (lectura del texto de la página): título, autor, fecha y datos confirmados.",
+   "nota": "Medio fuera de los 13 solicitados. La frase 'catastrophic failure' es de un instructor citado en el informe, no del inspector general.",
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-21"
   },
   {
    "id": "N-93",
@@ -3522,86 +3882,10 @@
    "titulo_verificado": true,
    "aviso_titulo": null,
    "fecha_consulta": "2026-12-19"
-  },
-  {
-   "id": "N-132",
-   "region": "Texas",
-   "medio": "Telemundo",
-   "idioma": "es",
-   "fecha": "2026-12-19",
-   "titulo_original": "Houston será el principal foco de redadas navideñas de ICE en Texas",
-   "titulo_es": "Houston será el principal foco de redadas navideñas de ICE en Texas",
-   "autor": null,
-   "lugar": "Houston, TX",
-   "lat": 29.7604,
-   "lon": -95.3698,
-   "temas": [
-    "Operativos"
-   ],
-   "es_demanda": false,
-   "resumen_es": "Video de Noticias Telemundo que cita un reporte de Reuters. El DHS dijo a Telemundo que, por seguridad, no divulgará detalles de sus operativos y que no está bajando el ritmo.",
-   "url": "https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche/inmigracion/video/houston-sera-el-principal-foco-de-redadas-navidenas-de-ice-en-texas-tmvo13256126",
-   "verificacion": "Abierta",
-   "nota_verificacion": "Abierta (lectura del texto de la página): título y fecha confirmados; la página es un video de 46 segundos sin autor.",
-   "nota": "Amplía N-108 (Telemundo, 18 dic).",
-   "titulo_verificado": true,
-   "aviso_titulo": null,
-   "fecha_consulta": "2026-12-20"
-  },
-  {
-   "id": "N-133",
-   "region": "General",
-   "medio": "Telemundo",
-   "idioma": "es",
-   "fecha": "2026-12-20",
-   "titulo_original": "Tom Homan advierte que las redadas de ICE se intensificarán en ciudades santuario por dos años",
-   "titulo_es": "Tom Homan advierte que las redadas de ICE se intensificarán en ciudades santuario por dos años",
-   "autor": null,
-   "lugar": null,
-   "lat": null,
-   "lon": null,
-   "temas": [
-    "Operativos"
-   ],
-   "es_demanda": false,
-   "resumen_es": "El «zar de la frontera» dijo que las jurisdicciones santuario impiden el acceso de ICE a las cárceles, lo que según él pone en riesgo a la comunidad y a los agentes; lo llamó una promesa y no una amenaza, y dijo que ICE buscará superar su récord de detenciones.",
-   "url": "https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche/inmigracion/video/tom-homan-advierte-que-las-redadas-de-ice-se-intensificaran-en-ciudades-santuario-por-dos-anos-tmvo13256311",
-   "verificacion": "Abierta",
-   "nota_verificacion": "Abierta (lectura del texto de la página): título y fecha confirmados; la página es un video de 53 segundos sin autor.",
-   "nota": "Homan habló el sábado 19 de diciembre en la conferencia AmericaFest de Turning Point USA en Phoenix (The Hill, vía Yahoo News: https://www.yahoo.com/news/us/articles/homan-vows-ice-step-arrests-041550752.html).",
-   "titulo_verificado": true,
-   "aviso_titulo": null,
-   "fecha_consulta": "2026-12-20"
-  },
-  {
-   "id": "N-134",
-   "region": "General",
-   "medio": "CBS News",
-   "idioma": "en",
-   "fecha": "2026-12-19",
-   "titulo_original": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
-   "titulo_es": "ICE se prepara para arrestar en todo el país a refugiados somalíes tras una directiva de Rubio",
-   "autor": "Camilo Montoya-Galvez",
-   "lugar": null,
-   "lat": null,
-   "lon": null,
-   "temas": [
-    "Operativos",
-    "Deportaciones"
-   ],
-   "es_demanda": false,
-   "resumen_es": "Según dos funcionarios citados por CBS News, ICE empezó a preparar el arresto de refugiados somalíes que entraron legalmente, tras una directiva del secretario de Estado Marco Rubio. Los grupos señalados son refugiados sin tarjeta verde (unos 4.400, según una estimación federal) y personas que perdieron el TPS (unas 1.000). El secretario del DHS, Markwayne Mullin, dijo que «no perderán tiempo» en aplicarla.",
-   "url": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
-   "verificacion": "Abierta",
-   "nota_verificacion": "Abierta (lectura del texto de la página): título, autor y fecha confirmados; publicada el 19 dic a las 18:45 y actualizada el 20 dic.",
-   "nota": "Exclusiva de CBS News basada en funcionarios anónimos. CBS News no está entre los 13 medios solicitados; no encontramos la noticia en ellos al 20 dic.",
-   "titulo_verificado": true,
-   "aviso_titulo": null,
-   "fecha_consulta": "2026-12-20"
   }
  ],
  "notas_medios": {
-  "Otros medios": "NPR (vía OPB), Minnesota Reformer, Newsweek, The New Republic (vía Yahoo News) y Migrant Insider no están entre los 13 medios solicitados; se añadieron a pedido para cubrir la demanda por la Ley del Ku Klux Klan (N-127 a N-131). CBS News (N-134) se añadió el 20 dic porque los 13 medios no habían publicado aún la directiva sobre los refugiados somalíes.",
+  "Otros medios": "NPR (vía OPB), Minnesota Reformer, Newsweek, The New Republic (vía Yahoo News) y Migrant Insider no están entre los 13 medios solicitados; se añadieron a pedido para cubrir la demanda por la Ley del Ku Klux Klan (N-127 a N-131). Redwood City Pulse, The Almanac y MundoNow se añadieron para la detención en la cárcel Maguire (N-132 a N-134), y Mother Jones para el informe de la OIG sobre la formación de agentes (N-137).",
   "AFP": "AFP no tiene un sitio de noticias abierto; se enlazan despachos de AFP publicados por France 24 (N-10, N-65) y un reportaje propio de France 24 (N-62), marcado como tal.",
   "Peninsula 360 Press": "Sus notas sobre ICE son en su mayoría republicaciones de Bay City News, San José Spotlight y CalMatters; se indica el medio de origen.",
   "Reuters": "Reuters bloquea la apertura automática (401); título y fecha según buscador y URL."

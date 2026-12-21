@@ -1,7 +1,7 @@
 // Capa y sección "News" (data/News_ICE.json): noticias sobre ICE de 13 medios en cinco subcapas
 // (California, Texas, Minnesota, Chicago y General). Todo (conteos, títulos, fechas) se lee del archivo.
 // - Portada (#np): el clic en "News" del menú abre una portada de periódico a pantalla completa con su URL
-//   (#news, #news/california…): D-1 como nota principal, los demás destacados (D-2, D-4…) en la columna derecha, "Lo último", bloques por región, "Nacionales",
+//   (#news, #news/california…): arriba la historia especial (destacado con prioridad "portada", D-5, con su infografía), D-1 como nota principal, los demás destacados (D-2, D-4…) en la columna derecha, "Lo último", bloques por región, "Nacionales",
 //   columna de demandas (D-3) y "Sobre los medios"; cada región es una sección con filtros. "← Volver al mapa",
 //   Esc y el botón atrás la cierran; "Ver en el mapa" la cierra, centra el marcador y abre su ficha en el panel.
 // - Menú: entrada "News" con su interruptor y, debajo, un interruptor por subcapa (#nw-subs-menu; copia en la
@@ -209,8 +209,8 @@ function initNews({ data, projection, gNw, zoomTo, getK, nationalBounds }) {
       return `<details class="nw-dest" data-id="${esc(dd.id)}" open>
         <summary><span class="nw-dest-id">${esc(dd.id)}</span>${esc(dd.titulo)}</summary>
         <div class="nw-dest-b">
-          <p>${esc(dd.texto || "")}</p>
-          ${fp && FK.safeUrl(fp.url) ? `<p class="nw-fp">${ext(fp.url, "Comunicado oficial de la fiscalía", "nw-fp-a")} <small>${esc(fp.id)} · ${esc(fecha(fp.fecha))}</small></p>` : ""}
+          <p>${esc(dd.texto || dd.resumen || "")}</p>
+          ${fp && FK.safeUrl(fp.url) ? `<p class="nw-fp">${ext(fp.url, dd.infografia ? "Leer el informe original (PDF)" : "Comunicado oficial de la fiscalía", "nw-fp-a")} <small>${esc(fp.id)} · ${esc(fecha(fp.fecha))}</small></p>` : ""}
           ${(dd.noticias || []).length ? miniList(dd.noticias) : ""}
           ${dd.nota_verificacion ? `<div class="nw-amber" role="note"><p>${esc(dd.nota_verificacion)}</p>
             ${(dd.fuentes_verificacion || []).length ? `<p class="nw-amber-f">${dd.fuentes_verificacion.map((u) => ext(u, hostOf(u))).join(" · ")}</p>` : ""}</div>` : ""}
@@ -532,15 +532,73 @@ function initNews({ data, projection, gNw, zoomTo, getK, nationalBounds }) {
         <div class="np-block-list">${rest.slice(0, 3).map((d) => story(d, { size: "sm", resumen: false })).join("")}</div></div>
       ${link}</section>`;
   }
+  // Historia especial (destacado con prioridad "portada", p. ej. D-5): franja a todo el ancho con su infografía
+  const MES3 = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
+  const fCrono = (s) => { const m = /^(\d{4})-(\d{2})$/.exec(s || ""); return m ? `${MES3[+m[2] - 1]} ${m[1]}` : fecha(s); };
+  const numEs = (v) => (typeof v === "number" ? v.toLocaleString("es-ES", { maximumFractionDigits: 1 }) : esc(v));
+  const srcA = (u, t = "fuente") => (FK.safeUrl(u) ? ` <a class="np-src" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t)} ↗</a>` : "");
+  const amberHtml = (dd) => (dd.nota_verificacion ? `<div class="np-amber" role="note"><p>${esc(dd.nota_verificacion)}</p>
+    ${(dd.fuentes_verificacion || []).filter(FK.safeUrl).length ? `<p class="np-amber-f">${dd.fuentes_verificacion.filter(FK.safeUrl).map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(hostOf(u))} ↗</a>`).join(" · ")}</p>` : ""}</div>` : "");
+  function infoHtml(ig, id) {
+    if (!ig) return "";
+    const ad = ig.antes_despues, pv = ig.programa_virtual;
+    const cifras = (ig.cifras || []).length ? `<ul class="np-ig-cifras">${ig.cifras.map((c, i) => `<li class="np-ig-c">
+        <span class="np-ig-v">${esc(c.valor)}</span><span class="np-ig-e">${esc(c.etiqueta)}</span>
+        <span class="np-ig-cf">${c.nota ? `<button type="button" class="np-i" aria-expanded="false" aria-controls="np-i-${esc(id)}-${i}" aria-label="Nota: ${esc(c.nota)}">i</button><span class="np-i-t" id="np-i-${esc(id)}-${i}" role="note">${esc(c.nota)}</span>` : ""}${srcA(c.url)}</span></li>`).join("")}</ul>` : "";
+    const adHtml = ad && (ad.filas || []).length ? `<div class="np-ig-box"><h4 class="np-ig-h">${esc(ad.titulo || "Antes y después")}</h4>
+      <p class="np-ig-ley"><span class="np-ig-k np-ig-k0"></span>Antes <span class="np-ig-k np-ig-k1"></span>Después</p>
+      <dl class="np-ig-ad">${ad.filas.map((f) => {
+        const mx = Math.max(+f.antes || 0, +f.despues || 0) || 1;
+        const u = f.unidad ? ` ${esc(f.unidad)}` : "";
+        return `<div class="np-ig-row"><dt>${esc(f.concepto)}</dt><dd>
+          <div class="np-bar"><span class="np-bar-f np-bar-0" style="width:${(70 * (+f.antes || 0) / mx).toFixed(1)}%"></span><span class="np-bar-n">Antes: ${numEs(f.antes)}${u}</span></div>
+          <div class="np-bar"><span class="np-bar-f np-bar-1" style="width:${(70 * (+f.despues || 0) / mx).toFixed(1)}%"></span><span class="np-bar-n">Después: ${numEs(f.despues)}${u}</span></div></dd></div>`;
+      }).join("")}</dl>
+      ${ad.nota ? `<p class="np-ig-nota">${esc(ad.nota)}${srcA(ad.url)}</p>` : srcA(ad.url)}</div>` : "";
+    // Total de graduados revisados: el número del título ("…de 997 graduados…"); si no está, 997, el que da el informe
+    const TOTAL_PV = (pv && +(/(\d[\d.]*)\s+graduados/.exec(pv.titulo || "") || [, ""])[1].replace(/\./g, "")) || 997;
+    const pvHtml = pv && (pv.filas || []).length ? `<div class="np-ig-box"><h4 class="np-ig-h">${esc(pv.titulo || "Programa virtual")}</h4>
+      <dl class="np-ig-pv">${pv.filas.map((f) => `<div class="np-ig-row"><dt>${esc(f.etiqueta)}</dt><dd>
+          <div class="np-bar"><span class="np-bar-f np-bar-1" style="width:${(70 * (+f.cantidad || 0) / TOTAL_PV).toFixed(1)}%"></span><span class="np-bar-n">${numEs(f.cantidad)} de ${numEs(TOTAL_PV)}${f.porcentaje != null ? ` (${numEs(f.porcentaje)}%)` : ""}</span></div></dd></div>`).join("")}</dl>
+      ${pv.nota ? `<p class="np-ig-nota">${esc(pv.nota)}${srcA(pv.url)}</p>` : srcA(pv.url)}</div>` : "";
+    const hall = (ig.hallazgos || []).length ? `<div class="np-ig-box"><h4 class="np-ig-h">Hallazgos</h4><ul class="np-ig-hall">${ig.hallazgos.map((h) => `<li>${esc(h.texto)}${srcA(h.url)}</li>`).join("")}</ul></div>` : "";
+    const citas = (ig.citas || []).length ? `<div class="np-ig-citas">${ig.citas.map((c) => `<figure class="np-ig-q"><blockquote>
+        <p class="np-ig-qt">${esc(c.traduccion || c.texto)}</p>${c.traduccion && c.texto ? `<p class="np-ig-qo" lang="en">“${esc(c.texto)}”</p>` : ""}</blockquote>
+        <figcaption>${esc(c.autor || "")}${srcA(c.url)}</figcaption></figure>`).join("")}</div>` : "";
+    const crono = (ig.cronologia || []).length ? `<div class="np-ig-box np-ig-cro"><h4 class="np-ig-h">Cronología</h4><ol class="np-ig-tl">${ig.cronologia.map((c) => `<li>
+        <time datetime="${esc(c.fecha)}">${esc(fCrono(c.fecha))}</time><p>${esc(c.texto)}${srcA(c.url)}</p></li>`).join("")}</ol></div>` : "";
+    const resp = ig.respuesta_ice && ig.respuesta_ice.texto ? `<div class="np-ig-resp"><h4 class="np-ig-h">Respuesta de ICE</h4><p>${esc(ig.respuesta_ice.texto)}${srcA(ig.respuesta_ice.url)}</p></div>` : "";
+    return `<section class="np-ig" aria-labelledby="np-ig-${esc(id)}"><h3 class="np-ig-t" id="np-ig-${esc(id)}">${esc(ig.titulo || "Infografía")}</h3>
+      ${ig.fuente ? `<p class="np-ig-src">Fuente: ${FK.safeUrl(ig.url) ? `<a href="${esc(ig.url)}" target="_blank" rel="noopener noreferrer">${esc(ig.fuente)} ↗</a>` : esc(ig.fuente)}</p>` : ""}
+      ${cifras}<div class="np-ig-g">${adHtml}${pvHtml}</div>${hall}${citas}${crono}${resp}</section>`;
+  }
+  function specialHtml(dd) {
+    const fp = fpById.get(dd.fuente_primaria);
+    const fpU = fp && FK.safeUrl(fp.url) ? fp.url : "";
+    const ms = membersOf(dd);
+    return `<section class="np-esp c12" aria-labelledby="np-${esc(dd.id)}">
+      <p class="np-esp-k">Especial · Informe del inspector general</p>
+      <h2 class="np-esp-h" id="np-${esc(dd.id)}">${esc(dd.titulo)}</h2>
+      ${dd.fecha ? `<p class="np-by">${timeHtml(dd.fecha)}</p>` : ""}
+      ${dd.resumen ? `<p class="np-esp-dek">${esc(dd.resumen)}</p>` : ""}
+      ${fpU ? `<p class="np-esp-cta"><a class="np-esp-btn" href="${esc(fpU)}" target="_blank" rel="noopener noreferrer">Leer el informe original (PDF) ↗</a>
+        <small>${esc(fp.titulo || "")}${fp.fecha ? ` · ${timeHtml(fp.fecha)}` : ""}</small></p>` : ""}
+      ${infoHtml(dd.infografia, dd.id)}
+      ${amberHtml(dd)}
+      ${ms.length ? `<h3 class="np-cov-h np-esp-cov">Cobertura</h3><ul class="np-cov">${ms.map(covLine).join("")}</ul>` : ""}
+    </section>`;
+  }
   function portadaHtml() {
     const dests = data.destacados || [];
+    const specials = dests.filter((x) => x.prioridad === "portada");
     const d1 = dest("D-1"), d3d = dests.find((x) => x.filtro_tema) || dest("D-3");
-    const side = dests.filter((x) => x !== d1 && x !== d3d);
+    const side = dests.filter((x) => x !== d1 && x !== d3d && !x.prioridad);
     const fp = d1 && fpById.get(d1.fuente_primaria);
     const latest = [...news].sort(byDateDesc).slice(0, 8);
     const dems = news.filter((d) => d.n.es_demanda === true).sort(byDateDesc);
     const nacRest = [...nacionales].sort(byDateDesc).slice(4);
     return `<div class="np-grid">
+      ${specials.map(specialHtml).join("")}
       ${d1 ? `<section class="np-lead c8" aria-labelledby="np-d1"><p class="np-kick np-kick-up">${esc(destKicker(d1))}</p>
         <h2 class="np-h1" id="np-d1">${esc(d1.titulo)}</h2>
         <p class="np-dek">${esc(d1.texto || "")}</p>
@@ -553,8 +611,7 @@ function initNews({ data, projection, gNw, zoomTo, getK, nationalBounds }) {
         <h2 class="np-h2" id="np-${esc(dd.id)}">${esc(dd.titulo)}</h2>
         <p class="np-dek np-dek-s">${esc(dd.texto || "")}</p>
         ${membersOf(dd).length ? `<ul class="np-cov">${membersOf(dd).map(covLine).join("")}</ul>` : ""}
-        ${dd.nota_verificacion ? `<div class="np-amber" role="note"><p>${esc(dd.nota_verificacion)}</p>
-          ${(dd.fuentes_verificacion || []).filter(FK.safeUrl).length ? `<p class="np-amber-f">${dd.fuentes_verificacion.filter(FK.safeUrl).map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(hostOf(u))} ↗</a>`).join(" · ")}</p>` : ""}</div>` : ""}
+        ${amberHtml(dd)}
       </section>`).join("")}</aside>` : ""}
       <section class="np-latest c12" aria-labelledby="np-lat"><h2 class="np-sh" id="np-lat">Lo último</h2>
         <ol class="np-lat-l">${latest.map((d) => `<li>${story(d, { size: "sm", resumen: false })}</li>`).join("")}</ol></section>
@@ -689,6 +746,8 @@ function initNews({ data, projection, gNw, zoomTo, getK, nationalBounds }) {
       setTimeout(() => { openNews(d.id, { fly: true }); const b = panel.select(".nw-back").node(); if (b) b.focus(); }, 0);
       return;
     }
+    const ib = t.closest(".np-i");
+    if (ib) { const on = ib.getAttribute("aria-expanded") !== "true"; ib.setAttribute("aria-expanded", String(on)); return; }
     const tc = t.closest(".np-tchip");
     if (tc) { P.f.tema = tc.dataset.tema; renderSecCards(); }
   });
