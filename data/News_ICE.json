@@ -1,7 +1,7 @@
 {
  "titulo": "News",
  "subtitulo": "Noticias sobre ICE en 13 medios: California, Texas, Minnesota, Chicago y generales",
- "fecha": "2026-12-21",
+ "fecha": "2026-12-22",
  "nota": "Selección de noticias relevantes publicadas entre junio de 2025 y el 21 de diciembre de 2026. Cada nota enlaza al medio original. Los resúmenes son propios y se limitan a lo que dice cada fuente.",
  "aviso_verificacion": "NYT, Washington Post y Reuters bloquean la lectura automática, y algunas notas de The Economist, Politico y AFP no se abrieron. En esos casos (verificacion = \"Bloqueada\") el título y la fecha vienen del buscador y de la URL; conviene abrir el enlace antes de citar.",
  "subcapas": [
@@ -51,11 +51,11 @@
   "Texas": 25,
   "Minnesota": 32,
   "Chicago": 15,
-  "General": 42
+  "General": 44
  },
  "conteo_por_medio": {
   "AFP": 3,
-  "AP": 20,
+  "AP": 21,
   "American Community Media": 4,
   "CBS News": 1,
   "El País": 14,
@@ -71,7 +71,7 @@
   "Redwood City Pulse": 1,
   "Reuters": 12,
   "San Francisco Chronicle": 4,
-  "Telemundo": 12,
+  "Telemundo": 13,
   "The Almanac": 1,
   "The Economist": 4,
   "The Guardian": 24,
@@ -3985,6 +3985,57 @@
    "aviso_titulo": null,
    "fecha_consulta": "2026-12-22",
    "destacada": true
+  },
+  {
+   "id": "N-143",
+   "region": "General",
+   "medio": "AP",
+   "idioma": "en",
+   "fecha": "2026-12-21",
+   "titulo_original": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle’s airport",
+   "titulo_es": "Un juez ordena liberar a la mujer que ICE arrestó en la pasarela de embarque del aeropuerto de Seattle",
+   "autor": "Gene Johnson",
+   "lugar": "Seattle, WA",
+   "lat": 47.4502,
+   "lon": -122.3088,
+   "temas": [
+    "Tribunales",
+    "Detención"
+   ],
+   "es_demanda": false,
+   "resumen_es": "Un juez federal ordenó liberar a Sofia Larrondo Hernandez Mejia, de 25 años, detenida por ICE desde hace un mes. Ella y su padre, Ricardo Larrondo Mendoza, fueron arrestados el 21 de noviembre en una pasarela de embarque llena de pasajeros del aeropuerto de Seattle-Tacoma, cuando iban a un bautizo en California. Según AP, llegó a EE. UU. siendo menor y figuraba como beneficiaria en la solicitud de asilo de su padre.",
+   "url": "https://apnews.com/article/ice-immigration-enforcement-seattle-airport-92c042f87a5ee1b367d30fd858dd78da",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta en la copia del despacho de AP publicada por The Bakersfield Californian (22 dic): título y autor confirmados. apnews.com y The Washington Post (que lo publicó el 21 dic) bloquean la lectura automática.",
+   "nota": "Copia leída: https://www.bakersfield.com/ap/national/judge-orders-release-of-woman-arrested-by-ice-on-the-jet-bridge-at-seattle-s/article_5977419c-bd40-5b6b-bc95-c254ee34525a.html",
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-22"
+  },
+  {
+   "id": "N-144",
+   "region": "General",
+   "medio": "Telemundo",
+   "idioma": "es",
+   "fecha": "2026-12-21",
+   "titulo_original": "Una ola de operativos de ICE aumenta el temor entre las familias inmigrantes del norte de Virginia",
+   "titulo_es": "Una ola de operativos de ICE aumenta el temor entre las familias inmigrantes del norte de Virginia",
+   "autor": null,
+   "lugar": "Condado de Fairfax, VA",
+   "lat": 38.8462,
+   "lon": -77.3064,
+   "temas": [
+    "Operativos"
+   ],
+   "es_demanda": false,
+   "resumen_es": "Video de Noticias Telemundo. Una trabajadora de supermercado, Sandra Ramos, ha documentado cuatro arrestos en el condado de Fairfax. Según las autoridades locales, hay personas que evitan ir a trabajar o llevar a sus hijos a la escuela.",
+   "url": "https://www.telemundo.com/noticias/edicion-noticias-telemundo/inmigracion/video/una-ola-de-operativos-de-ice-aumenta-el-temor-entre-las-familias-inmigrantes-del-norte-de-virginia-tmvo13256433",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta (lectura del texto de la página): título y fecha confirmados; la página es un video de 2:08 sin autor.",
+   "nota": "Telemundo publicó el mismo día otro video sobre el tema, con activistas que denuncian detenciones afuera de comercios del condado: https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche/inmigracion/video/tom-homan-promete-redadas-y-operativos-masivos-de-ice-en-ciudades-santuario-tmvo13256487",
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-22"
   }
  ],
  "notas_medios": {
