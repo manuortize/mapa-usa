@@ -2,9 +2,9 @@
  "type": "FeatureCollection",
  "name": "Muertes_operativos_ICE",
  "metadata": {
-  "titulo": "Muertes vinculadas a operativos de ICE y de agentes de inmigración (20 ene 2025 – 20 dic 2026)",
-  "fecha": "2026-12-20",
-  "nota": "No hay un total oficial único. Tres categorías que no deben sumarse sin revisar: algunas fuentes cuentan un mismo caso en dos categorías (The Guardian cuenta a Josué Castro Rivera como muerte bajo custodia; aquí aparece solo en 'Otras muertes'). Los puntos de custodia de 2026 llegan hasta el 29 oct, la última muerte en la lista de ICE (actualizada el 9 dic; sin cambios al 20 dic); la carta del Congreso del 2 dic habla de 31 muertes en 2026 y aquí hay 31 con nombre. Coordenadas aproximadas.",
+  "titulo": "Muertes vinculadas a operativos de ICE y de agentes de inmigración (20 ene 2025 – 22 dic 2026)",
+  "fecha": "2026-12-22",
+  "nota": "No hay un total oficial único. Tres categorías que no deben sumarse sin revisar: algunas fuentes cuentan un mismo caso en dos categorías (The Guardian cuenta a Josué Castro Rivera como muerte bajo custodia; aquí aparece solo en 'Otras muertes'). Los puntos de custodia de 2026 llegan hasta el 18 dic: Ricardo Rojas-Morales (CU-63), anunciado por ICE el 21 dic, se añadió el 22 dic; la muerte anterior en la lista de ICE es del 29 oct. La carta del Congreso del 2 dic habla de 31 muertes en 2026; aquí hay 32 con nombre (31 hasta el 2 dic más CU-63). Coordenadas aproximadas.",
   "valores_verificacion": [
    "Verificado (2 o más fuentes)",
    "Verificado (1 fuente oficial o de investigación)",
@@ -3332,6 +3332,45 @@
      {
       "nombre": "First Coast News (FHP)",
       "url": "https://www.firstcoastnews.com/article/news/local/deadly-crash-baymeadows-road-philips-highway-ice-traffic-stop-jacksonville/77-162eee54-5901-484a-8886-479460dc9e2a"
+     }
+    ],
+    "capa": "Muertes vinculadas a ICE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.9207,
+     35.9606
+    ]
+   },
+   "properties": {
+    "id": "CU-63",
+    "orden": 77,
+    "categoria": "Muertes bajo custodia de ICE",
+    "titulo": "Ricardo Rojas-Morales",
+    "edad": "37",
+    "nacionalidad": "Mexicana",
+    "ciudadano_eeuu": "No",
+    "fecha_inicio": "2026-12-18",
+    "fecha_texto": "18 de diciembre de 2026",
+    "lugar": "University of Tennessee Medical Center, Knoxville (detenido en el Knox County Detention Facility)",
+    "estado": "TN",
+    "agencia": "ICE",
+    "precision_geo": "Ciudad (centroide)",
+    "resumen": "Detenido el 14 dic 2026 tras un encuentro con un socio del programa 287(g) (agencia no identificada), junto con el conductor del vehículo en que viajaba, y trasladado al centro de detención del condado de Knox. El 17 dic sufrió una aparente convulsión y lo llevaron en ambulancia al hospital, donde murió el 18 dic cuando el médico y su familiar más cercano decidieron retirarle el soporte vital. Causa preliminar según ICE: hemorragia intracerebral hipertensiva; la causa oficial está pendiente.",
+    "verificacion": "Verificado (1 fuente oficial o de investigación)",
+    "nota": "Murió cuatro días después de su detención. Cotejado el 22 dic 2026 con el comunicado de ICE (21 dic). Peninsula 360 Press se basa en ese mismo comunicado, así que no cuenta como segunda fuente independiente. Según ICE, la Patrulla Fronteriza lo detuvo en 2007 y 2016 y en ambas ocasiones salió del país con retorno voluntario; se notificó al consulado de México.",
+    "fuentes": [
+     {
+      "nombre": "ICE, comunicado, 21 dic 2026",
+      "url": "https://www.ice.gov/news/releases/illegal-alien-mexico-passes-away-tennessee"
+     },
+     {
+      "nombre": "Peninsula 360 Press, 21 dic 2026 (Pamela Cruz)",
+      "url": "https://peninsula360press.com/muere-ricardo-rojas-morales-mexicano-de-37-anos-tras-apenas-cuatro-dias-bajo-custodia-de-ice/"
      }
     ],
     "capa": "Muertes vinculadas a ICE"
