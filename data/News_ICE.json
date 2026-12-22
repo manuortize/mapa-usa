@@ -47,37 +47,37 @@
   "AFP"
  ],
  "conteo_por_region": {
-  "California": 28,
-  "Texas": 25,
-  "Minnesota": 32,
+  "California": 29,
+  "Texas": 26,
+  "Minnesota": 34,
   "Chicago": 15,
-  "General": 46
+  "General": 55
  },
  "conteo_por_medio": {
   "AFP": 3,
   "AP": 21,
   "American Community Media": 4,
   "CBS News": 1,
-  "El País": 14,
+  "El País": 17,
   "Migrant Insider": 1,
   "Minnesota Reformer": 1,
   "Mother Jones": 1,
   "MundoNow": 1,
   "NPR": 1,
-  "New York Times": 16,
+  "New York Times": 20,
   "Newsweek": 1,
-  "Peninsula 360 Press": 5,
+  "Peninsula 360 Press": 7,
   "Politico": 4,
   "Redwood City Pulse": 1,
-  "Reuters": 13,
-  "San Francisco Chronicle": 4,
+  "Reuters": 14,
+  "San Francisco Chronicle": 5,
   "Techlicious": 1,
-  "Telemundo": 13,
+  "Telemundo": 14,
   "The Almanac": 1,
   "The Economist": 4,
   "The Guardian": 24,
   "The New Republic": 1,
-  "Washington Post": 10
+  "Washington Post": 11
  },
  "destacados": [
   {
@@ -263,10 +263,11 @@
     "N-11",
     "N-100",
     "N-101",
-    "N-102"
+    "N-102",
+    "N-139"
    ],
    "fuente_primaria": "FP-01",
-   "texto": "El 15 de diciembre de 2026 la fiscalía del condado de Hennepin acusó de asesinato en segundo grado a Jesus Ochoa, agente de la Patrulla Fronteriza, por la muerte de Alex Pretti el 24 de enero. Una jueza de Minnesota emitió una orden de arresto de alcance nacional. AP informó el 16 de diciembre que su paradero era desconocido. Al 19 de diciembre, ninguno de los medios revisados informa de su detención ni de que se haya entregado."
+   "texto": "El 15 de diciembre de 2026 la fiscalía del condado de Hennepin acusó de asesinato en segundo grado a Jesus Ochoa, agente de la Patrulla Fronteriza, por la muerte de Alex Pretti el 24 de enero. Una jueza de Minnesota emitió una orden de arresto de alcance nacional. AP informó el 16 de diciembre que su paradero era desconocido. La gobernadora electa de Texas, Gina Hinojosa, dijo que su estado cooperará si Ochoa es detenido allí. Al 21 de diciembre, ninguno de los medios revisados informa de su detención ni de que se haya entregado."
   },
   {
    "id": "D-2",
@@ -1062,6 +1063,32 @@
    "fecha_consulta": "2026-12-21"
   },
   {
+   "id": "N-146",
+   "region": "California",
+   "medio": "Peninsula 360 Press",
+   "idioma": "en",
+   "fecha": "2026-12-21",
+   "titulo_original": "ICE Detention San Mateo County: Safety Concerns Raised",
+   "titulo_es": "Detenciones de ICE en el condado de San Mateo: advierten riesgos para la seguridad pública",
+   "autor": null,
+   "lugar": "Redwood City, CA (Centro Correccional Maguire)",
+   "lat": 37.4869,
+   "lon": -122.2296,
+   "temas": [
+    "Detención en Maguire",
+    "Detención"
+   ],
+   "es_demanda": false,
+   "resumen_es": "El abogado George Kadifa advierte que los operativos de ICE en la cárcel del condado de San Mateo ponen en riesgo la seguridad pública y pide restringir la presencia de agentes armados.",
+   "url": "https://peninsula360press.com/en/ice-detention-san-mateo-county/",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta en el navegador: título, fecha y descripción confirmados en la página.",
+   "nota": null,
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-22"
+  },
+  {
    "id": "N-59",
    "region": "Texas",
    "medio": "AP",
@@ -1674,6 +1701,32 @@
    "titulo_verificado": true,
    "aviso_titulo": null,
    "fecha_consulta": "2026-12-19"
+  },
+  {
+   "id": "N-152",
+   "region": "Texas",
+   "medio": "Reuters",
+   "idioma": "en",
+   "fecha": "2026-12-20",
+   "titulo_original": "Texas Democrats inherit Trump's deportation machine. Can they rein it in?",
+   "titulo_es": "Los demócratas de Texas heredan la maquinaria de deportación de Trump. ¿Podrán frenarla?",
+   "autor": null,
+   "lugar": "Texas",
+   "lat": 31.0,
+   "lon": -99.0,
+   "temas": [
+    "Elecciones",
+    "Operativos"
+   ],
+   "es_demanda": false,
+   "resumen_es": "Reuters examina qué podrán hacer los nuevos gobernantes demócratas de Texas frente al aparato de deportación federal en el estado.",
+   "url": "https://www.reuters.com/legal/government/texas-democrats-inherit-trumps-deportation-machine-can-they-rein-it-2026-12-20/",
+   "verificacion": "Bloqueada",
+   "nota_verificacion": "Título y fecha tomados del buscador y de la URL; el sitio bloquea la lectura automática (403/401), por eso no se abrió el texto completo.",
+   "nota": "Final del título completado a partir de la URL.",
+   "titulo_verificado": false,
+   "aviso_titulo": "Título según el buscador; puede estar incompleto.",
+   "fecha_consulta": "2026-12-22"
   },
   {
    "id": "N-19",
@@ -2481,6 +2534,32 @@
    "fecha_consulta": "2026-12-19"
   },
   {
+   "id": "N-139",
+   "region": "Minnesota",
+   "medio": "New York Times",
+   "idioma": "en",
+   "fecha": "2026-12-18",
+   "titulo_original": "Hinojosa Vows to Cooperate on Extradition of Agent in Pretti Killing",
+   "titulo_es": "Hinojosa promete cooperar en la extradición del agente acusado por la muerte de Pretti",
+   "autor": null,
+   "lugar": "Minneapolis, MN",
+   "lat": 44.9778,
+   "lon": -93.265,
+   "temas": [
+    "Caso Alex Pretti",
+    "Orden de arresto"
+   ],
+   "es_demanda": false,
+   "resumen_es": "La gobernadora electa de Texas, la demócrata Gina Hinojosa, dijo que colaborará con Minnesota si el agente federal acusado del asesinato de Alex Pretti es detenido en su estado.",
+   "url": "https://www.nytimes.com/2026/12/18/us/hinojosa-ice-agent-extradition-alex-pretti.html",
+   "verificacion": "Bloqueada",
+   "nota_verificacion": "Título y fecha tomados del buscador y de la URL; el sitio bloquea la lectura automática (403/401), por eso no se abrió el texto completo.",
+   "nota": "Resumen basado en el extracto del buscador. Según MPR News y otros medios, Hinojosa lo dijo en una entrevista con NBC News.",
+   "titulo_verificado": false,
+   "aviso_titulo": "Título según el buscador; puede estar incompleto.",
+   "fecha_consulta": "2026-12-22"
+  },
+  {
    "id": "N-100",
    "region": "Minnesota",
    "medio": "The Guardian",
@@ -2506,6 +2585,32 @@
    "titulo_verificado": true,
    "aviso_titulo": null,
    "fecha_consulta": "2026-12-19"
+  },
+  {
+   "id": "N-150",
+   "region": "Minnesota",
+   "medio": "New York Times",
+   "idioma": "en",
+   "fecha": "2026-12-21",
+   "titulo_original": "'They're Here' and the Year the People of Minneapolis Saved America",
+   "titulo_es": "'They're Here' y el año en que la gente de Minneapolis salvó a Estados Unidos",
+   "autor": null,
+   "lugar": "Minneapolis, MN",
+   "lat": 44.9778,
+   "lon": -93.265,
+   "temas": [
+    "Opinión editorial",
+    "Resistencia comunitaria"
+   ],
+   "es_demanda": false,
+   "resumen_es": "Columna de opinión sobre el documental 'They're Here' y la respuesta de los vecinos de Minneapolis a ICE.",
+   "url": "https://www.nytimes.com/2026/12/21/opinion/minneapolis-ice-theyre-here-documentary.html",
+   "verificacion": "Bloqueada",
+   "nota_verificacion": "Título y fecha tomados del buscador y de la URL; el sitio bloquea la lectura automática (403/401), por eso no se abrió el texto completo.",
+   "nota": "Texto de opinión, no nota informativa.",
+   "titulo_verificado": false,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-22"
   },
   {
    "id": "N-64",
@@ -3835,6 +3940,31 @@
    "fecha_consulta": "2026-12-19"
   },
   {
+   "id": "N-153",
+   "region": "General",
+   "medio": "Washington Post",
+   "idioma": "en",
+   "fecha": "2026-12-18",
+   "titulo_original": "Immigrant families fear seeking medical care, creating children's health crisis",
+   "titulo_es": "Las familias inmigrantes temen buscar atención médica, lo que crea una crisis de salud infantil",
+   "autor": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "temas": [
+    "Salud"
+   ],
+   "es_demanda": false,
+   "resumen_es": "The Washington Post informa sobre familias inmigrantes que evitan la atención médica por miedo a la aplicación de las leyes migratorias.",
+   "url": "https://www.washingtonpost.com/health/2026/12/18/immigrant-families-fear-seeking-medical-care-creating-childrens-health-crisis/",
+   "verificacion": "Bloqueada",
+   "nota_verificacion": "Título y fecha tomados del buscador y de la URL; el sitio bloquea la lectura automática (403/401), por eso no se abrió el texto completo.",
+   "nota": "Título completado a partir de la URL.",
+   "titulo_verificado": false,
+   "aviso_titulo": "Título según el buscador; puede estar incompleto.",
+   "fecha_consulta": "2026-12-22"
+  },
+  {
    "id": "N-117",
    "region": "General",
    "medio": "Reuters",
@@ -3886,7 +4016,261 @@
    "fecha_consulta": "2026-12-19"
   },
   {
-   "id": "N-139",
+   "id": "N-142",
+   "region": "General",
+   "medio": "San Francisco Chronicle",
+   "idioma": "en",
+   "fecha": "2026-12-19",
+   "titulo_original": "Suit seeks to stop ICE, TSA from using passenger data to arrest noncitizens at airports",
+   "titulo_es": "Una demanda busca impedir que ICE y la TSA usen datos de pasajeros para arrestar a extranjeros en los aeropuertos",
+   "autor": "St. John Barned-Smith",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "temas": [
+    "Demanda",
+    "Vigilancia"
+   ],
+   "es_demanda": true,
+   "resumen_es": "Una coalición de sindicatos y defensores de los derechos civiles sostiene que el uso de datos de pasajeros para arrestar a extranjeros en todo el país viola la privacidad.",
+   "url": "https://www.sfchronicle.com/politics/article/ice-tsa-immigration-arrests-22589220.php",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta en el navegador: título, fecha y descripción confirmados en la página.",
+   "nota": null,
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-22"
+  },
+  {
+   "id": "N-145",
+   "region": "General",
+   "medio": "El País",
+   "idioma": "es",
+   "fecha": "2026-12-20",
+   "titulo_original": "Esta Navidad, los regalos reflejan el ambiente político: más artículos contra el ICE y menos de MAGA",
+   "titulo_es": "Esta Navidad, los regalos reflejan el ambiente político: más artículos contra el ICE y menos de MAGA",
+   "autor": "Patricia Caro",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "temas": [
+    "Opinión pública"
+   ],
+   "es_demanda": false,
+   "resumen_es": "Reportaje sobre la venta de artículos navideños con mensajes políticos, entre ellos productos contra ICE.",
+   "url": "https://elpais.com/us/2026-12-20/esta-navidad-los-regalos-reflejan-el-ambiente-politico-mas-articulos-contra-el-ice-y-menos-de-maga.html",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta en el navegador: título, fecha y descripción confirmados en la página.",
+   "nota": null,
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-22"
+  },
+  {
+   "id": "N-140",
+   "region": "General",
+   "medio": "AP",
+   "idioma": "en",
+   "fecha": "2026-12-21",
+   "titulo_original": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle's airport",
+   "titulo_es": "Un juez ordena liberar a una mujer detenida por ICE en la pasarela de embarque del aeropuerto de Seattle",
+   "autor": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "temas": [
+    "Tribunales",
+    "Detención"
+   ],
+   "es_demanda": false,
+   "resumen_es": "Un juez federal ordenó la liberación de una mujer que estaba en detención migratoria desde que agentes la arrestaron a ella y a su padre, hace un mes, en una pasarela de embarque llena de gente del aeropuerto Seattle-Tacoma.",
+   "url": "https://apnews.com/article/ice-immigration-enforcement-seattle-airport-0c50f043c64040cfd7a9cca58c5d522f",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta en el navegador: título, fecha y descripción confirmados en la página.",
+   "nota": "Seattle (Washington), fuera de las cuatro regiones de la capa.",
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-22"
+  },
+  {
+   "id": "N-141",
+   "region": "General",
+   "medio": "El País",
+   "idioma": "es",
+   "fecha": "2026-12-21",
+   "titulo_original": "Una demanda contra Trump denuncia que el ICE utiliza datos de vuelos para detener a inmigrantes en aeropuertos: esto hay que saber",
+   "titulo_es": "Una demanda contra Trump denuncia que el ICE utiliza datos de vuelos para detener a inmigrantes en aeropuertos: esto hay que saber",
+   "autor": "Alonso Martínez",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "temas": [
+    "Demanda",
+    "Vigilancia"
+   ],
+   "es_demanda": true,
+   "resumen_es": "Organizaciones proinmigrantes y sindicatos demandaron al Gobierno para frenar el intercambio de datos entre la TSA y el ICE, que según ellos ha facilitado cientos de arrestos migratorios.",
+   "url": "https://elpais.com/us/migracion/2026-12-21/una-demanda-contra-trump-denuncia-que-el-ice-utiliza-datos-de-vuelos-para-detener-a-inmigrantes-en-aeropuertos-esto-hay-que-saber.html",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta en el navegador: título, fecha y descripción confirmados en la página.",
+   "nota": "Misma demanda que N-117 y N-142.",
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-22"
+  },
+  {
+   "id": "N-143",
+   "region": "General",
+   "medio": "El País",
+   "idioma": "es",
+   "fecha": "2026-12-21",
+   "titulo_original": "Muere otro migrante mexicano en custodia del ICE",
+   "titulo_es": "Muere otro migrante mexicano bajo custodia del ICE",
+   "autor": "Alfredo Enrique Ochoa, Elena San José",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "temas": [
+    "Muertes bajo custodia"
+   ],
+   "es_demanda": false,
+   "resumen_es": "Ricardo Rojas-Morales, mexicano de 37 años, murió en un hospital. ICE cita como causa preliminar una hemorragia intracerebral hipertensiva. La Cancillería mexicana expresó su profunda indignación.",
+   "url": "https://elpais.com/us/migracion/2026-12-21/muere-otro-migrante-mexicano-en-custodia-del-ice.html",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta en el navegador: título, fecha y descripción confirmados en la página.",
+   "nota": null,
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-22"
+  },
+  {
+   "id": "N-144",
+   "region": "General",
+   "medio": "Telemundo",
+   "idioma": "es",
+   "fecha": "2026-12-21",
+   "titulo_original": "Muere un inmigrante hondureño bajo custodia de ICE: Wilmer Omar Rivera Yáñez sufrió “un derrame cerebral”",
+   "titulo_es": "Muere un inmigrante hondureño bajo custodia de ICE: Wilmer Omar Rivera Yáñez sufrió “un derrame cerebral”",
+   "autor": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "temas": [
+    "Muertes bajo custodia"
+   ],
+   "es_demanda": false,
+   "resumen_es": "El hondureño, de 41 años, estaba en un centro de ICE en Luisiana desde su detención el 1 de noviembre.",
+   "url": "https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/muere-un-inmigrante-hondureno-bajo-custodia-de-ice-wilmer-omar-rivera-rcna615856",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta en el navegador: título, fecha y descripción confirmados en la página.",
+   "nota": null,
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-22"
+  },
+  {
+   "id": "N-147",
+   "region": "General",
+   "medio": "Peninsula 360 Press",
+   "idioma": "en",
+   "fecha": "2026-12-21",
+   "titulo_original": "ICE Agent Training Cuts: 45% Reduction Audit",
+   "titulo_es": "Recortes en la formación de agentes de ICE: una auditoría constata una reducción de hasta el 45%",
+   "autor": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "temas": [
+    "Formación de agentes"
+   ],
+   "es_demanda": false,
+   "resumen_es": "Según la auditoría federal, ICE envió a campo a más de 2.200 agentes con hasta un 45% menos de formación, incluida la instrucción presencial y de manejo de armas.",
+   "url": "https://peninsula360press.com/en/ice-agent-training-cuts/",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta en el navegador: título, fecha y descripción confirmados en la página.",
+   "nota": "Sobre el informe OIG-27-04 (FP-02).",
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-22"
+  },
+  {
+   "id": "N-148",
+   "region": "General",
+   "medio": "New York Times",
+   "idioma": "en",
+   "fecha": "2026-12-21",
+   "titulo_original": "They Warned Other Immigrants About ICE. Then They Were Detained.",
+   "titulo_es": "Alertaban a otros inmigrantes sobre ICE. Después los detuvieron",
+   "autor": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "temas": [
+    "Detención",
+    "Libertad de prensa y expresión"
+   ],
+   "es_demanda": false,
+   "resumen_es": "Nota de la sección de Nueva York del Times sobre inmigrantes que fueron detenidos tras alertar a otros sobre la presencia de ICE.",
+   "url": "https://www.nytimes.com/2026/12/21/nyregion/ice-arrest-immigrants-video-recording.html",
+   "verificacion": "Bloqueada",
+   "nota_verificacion": "Título y fecha tomados del buscador y de la URL; el sitio bloquea la lectura automática (403/401), por eso no se abrió el texto completo.",
+   "nota": "Resumen basado solo en el título y la URL.",
+   "titulo_verificado": false,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-22"
+  },
+  {
+   "id": "N-149",
+   "region": "General",
+   "medio": "New York Times",
+   "idioma": "en",
+   "fecha": "2026-12-21",
+   "titulo_original": "Trump's Immigration Push Is 'Crushing' U.S. Attorneys' Offices",
+   "titulo_es": "La ofensiva migratoria de Trump está 'aplastando' a las fiscalías federales",
+   "autor": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "temas": [
+    "Tribunales"
+   ],
+   "es_demanda": false,
+   "resumen_es": "El Times informa sobre la carga que la ofensiva migratoria impone a las fiscalías federales.",
+   "url": "https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.html",
+   "verificacion": "Bloqueada",
+   "nota_verificacion": "Título y fecha tomados del buscador y de la URL; el sitio bloquea la lectura automática (403/401), por eso no se abrió el texto completo.",
+   "nota": "Resumen basado solo en el título y la URL.",
+   "titulo_verificado": false,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-22"
+  },
+  {
+   "id": "N-151",
+   "region": "General",
+   "medio": "Reuters",
+   "idioma": "en",
+   "fecha": "2026-12-21",
+   "titulo_original": "From target lists to live targeting, ICE's intelligence expansion reshapes enforcement",
+   "titulo_es": "De las listas de objetivos a la localización en tiempo real: la expansión de inteligencia de ICE transforma sus operativos",
+   "autor": null,
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "temas": [
+    "Vigilancia"
+   ],
+   "es_demanda": false,
+   "resumen_es": "Reuters analiza cómo la expansión de las capacidades de inteligencia de ICE cambia la forma en que localiza a las personas.",
+   "url": "https://www.reuters.com/legal/government/target-lists-live-targeting-ices-intelligence-expansion-reshapes-enforcement-2026-12-21/",
+   "verificacion": "Bloqueada",
+   "nota_verificacion": "Título y fecha tomados del buscador y de la URL; el sitio bloquea la lectura automática (403/401), por eso no se abrió el texto completo.",
+   "nota": "Título completado a partir de la URL.",
+   "titulo_verificado": false,
+   "aviso_titulo": "Título según el buscador; puede estar incompleto.",
+   "fecha_consulta": "2026-12-22"
+  },
+  {
+   "id": "N-154",
    "region": "Texas",
    "medio": "Telemundo",
    "idioma": "es",
@@ -3911,7 +4295,7 @@
    "fecha_consulta": "2026-12-20"
   },
   {
-   "id": "N-140",
+   "id": "N-155",
    "region": "General",
    "medio": "Telemundo",
    "idioma": "es",
@@ -3936,7 +4320,7 @@
    "fecha_consulta": "2026-12-20"
   },
   {
-   "id": "N-141",
+   "id": "N-156",
    "region": "General",
    "medio": "CBS News",
    "idioma": "en",
@@ -3962,7 +4346,7 @@
    "fecha_consulta": "2026-12-20"
   },
   {
-   "id": "N-142",
+   "id": "N-157",
    "region": "General",
    "medio": "Peninsula 360 Press",
    "idioma": "es",
@@ -3988,33 +4372,7 @@
    "destacada": true
   },
   {
-   "id": "N-143",
-   "region": "General",
-   "medio": "AP",
-   "idioma": "en",
-   "fecha": "2026-12-21",
-   "titulo_original": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle’s airport",
-   "titulo_es": "Un juez ordena liberar a la mujer que ICE arrestó en la pasarela de embarque del aeropuerto de Seattle",
-   "autor": "Gene Johnson",
-   "lugar": "Seattle, WA",
-   "lat": 47.4502,
-   "lon": -122.3088,
-   "temas": [
-    "Tribunales",
-    "Detención"
-   ],
-   "es_demanda": false,
-   "resumen_es": "Un juez federal ordenó liberar a Sofia Larrondo Hernandez Mejia, de 25 años, detenida por ICE desde hace un mes. Ella y su padre, Ricardo Larrondo Mendoza, fueron arrestados el 21 de noviembre en una pasarela de embarque llena de pasajeros del aeropuerto de Seattle-Tacoma, cuando iban a un bautizo en California. Según AP, llegó a EE. UU. siendo menor y figuraba como beneficiaria en la solicitud de asilo de su padre.",
-   "url": "https://apnews.com/article/ice-immigration-enforcement-seattle-airport-92c042f87a5ee1b367d30fd858dd78da",
-   "verificacion": "Abierta",
-   "nota_verificacion": "Abierta en la copia del despacho de AP publicada por The Bakersfield Californian (22 dic): título y autor confirmados. apnews.com y The Washington Post (que lo publicó el 21 dic) bloquean la lectura automática.",
-   "nota": "Copia leída: https://www.bakersfield.com/ap/national/judge-orders-release-of-woman-arrested-by-ice-on-the-jet-bridge-at-seattle-s/article_5977419c-bd40-5b6b-bc95-c254ee34525a.html",
-   "titulo_verificado": true,
-   "aviso_titulo": null,
-   "fecha_consulta": "2026-12-22"
-  },
-  {
-   "id": "N-144",
+   "id": "N-158",
    "region": "General",
    "medio": "Telemundo",
    "idioma": "es",
@@ -4039,33 +4397,7 @@
    "fecha_consulta": "2026-12-22"
   },
   {
-   "id": "N-145",
-   "region": "General",
-   "medio": "Reuters",
-   "idioma": "en",
-   "fecha": "2026-12-21",
-   "titulo_original": "From target lists to live targeting, ICE's intelligence expansion reshapes enforcement",
-   "titulo_es": "De las listas de objetivos a los objetivos en vivo: la expansión de inteligencia de ICE transforma sus operativos",
-   "autor": "Kristina Cooke y Julia Harte",
-   "lugar": null,
-   "lat": null,
-   "lon": null,
-   "temas": [
-    "Vigilancia",
-    "Operativos"
-   ],
-   "es_demanda": false,
-   "resumen_es": "Investigación de Reuters basada en contratos federales, comunicaciones internas y entrevistas: ICE gasta cientos de millones de dólares en datos y herramientas de vigilancia y contrata analistas para apoyar a los agentes de campo. Agentes que antes trabajaban con listas preparadas ahora verifican las placas de vehículos que ven en la calle y arrestan si aparece un registro, práctica que un agente llamó «live targeting». Reuters cita más de 240 millones de dólares para Palantir desde 2025 y un aviso de septiembre que prevé 142 especialistas de inteligencia. Cinco exfuncionarios advierten de más riesgo de identificaciones erróneas y arrestos indiscriminados; el DHS dice que sus métodos respetan la Cuarta Enmienda.",
-   "url": "https://www.reuters.com/legal/government/target-lists-live-targeting-ices-intelligence-expansion-reshapes-enforcement-2026-12-21/",
-   "verificacion": "Bloqueada",
-   "nota_verificacion": "reuters.com bloquea la lectura automática. Título, autoras, fecha y resumen comprobados en la copia del despacho de Reuters publicada por Yahoo News (actualizada el 21 dic, 11:01 UTC).",
-   "nota": "Copia leída: https://www.yahoo.com/news/articles/target-lists-live-targeting-ices-110133976.html. Reuters advierte que Thomson Reuters, su empresa matriz, tiene un contrato con ICE. Techlicious resume la investigación (N-146).",
-   "titulo_verificado": true,
-   "aviso_titulo": null,
-   "fecha_consulta": "2026-12-22"
-  },
-  {
-   "id": "N-146",
+   "id": "N-159",
    "region": "General",
    "medio": "Techlicious",
    "idioma": "en",
@@ -4085,14 +4417,14 @@
    "url": "https://www.yahoo.com/news/us/articles/ice-expands-surveillance-identify-people-193728139.html",
    "verificacion": "Abierta",
    "nota_verificacion": "Abierta (lectura del texto de la página en Yahoo News): título, autor y fecha confirmados (actualizada el 21 dic, 19:37 UTC).",
-   "nota": "Artículo de Techlicious publicado en Yahoo News; resume la investigación de Reuters (N-145) y enlaza a ella.",
+   "nota": "Artículo de Techlicious publicado en Yahoo News; resume la investigación de Reuters (N-151) y enlaza a ella.",
    "titulo_verificado": true,
    "aviso_titulo": null,
    "fecha_consulta": "2026-12-22"
   }
  ],
  "notas_medios": {
-  "Otros medios": "NPR (vía OPB), Minnesota Reformer, Newsweek, The New Republic (vía Yahoo News) y Migrant Insider no están entre los 13 medios solicitados; se añadieron a pedido para cubrir la demanda por la Ley del Ku Klux Klan (N-127 a N-131). Redwood City Pulse, The Almanac y MundoNow se añadieron para la detención en la cárcel Maguire (N-132 a N-134), y Mother Jones para el informe de la OIG sobre la formación de agentes (N-137). CBS News (N-141) se añadió el 20 dic porque los 13 medios no habían publicado aún la directiva sobre los refugiados somalíes. Techlicious (N-146, vía Yahoo News) se añadió el 22 dic como segunda fuente de la investigación de Reuters sobre la inteligencia de ICE (N-145), porque reuters.com bloquea la lectura automática.",
+  "Otros medios": "NPR (vía OPB), Minnesota Reformer, Newsweek, The New Republic (vía Yahoo News) y Migrant Insider no están entre los 13 medios solicitados; se añadieron a pedido para cubrir la demanda por la Ley del Ku Klux Klan (N-127 a N-131). Redwood City Pulse, The Almanac y MundoNow se añadieron para la detención en la cárcel Maguire (N-132 a N-134), y Mother Jones para el informe de la OIG sobre la formación de agentes (N-137). CBS News (N-156) se añadió el 20 dic porque los 13 medios no habían publicado aún la directiva sobre los refugiados somalíes, y Techlicious (N-159, vía Yahoo News) el 22 dic como segunda fuente de la investigación de Reuters sobre la inteligencia de ICE (N-151).",
   "AFP": "AFP no tiene un sitio de noticias abierto; se enlazan despachos de AFP publicados por France 24 (N-10, N-65) y un reportaje propio de France 24 (N-62), marcado como tal.",
   "Peninsula 360 Press": "Sus notas sobre ICE son en su mayoría republicaciones de Bay City News, San José Spotlight y CalMatters; se indica el medio de origen.",
   "Reuters": "Reuters bloquea la apertura automática (401); título y fecha según buscador y URL."
