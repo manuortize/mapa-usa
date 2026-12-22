@@ -2,7 +2,7 @@
  "titulo": "News",
  "subtitulo": "Noticias sobre ICE en 13 medios: California, Texas, Minnesota, Chicago y generales",
  "fecha": "2026-12-21",
- "nota": "Selección de noticias relevantes publicadas entre junio de 2025 y el 20 de diciembre de 2026. Cada nota enlaza al medio original. Los resúmenes son propios y se limitan a lo que dice cada fuente.",
+ "nota": "Selección de noticias relevantes publicadas entre junio de 2025 y el 21 de diciembre de 2026. Cada nota enlaza al medio original. Los resúmenes son propios y se limitan a lo que dice cada fuente.",
  "aviso_verificacion": "NYT, Washington Post y Reuters bloquean la lectura automática, y algunas notas de The Economist, Politico y AFP no se abrieron. En esos casos (verificacion = \"Bloqueada\") el título y la fecha vienen del buscador y de la URL; conviene abrir el enlace antes de citar.",
  "subcapas": [
   {
@@ -51,7 +51,7 @@
   "Texas": 25,
   "Minnesota": 32,
   "Chicago": 15,
-  "General": 41
+  "General": 42
  },
  "conteo_por_medio": {
   "AFP": 3,
@@ -66,7 +66,7 @@
   "NPR": 1,
   "New York Times": 16,
   "Newsweek": 1,
-  "Peninsula 360 Press": 4,
+  "Peninsula 360 Press": 5,
   "Politico": 4,
   "Redwood City Pulse": 1,
   "Reuters": 12,
@@ -3959,6 +3959,31 @@
    "titulo_verificado": true,
    "aviso_titulo": null,
    "fecha_consulta": "2026-12-20"
+  },
+  {
+   "id": "N-142",
+   "region": "General",
+   "medio": "Peninsula 360 Press",
+   "idioma": "es",
+   "fecha": "2026-12-21",
+   "titulo_original": "Muere Ricardo Rojas Morales, mexicano de 37 años tras apenas cuatro días bajo custodia de ICE",
+   "titulo_es": "Muere Ricardo Rojas Morales, mexicano de 37 años tras apenas cuatro días bajo custodia de ICE",
+   "autor": "Pamela Cruz",
+   "lugar": "Knoxville, TN",
+   "lat": 35.9606,
+   "lon": -83.9207,
+   "temas": [
+    "Muertes bajo custodia"
+   ],
+   "es_demanda": false,
+   "resumen_es": "Ricardo Rojas Morales, mexicano de 37 años, fue arrestado el 14 de diciembre por autoridades locales que participan en el programa 287(g) y quedó en el Centro de Detención del Condado de Knox (Tennessee). El 17 de diciembre sufrió una aparente convulsión y fue llevado al Centro Médico de la Universidad de Tennessee, en Knoxville, donde murió el 18 de diciembre tras retirarle el soporte vital, según ICE. La causa preliminar es hemorragia intracerebral hipertensiva; la definitiva está pendiente.",
+   "url": "https://peninsula360press.com/muere-ricardo-rojas-morales-mexicano-de-37-anos-tras-apenas-cuatro-dias-bajo-custodia-de-ice/",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta (lectura del texto de la página): título, autora y fecha confirmados.",
+   "nota": "La nota se basa en el comunicado de ICE: https://www.ice.gov/news/releases/illegal-alien-mexico-passes-away-tennessee",
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-22"
   }
  ],
  "notas_medios": {

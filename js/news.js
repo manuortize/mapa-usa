@@ -64,7 +64,8 @@ function initNews({ data, projection, gNw, zoomTo, getK, nationalBounds }) {
     view: "mapa", detail: null, group: null, sort: { col: "fecha", dir: -1 } };
   const F = { medios: new Set(medios), tema: "", demandas: false, desde: "", hasta: "", q: "", qRaw: "" };
   let active = null;
-  const regionOn = (d) => (S.general ? true : d.geo && !!S.subs[d.n.region]);
+  // Las noticias con ubicación fuera de las cuatro regiones (región "General") se ven siempre que la capa esté encendida
+  const regionOn = (d) => (S.general ? true : d.geo && (S.subs[d.n.region] ?? true));
   const filterOk = (d) => F.medios.has(d.n.medio)
     && (!F.tema || (d.n.temas || []).includes(F.tema))
     && (!F.demandas || d.n.es_demanda === true)
@@ -78,7 +79,7 @@ function initNews({ data, projection, gNw, zoomTo, getK, nationalBounds }) {
     return `<ul class="nw-subs" role="group" aria-label="Subcapas de News">${subcapas.map((s) => {
       const isGen = s.id === "General";
       const checked = isGen ? S.general : (S.general || S.subs[s.id]);
-      const help = isGen ? `${s.descripcion}: ${news.length} en total, ${conteoRegion.General ?? ""} nacionales sin ubicación` : s.descripcion;
+      const help = isGen ? `${s.descripcion}: ${news.length} en total, ${news.filter((d) => !d.geo).length} nacionales sin ubicación` : s.descripcion;
       return `<li><label class="nw-sub${!isGen && S.general ? " is-locked" : ""}" title="${esc(help)}">
         <input type="checkbox" class="switch nw-sub-on" data-sub="${esc(s.id)}"${checked ? " checked" : ""}${!isGen && S.general ? " disabled" : ""}
           aria-label="Subcapa ${esc(s.nombre)}: ${esc(subCount(s.id))} noticias">
@@ -458,7 +459,7 @@ function initNews({ data, projection, gNw, zoomTo, getK, nationalBounds }) {
   const regBySlug = new Map(regiones.map((r) => [slugOf(r), r]));
   const regNombre = (r) => (subcapas.find((s) => s.id === r) || {}).nombre || r;
   const hashOf = (sec) => (sec ? `#news/${slugOf(sec)}` : "#news");
-  const nacionales = news.filter((d) => !d.geo && d.n.region === "General");
+  const nacionales = news.filter((d) => d.n.region === "General");
 
   const ov = d3.select("body").append("div").attr("id", "np").attr("class", "np").attr("role", "dialog")
     .attr("aria-modal", "true").attr("aria-labelledby", "np-title").property("hidden", true);
@@ -740,7 +741,7 @@ function initNews({ data, projection, gNw, zoomTo, getK, nationalBounds }) {
       const d = byId.get(mb.dataset.id);
       if (!d) return;
       // Que su marcador se vea: su subcapa encendida y sin filtros que lo oculten
-      if (!S.general && !S.subs[d.n.region]) { S.subs[d.n.region] = true; renderSubs(); }
+      if (!S.general && S.subs[d.n.region] === false) { S.subs[d.n.region] = true; renderSubs(); }
       if (!filterOk(d)) Object.assign(F, { medios: new Set(medios), tema: "", demandas: false, desde: "", hasta: "", q: "", qRaw: "" });
       closePortada({ keepFocus: true });
       setTimeout(() => { openNews(d.id, { fly: true }); const b = panel.select(".nw-back").node(); if (b) b.focus(); }, 0);
