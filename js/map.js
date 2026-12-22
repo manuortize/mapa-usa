@@ -70,24 +70,26 @@ const zoom = d3.zoom()
   .on("end", (e) => onZoomEnd && onZoomEnd(e.transform));
 svg.call(zoom);
 
+// Los datos se revalidan en cada carga (GitHub Pages los guarda 10 min en caché): así una noticia o un dato nuevo se ve al recargar
+const FRESH = { cache: "no-cache" };
 Promise.all([
-  d3.json("data/counties-10m.json"),
+  d3.json("data/counties-10m.json", FRESH),
   d3.csv("data/us-cities.csv", d3.autoType),
   d3.image("data/relieve-usa.jpg"),
-  d3.json("data/California_ICE_mapa.geojson"),
-  d3.json("data/Casos_emblematicos_ICE.geojson"),
-  d3.json("data/Fuentes_opinion_publica_ICE.json"),
-  d3.json("data/Fuentes_videos_ICE.json"),
-  d3.json("data/Opinion_inmigracion_Trump.json"),
-  d3.json("data/Ciudadanos_detenidos_ICE.geojson"),
-  d3.json("data/Ciudadanos_ProPublica_519.json"),
-  d3.json("data/Muertes_operativos_ICE.geojson"),
-  d3.json("data/Muertes_totales_por_fuente.json"),
-  d3.json("data/calendario/Calendario_ICE_Out.geojson"),
-  d3.json("data/Org_Human_Rights_ICE.json"),
-  d3.json("data/Papers_ICE.json"),
-  d3.json("data/Tracking_ICE.json"),
-  d3.json("data/News_ICE.json"),
+  d3.json("data/California_ICE_mapa.geojson", FRESH),
+  d3.json("data/Casos_emblematicos_ICE.geojson", FRESH),
+  d3.json("data/Fuentes_opinion_publica_ICE.json", FRESH),
+  d3.json("data/Fuentes_videos_ICE.json", FRESH),
+  d3.json("data/Opinion_inmigracion_Trump.json", FRESH),
+  d3.json("data/Ciudadanos_detenidos_ICE.geojson", FRESH),
+  d3.json("data/Ciudadanos_ProPublica_519.json", FRESH),
+  d3.json("data/Muertes_operativos_ICE.geojson", FRESH),
+  d3.json("data/Muertes_totales_por_fuente.json", FRESH),
+  d3.json("data/calendario/Calendario_ICE_Out.geojson", FRESH),
+  d3.json("data/Org_Human_Rights_ICE.json", FRESH),
+  d3.json("data/Papers_ICE.json", FRESH),
+  d3.json("data/Tracking_ICE.json", FRESH),
+  d3.json("data/News_ICE.json", FRESH),
 ]).then(([us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ciudadanos, propublica, muertes, muertesTot, calendario, orgdh, papers, tracking, newsData]) =>
   init(us, citiesRaw, reliefImg, ice, casos, fuentes, videos, opinion, ciudadanos, propublica, muertes, muertesTot, calendario, orgdh, papers, tracking, newsData))
   .catch((err) => {
