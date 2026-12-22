@@ -51,7 +51,7 @@
   "Texas": 25,
   "Minnesota": 32,
   "Chicago": 15,
-  "General": 44
+  "General": 46
  },
  "conteo_por_medio": {
   "AFP": 3,
@@ -69,8 +69,9 @@
   "Peninsula 360 Press": 5,
   "Politico": 4,
   "Redwood City Pulse": 1,
-  "Reuters": 12,
+  "Reuters": 13,
   "San Francisco Chronicle": 4,
+  "Techlicious": 1,
   "Telemundo": 13,
   "The Almanac": 1,
   "The Economist": 4,
@@ -4036,10 +4037,62 @@
    "titulo_verificado": true,
    "aviso_titulo": null,
    "fecha_consulta": "2026-12-22"
+  },
+  {
+   "id": "N-145",
+   "region": "General",
+   "medio": "Reuters",
+   "idioma": "en",
+   "fecha": "2026-12-21",
+   "titulo_original": "From target lists to live targeting, ICE's intelligence expansion reshapes enforcement",
+   "titulo_es": "De las listas de objetivos a los objetivos en vivo: la expansión de inteligencia de ICE transforma sus operativos",
+   "autor": "Kristina Cooke y Julia Harte",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "temas": [
+    "Vigilancia",
+    "Operativos"
+   ],
+   "es_demanda": false,
+   "resumen_es": "Investigación de Reuters basada en contratos federales, comunicaciones internas y entrevistas: ICE gasta cientos de millones de dólares en datos y herramientas de vigilancia y contrata analistas para apoyar a los agentes de campo. Agentes que antes trabajaban con listas preparadas ahora verifican las placas de vehículos que ven en la calle y arrestan si aparece un registro, práctica que un agente llamó «live targeting». Reuters cita más de 240 millones de dólares para Palantir desde 2025 y un aviso de septiembre que prevé 142 especialistas de inteligencia. Cinco exfuncionarios advierten de más riesgo de identificaciones erróneas y arrestos indiscriminados; el DHS dice que sus métodos respetan la Cuarta Enmienda.",
+   "url": "https://www.reuters.com/legal/government/target-lists-live-targeting-ices-intelligence-expansion-reshapes-enforcement-2026-12-21/",
+   "verificacion": "Bloqueada",
+   "nota_verificacion": "reuters.com bloquea la lectura automática. Título, autoras, fecha y resumen comprobados en la copia del despacho de Reuters publicada por Yahoo News (actualizada el 21 dic, 11:01 UTC).",
+   "nota": "Copia leída: https://www.yahoo.com/news/articles/target-lists-live-targeting-ices-110133976.html. Reuters advierte que Thomson Reuters, su empresa matriz, tiene un contrato con ICE. Techlicious resume la investigación (N-146).",
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-22"
+  },
+  {
+   "id": "N-146",
+   "region": "General",
+   "medio": "Techlicious",
+   "idioma": "en",
+   "fecha": "2026-12-21",
+   "titulo_original": "ICE expands surveillance to identify people for arrest in real time",
+   "titulo_es": "ICE amplía la vigilancia para identificar en tiempo real a personas que arrestar",
+   "autor": "Josh Kirschner",
+   "lugar": null,
+   "lat": null,
+   "lon": null,
+   "temas": [
+    "Vigilancia",
+    "Operativos"
+   ],
+   "es_demanda": false,
+   "resumen_es": "Resume la investigación de Reuters del 21 de diciembre y añade datos de registros públicos: un contrato de 86,3 millones de dólares a Palantir en mayo de 2026 (USAspending.gov) y 10,3 millones a Flywheel Data por datos de ubicación. Recoge el testimonio de agentes en una audiencia del 14 de diciembre en San Francisco sobre la verificación de placas, y la orden del 9 de diciembre de la jueza Leslie Kobayashi que liberó a un hondureño arrestado porque el dueño del vehículo era ciudadano estadounidense. El 24 de noviembre, legisladores demócratas pidieron explicaciones a 12 empresas tecnológicas.",
+   "url": "https://www.yahoo.com/news/us/articles/ice-expands-surveillance-identify-people-193728139.html",
+   "verificacion": "Abierta",
+   "nota_verificacion": "Abierta (lectura del texto de la página en Yahoo News): título, autor y fecha confirmados (actualizada el 21 dic, 19:37 UTC).",
+   "nota": "Artículo de Techlicious publicado en Yahoo News; resume la investigación de Reuters (N-145) y enlaza a ella.",
+   "titulo_verificado": true,
+   "aviso_titulo": null,
+   "fecha_consulta": "2026-12-22"
   }
  ],
  "notas_medios": {
-  "Otros medios": "NPR (vía OPB), Minnesota Reformer, Newsweek, The New Republic (vía Yahoo News) y Migrant Insider no están entre los 13 medios solicitados; se añadieron a pedido para cubrir la demanda por la Ley del Ku Klux Klan (N-127 a N-131). Redwood City Pulse, The Almanac y MundoNow se añadieron para la detención en la cárcel Maguire (N-132 a N-134), y Mother Jones para el informe de la OIG sobre la formación de agentes (N-137). CBS News (N-141) se añadió el 20 dic porque los 13 medios no habían publicado aún la directiva sobre los refugiados somalíes.",
+  "Otros medios": "NPR (vía OPB), Minnesota Reformer, Newsweek, The New Republic (vía Yahoo News) y Migrant Insider no están entre los 13 medios solicitados; se añadieron a pedido para cubrir la demanda por la Ley del Ku Klux Klan (N-127 a N-131). Redwood City Pulse, The Almanac y MundoNow se añadieron para la detención en la cárcel Maguire (N-132 a N-134), y Mother Jones para el informe de la OIG sobre la formación de agentes (N-137). CBS News (N-141) se añadió el 20 dic porque los 13 medios no habían publicado aún la directiva sobre los refugiados somalíes. Techlicious (N-146, vía Yahoo News) se añadió el 22 dic como segunda fuente de la investigación de Reuters sobre la inteligencia de ICE (N-145), porque reuters.com bloquea la lectura automática.",
   "AFP": "AFP no tiene un sitio de noticias abierto; se enlazan despachos de AFP publicados por France 24 (N-10, N-65) y un reportaje propio de France 24 (N-62), marcado como tal.",
   "Peninsula 360 Press": "Sus notas sobre ICE son en su mayoría republicaciones de Bay City News, San José Spotlight y CalMatters; se indica el medio de origen.",
   "Reuters": "Reuters bloquea la apertura automática (401); título y fecha según buscador y URL."
