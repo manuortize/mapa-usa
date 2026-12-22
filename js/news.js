@@ -577,16 +577,18 @@ function initNews({ data, projection, gNw, zoomTo, getK, nationalBounds }) {
     const fp = fpById.get(dd.fuente_primaria);
     const fpU = fp && FK.safeUrl(fp.url) ? fp.url : "";
     const ms = membersOf(dd);
-    return `<section class="np-esp c12" aria-labelledby="np-${esc(dd.id)}">
+    return `<section class="np-esp c8" aria-labelledby="np-${esc(dd.id)}">
       <p class="np-esp-k">Especial · Informe del inspector general</p>
       <h2 class="np-esp-h" id="np-${esc(dd.id)}">${esc(dd.titulo)}</h2>
       ${dd.fecha ? `<p class="np-by">${timeHtml(dd.fecha)}</p>` : ""}
       ${dd.resumen ? `<p class="np-esp-dek">${esc(dd.resumen)}</p>` : ""}
       ${fpU ? `<p class="np-esp-cta"><a class="np-esp-btn" href="${esc(fpU)}" target="_blank" rel="noopener noreferrer">Leer el informe original (PDF) ↗</a>
         <small>${esc(fp.titulo || "")}${fp.fecha ? ` · ${timeHtml(fp.fecha)}` : ""}</small></p>` : ""}
-      ${infoHtml(dd.infografia, dd.id)}
-      ${amberHtml(dd)}
-      ${ms.length ? `<h3 class="np-cov-h np-esp-cov">Cobertura</h3><ul class="np-cov">${ms.map(covLine).join("")}</ul>` : ""}
+      <details class="np-esp-more"><summary>Ver la infografía, las verificaciones y la cobertura</summary>
+        ${infoHtml(dd.infografia, dd.id)}
+        ${amberHtml(dd)}
+        ${ms.length ? `<h3 class="np-cov-h np-esp-cov">Cobertura</h3><ul class="np-cov">${ms.map(covLine).join("")}</ul>` : ""}
+      </details>
     </section>`;
   }
   function portadaHtml() {
@@ -598,8 +600,11 @@ function initNews({ data, projection, gNw, zoomTo, getK, nationalBounds }) {
     const latest = [...news].sort(byDateDesc).slice(0, 8);
     const dems = news.filter((d) => d.n.es_demanda === true).sort(byDateDesc);
     const nacRest = [...nacionales].sort(byDateDesc).slice(4);
+    // Noticias marcadas con "destacada": true en el JSON, junto al especial
+    const tops = news.filter((d) => d.n.destacada === true).sort(byDateDesc);
+    const topHtml = tops.length ? `<aside class="np-top c4" aria-label="Noticia destacada">${tops.map((d) => story(d, { size: "dest", h: "h2" })).join("")}</aside>` : "";
     return `<div class="np-grid">
-      ${specials.map(specialHtml).join("")}
+      ${specials.map(specialHtml).join("")}${topHtml}
       ${d1 ? `<section class="np-lead c8" aria-labelledby="np-d1"><p class="np-kick np-kick-up">${esc(destKicker(d1))}</p>
         <h2 class="np-h1" id="np-d1">${esc(d1.titulo)}</h2>
         <p class="np-dek">${esc(d1.texto || "")}</p>

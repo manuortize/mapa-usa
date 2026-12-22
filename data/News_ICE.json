@@ -3983,7 +3983,8 @@
    "nota": "La nota se basa en el comunicado de ICE: https://www.ice.gov/news/releases/illegal-alien-mexico-passes-away-tennessee",
    "titulo_verificado": true,
    "aviso_titulo": null,
-   "fecha_consulta": "2026-12-22"
+   "fecha_consulta": "2026-12-22",
+   "destacada": true
   }
  ],
  "notas_medios": {
